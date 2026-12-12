@@ -1,0 +1,75 @@
+901391 = {
+	name = "Degna Mikael_91"
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	father = 901301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 920491
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920491 = {
+	name = "MurderBuilder_91"
+	female = yes
+	dynasty = 920400
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920400
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920492 = {
+	name = "MurderBuilder_92"
+	dynasty = 920400
+	religion = miaphysite
+	culture = ethiopian
+	father = 901391
+	mother = 920491
+	619.1.1 = {
+		birth = yes
+		add_spouse = 901392
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901392 = {
+	name = "Degna Mikael_92"
+	female = yes
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	father = 901300
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+145983 = {
+	name = "Degna Mikael"
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	father = 920492
+	mother = 901392
+	620.1.1 = {
+		birth = yes
+	}
+	677.1.1 = {
+		death = yes
+	}
+}

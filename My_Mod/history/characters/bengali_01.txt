@@ -1,0 +1,97 @@
+901591 = {
+	name = "Gopala_91"
+	dynasty = 1043000
+	religion = buddhist
+	culture = bengali
+	father = 901501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922291
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922291 = {
+	name = "PisInd_91"
+	female = yes
+	dynasty = 922200
+	religion = hindu
+	culture = nepali
+	mother = 922200
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922292 = {
+	name = "PisInd_92"
+	female = yes
+	dynasty = 922200
+	religion = buddhist
+	culture = bengali
+	father = 901591
+	mother = 922291
+	733.1.1 = {
+		birth = yes
+		add_spouse = 190026
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922293 = {
+	name = "PisInd_93"
+	dynasty = 922200
+	religion = buddhist
+	culture = bengali
+	father = 190026
+	mother = 922292
+	734.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+190025 = {
+	name = "Dayitavishnu"
+	dynasty = 1043000
+	religion = buddhist
+	culture = bengali
+	father = 901500
+	add_trait = kshatriya
+	add_trait = mahayana_buddhist
+	682.1.1 = {
+		birth = yes
+	}
+	727.1.1 = {
+		death = yes
+	}
+}
+
+190027 = {
+	name = "Gopala"
+	dynasty = 1043000
+	religion = buddhist
+	culture = bengali
+	father = 190026
+	mother = 922292
+	add_trait = kshatriya
+	add_trait = mahayana_buddhist
+	734.1.1 = {
+		birth = yes
+	}
+	750.1.1 = {
+		add_spouse = 191301
+	}
+	769.1.1 = {
+		death = yes
+	}
+}

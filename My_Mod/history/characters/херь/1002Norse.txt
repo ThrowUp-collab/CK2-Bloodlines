@@ -1,0 +1,255 @@
+909802 = {
+	name = "Defender_2"
+	female = yes
+	dynasty = 909800
+	religion = norse_pagan
+	culture = norse
+	father = 906501
+	mother = 909801
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909803 = {
+	name = "Defender_3"
+	female = yes
+	dynasty = 909800
+	religion = norse_pagan
+	culture = norse
+	father = 921802
+	mother = 909802
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909804 = {
+	name = "Defender_4"
+	dynasty = 909800
+	religion = norse_pagan
+	culture = norse
+	father = 910103
+	mother = 909803
+	4.1.1 = {
+		birth = yes
+		add_spouse = 916904
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909902 = {
+	name = "Culture_2"
+	dynasty = 909900
+	religion = norse_pagan
+	culture = norse
+	father = 910001
+	mother = 909901
+	2.1.1 = {
+		birth = yes
+		add_spouse = 910102
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910102 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 910100
+	religion = catholic
+	culture = norse
+	father = 910201
+	mother = 910101
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910103 = {
+	name = "Jewish_3"
+	dynasty = 910100
+	religion = catholic
+	culture = norse
+	father = 909902
+	mother = 910102
+	3.1.1 = {
+		birth = yes
+		add_spouse = 909803
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915002 = {
+	name = "Bastard_2"
+	dynasty = 915000
+	religion = catholic
+	culture = french
+	father = 902201
+	mother = 915001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 915402
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915402 = {
+	name = "Raider_2"
+	female = yes
+	dynasty = 915400
+	religion = catholic
+	culture = french
+	father = 901601
+	mother = 915401
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915403 = {
+	name = "Raider_3"
+	dynasty = 915400
+	religion = catholic
+	culture = french
+	father = 915002
+	mother = 915402
+	3.1.1 = {
+		birth = yes
+		add_spouse = 916903
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916902 = {
+	name = "SeaQueen_2"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	father = 916801
+	mother = 916901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916903 = {
+	name = "SeaQueen_3"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	father = 924302
+	mother = 916902
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916904 = {
+	name = "SeaQueen_4"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	father = 915403
+	mother = 916903
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916905 = {
+	name = "SeaQueen_5"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = bear
+	father = 909804
+	mother = 916904
+	5.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916906 = {
+	name = "SeaQueen_6"
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	father = 924905
+	mother = 916905
+	6.1.1 = {
+		birth = yes
+		add_spouse = 916306
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921802 = {
+	name = "PisPagan_2"
+	dynasty = 921800
+	religion = norse_pagan
+	culture = norse
+	father = 921901
+	mother = 921801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 909802
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924302 = {
+	name = "FBard_2"
+	dynasty = 924300
+	religion = catholic
+	culture = french
+	father = 923201
+	mother = 924301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 916902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

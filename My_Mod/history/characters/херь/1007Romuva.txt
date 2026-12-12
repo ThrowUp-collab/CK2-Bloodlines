@@ -1,0 +1,111 @@
+910302 = {
+	name = "Defender_2"
+	dynasty = 910300
+	religion = baltic_pagan
+	culture = prussian
+	father = 924601
+	mother = 910301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 915502
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910402 = {
+	name = "Culture_2"
+	dynasty = 910400
+	religion = baltic_pagan
+	culture = prussian
+	father = 910501
+	mother = 910401
+	2.1.1 = {
+		birth = yes
+		add_spouse = 910602
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910602 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 910600
+	religion = catholic
+	culture = prussian
+	father = 910701
+	mother = 910601
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910603 = {
+	name = "Jewish_3"
+	dynasty = 910600
+	religion = catholic
+	culture = prussian
+	father = 910402
+	mother = 910602
+	3.1.1 = {
+		birth = yes
+		add_spouse = 915503
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915502 = {
+	name = "Dueling_2"
+	female = yes
+	dynasty = 915500
+	religion = catholic
+	culture = french
+	father = 924801
+	mother = 915501
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915503 = {
+	name = "Dueling_3"
+	female = yes
+	dynasty = 915500
+	religion = catholic
+	culture = french
+	father = 910302
+	mother = 915502
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915504 = {
+	name = "Dueling_4"
+	dynasty = 915500
+	religion = catholic
+	culture = french
+	father = 910603
+	mother = 915503
+	4.1.1 = {
+		birth = yes
+		add_spouse = 924904
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

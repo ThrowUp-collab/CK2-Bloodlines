@@ -1,0 +1,55 @@
+260974 = {
+	name = "Sa'id"
+	dynasty = 12279
+	culture = bedouin
+	religion = qarmatian
+	father = 74039
+	855.1.1 = {
+		birth = yes
+	}
+	913.1.1 = {
+		death = yes
+	}
+}
+
+32900 = {
+	name = "Abdullah"
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	father = 33920
+	add_trait = sayyid
+	870.1.1 = {
+		birth = yes
+	}
+	934.1.1 = {
+		death = yes
+	}
+}
+
+220820 = {
+	name = "Arwa"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	add_trait = genius
+	add_trait = poet
+	add_trait = hafiz
+	add_trait = mastermind_theologian
+	father = 220818
+	1048.4.4 = {
+		birth = yes
+	}
+	1069.3.10 = {
+		add_spouse = 45036
+	}
+	1091.2.7 = {
+		effect = {
+			add_lover = 220830
+		}
+	}
+	1138.3.12 = {
+		death = yes
+	}
+}

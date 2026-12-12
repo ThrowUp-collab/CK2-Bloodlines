@@ -1,0 +1,95 @@
+144123 = {
+	name = "Sabuktigin"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	martial = 12
+	diplomacy = 8
+	stewardship = 9
+	intrigue = 9
+	learning = 6
+	health = 6
+	fertility = 0.8
+	add_trait = brilliant_strategist
+	add_trait = diligent
+	add_trait = ambitious
+	add_trait = proud
+	add_trait = quick
+	add_trait = adventurer
+	942.1.1 = {
+		birth = yes
+	}
+	968.1.1 = {
+		add_spouse = 170305
+	}
+	997.1.1 = {
+		death = yes
+	}
+}
+
+3030 = {
+	name = "Seljuk"
+	dynasty = 613
+	martial = 8
+	diplomacy = 4
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	health = 7
+	fertility = 0.8
+	religion = sunni
+	culture = turkish
+	add_trait = brilliant_strategist
+	add_trait = wroth
+	add_trait = cruel
+	add_trait = proud
+	add_trait = zealous
+	add_trait = ambitious
+	960.1.1 = {
+		birth = yes
+	}
+	1021.1.1 = {
+		death = yes
+	}
+}
+
+476501 = {
+	name = "Osman"
+	dynasty = 7
+	martial = 8
+	diplomacy = 6
+	intrigue = 5
+	stewardship = 6
+	religion = sunni
+	culture = turkish
+	add_trait = gluttonous
+	add_trait = skilled_tactician
+	father = 71840
+	mother = 71843
+	1258.1.1 = {
+		birth = yes
+	}
+	1277.1.1 = {
+		add_spouse = 71844
+	}
+	1281.1.1 = {
+		capital = c_ancyra
+	}
+	1324.1.1 = {
+		death = yes
+	}
+}
+
+170257 = {
+	name = "Tughluq"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	father = 170256
+	1271.1.1 = {
+		birth = yes
+	}
+	1325.2.1 = {
+		death = yes
+	}
+}

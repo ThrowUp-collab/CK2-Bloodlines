@@ -1,0 +1,80 @@
+901202 = {
+	name = "Songtsen Gampo_2"
+	female = yes
+	dynasty = 105861
+	religion = buddhist
+	culture = bodpa
+	father = 901201
+	mother = 247074
+	604.1.1 = {
+		birth = yes
+		add_spouse = 247073
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901203 = {
+	name = "Songtsen Gampo_3"
+	dynasty = 105861
+	religion = buddhist
+	culture = bodpa
+	father = 247073
+	mother = 901202
+	605.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+247051 = {
+	name = "Esho Lek"
+	dynasty = 105800
+	religion = bon_pagan
+	culture = bodpa
+	father = 901200
+	5.1.1 = {
+		birth = yes
+	}
+	51.1.1 = {
+		death = yes
+	}
+}
+
+247075 = {
+	name = "Songtsen Gampo"
+	dynasty = 105800
+	religion = bon_pagan
+	culture = bodpa
+	father = 247073
+	mother = 901202
+	605.1.1 = {
+		birth = yes
+	}
+	622.1.1 = {
+		add_spouse = 247080
+	}
+	625.1.1 = {
+		effect = { add_consort = c_247078 }
+	}
+	629.1.1 = {
+		effect = { add_consort = c_247079 }
+	}
+	634.1.1 = {
+		effect = { add_consort = c_247003 }
+	}
+	636.1.1 = {
+		effect = { add_consort = c_247343 }
+	}
+	641.1.1 = {
+		add_spouse = 247081
+		religion = buddhist
+		add_trait = vajrayana_buddhist
+	}
+	650.1.1 = {
+		death = yes
+	}
+}

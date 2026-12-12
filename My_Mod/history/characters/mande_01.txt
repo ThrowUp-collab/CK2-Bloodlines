@@ -1,0 +1,96 @@
+906391 = {
+	name = "Musa_91"
+	dynasty = 1030002
+	religion = sunni
+	culture = mande
+	father = 906301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 902192
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902192 = {
+	name = "Magajiva_92"
+	female = yes
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	mother = 902100
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902193 = {
+	name = "Magajiva_93"
+	female = yes
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	father = 906391
+	mother = 902192
+	1279.1.1 = {
+		birth = yes
+		add_spouse = 161033
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902194 = {
+	name = "Magajiva_94"
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	father = 161033
+	mother = 902193
+	1280.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+251110 = {
+	name = "Lahilatoul"
+	dynasty = 1030002
+	religion = west_african_pagan
+	culture = mande
+	father = 906392
+	748.1.1 = {
+		birth = yes
+	}
+	767.1.1 = {
+		add_spouse = 251111
+	}
+	806.1.1 = {
+		death = yes
+	}
+}
+
+161035 = {
+	name = "Musa"
+	dynasty = 1030002
+	religion = sunni
+	culture = mande
+	father = 161033
+	mother = 902193
+	1280.1.1 = {
+		birth = yes
+	}
+	1312.1.1 = {
+		give_nickname = nick_the_lion
+	}
+	1337.1.1 = {
+		death = yes
+	}
+}

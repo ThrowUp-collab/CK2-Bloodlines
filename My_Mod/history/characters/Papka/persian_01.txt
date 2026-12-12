@@ -1,0 +1,47 @@
+159599 = {
+	name = "Sasan"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	130.11.1 = {
+		birth = yes
+	}
+	200.1.1 = {
+		death = yes
+	}
+}
+
+180645 = {
+	name = "Bahram"
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	553.1.1 = {
+		birth = yes
+	}
+	592.1.1 = {
+		death = yes
+	}
+}
+
+166989 = {
+	name = "Mardavij"
+	dynasty = 101689
+	dna = bcedirmbfcy
+	properties = be00ca00000
+	religion = zoroastrian
+	culture = persian
+	father = 166987
+	mother = 166988
+	add_trait = brilliant_strategist
+	add_trait = ambitious
+	add_trait = zealous
+	add_trait = wroth
+	add_trait = deceitful
+	891.7.25 = {
+		birth = yes
+	}
+	935.1.19 = {
+		death = yes
+	}
+}

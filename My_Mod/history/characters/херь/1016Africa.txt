@@ -1,0 +1,111 @@
+902102 = {
+	name = "Magajiva_2"
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	father = 906301
+	mother = 902101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 912802
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912802 = {
+	name = "Defender_2"
+	female = yes
+	dynasty = 912800
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 907101
+	mother = 912801
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912803 = {
+	name = "Defender_3"
+	female = yes
+	dynasty = 912800
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 902102
+	mother = 912802
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912804 = {
+	name = "Defender_4"
+	dynasty = 912800
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 913103
+	mother = 912803
+	4.1.1 = {
+		birth = yes
+		add_spouse = 917104
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912902 = {
+	name = "Culture_2"
+	dynasty = 912900
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 913001
+	mother = 912901
+	2.1.1 = {
+		birth = yes
+		add_spouse = 913102
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913102 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 913100
+	religion = miaphysite
+	culture = ethiopian
+	father = 913201
+	mother = 913101
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913103 = {
+	name = "Jewish_3"
+	dynasty = 913100
+	religion = miaphysite
+	culture = ethiopian
+	father = 912902
+	mother = 913102
+	3.1.1 = {
+		birth = yes
+		add_spouse = 912803
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

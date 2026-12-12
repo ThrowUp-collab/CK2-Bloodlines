@@ -1,0 +1,116 @@
+904402 = {
+	name = "Gartzia_2"
+	female = yes
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	father = 904400
+	1034.1.1 = {
+		birth = yes
+		add_spouse = 106010
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904403 = {
+	name = "Gartzia_3"
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	father = 106010
+	mother = 904402
+	1035.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904404 = {
+	name = "Gartzia_4"
+	female = yes
+	dynasty = 407
+	religion = catholic
+	culture = basque
+	father = 904401
+	mother = 71542
+	1104.1.1 = {
+		birth = yes
+		add_spouse = 106021
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904405 = {
+	name = "Gartzia_5"
+	dynasty = 407
+	religion = catholic
+	culture = basque
+	father = 106021
+	mother = 904404
+	1105.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+106018 = {
+	name = "Antso"
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	add_trait = lustful
+	add_trait = bastard
+	add_trait = flamboyant_schemer
+	father = 106010
+	mother = 904402
+	1035.1.1 = {
+		birth = yes
+	}
+	1052.1.1 = {
+		add_spouse = 106019
+	}
+	1066.1.1 = {
+		employer = 106011
+	}
+	1074.11.29 = {
+		death = yes
+	}
+}
+
+206510 = {
+	name = "Gartzia"
+	dynasty = 277
+	martial = 6
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 8
+	religion = catholic
+	culture = basque
+	add_trait = craven
+	add_trait = skilled_tactician
+	father = 106021
+	mother = 904404
+	1105.1.1 = {
+		birth = yes
+	}
+	1130.1.1 = {
+		add_spouse = 206509
+	}
+	1134.9.27 = {
+		give_nickname = nick_the_restorer
+	}
+	1144.6.24 = {
+		add_spouse = 207501
+	}
+	1150.11.25 = {
+		death = yes
+	}
+}

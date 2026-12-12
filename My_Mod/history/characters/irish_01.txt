@@ -1,0 +1,236 @@
+919591 = {
+	name = "Peace Child_91"
+	female = yes
+	dynasty = 919500
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919592 = {
+	name = "Peace Child_92"
+	dynasty = 919500
+	religion = norse_pagan
+	culture = egyptian
+	father = 900791
+	mother = 919591
+	3.1.1 = {
+		birth = yes
+		add_spouse = 900792
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900791 = {
+	name = "Niall_91"
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	father = 900701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919591
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900792 = {
+	name = "Niall_92"
+	female = yes
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	father = 900700
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900793 = {
+	name = "Niall_93"
+	female = yes
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	father = 919592
+	mother = 900792
+	399.1.1 = {
+		birth = yes
+		add_spouse = 83432
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+
+7255 = {
+	name = "Niall"
+	dynasty = 9217
+	martial = 11
+	diplomacy = 12
+	intrigue = 9
+	stewardship = 12
+	add_trait = proud
+	add_trait = tough_soldier
+	religion = pagan
+	culture = irish
+	father = 83432
+	mother = 900793
+	400.1.1 = {
+		birth = yes
+		give_nickname = nick_of_the_nine_hostages
+	}
+	418.1.1 = {
+		dynasty = 199
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+
+915391 = {
+	name = "Tanistry_91"
+	female = yes
+	dynasty = 915300
+	religion = catholic
+	culture = french
+	mother = 915300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903091 = {
+	name = "Brian_91"
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	father = 903001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 915391
+	}
+	965.1.1 = {
+		death = yes
+	}
+}
+
+915392 = {
+	name = "Tanistry_92"
+	dynasty = 915300
+	religion = catholic
+	culture = irish
+	father = 903091
+	mother = 915391
+	939.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903092 = {
+	name = "Brian_92"
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	father = 903000
+	938.1.1 = {
+		birth = yes
+		add_spouse = 166063
+	}
+	965.1.1 = {
+		death = yes
+	}
+}
+
+903093 = {
+	name = "Brian_93"
+	female = yes
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	father = 903092
+	mother = 166063
+	939.1.1 = {
+		birth = yes
+		add_spouse = 915392
+	}
+	965.1.1 = {
+		death = yes
+	}
+}
+
+903094 = {
+	name = "Brian_94"
+	female = yes
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	father = 915392
+	mother = 903093
+	940.1.1 = {
+		birth = yes
+		add_spouse = 83330
+	}
+	965.1.1 = {
+		death = yes
+	}
+}
+
+900 = {
+	name = "Brian"
+	dynasty = 100009
+	martial = 9
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 7
+	religion = catholic
+	culture = irish
+	add_trait = wroth
+	add_trait = brave
+	add_trait = dutiful_cleric
+	father = 83330
+	mother = 903094
+	941.1.1 = {
+		birth = yes
+	}
+	962.1.1 = {
+		add_spouse = 166116
+	}
+	978.1.1 = {
+		dynasty = 695
+	}
+	983.1.1 = {
+		add_spouse = 166123
+	}
+	999.1.1 = {
+		add_spouse = 166102
+	}
+	1002.1.1 = {
+		remove_spouse = 166102
+	}
+	1002.2.1 = {
+		add_spouse = 166124
+	}
+	1014.4.23 = {
+		death = yes
+	}
+}

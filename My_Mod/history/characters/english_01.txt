@@ -1,0 +1,109 @@
+905202 = {
+	name = "Richard_2"
+	dynasty = 106
+	religion = catholic
+	culture = english
+	father = 905200
+	1113.8.22 = {
+		birth = yes
+		add_spouse = 232009
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905203 = {
+	name = "Richard_3"
+	female = yes
+	dynasty = 106
+	religion = catholic
+	culture = english
+	father = 905202
+	mother = 232009
+	1113.8.23 = {
+		birth = yes
+		add_spouse = 223525
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905204 = {
+	name = "Richard_4"
+	dynasty = 106
+	religion = catholic
+	culture = english
+	father = 223525
+	mother = 905203
+	1113.8.25 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905205 = {
+	name = "Richard_5"
+	female = yes
+	dynasty = 413
+	religion = catholic
+	culture = english
+	father = 905201
+	mother = 205730
+	1157.9.7 = {
+		birth = yes
+		add_spouse = 204500
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905206 = {
+	name = "Richard_6"
+	dynasty = 413
+	religion = catholic
+	culture = english
+	father = 204500
+	mother = 905205
+	1157.9.9 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+204510 = {
+	name = "Richard"
+	dynasty = 106
+	martial = 6
+	diplomacy = 6
+	intrigue = 6
+	stewardship = 6
+	religion = catholic
+	culture = english
+	add_trait = chaste
+	add_trait = brave
+	add_trait = attractive
+	add_trait = proud
+	add_trait = brilliant_strategist
+	father = 204500
+	mother = 905205
+	1157.9.8 = {
+		birth = yes
+	}
+	1187.1.1 = {
+		give_nickname = nick_the_lionheart
+		add_trait = crusader
+	}
+	1191.5.1 = {
+		add_spouse = 206501
+	}
+	1199.4.6 = {
+		death = yes
+	}
+}

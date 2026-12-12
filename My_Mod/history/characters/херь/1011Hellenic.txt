@@ -1,0 +1,175 @@
+913802 = {
+	name = "Defender_2"
+	dynasty = 913800
+	religion = hellenic_pagan
+	culture = greek
+	father = 913901
+	mother = 913801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 916302
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914002 = {
+	name = "Culture_2"
+	dynasty = 914000
+	religion = hellenic_pagan
+	culture = greek
+	father = 914101
+	mother = 914001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 914202
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914202 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 914200
+	religion = orthodox
+	culture = greek
+	father = 914301
+	mother = 914201
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914203 = {
+	name = "Jewish_3"
+	dynasty = 914200
+	religion = orthodox
+	culture = greek
+	father = 914002
+	mother = 914202
+	3.1.1 = {
+		birth = yes
+		add_spouse = 916303
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916302 = {
+	name = "FRoman_2"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 916201
+	mother = 916301
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916303 = {
+	name = "FRoman_3"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 913802
+	mother = 916302
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916304 = {
+	name = "FRoman_4"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 914203
+	mother = 916303
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916305 = {
+	name = "FRoman_5"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 908004
+	mother = 916304
+	5.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916306 = {
+	name = "FRoman_6"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 917505
+	mother = 916305
+	6.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916307 = {
+	name = "FRoman_7"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 916906
+	mother = 916306
+	7.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916308 = {
+	name = "FRoman_8"
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	father = 920807
+	mother = 916307
+	8.1.1 = {
+		birth = yes
+		add_spouse = 914908
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

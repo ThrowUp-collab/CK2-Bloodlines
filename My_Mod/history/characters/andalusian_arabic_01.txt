@@ -1,0 +1,104 @@
+905691 = {
+	name = "Muhammad_91"
+	dynasty = 101904
+	religion = sunni
+	culture = andalusian
+	father = 905601
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919191
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919191 = {
+	name = "War Child_91"
+	female = yes
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919100
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919192 = {
+	name = "War Child_92"
+	female = yes
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	father = 905691
+	mother = 919191
+	1193.1.1 = {
+		birth = yes
+		add_spouse = 73653
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919193 = {
+	name = "War Child_93"
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	father = 73653
+	mother = 919192
+	1194.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+73653 = {
+	name = "Nasr"
+	dynasty = 101904
+	religion = sunni
+	culture = andalusian
+	father = 905600
+	1160.1.1 = {
+		birth = yes
+	}
+	1221.1.1 = {
+		death = yes
+	}
+}
+
+73651 = {
+	name = "Muhammad"
+	dynasty = 101904
+	religion = sunni
+	culture = andalusian
+	father = 73653
+	mother = 919192
+	1194.1.1 = {
+		birth = yes
+	}
+	1232.1.1 = {
+		add_claim = d_granada
+	}
+	1237.1.1 = {
+		remove_claim = d_granada
+		add_claim = d_murcia
+		add_claim = d_sevilla
+	}
+	1238.1.1 = {
+		remove_claim = d_sevilla
+	}
+	1266.1.1 = {
+		remove_claim = d_murcia
+	}
+	1273.1.1 = {
+		death = yes
+	}
+}

@@ -1,0 +1,27 @@
+8628 = {
+	name = "Zvonimir"
+	dynasty = 512
+	religion = catholic
+	culture = croatian
+	martial = 4
+	diplomacy = 8
+	intrigue = 5
+	stewardship = 8
+	add_trait = diligent
+	add_trait = zealous
+	add_trait = charitable
+	add_trait = fortune_builder
+	father = 8608
+	1030.1.1 = {
+		birth = yes
+	}
+	1064.1.1 = {
+		add_spouse = 475
+	}
+	1075.1.1 = {
+		name = "Dmitar-Zvonimir"
+	}
+	1089.4.20 = {
+		death = yes
+	}
+}

@@ -1,0 +1,26 @@
+508 = {
+	name = "Boleslav"
+	dynasty = 506
+	religion = catholic
+	culture = bohemian
+	martial = 6
+	diplomacy = 7
+	intrigue = 6
+	stewardship = 4
+	add_trait = lisp
+	add_trait = kinslayer
+	add_trait = envious
+	add_trait = flamboyant_schemer
+	give_nickname = nick_the_cruel
+	father = 504
+	mother = 505
+	915.1.1 = {
+		birth = yes
+	}
+	931.1.1 = {
+		add_spouse = 507
+	}
+	972.1.1 = {
+		death = yes
+	}
+}

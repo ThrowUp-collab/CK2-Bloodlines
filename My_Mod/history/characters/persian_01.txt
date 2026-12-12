@@ -1,0 +1,239 @@
+922491 = {
+	name = "Alexander_91"
+	female = yes
+	dynasty = 922400
+	religion = hellenic_pagan
+	culture = greek
+	mother = 922400
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922492 = {
+	name = "Alexander_92"
+	dynasty = 922400
+	religion = hellenic_pagan
+	culture = greek
+	father = 900391
+	mother = 922491
+	3.1.1 = {
+		birth = yes
+		add_spouse = 900392
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900391 = {
+	name = "Sasan_91"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	father = 900301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922491
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900392 = {
+	name = "Sasan_92"
+	female = yes
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	father = 900300
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+159599 = {
+	name = "Sasan"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	father = 922492
+	mother = 900392
+	130.11.1 = {
+		birth = yes
+	}
+	200.1.1 = {
+		death = yes
+	}
+}
+
+907091 = {
+	name = "Hedgehog_91"
+	female = yes
+	dynasty = 907000
+	religion = catholic
+	culture = hedgehog_culture
+	mother = 907001
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900991 = {
+	name = "Bahram_91"
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	father = 900901
+	2.1.1 = {
+		birth = yes
+		add_spouse = 907091
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907092 = {
+	name = "Hedgehog_92"
+	dynasty = 907000
+	religion = catholic
+	culture = hedgehog_culture
+	father = 900991
+	mother = 907091
+	3.1.1 = {
+		birth = yes
+		add_spouse = 900992
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900992 = {
+	name = "Bahram_92"
+	female = yes
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	father = 900900
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+180645 = {
+	name = "Bahram"
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	father = 907092
+	mother = 900992
+	553.1.1 = {
+		birth = yes
+	}
+	592.1.1 = {
+		death = yes
+	}
+}
+
+902691 = {
+	name = "Mardavij_91"
+	dynasty = 101689
+	religion = zoroastrian
+	culture = persian
+	father = 902601
+	2.1.1 = {
+		birth = yes
+	}
+	887.1.1 = {
+		add_spouse = 166988
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902692 = {
+	name = "Mardavij_92"
+	female = yes
+	dynasty = 1059973
+	religion = zoroastrian
+	culture = persian
+	father = 902691
+	mother = 166988
+	890.1.1 = {
+		birth = yes
+		add_spouse = 166987
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902693 = {
+	name = "Mardavij_93"
+	dynasty = 1059973
+	religion = zoroastrian
+	culture = persian
+	father = 166987
+	mother = 902692
+	891.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+166987 = {
+	name = "Ziyar"
+	dynasty = 101689
+	religion = zoroastrian
+	culture = persian
+	father = 902600
+	840.6.6 = {
+		birth = yes
+	}
+	888.1.1 = {
+		add_spouse = 166988
+	}
+	900.2.17 = {
+		death = yes
+	}
+}
+
+166989 = {
+	name = "Mardavij"
+	dynasty = 101689
+	dna = bcedirmbfcy
+	properties = be00ca00000
+	religion = zoroastrian
+	culture = persian
+	father = 166987
+	mother = 902692
+	add_trait = brilliant_strategist
+	add_trait = ambitious
+	add_trait = zealous
+	add_trait = wroth
+	add_trait = deceitful
+	891.7.25 = {
+		birth = yes
+	}
+	935.1.19 = {
+		death = yes
+	}
+}

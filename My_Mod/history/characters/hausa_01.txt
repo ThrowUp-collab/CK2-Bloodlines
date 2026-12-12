@@ -1,0 +1,78 @@
+902191 = {
+	name = "Magajiva_91"
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	mother = 902101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 906392
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906392 = {
+	name = "Musa_92"
+	female = yes
+	dynasty = 1030002
+	religion = west_african_pagan
+	culture = hausa
+	father = 906300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906393 = {
+	name = "Musa_93"
+	dynasty = 1030002
+	religion = west_african_pagan
+	culture = hausa
+	father = 902191
+	mother = 906392
+	845.1.1 = {
+		birth = yes
+		add_spouse = 251203
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+251202 = {
+	name = "Najibu"
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	mother = 902192
+	750.1.1 = {
+		birth = yes
+	}
+	812.1.1 = {
+		death = yes
+	}
+}
+
+251187 = {
+	name = "Magajiva"
+	female = yes
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	father = 906393
+	mother = 251203
+	846.1.1 = {
+		birth = yes
+	}
+	866.2.2 = {
+		add_spouse = 251180
+	}
+	910.1.1 = {
+		death = yes
+	}
+}

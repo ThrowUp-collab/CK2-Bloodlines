@@ -1,0 +1,127 @@
+912402 = {
+	name = "Culture_2"
+	dynasty = 912400
+	religion = aztec
+	culture = nahua
+	father = 912501
+	mother = 912401
+	2.1.1 = {
+		birth = yes
+		add_spouse = 912602
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912602 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 912600
+	religion = catholic
+	culture = nahua
+	father = 912701
+	mother = 912601
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912603 = {
+	name = "Jewish_3"
+	dynasty = 912600
+	religion = catholic
+	culture = nahua
+	father = 912402
+	mother = 912602
+	3.1.1 = {
+		birth = yes
+		add_spouse = 917103
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917102 = {
+	name = "FBlood_2"
+	female = yes
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	father = 917001
+	mother = 917101
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917103 = {
+	name = "FBlood_3"
+	female = yes
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	father = 923102
+	mother = 917102
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917104 = {
+	name = "FBlood_4"
+	female = yes
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	father = 912603
+	mother = 917103
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917105 = {
+	name = "FBlood_5"
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	father = 912804
+	mother = 917104
+	5.1.1 = {
+		birth = yes
+		add_spouse = 916705
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923102 = {
+	name = "FEagle_2"
+	dynasty = 923100
+	religion = tengri_pagan
+	culture = khazar
+	father = 912301
+	mother = 923101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917102
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

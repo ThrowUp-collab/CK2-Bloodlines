@@ -1,0 +1,236 @@
+903802 = {
+	name = "Rodrigo_2"
+	female = yes
+	dynasty = 12298
+	religion = catholic
+	culture = castilian
+	father = 903801
+	mother = 107601
+	1042.1.1 = {
+		birth = yes
+		add_spouse = 107600
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903803 = {
+	name = "Rodrigo_3"
+	dynasty = 12298
+	religion = catholic
+	culture = castilian
+	father = 107600
+	mother = 903802
+	1043.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+107620 = {
+	name = "Nuño"
+	dynasty = 407
+	religion = catholic
+	culture = castilian
+	father = 903800
+	martial = 7
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 5
+	add_trait = envious
+	add_trait = gluttonous
+	add_trait = indulgent_wastrel
+	990.1.1 = {
+		birth = yes
+	}
+	1006.1.1 = {
+		add_spouse = 107621
+	}
+	1051.1.1 = {
+		death = yes
+	}
+}
+
+107590 = {
+	name = "Rodrigo"
+	dynasty = 407
+	martial = 15
+	diplomacy = 6
+	intrigue = 3
+	stewardship = 7
+	religion = catholic
+	culture = castilian
+	add_trait = diligent
+	add_trait = patient
+	add_trait = charitable
+	add_trait = brave
+	add_trait = brilliant_strategist
+	father = 107600
+	mother = 903802
+	1043.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		employer = 107500
+	}
+	1072.10.7 = {
+		employer = 108500
+	}
+	1074.1.1 = {
+		add_spouse = 108519
+	}
+	1082.1.1 = {
+		employer = 3935
+	}
+	1086.1.1 = {
+		employer = 108500
+	}
+	1088.1.1 = {
+		employer = 45005
+	}
+	1094.1.1 = {
+		employer = 0
+	}
+	1099.7.10 = {
+		death = yes
+	}
+}
+
+904591 = {
+	name = "Alfonso_91"
+	dynasty = 681
+	religion = catholic
+	culture = castilian
+	father = 298
+	mother = 904501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919491
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919491 = {
+	name = "Perfect Knight_91"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919400
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919492 = {
+	name = "Perfect Knight_92"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	father = 904591
+	mother = 919491
+	1103.1.1 = {
+		birth = yes
+		add_spouse = 298
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904592 = {
+	name = "Alfonso_92"
+	dynasty = 681
+	religion = catholic
+	culture = castilian
+	father = 298
+	mother = 919492
+	1104.1.1 = {
+		birth = yes
+		add_spouse = 207660
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919493 = {
+	name = "Perfect Knight_93"
+	dynasty = 919400
+	religion = catholic
+	culture = castilian
+	father = 298
+	mother = 919492
+	1104.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904593 = {
+	name = "Alfonso_93"
+	dynasty = 442
+	religion = catholic
+	culture = castilian
+	father = 904592
+	mother = 207660
+	1105.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+207500 = {
+	name = "Alfonso"
+	dynasty = 681
+	martial = 4
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 5
+	religion = catholic
+	culture = castilian
+	add_trait = greedy
+	add_trait = tough_soldier
+	father = 904592
+	mother = 207660
+	1105.3.1 = {
+		birth = yes
+	}
+	1126.3.8 = {
+		capital = c_toledo
+	}
+	1133.1.1 = {
+		add_spouse = 210511
+	}
+	1134.9.7 = {
+		add_claim = k_aragon
+		add_claim = d_aragon
+		add_claim = k_navarra
+		add_claim = d_navarra
+	}
+	1135.1.1 = {
+		remove_claim = k_aragon
+		remove_claim = d_aragon
+		remove_claim = k_navarra
+		remove_claim = d_navarra
+	}
+	1152.10.1 = {
+		add_spouse = 221529
+	}
+	1157.8.21 = {
+		death = yes
+	}
+}

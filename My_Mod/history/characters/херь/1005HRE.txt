@@ -1,0 +1,143 @@
+906802 = {
+	name = "Duck_2"
+	dynasty = 906800
+	religion = catholic
+	culture = duck_culture
+	father = 902501
+	mother = 906801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 923902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918102 = {
+	name = "Byzantium_2"
+	dynasty = 918100
+	religion = catholic
+	culture = german
+	father = 905501
+	mother = 918101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 918202
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918202 = {
+	name = "Northern_2"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	father = 902801
+	mother = 918201
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918203 = {
+	name = "Northern_3"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	father = 918102
+	mother = 918202
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918204 = {
+	name = "Northern_4"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	father = 923903
+	mother = 918203
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918205 = {
+	name = "Northern_5"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	father = 918004
+	mother = 918204
+	5.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918206 = {
+	name = "Northern_6"
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	father = 918405
+	mother = 918205
+	6.1.1 = {
+		birth = yes
+		add_spouse = 920806
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923902 = {
+	name = "FWarrior_2"
+	female = yes
+	dynasty = 923900
+	religion = catholic
+	culture = french
+	father = 904901
+	mother = 923901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923903 = {
+	name = "FWarrior_3"
+	dynasty = 923900
+	religion = catholic
+	culture = french
+	father = 906802
+	mother = 923902
+	3.1.1 = {
+		birth = yes
+		add_spouse = 918203
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

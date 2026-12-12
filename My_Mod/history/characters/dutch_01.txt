@@ -1,0 +1,149 @@
+905502 = {
+	name = "Baudouin_2"
+	female = yes
+	dynasty = 667
+	religion = catholic
+	culture = dutch
+	father = 905501
+	mother = 212589
+	1170.1.1 = {
+		birth = yes
+		add_spouse = 205520
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905503 = {
+	name = "Baudouin_3"
+	dynasty = 667
+	religion = catholic
+	culture = dutch
+	father = 205520
+	mother = 905502
+	1171.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+205523 = {
+	name = "Boudewijn"
+	dna = izdlkpmiyat
+	properties = ej0000000000000000
+	dynasty = 724
+	martial = 5
+	diplomacy = 4
+	intrigue = 7
+	stewardship = 6
+	religion = catholic
+	culture = dutch
+	father = 205520
+	mother = 905502
+	1171.7.1 = {
+		birth = yes
+	}
+	1186.1.1 = {
+		add_spouse = 205965
+	}
+	1204.5.16 = {
+		name = "Baudouin"
+		culture = french
+		add_claim = c_mesembria
+		add_claim = c_karvuna
+		add_claim = c_tyrnovo
+		add_claim = c_strymon
+		add_claim = d_thessalonika
+		add_claim = d_hellas
+		add_claim = d_epirus
+		add_claim = d_achaia
+		add_claim = d_opsikion
+		add_claim = d_samos
+		effect = {
+			create_character = {
+				random_traits = yes
+				dynasty = random
+				religion = ROOT
+				culture = ROOT
+				female = no
+				age = 23
+				attributes = {
+					martial = 6
+				}
+				add_trait = tough_soldier
+			}
+			new_character = {
+				spawn_unit = {
+					province = c_constantinopolis
+					owner = PREV
+					troops = {
+						light_infantry = { 1200 1200 }
+						heavy_infantry = { 737 737 }
+						pikemen = { 237 237 }
+						archers = { 795 795 }
+						light_cavalry = { 331 331 }
+						knights = { 132 132 }
+					}
+				}
+			}
+			create_character = {
+				random_traits = yes
+				dynasty = random
+				religion = ROOT
+				culture = ROOT
+				female = no
+				age = 30
+				attributes = {
+					martial = 5
+				}
+				add_trait = tough_soldier
+			}
+			new_character = {
+				spawn_unit = {
+					province = c_constantinopolis
+					owner = PREV
+					troops = {
+						light_infantry = { 1200 1200 }
+						heavy_infantry = { 737 737 }
+						pikemen = { 237 237 }
+						archers = { 795 795 }
+						light_cavalry = { 331 331 }
+						knights = { 132 132 }
+					}
+				}
+			}
+			create_character = {
+				random_traits = yes
+				dynasty = random
+				religion = ROOT
+				culture = ROOT
+				female = no
+				age = 27
+				attributes = {
+					martial = 5
+				}
+				add_trait = tough_soldier
+			}
+			new_character = {
+				spawn_unit = {
+					province = c_constantinopolis
+					owner = PREV
+					troops = {
+						light_infantry = { 1200 1200 }
+						heavy_infantry = { 737 737 }
+						pikemen = { 237 237 }
+						archers = { 795 795 }
+						light_cavalry = { 331 331 }
+						knights = { 132 132 }
+					}
+				}
+			}
+		}
+	}
+	1205.6.1 = {
+		death = yes
+	}
+}

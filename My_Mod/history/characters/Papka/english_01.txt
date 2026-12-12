@@ -1,0 +1,30 @@
+204510 = {
+	name = "Richard"
+	dynasty = 106
+	religion = catholic
+	culture = english
+	martial = 6
+	diplomacy = 6
+	intrigue = 6
+	stewardship = 6
+	add_trait = chaste
+	add_trait = brave
+	add_trait = attractive
+	add_trait = proud
+	add_trait = brilliant_strategist
+	father = 204500
+	mother = 205730
+	1157.9.8 = {
+		birth = yes
+	}
+	1187.1.1 = {
+		give_nickname = nick_the_lionheart
+		add_trait = crusader
+	}
+	1191.5.1 = {
+		add_spouse = 206501
+	}
+	1199.4.6 = {
+		death = yes
+	}
+}

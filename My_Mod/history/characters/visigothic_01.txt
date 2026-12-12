@@ -1,0 +1,16 @@
+73785 = {
+	name = "Suniefredo"
+	dynasty = 100204
+	religion = catholic
+	culture = visigothic
+	father = 905700
+	813.1.1 = {
+		birth = yes
+	}
+	848.1.1 = {
+		death = {
+			death_reason = death_battle
+			killer = 73784
+		}
+	}
+}

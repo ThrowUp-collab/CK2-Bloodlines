@@ -1,0 +1,20 @@
+159136 = {
+	name = "Arpad"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 159137
+	martial = 8
+	add_trait = ambitious
+	add_trait = strong
+	add_trait = just
+	add_trait = diligent
+	add_trait = brilliant_strategist
+	add_trait = flanker
+	845.1.1 = {
+		birth = yes
+	}
+	907.1.1 = {
+		death = yes
+	}
+}

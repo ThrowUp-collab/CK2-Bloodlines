@@ -1,0 +1,58 @@
+7757 = {
+	name = "Matilda"
+	dna = fabmmzztpmr
+	properties = cl0cjd0000000000000000000000000
+	female = yes
+	dynasty = 101556
+	martial = 6
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 8
+	religion = catholic
+	culture = italian
+	add_trait = diligent
+	add_trait = patient
+	add_trait = zealous
+	add_trait = stubborn
+	add_trait = charismatic_negotiator
+	father = 7756
+	mother = 903904
+	1046.1.1 = {
+		birth = yes
+	}
+	1115.7.24 = {
+		death = yes
+	}
+}
+
+213601 = {
+	name = "Enrico"
+	dna = fhxirzswvcj
+	properties = le0e0k0000a0000000
+	dynasty = 13027
+	martial = 6
+	diplomacy = 6
+	intrigue = 8
+	stewardship = 7
+	religion = catholic
+	culture = italian
+	add_trait = cynical
+	add_trait = wroth
+	add_trait = grey_eminence
+	father = 170044
+	1107.1.2 = {
+		birth = yes
+	}
+	1150.1.2 = {
+		add_spouse = 170047
+	}
+	1176.10.1 = {
+		add_trait = blinded
+	}
+	1202.10.1 = {
+		add_trait = crusader
+	}
+	1205.6.21 = {
+		death = yes
+	}
+}

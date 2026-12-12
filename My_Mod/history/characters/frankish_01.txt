@@ -1,0 +1,187 @@
+900891 = {
+	name = "Merovech_91"
+	dynasty = 542
+	religion = norse_pagan
+	culture = frankish
+	father = 900801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 924791
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924791 = {
+	name = "FCaptor_91"
+	female = yes
+	dynasty = 924700
+	religion = catholic
+	culture = french
+	mother = 924700
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924792 = {
+	name = "FCaptor_92"
+	female = yes
+	dynasty = 924700
+	religion = norse_pagan
+	culture = frankish
+	father = 900891
+	mother = 924791
+	409.1.1 = {
+		birth = yes
+		add_spouse = 168670
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924793 = {
+	name = "FCaptor_93"
+	dynasty = 924700
+	religion = norse_pagan
+	culture = frankish
+	father = 168670
+	mother = 924792
+	410.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+168670 = {
+	name = "Clodion"
+	dynasty = 542
+	religion = norse_pagan
+	culture = frankish
+	father = 900800
+	390.1.1 = {
+		birth = yes
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+
+168671 = {
+	name = "Merovech"
+	dynasty = 542
+	religion = norse_pagan
+	culture = frankish
+	father = 168670
+	mother = 924792
+	410.1.1 = {
+		birth = yes
+	}
+	457.1.1 = {
+		death = yes
+	}
+}
+
+901402 = {
+	name = "Karl_2"
+	female = yes
+	dynasty = 1044102
+	religion = catholic
+	culture = frankish
+	father = 901401
+	mother = 190420
+	685.1.1 = {
+		birth = yes
+		add_spouse = 131720
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901403 = {
+	name = "Karl_3"
+	dynasty = 1044102
+	religion = catholic
+	culture = frankish
+	father = 131720
+	mother = 901402
+	686.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+190412 = {
+	name = "Arnold"
+	dynasty = 25061
+	religion = catholic
+	culture = frankish
+	father = 901400
+	557.1.1 = {
+		birth = yes
+	}
+	602.1.1 = {
+		death = yes
+	}
+}
+
+131721 = {
+	name = "Karl"
+	dynasty = 25061
+	religion = catholic
+	culture = frankish
+	martial = 10
+	diplomacy = 10
+	intrigue = 9
+	stewardship = 10
+	learning = 8
+	add_trait = brilliant_strategist
+	add_trait = quick
+	add_trait = brave
+	add_trait = strong
+	add_trait = ambitious
+	father = 131720
+	mother = 901402
+	686.8.23 = {
+		birth = yes
+	}
+	707.1.1 = {
+		add_spouse = 190425
+	}
+	725.1.1 = {
+		remove_spouse = 190425
+	}
+	725.2.1 = {
+		add_spouse = 190426
+	}
+	732.11.1 = {
+		give_nickname = nick_the_hammer
+	}
+	741.1.23 = {
+		death = yes
+	}
+}
+
+190401 = {
+	name = "Chrodbert"
+	dynasty = 743
+	religion = catholic
+	culture = frankish
+	father = 905400
+	572.1.1 = {
+		birth = yes
+	}
+	621.1.1 = {
+		death = yes
+	}
+}

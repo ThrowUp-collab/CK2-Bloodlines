@@ -1,0 +1,127 @@
+902791 = {
+	name = "Athelstan_91"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	father = 902701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 923791
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923791 = {
+	name = "FLeader_91"
+	female = yes
+	dynasty = 923700
+	religion = catholic
+	culture = french
+	mother = 923700
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923792 = {
+	name = "FLeader_92"
+	female = yes
+	dynasty = 923700
+	religion = catholic
+	culture = anglo_saxon
+	father = 902791
+	mother = 923791
+	892.1.1 = {
+		birth = yes
+		add_spouse = 100
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923793 = {
+	name = "FLeader_93"
+	dynasty = 923700
+	religion = catholic
+	culture = anglo_saxon
+	father = 100
+	mother = 923792
+	893.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902792 = {
+	name = "Athelstan_92"
+	female = yes
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	father = 902700
+	768.1.1 = {
+		birth = yes
+		add_spouse = 205189
+	}
+	839.1.1 = {
+		death = yes
+	}
+}
+
+33354 = {
+	name = "Ecgberht"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	father = 205189
+	mother = 902792
+	769.1.1 = {
+		birth = yes
+	}
+	839.1.1 = {
+		death = yes
+	}
+}
+
+33350 = {
+	name = "Athelstan"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	dna = dwuqrcylhrw
+	properties = amq00b00000000000000000000000000000000
+	diplomacy = 9
+	martial = 8
+	intrigue = 5
+	stewardship = 6
+	learning = 5
+	add_trait = scholarly_theologian
+	add_trait = erudite
+	add_trait = ambitious
+	add_trait = chaste
+	add_trait = diligent
+	add_trait = proud
+	disallow_random_traits = yes
+	father = 100
+	mother = 923792
+	893.1.1 = {
+		birth = yes
+	}
+	936.1.1 = {
+		capital = c_winchester
+	}
+	937.1.1 = {
+		capital = c_winchester
+	}
+	939.10.27 = {
+		death = yes
+	}
+}

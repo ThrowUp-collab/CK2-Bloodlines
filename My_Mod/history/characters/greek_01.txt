@@ -1,0 +1,292 @@
+901891 = {
+	name = "Basileios_91"
+	dynasty = 644
+	religion = orthodox
+	culture = greek
+	father = 901801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 908091
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908091 = {
+	name = "Defender_91"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	mother = 908000
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908092 = {
+	name = "Defender_92"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	father = 901801
+	mother = 908091
+	836.1.1 = {
+		birth = yes
+		add_spouse = 145129
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908093 = {
+	name = "Defender_93"
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	father = 145129
+	mother = 908092
+	837.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+145129 = {
+	name = "Bardas"
+	dynasty = 644
+	religion = orthodox
+	culture = greek
+	father = 901800
+	add_trait = tough_soldier
+	811.1.1 = {
+		birth = yes
+	}
+	872.1.1 = {
+		death = yes
+	}
+}
+
+1700 = {
+	name = "Basileios"
+	dynasty = 644
+	dna = dageigbabbe
+	properties = am0aj0000000
+	martial = 6
+	diplomacy = 8
+	intrigue = 8
+	stewardship = 6
+	religion = orthodox
+	culture = greek
+	add_trait = tough_soldier
+	add_trait = strong
+	add_trait = brave
+	add_trait = deceitful
+	add_trait = ambitious
+	father = 145129
+	mother = 908092
+	836.5.25 = {
+		birth = yes
+	}
+	860.1.1 = {
+		add_spouse = 145131
+	}
+	864.12.31 = {
+		remove_spouse = 145131
+	}
+	865.1.1 = {
+		add_spouse = 1761
+	}
+	886.8.29 = {
+		death = yes
+	}
+}
+
+904191 = {
+	name = "Alexios_91"
+	dynasty = 634
+	religion = orthodox
+	culture = greek
+	father = 904101
+	1054.1.1 = {
+		birth = yes
+		add_spouse = 4511
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904192 = {
+	name = "Alexios_92"
+	female = yes
+	dynasty = 101085
+	religion = orthodox
+	culture = greek
+	father = 904191
+	mother = 4511
+	1055.1.1 = {
+		birth = yes
+		add_spouse = 1752
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904193 = {
+	name = "Alexios_93"
+	dynasty = 101085
+	religion = orthodox
+	culture = greek
+	father = 1752
+	mother = 904192
+	1056.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+1750 = {
+	name = "Manuel"
+	dynasty = 634
+	religion = orthodox
+	culture = greek
+	father = 904100
+	950.1.1 = {
+		birth = yes
+	}
+	1020.1.1 = {
+		death = yes
+	}
+}
+
+1742 = {
+	name = "Alexios"
+	dna = rpxfoxiongk
+	properties = ai0a00000000000000
+	dynasty = 634
+	martial = 9
+	diplomacy = 9
+	intrigue = 8
+	stewardship = 9
+	religion = orthodox
+	culture = greek
+	add_trait = brave
+	add_trait = diligent
+	add_trait = proud
+	add_trait = patient
+	add_trait = greedy
+	add_trait = zealous
+	add_trait = kind
+	father = 1752
+	mother = 904192
+	1056.1.1 = {
+		birth = yes
+	}
+	1071.1.1 = {
+		add_trait = midas_touched
+	}
+	1072.8.1 = {
+		add_claim = e_byzantium
+	}
+	1078.1.1 = {
+		add_spouse = 1743
+	}
+	1081.12.10 = {
+		remove_claim = e_byzantium
+	}
+	1107.1.1 = {
+		add_trait = gout
+	}
+	1118.8.15 = {
+		death = yes
+	}
+}
+
+4511 = {
+	name = "Anna"
+	female = yes
+	dynasty = 101085
+	martial = 4
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 6
+	religion = orthodox
+	culture = greek
+	add_trait = underhanded_rogue
+	father = 930001
+	1025.1.1 = {
+		birth = yes
+	}
+	1100.4.27 = {
+		death = yes
+	}
+}
+
+219522 = {
+	name = "Theodora"
+	female = yes
+	dynasty = 101085
+	martial = 5
+	diplomacy = 4
+	intrigue = 8
+	stewardship = 8
+	religion = catholic
+	culture = greek
+	add_trait = chaste
+	add_trait = wroth
+	add_trait = amateurish_plotter
+	father = 930001
+	1154.1.2 = {
+		birth = yes
+	}
+	1185.1.2 = {
+		death = yes
+	}
+}
+
+219521 = {
+	name = "Maria"
+	female = yes
+	dynasty = 101085
+	martial = 8
+	diplomacy = 7
+	intrigue = 7
+	stewardship = 8
+	religion = catholic
+	culture = greek
+	add_trait = charitable
+	add_trait = scholarly_theologian
+	father = 930001
+	1152.1.1 = {
+		birth = yes
+	}
+	1182.1.1 = {
+		death = yes
+	}
+}
+
+930001 = {
+	name = "Demidos"
+	dynasty = 101085
+	religion = orthodox
+	culture = greek
+	father = 70415
+	1020.1.1 = {
+		birth = yes
+	}
+	1200.1.1 = {
+		death = yes
+	}
+}

@@ -1,0 +1,90 @@
+924191 = {
+	name = "FSoldier_91"
+	female = yes
+	dynasty = 924100
+	religion = pagan
+	culture = welsh
+	mother = 924100
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900291 = {
+	name = "Erdewan_91"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	father = 900201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 924191
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924192 = {
+	name = "FSoldier_92"
+	dynasty = 924100
+	religion = zoroastrian
+	culture = kurdish
+	father = 900291
+	mother = 924191
+	3.1.1 = {
+		birth = yes
+		add_spouse = 900292
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900292 = {
+	name = "Erdewan_92"
+	female = yes
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	father = 900200
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+159551 = {
+	name = "Erdewan"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	father = 924192
+	mother = 900292
+	70.11.1 = {
+		birth = yes
+	}
+	140.8.29 = {
+		death = yes
+	}
+}
+
+32911 = {
+	name = "Šadi"
+	dynasty = 24000
+	religion = sunni
+	culture = kurdish
+	father = 159156
+	mother = 905093
+	1080.1.1 = {
+		birth = yes
+	}
+	1130.1.1 = {
+		death = yes
+	}
+}

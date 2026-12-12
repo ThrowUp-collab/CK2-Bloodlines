@@ -1,0 +1,111 @@
+903902 = {
+	name = "Matilda_2"
+	female = yes
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	father = 904301
+	mother = 903901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903903 = {
+	name = "Matilda_3"
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	father = 922802
+	mother = 903902
+	3.1.1 = {
+		birth = yes
+		add_spouse = 918003
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917802 = {
+	name = "CrusLord_2"
+	dynasty = 917800
+	religion = catholic
+	culture = french
+	father = 904601
+	mother = 917801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 918002
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918002 = {
+	name = "CrusKid_2"
+	female = yes
+	dynasty = 918000
+	religion = catholic
+	culture = french
+	father = 904201
+	mother = 918001
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918003 = {
+	name = "CrusKid_3"
+	female = yes
+	dynasty = 918000
+	religion = catholic
+	culture = french
+	father = 917802
+	mother = 918002
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918004 = {
+	name = "CrusKid_4"
+	dynasty = 918000
+	religion = catholic
+	culture = french
+	father = 903903
+	mother = 918003
+	4.1.1 = {
+		birth = yes
+		add_spouse = 918204
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922802 = {
+	name = "FVatican_2"
+	dynasty = 922800
+	religion = catholic
+	culture = italian
+	father = 922901
+	mother = 922801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 903902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

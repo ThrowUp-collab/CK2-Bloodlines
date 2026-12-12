@@ -1,0 +1,26 @@
+205730 = {
+	name = "Alienor"
+	female = yes
+	dynasty = 413
+	martial = 5
+	diplomacy = 8
+	intrigue = 7
+	stewardship = 7
+	religion = catholic
+	culture = occitan
+	add_trait = attractive
+	add_trait = diligent
+	add_trait = just
+	add_trait = proud
+	add_trait = patient
+	add_trait = brave
+	add_trait = charismatic_negotiator
+	father = 205731
+	mother = 205732
+	1122.1.1 = {
+		birth = yes
+	}
+	1204.4.1 = {
+		death = yes
+	}
+}

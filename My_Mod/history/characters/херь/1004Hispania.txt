@@ -1,0 +1,239 @@
+917302 = {
+	name = "FDuelist_2"
+	dynasty = 917300
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 904701
+	mother = 917301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917702
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917702 = {
+	name = "CrusCom_2"
+	female = yes
+	dynasty = 917700
+	religion = catholic
+	culture = french
+	father = 905701
+	mother = 917701
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917703 = {
+	name = "CrusCom_3"
+	dynasty = 917700
+	religion = catholic
+	culture = french
+	father = 917302
+	mother = 917702
+	3.1.1 = {
+		birth = yes
+		add_spouse = 918403
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918302 = {
+	name = "MReconquista_2"
+	dynasty = 918300
+	religion = catholic
+	culture = castilian
+	father = 904401
+	mother = 918301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 918402
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918402 = {
+	name = "FReconquista_2"
+	female = yes
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	father = 903801
+	mother = 918401
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918403 = {
+	name = "FReconquista_3"
+	female = yes
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	father = 918302
+	mother = 918402
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918404 = {
+	name = "FReconquista_4"
+	female = yes
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	father = 917703
+	mother = 918403
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918405 = {
+	name = "FReconquista_5"
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	father = 919404
+	mother = 918404
+	5.1.1 = {
+		birth = yes
+		add_spouse = 918205
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919102 = {
+	name = "War Child_2"
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	father = 905601
+	mother = 919101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919402
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919202 = {
+	name = "War Philosopher_2"
+	female = yes
+	dynasty = 919200
+	religion = norse_pagan
+	culture = egyptian
+	father = 905101
+	mother = 919201
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919203 = {
+	name = "War Philosopher_3"
+	dynasty = 919200
+	religion = norse_pagan
+	culture = egyptian
+	father = 919302
+	mother = 919202
+	3.1.1 = {
+		birth = yes
+		add_spouse = 919403
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919302 = {
+	name = "Conqueror_2"
+	dynasty = 919300
+	religion = norse_pagan
+	culture = egyptian
+	father = 903701
+	mother = 919301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919202
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919402 = {
+	name = "Perfect Knight_2"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	father = 904501
+	mother = 919401
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919403 = {
+	name = "Perfect Knight_3"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	father = 919102
+	mother = 919402
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919404 = {
+	name = "Perfect Knight_4"
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	father = 919203
+	mother = 919403
+	4.1.1 = {
+		birth = yes
+		add_spouse = 918404
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

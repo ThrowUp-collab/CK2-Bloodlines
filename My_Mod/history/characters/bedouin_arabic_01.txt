@@ -1,0 +1,304 @@
+902391 = {
+	name = "Sa'id_91"
+	dynasty = 12279
+	religion = qarmatian
+	culture = bedouin
+	father = 902301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 904092
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904092 = {
+	name = "Arwa_92"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	mother = 904000
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904093 = {
+	name = "Arwa_93"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	father = 902391
+	mother = 904092
+	854.1.1 = {
+		birth = yes
+		add_spouse = 74039
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904094 = {
+	name = "Arwa_94"
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	father = 74039
+	mother = 904093
+	855.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+74039 = {
+	name = "Bahram"
+	dynasty = 12279
+	culture = bedouin
+	religion = shiite
+	father = 902300
+	829.1.1 = {
+		birth = yes
+	}
+	886.1.1 = {
+		death = yes
+	}
+}
+
+260974 = {
+	name = "Sa'id"
+	dynasty = 12279
+	culture = bedouin
+	religion = qarmatian
+	father = 74039
+	mother = 904093
+	855.1.1 = {
+		birth = yes
+	}
+	913.1.1 = {
+		death = yes
+	}
+}
+
+902491 = {
+	name = "Abdullah_91"
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	father = 902401
+	2.1.1 = {
+		birth = yes
+		add_spouse = 920991
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902492 = {
+	name = "Abdullah_92"
+	female = yes
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	father = 902400
+	604.1.1 = {
+		birth = yes
+		add_spouse = 33922
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920991 = {
+	name = "Technology_91"
+	female = yes
+	dynasty = 920900
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920900
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920992 = {
+	name = "Technology_92"
+	female = yes
+	dynasty = 920900
+	religion = shiite
+	culture = bedouin
+	father = 902491
+	mother = 920991
+	869.1.1 = {
+		birth = yes
+		add_spouse = 33920
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920993 = {
+	name = "Technology_93"
+	dynasty = 920900
+	religion = shiite
+	culture = bedouin
+	father = 33920
+	mother = 920992
+	870.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+33921 = {
+	name = "Fatimah"
+	female = yes
+	dynasty = 589
+	religion = sunni
+	culture = bedouin
+	father = 33922
+	mother = 902492
+	605.1.1 = {
+		birth = yes
+	}
+	633.1.1 = {
+		death = yes
+	}
+}
+
+32900 = {
+	name = "Abdullah"
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	father = 33920
+	mother = 920992
+	add_trait = sayyid
+	870.1.1 = {
+		birth = yes
+	}
+	934.1.1 = {
+		death = yes
+	}
+}
+
+904091 = {
+	name = "Arwa_91"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	mother = 904001
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902392 = {
+	name = "Sa'id_92"
+	dynasty = 12279
+	religion = qarmatian
+	culture = bedouin
+	father = 902300
+	2.1.1 = {
+		birth = yes
+		add_spouse = 904091
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902393 = {
+	name = "Sa'id_93"
+	female = yes
+	dynasty = 12279
+	religion = qarmatian
+	culture = bedouin
+	father = 902392
+	mother = 904091
+	1048.4.3 = {
+		birth = yes
+		add_spouse = 220818
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902394 = {
+	name = "Sa'id_94"
+	dynasty = 12279
+	religion = shiite
+	culture = bedouin
+	father = 220818
+	mother = 902393
+	1048.4.5 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+220802 = {
+	name = "Al-Mufazzar"
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	mother = 904000
+	976.3.2 = {
+		birth = yes
+	}
+	1012.2.27 = {
+		death = yes
+	}
+}
+
+220820 = {
+	name = "Arwa"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	add_trait = genius
+	add_trait = poet
+	add_trait = hafiz
+	add_trait = mastermind_theologian
+	father = 220818
+	mother = 902393
+	1048.4.4 = {
+		birth = yes
+	}
+	1069.3.10 = {
+		add_spouse = 45036
+	}
+	1091.2.7 = {
+		effect = {
+			add_lover = 220830
+		}
+	}
+	1138.3.12 = {
+		death = yes
+	}
+}

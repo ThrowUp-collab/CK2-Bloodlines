@@ -1,0 +1,29 @@
+206510 = {
+	name = "Gartzia"
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	martial = 6
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 8
+	add_trait = craven
+	add_trait = skilled_tactician
+	father = 106021
+	mother = 71542
+	1105.1.1 = {
+		birth = yes
+	}
+	1130.1.1 = {
+		add_spouse = 206509
+	}
+	1134.9.27 = {
+		give_nickname = nick_the_restorer
+	}
+	1144.6.24 = {
+		add_spouse = 207501
+	}
+	1150.11.25 = {
+		death = yes
+	}
+}

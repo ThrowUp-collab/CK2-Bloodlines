@@ -1,0 +1,19 @@
+188958 = {
+	name = "William"
+	dynasty = 3133
+	religion = catholic
+	culture = scottish
+	father = 188957
+	mother = 188956
+	add_trait = brilliant_strategist
+	add_trait = quick
+	add_trait = ambitious
+	add_trait = gregarious
+	add_trait = diligent
+	1271.1.1 = {
+		birth = yes
+	}
+	1305.8.23 = {
+		death = yes
+	}
+}

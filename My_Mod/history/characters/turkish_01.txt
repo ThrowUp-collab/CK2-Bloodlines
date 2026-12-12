@@ -1,0 +1,393 @@
+911791 = {
+	name = "Theologic_91"
+	female = yes
+	dynasty = 911700
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911700
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903191 = {
+	name = "Sabuktigin_91"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	father = 903101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911791
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911792 = {
+	name = "Theologic_92"
+	female = yes
+	dynasty = 911700
+	religion = sunni
+	culture = turkish
+	father = 903191
+	mother = 911791
+	941.1.1 = {
+		birth = yes
+		add_spouse = 903192
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911793 = {
+	name = "Theologic_93"
+	dynasty = 911700
+	religion = sunni
+	culture = turkish
+	father = 903192
+	mother = 911792
+	942.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903192 = {
+	name = "Sabuktigin_92"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	father = 903100
+	941.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+144123 = {
+	name = "Sabuktigin"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	father = 903192
+	mother = 903103
+	martial = 12
+	diplomacy = 8
+	stewardship = 9
+	intrigue = 9
+	learning = 6
+	health = 6
+	fertility = 0.8
+	add_trait = brilliant_strategist
+	add_trait = diligent
+	add_trait = ambitious
+	add_trait = proud
+	add_trait = quick
+	add_trait = adventurer
+	942.1.1 = {
+		birth = yes
+	}
+	968.1.1 = {
+		add_spouse = 170305
+	}
+	997.1.1 = {
+		death = yes
+	}
+}
+
+903291 = {
+	name = "Seljuk_91"
+	dynasty = 613
+	religion = sunni
+	culture = turkish
+	father = 903201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911691
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911691 = {
+	name = "Jewish_91"
+	female = yes
+	dynasty = 911600
+	religion = nestorian
+	culture = khazar
+	mother = 911600
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911692 = {
+	name = "Jewish_92"
+	female = yes
+	dynasty = 911600
+	religion = sunni
+	culture = turkish
+	father = 903291
+	mother = 911691
+	959.1.1 = {
+		birth = yes
+		add_spouse = 903292
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911693 = {
+	name = "Jewish_93"
+	dynasty = 911600
+	religion = sunni
+	culture = turkish
+	father = 903292
+	mother = 911692
+	960.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903292 = {
+	name = "Seljuk_92"
+	dynasty = 613
+	religion = sunni
+	culture = turkish
+	father = 903200
+	959.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+3030 = {
+	name = "Seljuk"
+	dynasty = 613
+	religion = sunni
+	culture = turkish
+	father = 903292
+	mother = 911692
+	martial = 8
+	diplomacy = 4
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	health = 7
+	fertility = 0.8
+	add_trait = brilliant_strategist
+	add_trait = wroth
+	add_trait = cruel
+	add_trait = proud
+	add_trait = zealous
+	add_trait = ambitious
+	add_trait = adventurer
+	960.1.1 = {
+		birth = yes
+	}
+	1021.1.1 = {
+		death = yes
+	}
+}
+
+906002 = {
+	name = "Osman_2"
+	female = yes
+	dynasty = 1042198
+	religion = sunni
+	culture = turkish
+	father = 906001
+	mother = 71843
+	1257.1.1 = {
+		birth = yes
+		add_spouse = 71840
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906003 = {
+	name = "Osman_3"
+	dynasty = 1042198
+	religion = sunni
+	culture = turkish
+	father = 71840
+	mother = 906002
+	1258.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+71840 = {
+	name = "Ertugrul"
+	dynasty = 7
+	religion = sunni
+	culture = turkish
+	father = 906000
+	1191.1.1 = {
+		birth = yes
+	}
+	1256.1.1 = {
+		add_spouse = 71843
+	}
+	1281.1.1 = {
+		death = yes
+	}
+}
+
+71843 = {
+	name = "Khaima"
+	female = yes
+	dynasty = 1042198
+	religion = sunni
+	culture = turkish
+	1240.1.1 = {
+		birth = yes
+		add_spouse = 906001
+	}
+	1290.1.1 = {
+		death = yes
+	}
+}
+
+476501 = {
+	name = "Osman"
+	dynasty = 7
+	martial = 8
+	diplomacy = 6
+	intrigue = 5
+	stewardship = 6
+	religion = sunni
+	culture = turkish
+	add_trait = gluttonous
+	add_trait = skilled_tactician
+	father = 71840
+	mother = 906002
+	1258.1.1 = {
+		birth = yes
+	}
+	1277.1.1 = {
+		add_spouse = 71844
+	}
+	1281.1.1 = {
+		capital = c_ancyra
+	}
+	1324.1.1 = {
+		death = yes
+	}
+}
+
+906191 = {
+	name = "Tughluq_91"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	father = 906101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922391
+	}
+	1288.1.1 = {
+		death = yes
+	}
+}
+
+922391 = {
+	name = "AgroInd_91"
+	female = yes
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	mother = 922300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922392 = {
+	name = "AgroInd_92"
+	female = yes
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	father = 906191
+	mother = 922391
+	1270.1.1 = {
+		birth = yes
+		add_spouse = 170256
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922393 = {
+	name = "AgroInd_93"
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	father = 170256
+	mother = 922392
+	1271.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+170256 = {
+	name = "Tughluq"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	father = 906100
+	1251.1.1 = {
+		birth = yes
+	}
+	1288.1.1 = {
+		death = yes
+	}
+}
+
+170257 = {
+	name = "Tughluq"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	father = 170256
+	mother = 922392
+	1271.1.1 = {
+		birth = yes
+	}
+	1325.2.1 = {
+		death = yes
+	}
+}

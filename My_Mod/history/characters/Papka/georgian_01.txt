@@ -1,0 +1,16 @@
+159604 = {
+	name = "Mirian"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	father = 159603
+	265.11.1 = {
+		birth = yes
+	}
+	285.11.1 = {
+		add_spouse = 159598
+	}
+	361.1.1 = {
+		death = yes
+	}
+}

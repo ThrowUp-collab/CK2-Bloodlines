@@ -1,0 +1,202 @@
+914902 = {
+	name = "Ancestor_2"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 925001
+	mother = 914901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914903 = {
+	name = "Ancestor_3"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 925102
+	mother = 914902
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914904 = {
+	name = "Ancestor_4"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 925303
+	mother = 914903
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914905 = {
+	name = "Ancestor_5"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 908604
+	mother = 914904
+	5.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914906 = {
+	name = "Ancestor_6"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 920305
+	mother = 914905
+	6.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914907 = {
+	name = "Ancestor_7"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 916706
+	mother = 914906
+	7.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914908 = {
+	name = "Ancestor_8"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	father = 922707
+	mother = 914907
+	8.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914909 = {
+	name = "Ancestor_9"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = bear
+	father = 916308
+	mother = 914908
+	easter_egg = yes
+	diplomacy = 2
+	martial = 2
+	stewardship = 2
+	intrigue = 2
+	learning = 2
+	trait = dull
+	trait = heresiarch
+	trait = immortal
+	immortal_age = 20
+	disallow_random_traits = yes
+	1319.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925102 = {
+	name = "Placeholder_2"
+	dynasty = 925100
+	religion = catholic
+	culture = french
+	father = 925201
+	mother = 925101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 914902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925302 = {
+	name = "Placeholder_2"
+	female = yes
+	dynasty = 925300
+	religion = catholic
+	culture = french
+	father = 925401
+	mother = 925301
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925303 = {
+	name = "Placeholder_3"
+	dynasty = 925300
+	religion = catholic
+	culture = french
+	father = 925502
+	mother = 925302
+	3.1.1 = {
+		birth = yes
+		add_spouse = 914903
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925502 = {
+	name = "Placeholder_2"
+	dynasty = 925500
+	religion = catholic
+	culture = french
+	father = 925601
+	mother = 925501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 925302
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

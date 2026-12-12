@@ -1,0 +1,12 @@
+74000 = {
+	name = "Muhan"
+	dynasty = 12269
+	culture = khazar
+	religion = tengri_pagan
+	560.1.1 = {
+		birth = yes
+	}
+	611.1.1 = {
+		death = yes
+	}
+}

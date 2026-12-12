@@ -1,0 +1,127 @@
+915702 = {
+	name = "FChakravartin_2"
+	dynasty = 915700
+	religion = buddhist
+	culture = kannada
+	father = 915601
+	mother = 915701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922502
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922202 = {
+	name = "PisInd_2"
+	female = yes
+	dynasty = 922200
+	religion = hindu
+	culture = nepali
+	father = 901501
+	mother = 922201
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922203 = {
+	name = "PisInd_3"
+	dynasty = 922200
+	religion = hindu
+	culture = nepali
+	father = 922302
+	mother = 922202
+	3.1.1 = {
+		birth = yes
+		add_spouse = 922503
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922302 = {
+	name = "AgroInd_2"
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	father = 906101
+	mother = 922301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922202
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922502 = {
+	name = "Ashoka_2"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 903401
+	mother = 922501
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922503 = {
+	name = "Ashoka_3"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 915702
+	mother = 922502
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922504 = {
+	name = "Ashoka_4"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 922203
+	mother = 922503
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922505 = {
+	name = "Ashoka_5"
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 909204
+	mother = 922504
+	5.1.1 = {
+		birth = yes
+		add_spouse = 922405
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
