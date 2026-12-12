@@ -1,0 +1,291 @@
+EU Country;CK Country;X
+ABB;ABBA;Abbasid
+ADE;-;Aden
+AFG;-;Afghanistan
+AKK;;Ak Koyunlu
+ALB;BUTR;Albania
+ALD;ALGE;Algiers
+ALE;ALEP;Aleppo
+ALM;ALMO;Almohad
+ALT;C309;Altmark
+AMG;ARMA;Armangnac
+AMI;ARMI;Armenia Minor
+ANH;C310;Anhalt
+ANJ;ANJO;Anjou
+ANN;-;Annam
+APA;-;Navaho
+APU;APUL;Apulia
+AQU;BORD;Guyenne
+ARA;ARAB;The Hedjaz
+ARG;ARAG;Aragon
+ARK;-;Arakan
+ARM;ARME;Armenia
+ART;ARTO;Artois
+ASH;-;Ashanti
+ASS;-;Assam
+AST;CUMA;Astrakhan
+ASU;ASTU;Asturias
+ATH;ACHA;Duchy of Athens
+ATJ;-;Atjeh
+AUV;AUVE;Auvergne
+AYU;-;Ayutthaya
+AYY;AYYU;Ayyubid
+AZT;-;Aztec Empire
+BAD;STRA;Baden
+BAE;BALE;Balearic
+BAL;-;Baluchistan
+BAN;-;Bantus
+BAS;BASR;Basra
+BAY;BAVA;Bavaria
+BEA;C208;Bearn
+BEI;-;Brunei
+BEN;-;Benin
+BGL;-;Bengal
+BOH;BOHE;Bohemia
+BOS;BOSN;Bosnia
+BOU;BOUR;Bourbonnais
+BRA;BRAN;Brandenburg
+BRE;C995;Bremen
+BRI;BRIT;Brittany
+BRZ;-;Brazil
+BUK;BUKH;Bukhara
+BUL;BULG;Bulgaria
+BUR;BOUG;Burgundy
+BYZ;BYZA;Byzantium
+CAL;;The Kaliphate
+CAM;-;Cambodia
+CAN;CAND;Candar
+CAS;CAST;Castile
+CAT;CATA;Catalunya
+CHA;-;Champa
+CHE;-;Cherokee
+CHG;-;Chagatai Khanate
+CHI;-;China
+CHM;-;Chimú
+CMG;CHAM;Champagne
+CNW;CORN;Cornwall
+COI;C159;Coimbra
+COL;-;Colombia
+CON;CONN;Connacht
+COR;C324;Corsica
+CRD;CORD;Cordoba
+CRE;-;Creek
+CRG;SUZD;Chernigov
+CRI;CRIM;Crimea
+CRO;CROA;Croatia
+CUM;CUMA;Cuman
+CYP;CYPR;Cyprus
+CYR;CYRE;Cyrenaica
+DAH;-;Dahomey
+DAI;-;Dai Viet
+DAK;-;Dakota
+DAM;DAMA;Damascus
+DAN;DENM;Denmark
+DAU;DAUP;Dauphiné 
+DEL;-;Lenape
+DLH;-;Delhi
+DUL;-;Dulkadir
+EDE;EDES;Edessa
+EGY;EGYP;Egypt
+EIR;IREL;Eire
+ENG;ENGL;England
+ETH;-;Ethiopia
+FAT;FATI;Fatimids
+FEZ;FESA;Fez
+FIN;FINL;Finland
+FLA;FLAN;Flanders
+FPR;-;Huguenots
+FRA;FRAN;France
+FRC;FRAC;Franconia
+FRI;C084;Friesland
+FUC;-;French Catholics
+GEL;FRIE;Gelre
+GEN;GENO;Genoa
+GEO;GEOR;Georgia
+GER;GERM;Germany
+GOT;GOTL;Gotland
+GRA;ALME;Granada
+GRE;HELL;Hellas
+GUJ;-;Gujarat
+HAB;OSTE;Austria
+HAI;-;Haiti
+HAM;HAMM;Hammadid
+HAN;BERW;Hannover
+HAU;BRAB;Brabant
+HEI;GERM;Holy Roman Empire
+HEL;SCHW;Helvetia
+HES;C121;Hessen
+HLL;HAIN;Holland
+HOL;-;Netherlands
+HSA;-;Hanseatic League
+HUN;HUNG;Hungary
+HUR;-;Huron
+HYD;-;Hyderabad
+ICE;ICEL;Iceland
+INC;-;Inca Empire
+IRA;;Iraq
+IST;ISTR;Istria
+ITA;ITAL;Italy
+JAI;-;Jodhpur
+JER;JERU;Kingdom of Jerusalem
+JUT;SVIG;Jutland
+KAL;-;Union of Kalmar
+KAR;KARM;Karaman
+KAZ;;Kazan
+KHM;-;Khmer
+KIE;KIEV;Kiev
+KLE;C119;Kleves
+KNI;HOSP;The Knights
+KOL;C118;Cologne
+KON;-;Kongo
+KOR;-;Korea
+KRE;KRET;Krete
+KRN;KARN;Kärnten
+KSH;-;Punjab
+KUR;COUR;Courland
+KUS;;Kustrin
+KZK;-;Khazak Horde
+LAN;LANC;Lancaster
+LAP;-;La Plata
+LAT;TEUT;Teutonic Order
+LEI;LEIN;Leinster
+LEO;LEON;León
+LGD;C220;Languedoc
+LIT;LITH;Lithuania
+LIV;-;Livonian Order
+LOR;LOLO;Lorraine
+LOU;-;Lousiana
+LUA;-;Luang Prabang
+LUX;LUXE;Luxembourgh
+MAA;-;Maya
+MAG;;Magdeburg
+MAH;-;Mahrattis
+MAI;;Mainz
+MAL;-;Mali
+MAM;MAME;Mameluks
+MAN;;Mantua
+MCH;-;Manchu
+MEA;MEAT;Meath
+MEC;MECK;Mecklenburg
+MES;MESO;Mesopotamia
+MEX;-;Mexico
+MKS;-;Makassar
+MLC;-;Malacca
+MLL;MALL;Mallorca
+MLO;MILA;Milan
+MLW;-;Malwa
+MOG;-;Mughal Empire
+MOL;MOLD;Moldavia
+MOR;MORO;Morocco
+MOS;MOSC;Muscowy
+MSK;MINS;Minsk
+MST;MUNS;Munster
+MTR;-;Mataram
+MUN;;Münster
+MYA;-;Myanmar
+MYS;-;Mysore
+NAF;NAFR;North Africa
+NAP;NAPL;Naples
+NAV;NAVA;Navarra
+NIP;-;Nippon
+NOR;NORW;Norway
+NRM;NORM;Normandy
+NVG;NOVG;Novgorod
+OHI;-;Iroqouis
+OLD;;Oldenburg
+OMA;-;Oman
+ORI;-;Orissa
+ORL;ORLE;Orleans
+PAM;;Parma
+PAP;PAPA;Papal States
+PAR;SALI;Modena
+PEG;-;Pegu
+PER;PERS;Persia
+PET;PETR;Petra
+PEU;-;Peru
+PFA;;The Palatinat
+PIC;PICA;Picardy
+PIS;LANG;Siena
+POD;PODL;Podlasia
+POI;POIT;Poitou
+POK;POLO;Polotsk
+POL;POLA;Poland
+POM;POMM;Pommern
+POR;PORT;Portugal
+PRM;-;Perm
+PRO;PROV;Provence
+PRT;BRAG;Porto
+PRU;PRUS;Prussia
+PSK;C413;Pskov
+PUR;-;Puritans
+QAR;QARA;Qara Koyunlu
+QUE;-;Quebec
+RAG;;Ragusa
+ROM;ROMA;Romagna
+ROY;-;Royalists
+RUS;RUSS;Russia
+RYA;RYAZ;Ryazan
+SAC;SAXO;Saxony
+SAR;SARD;Sardinia
+SAV;SAVO;Savoy
+SCO;SCOT;Scotland
+SEI;STEI;Steiermark
+SEL;SELJ;Seljuk Turks
+SER;SERB;Serbia
+SEV;SEVI;Sevilla
+SHA;-;Shawnee
+SHL;HOLS;Holstein
+SIB;-;Sibir
+SIC;SICI;Sicily
+SIE;SZEK;Siebenbürgen
+SIL;SILE;Silesia
+SKA;SKAN;Skåne
+SLO;SLOV;Slovakia
+SLZ;;Salzburg
+SMO;SMOL;Smolensk
+SON;-;Songhai
+SPA;CAST;Spain
+STE;GOLD;Golden Horde
+STR;COIM;Strassburg
+STT;;Stettin
+SUD;-;Nubia
+SUZ;VLAD;Suzdal
+SWA;SWAB;Swabia
+SWE;SWED;Sweden
+SYR;SYRI;Syria
+TAN;TANG;Tangiers
+TAU;-;Taungu
+TEK;TEKK;Teke
+THE;THES;Thessalonika
+THU;;Würzburg
+TIB;-;Tibet
+TIM;-;Timurid Empire
+TOS;TOSC;Tuscany
+TOU;TOUL;Toulouse
+TOX;-;Transoxania
+TRE;TRAP;Trebizond
+TRI;TRIP;Tripoli
+TUN;TUNI;Tunisia
+TUR;OTTO;Ottoman Empire
+TVE;TVER;Tver
+TYR;TYRO;Tyrol
+UKR;KIEV;Ukraine
+ULS;ULST;Ulster
+USA;-;United States
+UZB;-;Uzbek Kaganate
+VAL;VALE;Valencia
+WAL;WALL;Wallachia
+VEN;VENE;Venice
+VER;VERO;Verona
+VIE;-;Vientiane
+VIJ;-;Vijayanagar
+WLS;WALE;Wales
+VOL;PSKO;Volhynia
+WUR;;Wurtemberg
+XHO;-;Xhosa
+YOR;YORK;York
+ZAN;-;Zanj
+ZAP;-;Zapotec
+ZEE;C079;Zeeland
+ZIM;-;Zimbabwe
+ZUL;-;Zulu

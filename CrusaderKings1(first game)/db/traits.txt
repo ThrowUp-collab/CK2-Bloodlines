@@ -1,0 +1,2941 @@
+########################################
+#      traits.txt last modified by     #
+#      Chris Stone January 2006        #
+########################################		
+
+
+amateurish_pettifogger = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = 7
+		arbitrary = -3
+		brilliant_strategist = 4
+		charismatic_negotiator = 3
+		chaste = -1
+		court_education = 1
+		coward = -2
+		crusader = 2
+		deceitful = -2
+		depression = 1
+		detached_priest = -4
+		ecclesiastical_education = 1
+		energetic = 1
+		flamboyant_schemer = 3
+		fortune_builder = 2
+		grey_eminence = 4
+		hole_in_the_pocket = 1
+		illusive_shadow = 4
+		inbred = -1
+		indulgent = -1
+		intricate_webweaver = 4
+		just = 2
+		knowledged_tactician = 3
+		lazy = -2
+		maniac = -2
+		martial_cleric = 2
+		martial_education = 1
+		mastermind_theologian = 4
+		merciful = 1
+		midas_touched = 4
+		misguided_warrior = 1
+		modest = -1
+		naive_wirepuller = 1
+		prodigy = -3
+		proud = -1
+		proven_accountant = 2
+		proven_dealbreaker = 2
+		reckless = 1
+		sceptical = 1
+		schizofrenia = 1
+		scholarly_theologian = 2
+		stress_symptom = 1
+		suspicious = 1
+		temperate = 1
+		tough_soldier = 1
+		trusting = 2
+		vengeful = 1
+		wise = 2
+		zealous = 2 }
+	attributes = { martial = -1 stewardship = 0 diplomacy = 1 intrigue = -1 }
+
+}
+amiable = {
+	antithesis = { hostile = yes }
+	opinion_of = 5
+	opinion = {
+		amiable = 7
+		coward = 2
+		cruel = -5
+		deceitful = -2
+		forgiving = 3
+		honest = 2
+		hostile = -7
+		merciful = 5
+		valorous = -2
+		vengeful = -3
+	}
+	attributes = { martial = -1 diplomacy = 1 }
+}
+arbitrary = {
+	antithesis = { just = yes }
+	opinion = {
+		amateurish_pettifogger = 3
+		arbitrary = 10
+		brilliant_strategist = 4
+		charismatic_negotiator = 3
+		court_education = 1
+		coward = -1
+		deceitful = 2
+		depression = -1
+		detached_priest = -2
+		ecclesiastical_education = 1
+		flamboyant_schemer = 3
+		fortune_builder = 2
+		grey_eminence = 4
+		illusive_shadow = 4
+		indulgent = 2
+		intricate_webweaver = 4
+		just = -10
+		knowledged_tactician = -2
+		martial_cleric = 1
+		martial_education = 1
+		mastermind_theologian = 3
+		midas_touched = 2
+		misguided_warrior = 1
+		modest = -1
+		naive_wirepuller = 2
+		proud = 1
+		proven_accountant = 2
+		proven_dealbreaker = 2
+		reckless = 1
+		sceptical = 1
+		scholarly_theologian = 1
+		stubborn = 2
+		suspicious = 1
+		weak_willed = -2
+		wise = 2
+		zealous = 2 }
+	attributes = { martial = 1 stewardship = -1  }
+}
+bastard = {
+	opinion_of = -5
+	opinion = {
+		bastard = 3
+		chaste = 5
+		clubfooted = 2
+		court_education = -1
+		detached_priest = -1
+		ecclesiastical_education = -1
+		excommunicated = 5
+		forgiving = 2
+		generous = 2
+		harelip = 4
+		heretic = 4
+		hunchback = 2
+		illness = 2
+		inbred = -5
+		indulgent = 2
+		just = -4
+		kinslayer = 5
+		lisp = 2
+		lustful = -5
+		martial_cleric = -2
+		mastermind_theologian = -5
+		merciful = 2
+		proud = -4
+		reckless = -2
+		scholarly_theologian = -4
+		stutter = 2
+		temperate = 2
+		trusting = 2
+		valorous = 3
+		vengeful = 3
+		war_invalid = 3
+		zealous = -5 }
+	attributes = {  }
+	periodic_score = { prestige = -2 }
+}
+blind = {
+	opinion = {
+		blind = 5
+		depression = 2
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -2
+		illness = 2
+		inbred = 1
+		intestinal_worm = 2
+		lazy = 2
+		leper = 1
+		martial_cleric = 2
+		mastermind_theologian = 4
+		pneumonia = 2
+		reckless = -2
+		scholarly_theologian = 3
+		stress_symptom = 2
+		war_invalid = 2
+		wise = 2
+	}
+	attributes = { martial = -4 diplomacy = 1 intrigue = 1 stewardship = -1 health = -1 }
+}
+brilliant_strategist = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -5
+		arbitrary = -5
+		brilliant_strategist = 10
+		charismatic_negotiator = 3
+		clubfooted = -2
+		court_education = 1
+		coward = -5
+		crusader = 8
+		energetic = 2
+		flamboyant_schemer = -2
+		grey_eminence = 3
+		hole_in_the_pocket = -2
+		honest = 3
+		hunchback = -3
+		illness = -2
+		illusive_shadow = 4
+		inbred = -5
+		indulgent = -2
+		intestinal_worm = -2
+		intricate_webweaver = 3
+		just = 4
+		kinslayer = -5
+		knowledged_tactician = 5
+		lazy = -4
+		leper = -3
+		maniac = -5
+		martial_cleric = 5
+		martial_education = 3
+		midas_touched = 3
+		misguided_warrior = -10
+		naive_wirepuller = -3
+		plagueinfested = -10
+		pneumonia = -4
+		prodigy = 3
+		proud = -2
+		proven_accountant = 3
+		proven_dealbreaker = 3
+		reckless = -5
+		sceptical = 3
+		schizofrenia = -4
+		selfish = -3
+		stress_symptom = -2
+		suspicious = 3
+		stutter = -2
+		tough_soldier = 3
+		valorous = 4
+		war_invalid = 4
+		wise = 3
+		 }
+	attributes = { martial = 9 stewardship = 1 diplomacy = -1 intrigue = 3 health = 3 }
+}
+canonized = {
+}
+celibate = {
+	antithesis = { lustful = yes indulgent = yes }
+	opinion = {
+		celibate = 10
+		chaste = 5
+		detached_priest = 5
+		ecclesiastical_education = 3
+		indulgent = -5
+		lustful = -10
+		martial_cleric = 2
+		mastermind_theologian = 3
+		sceptical = -1
+		selfish = -2
+		scholarly_theologian = 5
+		temperate = 2
+		zealous = 3
+	}
+	attributes = { fertility = -50 }
+	periodic_score = { piety = 5 }
+}
+		
+charismatic_negotiator = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -5
+		arbitrary = -3
+		charismatic_negotiator = 8
+		court_education = 1
+		cruel = -3
+		deceitful = -5
+		ecclesiastical_education = 1
+		flamboyant_schemer = 1
+		forgiving = 3
+		generous = 2
+		grey_eminence = 5
+		honest = 3
+		illusive_shadow = 4
+		inbred = -3
+		indulgent = 2
+		intricate_webweaver = 4
+		just = 3
+		knowledged_tactician = 3
+		lisp = -2
+		maniac = -5
+		martial_cleric = 1
+		mastermind_theologian = 3
+		merciful = 1
+		modest = 1
+		naive_wirepuller = -3
+		prodigy = 1
+		proven_dealbreaker = 4
+		sceptical = -3
+		scholarly_theologian = 2
+		selfish = -2
+		suspicious = -2
+		stutter = -2
+		trusting = 3
+		vengeful = -2
+		wise = 3
+		 }
+	attributes = { martial = 0 stewardship = 1 diplomacy = 4 intrigue = 2 }
+}
+chaste = {
+	antithesis = { lustful = yes }
+	opinion = {
+		bastard = -10
+		celibate = 5
+		chaste = 10
+		clubfooted = -4
+		detached_priest = 5
+		ecclesiastical_education = 3
+		harelip = -2
+		hunchback = -2
+		inbred = -5
+		kinslayer = -5
+		lazy = -2
+		lisp = -2
+		lustful = -10
+		martial_cleric = 3
+		mastermind_theologian = 5
+		modest = 5
+		pragmatic = -3
+		romantic = 3
+		sceptical = -2
+		scholarly_theologian = 4
+		stutter = -2
+		valorous = 2
+		vengeful = -2
+		 }
+	attributes = { diplomacy = 1 intrigue = -1 }
+	periodic_score = { piety = 3 }
+}
+clubfooted = {
+	opinion_of = -5
+	opinion = {
+		arbitrary = -4
+		bastard = 3
+		clubfooted = 5
+		cruel = -5
+		depression = 2
+		energetic = -2
+		forgiving = 4
+		generous = 2
+		harelip = 3
+		hunchback = 3
+		illness = 2
+		inbred = 2
+		indulgent = 2
+		intestinal_worm = 1
+		just = 2
+		lazy = -2
+		leper = 2
+		lisp = 2
+		mastermind_theologian = 3
+		merciful = 2
+		pneumonia = 2
+		proud = -4
+		reckless = -2
+		scholarly_theologian = 3
+		selfish = -2
+		stutter = 2
+		temperate = 1
+		trusting = 2
+		valorous = -1
+		war_invalid = 4
+		 }
+	attributes = { martial = -1  }
+}
+court_education = {
+	antithesis = { ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes}
+	opinion = {
+		amateurish_pettifogger = -1
+		arbitrary = -1
+		bastard = -5
+		brilliant_strategist = 5
+		charismatic_negotiator = 4
+		clubfooted = -2
+		court_education = 5
+		cruel = -2
+		crusader = 2
+		deceitful = -2
+		depression = -1
+		ecclesiastical_education = 2
+		energetic = 1
+		excommunicated = -2
+		fortune_builder = 1
+		grey_eminence = 3
+		harelip = -1
+		heretic = -5
+		hole_in_the_pocket = 2
+		honest = 1
+		hunchback = -1
+		illness = -1
+		illusive_shadow = 3
+		inbred = -2
+		intricate_webweaver = 3
+		just = 2
+		kinslayer = -5
+		knowledged_tactician = 3
+		lazy = -2
+		lisp = -1
+		martial_cleric = 1
+		martial_education = 1
+		mastermind_theologian = 2
+		midas_touched = 3
+		misguided_warrior = -1
+		naive_wirepuller = -1
+		plagueinfested = -2
+		pneumonia = -1
+		proven_accountant = 2
+		proven_dealbreaker = 2
+		scholarly_theologian = 2
+		selfish = -1
+		stutter = -1
+		tough_soldier = 1
+		valorous = 1
+		vengeful = -1
+		wise = 2
+		 }
+	attributes = { martial = 1 stewardship = 1 diplomacy = 1 intrigue = 1 }
+}
+coward = {
+	antithesis = { valorous = yes }
+	opinion_of = -5
+	opinion = {
+		amateurish_pettifogger = -2
+		amiable = 2
+		arbitrary = -2
+		brilliant_strategist = 1
+		charismatic_negotiator = 2
+		coward = 5
+		cruel = -10
+		deceitful = -3
+		depression = 1
+		detached_priest = 1
+		energetic = -2
+		forgiving = 3
+		generous = 2
+		honest = 2
+		hostile = -2
+		illness = -3
+		indulgent = 2
+		intestinal_worm = -2
+		just = 3
+		kinslayer = -10
+		knowledged_tactician = 1
+		leper = -5
+		maniac = -3
+		mastermind_theologian = 2
+		merciful = 3
+		misguided_warrior = -2
+		modest = 2
+		plagueinfested = -10
+		pneumonia = -5
+		pragmatic = 5
+		reckless = -3
+		romantic = -5
+		schizofrenia = -2
+		scholarly_theologian = 1
+		selfish = -2
+		stress_symptom = -1
+		stubborn = -3
+		suspicious = -1
+		temperate = 1
+		trusting = 2
+		valorous = 2
+		vengeful = -3
+		war_invalid = 2
+		weak_willed = 3
+		zealous = -2 }
+	attributes = { martial = -1 intrigue = 1 }
+}
+cruel = {
+	antithesis = { merciful = yes }
+	opinion = {
+		amateurish_pettifogger = -3
+		amiable = -5
+		arbitrary = 1
+		bastard = -3
+		chaste = -2
+		clubfooted = -5
+		coward = -5
+		cruel = 10
+		crusader = 5
+		deceitful = 2
+		depression = -2
+		detached_priest = -2
+		ecclesiastical_education = -1
+		excommunicated = -10
+		forgiving = -5
+		generous = -4
+		gregarious = 3
+		harelip = -2
+		heretic = -5
+		hole_in_the_pocket = -3
+		honest = -2
+		hostile = 5
+		hunchback = -2
+		illness = -5
+		illusive_shadow = 2
+		inbred = -2
+		indulgent = -2
+		intestinal_worm = -2
+		intricate_webweaver = 2
+		just = -3
+		kinslayer = 5
+		lazy = -2
+		leper = -5
+		lisp = -2
+		maniac = -2
+		martial_cleric = -1
+		mastermind_theologian = -3
+		merciful = -10
+		midas_touched = -2
+		misguided_warrior = 1
+		modest = -2
+		naive_wirepuller = 1
+		plagueinfested = -8
+		pneumonia = -5
+		pragmatic = 2
+		proud = -2
+		reckless = 1
+		romantic = -2
+		sceptical = -1
+		schizofrenia = -3
+		scholarly_theologian = -2
+		shy = -3
+		stress_symptom = -2
+		stutter = -2
+		temperate = -5
+		trusting = -3
+		valorous = -2
+		vengeful = 5
+		war_invalid = -5
+		wise = -2
+		zealous = -2 }
+	attributes = { martial = 1 }
+	periodic_score = { piety = -2 }
+}
+crusader = {
+	antithesis = { excommunicated = yes }
+	opinion = {
+		amateurish_pettifogger = -1
+		brilliant_strategist = 5
+		clubfooted = -2
+		court_education = 1
+		coward = -3
+		crusader = 10
+		depression = -2
+		ecclesiastical_education = 1
+		energetic = 3
+		excommunicated = -10
+		harelip = -2
+		heretic = -10
+		hunchback = -2
+		illness = -2
+		indulgent = -1
+		intestinal_worm = -2
+		kinslayer = -5
+		knowledged_tactician = 5
+		lazy = -3
+		leper = -2
+		lisp = -1
+		martial_cleric = 3
+		martial_education = 2
+		mastermind_theologian = 2
+		merciful = -1
+		misguided_warrior = 1
+		plagueinfested = -5
+		pneumonia = -2
+		reckless = 2
+		sceptical = -1
+		schizofrenia = -1
+		stress_symptom = -1
+		stutter = -2
+		suspicious = 2
+		temperate = -2
+		tough_soldier = 3
+		valorous = 5
+		war_invalid = 3
+		zealous = 5 }
+	attributes = {  }
+}
+deceitful = {
+	antithesis = { honest = yes }
+	opinion = {
+		amateurish_pettifogger = 2
+		amiable = -2
+		arbitrary = 3
+		brilliant_strategist = -1
+		charismatic_negotiator = -1
+		coward = 1
+		cruel = 3
+		deceitful = 10
+		flamboyant_schemer = 1
+		forgiving = -2
+		generous = -2
+		grey_eminence = 2
+		honest = -10
+		hostile = 2
+		illusive_shadow = 2
+		indulgent = -2
+		intricate_webweaver = 2
+		just = -2
+		knowledged_tactician = -2
+		lazy = 1
+		martial_cleric = -1
+		mastermind_theologian = -2
+		merciful = -2
+		misguided_warrior = 1
+		naive_wirepuller = 1
+		pragmatic = 4
+		proud = 1
+		proven_accountant = -2
+		reckless = 2
+		romantic = -4
+		sceptical = -3
+		scholarly_theologian = -2
+		selfish = -1
+		stubborn = -1
+		temperate = -2
+		vengeful = 4
+		weak_willed = 1
+		wise = -3
+		 }
+	attributes = { diplomacy = -1 intrigue = 1  }
+	periodic_score = { prestige = -1 }
+}
+depression = {
+
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -1
+		blind = 2
+		depression = 4
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -2
+		forgiving = 2
+		generous = 2
+		illness = -2
+		indulgent = 1
+		just = 1
+		lazy = -1
+		lustful = -1
+		maniac = -2
+		martial_cleric = 1
+		mastermind_theologian = 3
+		merciful = 2
+		modest = 2
+		proud = -2
+		reckless = -1
+		sceptical = -1
+		scholarly_theologian = 2
+		selfish = -1
+		stress_symptom = -1
+		suspicious = -1
+		temperate = 1
+		trusting = 1
+		vengeful = -2
+		war_invalid = -1
+		wise = -1
+		zealous = -2 }
+	attributes = { martial = -1 diplomacy = -1 intrigue = -1 stewardship = -1 health = -1 fertility = -50 }
+}
+detached_priest = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -3
+		arbitrary = -1
+		bastard = -5
+		blind = 1
+		celibate = 5
+		chaste = 2
+		clubfooted = 1
+		coward = 1
+		cruel = -4
+		crusader = 3
+		deceitful = -2
+		depression = 1
+		detached_priest = 5
+		ecclesiastical_education = 2
+		excommunicated = -15
+		flamboyant_schemer = -3
+		forgiving = 2
+		generous = 1
+		harelip = 1
+		heretic = -15
+		honest = 2
+		hunchback = 1
+		illness = 2
+		inbred = -2
+		indulgent = -1
+		intestinal_worm = 2
+		just = 2
+		kinslayer = -10
+		lazy = -2
+		lisp = 1
+		leper = 2
+		lustful = -3
+		maniac = -1
+		martial_cleric = 3
+		mastermind_theologian = 5
+		merciful = 3
+		misguided_warrior = -2
+		modest = 2
+		naive_wirepuller = -1
+		plagueinfested = 3
+		pneumonia = 2
+		prodigy = -3
+		proud = -2
+		reckless = -1
+		sceptical = -5
+		schizofrenia = 1
+		scholarly_theologian = 4
+		selfish = -2
+		stress_symptom = 2
+		stutter = 2
+		suspicious = -3
+		temperate = 2
+		trusting = 2
+		vengeful = -3
+		war_invalid = 2
+		zealous = 2 }
+	attributes = { martial = -1 stewardship = -1 diplomacy = 1 intrigue = 1 }
+}
+ecclesiastical_education = {
+	antithesis = { court_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -1
+		bastard = -5
+		blind = 1
+		brilliant_strategist = 1
+		celibate = 3
+		chaste = 3
+		clubfooted = 1
+		court_education = 1
+		coward = -2
+		cruel = -3
+		crusader = 5
+		deceitful = -2
+		depression = 1
+		detached_priest = 2
+		ecclesiastical_education = 4
+		energetic = 1
+		excommunicated = -15
+		flamboyant_schemer = -2
+		forgiving = 2
+		generous = 1
+		harelip = 1
+		heretic = -15
+		honest = 2
+		hunchback = 1
+		illness = 1
+		inbred = -1
+		indulgent = -1
+		intestinal_worm = 1
+		just = 2
+		kinslayer = -10
+		lazy = -1
+		leper = 1
+		lisp = 1
+		lustful = -2
+		maniac = -1
+		martial_cleric = 4
+		martial_education = 1
+		mastermind_theologian = 8
+		merciful = 3
+		misguided_warrior = -1
+		modest = 1
+		naive_wirepuller = -1
+		plagueinfested = 1
+		pneumonia = 1
+		proud = -1
+		reckless = -1
+		sceptical = -4
+		schizofrenia = 1
+		scholarly_theologian = 6
+		selfish = -1
+		stress_symptom = 1
+		stutter = 1
+		suspicious = -2
+		temperate = 1
+		tough_soldier = 1
+		trusting = 1
+		valorous = 1
+		vengeful = -2
+		war_invalid = 1
+		zealous = 3 }
+	attributes = { martial = 0 stewardship = 1 diplomacy = 2 intrigue = 1 }
+}
+emperor = {
+	periodic_score = { prestige = 5 }
+}
+energetic = {
+	antithesis = { lazy = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		blind = -2
+		brilliant_strategist = 3
+		charismatic_negotiator = 4
+		clubfooted = -2
+		coward = -2
+		crusader = 3
+		depression = -2
+		detached_priest = -1
+		energetic = 5
+		gregarious = 3
+		hunchback = -1
+		illness = -1
+		inbred = -1
+		intestinal_worm = -1
+		knowledged_tactician = 2
+		lazy = -5
+		leper = -2
+		lustful = 2
+		martial_cleric = 2
+		martial_education = 1
+		reckless = 2
+		sceptical = -1
+		shy = -3
+		stress_symptom = -2
+		stubborn = 3
+		stutter = -2
+		suspicious = -1
+		tough_soldier = 1
+		valorous = 3
+		war_invalid = -2
+		weak_willed = -3
+		wise = -1
+		zealous = 3 }
+	attributes = { martial = 1 diplomacy = 1 intrigue = -1 }
+}
+excommunicated = {
+	antithesis = { crusader = yes }
+	opinion_of = -25
+	opinion = {
+		bastard = 2
+		crusader = -10
+		detached_priest = -3
+		ecclesiastical_education = -2
+		excommunicated = 5
+		forgiving = 2
+		generous = 1
+		heretic = 4
+		indulgent = 1
+		just = -2
+		martial_cleric = -4
+		mastermind_theologian = -5
+		merciful = 2
+		proud = -2
+		sceptical = 3
+		scholarly_theologian = -5
+		zealous = -3 }
+	attributes = {  }
+}
+flamboyant_schemer = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = 3
+		arbitrary = 2
+		brilliant_strategist = -2
+		charismatic_negotiator = 2
+		deceitful = 1
+		flamboyant_schemer = 5
+		forgiving = 2
+		generous = 2
+		grey_eminence = 4
+		hole_in_the_pocket = 2
+		illusive_shadow = 8
+		inbred = -2
+		intricate_webweaver = 6
+		knowledged_tactician = -2
+		mastermind_theologian = -2
+		naive_wirepuller = 3
+		prodigy = -1
+		proven_accountant = -1
+		proven_dealbreaker = -2
+		reckless = 2
+		sceptical = -3
+		suspicious = -2
+		wise = -2
+		 }
+	attributes = { martial = 0 stewardship = 0 diplomacy = 1 intrigue = 2 }
+}
+forgiving = {
+	antithesis = { vengeful = yes }
+	opinion = {
+		amateurish_pettifogger = 1
+		amiable = 3
+		arbitrary = -1
+		bastard = 3
+		clubfooted = 1
+		coward = 1
+		cruel = -5
+		deceitful = -3
+		depression = 1
+		excommunicated = 2
+		flamboyant_schemer = -1
+		forgiving = 10
+		heretic = 2
+		honest = 3
+		hostile = -3
+		just = 2
+		kinslayer = 3
+		maniac = 1
+		merciful = 3
+		modest = 2
+		proud = -1
+		temperate = 1
+		trusting = 3
+		vengeful = -10
+		 }
+	attributes = { intrigue = -1 diplomacy = 1 }
+	periodic_score = { piety = 2 }
+}
+fortune_builder = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -3
+		arbitrary = -2
+		brilliant_strategist = 2
+		charismatic_negotiator = 4
+		court_education = 1
+		coward = -1
+		cruel = -2
+		deceitful = -3
+		detached_priest = -1
+		ecclesiastical_education = 1
+		flamboyant_schemer = 2
+		fortune_builder = 6
+		generous = 3
+		grey_eminence = 2
+		hole_in_the_pocket = -3
+		honest = 3
+		illness = -2
+		illusive_shadow = 2
+		inbred = -2
+		indulgent = -2
+		intricate_webweaver = 3
+		just = 2
+		kinslayer = -5
+		lazy = -4
+		maniac = -2
+		merciful = 1
+		midas_touched = 8
+		modest = 2
+		naive_wirepuller = -1
+		plagueinfested = -3
+		prodigy = 1
+		proud = -1
+		proven_accountant = 4
+		proven_dealbreaker = 9
+		reckless = -4
+		schizofrenia = -3
+		suspicious = -2
+		temperate = 2
+		trusting = 3
+		 }
+	attributes = { martial = 0 stewardship = 4 diplomacy = 2 intrigue = 1 }
+}
+fosterling = {
+}
+generous = {
+	antithesis = { selfish = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -2
+		charismatic_negotiator = 3
+		deceitful = -3
+		energetic = 2
+		flamboyant_schemer = -1
+		forgiving = 3
+		fortune_builder = 2
+		generous = 10
+		grey_eminence = 2
+		hole_in_the_pocket = 2
+		honest = 2
+		indulgent = -2
+		just = 2
+		kinslayer = -3
+		lazy = -2
+		merciful = 3
+		midas_touched = 3
+		modest = 2
+		naive_wirepuller = -2
+		pragmatic = -2
+		proud = -2
+		proven_accountant = 2
+		proven_dealbreaker = 3
+		reckless = -2
+		romantic = 2
+		selfish = -10
+		stubborn = -2
+		suspicious = -2
+		temperate = -2
+		trusting = 2
+		vengeful = -5
+		war_invalid = 3
+		weak_willed = 2
+		wise = -2
+		 }
+	attributes = { stewardship = -1  }
+	periodic_score = { prestige = 2 piety = 1 }
+}
+gregarious = {
+	antithesis = { shy = yes }
+	opinion = {
+		cruel = 3
+		energetic = 3
+		gregarious = 5
+		lazy = -3
+		merciful = -3
+		modest = -2
+		proud = 2
+		reckless = 3
+		shy = -5
+		stubborn = 2
+		suspicious = -3
+		trusting = 3
+		weak_willed = -2
+		wise = -3
+	}
+	attributes = { diplomacy = 1 intrigue = 1 stewardship = -1 }
+}
+grey_eminence = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -4
+		arbitrary = -2
+		bastard = -4
+		brilliant_strategist = 5
+		charismatic_negotiator = 3
+		clubfooted = -1
+		court_education = 1
+		coward = -2
+		cruel = -2
+		deceitful = -2
+		detached_priest = -2
+		ecclesiastical_education = 1
+		energetic = 2
+		excommunicated = -5
+		flamboyant_schemer = 3
+		forgiving = 2
+		fortune_builder = 4
+		generous = 3
+		grey_eminence = 10
+		harelip = -2
+		heretic = -5
+		hole_in_the_pocket = -4
+		honest = 3
+		hunchback = -2
+		illness = -2
+		illusive_shadow = 7
+		inbred = -4
+		indulgent = -3
+		intestinal_worm = -1
+		intricate_webweaver = 7
+		just = 3
+		kinslayer = -10
+		knowledged_tactician = 4
+		lazy = -4
+		leper = -2
+		lisp = -2
+		lustful = -2
+		maniac = -2
+		martial_cleric = 2
+		martial_education = 1
+		mastermind_theologian = 5
+		merciful = 3
+		midas_touched = 5
+		misguided_warrior = -2
+		naive_wirepuller = -2
+		plagueinfested = -4
+		pneumonia = -2
+		prodigy = 3
+		proud = -2
+		proven_accountant = 3
+		proven_dealbreaker = 4
+		reckless = -5
+		sceptical = -3
+		schizofrenia = -2
+		scholarly_theologian = 1
+		selfish = -5
+		stress_symptom = -2
+		stutter = -2
+		suspicious = -3
+		temperate = 2
+		tough_soldier = 2
+		trusting = 3
+		valorous = 2
+		vengeful = -4
+		war_invalid = -2
+		zealous = 3 }
+	attributes = { martial = 0 stewardship = 1 diplomacy = 8 intrigue = 3 }
+}
+harelip = {
+	opinion_of = -2
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -3
+		bastard = -2
+		charismatic_negotiator = -2
+		clubfooted = 2
+		court_education = -1
+		cruel = -5
+		forgiving = 3
+		generous = 2
+		harelip = 4
+		hunchback = 1
+		illness = 1
+		inbred = 1
+		intestinal_worm = 1
+		just = 1
+		kinslayer = -3
+		leper = 1
+		lisp = 2
+		lustful = -2
+		merciful = 1
+		modest = 1
+		pneumonia = 1
+		proud = -5
+		stutter = 1
+		war_invalid = 2
+		 }
+	attributes = { diplomacy = -1  }
+}
+heretic = {
+	opinion_of = -25
+	opinion = {
+		bastard = 3
+		crusader = -15
+		detached_priest = -3
+		ecclesiastical_education = -2
+		excommunicated = 10
+		forgiving = 3
+		heretic = 35
+		martial_cleric = -8
+		mastermind_theologian = -10
+		merciful = 3
+		sceptical = 5
+		scholarly_theologian = -6
+		suspicious = -2
+		zealous = -5 }
+	attributes = { }
+}
+hole_in_the_pocket = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -3
+		charismatic_negotiator = 3
+		court_education = 1
+		deceitful = -3
+		flamboyant_schemer = 2
+		fortune_builder = 4
+		generous = 3
+		grey_eminence = 2
+		hole_in_the_pocket = 8
+		illusive_shadow = 3
+		intricate_webweaver = 2
+		just = 2
+		lazy = -2
+		merciful = 2
+		midas_touched = 8
+		prodigy = -3
+		proven_accountant = 4
+		proven_dealbreaker = 5
+		reckless = -3
+		sceptical = -3
+		selfish = -2
+		suspicious = -2
+		trusting = 3
+		 }
+	attributes = { martial = 0 stewardship = -1 diplomacy = 1 intrigue = -2 }
+}
+honest = {
+	antithesis = { deceitful = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		amiable = 2
+		arbitrary = -2
+		chaste = 2
+		cruel = -3
+		deceitful = -10
+		ecclesiastical_education = 1
+		excommunicated = -5
+		flamboyant_schemer = -3
+		forgiving = 3
+		generous = 2
+		heretic = -5
+		hole_in_the_pocket = -2
+		honest = 10
+		hostile = -2
+		just = 5
+		kinslayer = -10
+		lazy = -3
+		lustful = -2
+		maniac = -2
+		martial_cleric = 1
+		martial_education = 1
+		mastermind_theologian = 3
+		merciful = 2
+		modest = 2
+		naive_wirepuller = -2
+		pragmatic = -4
+		proven_accountant = 3
+		proven_dealbreaker = 3
+		reckless = -2
+		romantic = 4
+		schizofrenia = -4
+		scholarly_theologian = 2
+		stubborn = 1
+		suspicious = -2
+		trusting = 6
+		valorous = 2
+		vengeful = -2
+		weak_willed = -1
+		wise = 4
+		 }
+	attributes = { diplomacy = 1 intrigue = -1  }
+	periodic_score = { prestige = 1 }
+}
+hostile = {
+	antithesis = { amiable = yes }
+	opinion_of = -5
+	opinion = {
+		amiable = -7
+		coward = -2
+		cruel = 5
+		deceitful = 2
+		forgiving = -3
+		honest = -2
+		hostile = 7
+		merciful = -5
+		valorous = 2
+		vengeful = 3
+	}
+	attributes = { martial = 1 diplomacy = -1 }
+}
+hunchback = {
+	opinion_of = -5
+	opinion = {
+		bastard = 1
+		clubfooted = 2
+		coward = 1
+		cruel = -3
+		ecclesiastical_education = 1
+		energetic = -1
+		forgiving = 1
+		generous = 2
+		harelip = 2
+		hunchback = 5
+		illness = 2
+		inbred = 1
+		intestinal_worm = 1
+		just = 1
+		kinslayer = -2
+		lazy = -2
+		leper = 1
+		lisp = 2
+		lustful = -2
+		merciful = 1
+		modest = 2
+		pneumonia = 1
+		proud = -3
+		schizofrenia = 1
+		scholarly_theologian = 2
+		stutter = 2
+		war_invalid = 2
+		 }
+	attributes = { martial = -1  }
+}
+illness = {
+
+	opinion = {
+		blind = 2
+		depression = 2
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -2
+		illness = 5
+		inbred = 1
+		intestinal_worm = 2
+		lazy = 2
+		leper = 1
+		martial_cleric = 2
+		mastermind_theologian = 4
+		pneumonia = 2
+		scholarly_theologian = 3
+		stress_symptom = 2
+		war_invalid = 2
+		 }
+	attributes = { martial = -1 diplomacy = -1 intrigue = -1 stewardship = -1 health = -2 fertility = -5 }
+}
+illusive_shadow = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = 3
+		brilliant_strategist = 5
+		charismatic_negotiator = 4
+		court_education = 2
+		coward = -2
+		deceitful = -2
+		ecclesiastical_education = 1
+		energetic = 2
+		excommunicated = -3
+		flamboyant_schemer = 4
+		fortune_builder = 2
+		grey_eminence = 5
+		hole_in_the_pocket = -2
+		honest = 3
+		illusive_shadow = 10
+		inbred = -3
+		intricate_webweaver = 6
+		just = 2
+		kinslayer = -5
+		knowledged_tactician = 4
+		lazy = -2
+		lisp = -2
+		martial_education = 1
+		mastermind_theologian = 3
+		merciful = 1
+		midas_touched = 3
+		misguided_warrior = -2
+		naive_wirepuller = 2
+		prodigy = 3
+		proven_accountant = 2
+		proven_dealbreaker = 3
+		reckless = -2
+		sceptical = -4
+		suspicious = -3
+		tough_soldier = 1
+		trusting = 3
+		vengeful = -2
+		wise = 2
+		 }
+	attributes = { martial = 1 stewardship = 1 diplomacy = 2 intrigue = 8 }
+}
+inbred = {
+
+	opinion = {
+		amateurish_pettifogger = -2
+		bastard = -5
+		blind = 1
+		chaste = -2
+		clubfooted = 1
+		court_education = 2
+		cruel = -2
+		inbred = 8
+		indulgent = 3
+		kinslayer = -20
+		proud = 2
+		 }
+	attributes = { martial = -5 diplomacy = -5 intrigue = -5 stewardship = -5 fertility = -5 }
+}
+indulgent = {
+	antithesis = { temperate = yes }
+	opinion = {
+		amateurish_pettifogger = 3
+		arbitrary = 2
+		celibate = -5
+		chaste = -5
+		clubfooted = -3
+		coward = -2
+		detached_priest = -3
+		ecclesiastical_education = -2
+		energetic = 3
+		flamboyant_schemer = 3
+		forgiving = 2
+		fortune_builder = 3
+		generous = 4
+		hole_in_the_pocket = 3
+		hunchback = -2
+		illness = -2
+		indulgent = 5
+		lazy = 2
+		leper = -3
+		lustful = 4
+		martial_cleric = -2
+		mastermind_theologian = -4
+		midas_touched = 3
+		modest = -1
+		plagueinfested = -3
+		pneumonia = -2
+		pragmatic = 3
+		proud = 2
+		proven_dealbreaker = 1
+		reckless = 2
+		romantic = -3
+		sceptical = -2
+		scholarly_theologian = -2
+		selfish = 2
+		suspicious = -1
+		temperate = -5
+		zealous = -1 }
+	attributes = { diplomacy = -1 fertility = 2 }
+	periodic_score = { piety = -2 }
+}
+intestinal_worm = {
+
+	opinion = {
+		blind = 2
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -1
+		forgiving = 1
+		generous = 1
+		illness = 2
+		indulgent = -2
+		intestinal_worm = 4
+		lazy = 1
+		leper = 1
+		mastermind_theologian = 2
+		pneumonia = 2
+		scholarly_theologian = 2
+		stress_symptom = 1
+		tough_soldier = -1
+		war_invalid = 2
+		 }
+	attributes = { martial = -1 stewardship = -1 diplomacy = -1 intrigue = -1 health = -5 fertility = -2  }
+}
+intricate_webweaver = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = 2
+		brilliant_strategist = 3
+		charismatic_negotiator = 3
+		court_education = 1
+		deceitful = 2
+		flamboyant_schemer = 5
+		forgiving = 2
+		fortune_builder = 2
+		grey_eminence = 6
+		hole_in_the_pocket = -2
+		honest = 2
+		illusive_shadow = 5
+		inbred = -3
+		intricate_webweaver = 8
+		naive_wirepuller = -2
+		prodigy = 1
+		proven_dealbreaker = 3
+		reckless = -2
+		sceptical = -3
+		suspicious = 2
+		trusting = 2
+		vengeful = -2
+		 }
+	attributes = { martial = 1 stewardship = 1 diplomacy = 2 intrigue = 4 }
+}
+just = {
+	antithesis = { arbitrary = yes }
+	opinion = {
+		arbitrary = -10
+		court_education = 2
+		coward = -1
+		cruel = -5
+		deceitful = -5
+		ecclesiastical_education = 2
+		flamboyant_schemer = -2
+		forgiving = 2
+		generous = 2
+		honest = 5
+		indulgent = -2
+		just = 10
+		kinslayer = -15
+		lustful = -2
+		maniac = -2
+		mastermind_theologian = 3
+		merciful = 3
+		modest = 2
+		naive_wirepuller = -1
+		reckless = -2
+		stubborn = -2
+		suspicious = 3
+		temperate = 4
+		trusting = 3
+		valorous = 3
+		vengeful = -5
+		weak_willed = 2
+		wise = 3
+		 }
+	attributes = { martial = -1 stewardship = 1  }
+}
+kinslayer = {
+	opinion_of = -25
+	opinion = {
+		bastard = 5
+		cruel = 3
+		deceitful = 3
+		excommunicated = 3
+		forgiving = 2
+		heretic = 3
+		inbred = -3
+		just = -3
+		kinslayer = 5
+		merciful = 4
+		suspicious = -3
+		vengeful = -5
+		 }
+	attributes = { diplomacy = -2  }
+}
+knowledged_tactician = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -2
+		brilliant_strategist = 10
+		clubfooted = -4
+		coward = -7
+		deceitful = -2
+		depression = -2
+		energetic = 3
+		hole_in_the_pocket = -3
+		honest = 2
+		hunchback = -3
+		illness = -3
+		inbred = -4
+		indulgent = -2
+		intestinal_worm = -3
+		just = 2
+		kinslayer = -5
+		knowledged_tactician = 7
+		lazy = -4
+		leper = -4
+		lisp = -2
+		lustful = -2
+		martial_cleric = 4
+		martial_education = 2
+		misguided_warrior = -3
+		plagueinfested = -7
+		pneumonia = -3
+		prodigy = 1
+		schizofrenia = -3
+		stress_symptom = -2
+		stutter = -3
+		tough_soldier = 4
+		trusting = 3
+		valorous = 4
+		vengeful = -2
+		war_invalid = 2
+		wise = 4
+		 }
+	attributes = { martial = 6 stewardship = 1 diplomacy = -1 intrigue = 2 health = 2 }
+}
+lazy = {
+	antithesis = { energetic = yes }
+	opinion = {
+		blind = 2
+		coward = 2
+		cruel = -2
+		crusader = -3
+		depression = 2
+		energetic = -5
+		flamboyant_schemer = -2
+		gregarious = -3
+		illness = 2
+		inbred = 2
+		indulgent = 2
+		knowledged_tactician = -2
+		lazy = 5
+		martial_cleric = -1
+		martial_education = -1
+		reckless = -2
+		shy = 3
+		stubborn = -3
+		tough_soldier = -2
+		war_invalid = 2
+		weak_willed = 3
+		zealous = -2 }
+	attributes = { martial = -1 intrigue = 1 stewardship = -1  }
+}
+leper = {
+
+	opinion = {
+		blind = 1
+		clubfooted = 2
+		coward = 2
+		cruel = -2
+		depression = 2
+		energetic = -2
+		harelip = 2
+		illness = 2
+		intestinal_worm = 1
+		leper = 5
+		lisp = 2
+		modest = 2
+		pneumonia = 2
+		proud = -2
+		reckless = -3
+		schizofrenia = 1
+		stutter = 2
+		war_invalid = 2
+		 }
+	attributes = { martial = -5 diplomacy = -5 health = -3 fertility = -50 }
+}
+lisp = { 
+	opinion_of = -1
+	opinion = {
+		cruel = -5
+		depression = 1
+		harelip = 2
+		illness = 2
+		inbred = 1
+		intestinal_worm = 1
+		lisp = 5
+		stress_symptom = 1
+		stutter = 2
+		war_invalid = 1
+		 }
+	attributes = { diplomacy = -1  }
+}
+loyalist = {
+	antithesis = { rebellious = yes }
+	opinion = {
+		realm_duress = 15
+		rebellious = -10
+	}
+	periodic_score = { prestige = -2 piety = 1 }
+}
+lustful = {
+	antithesis = { chaste = yes }
+	opinion = {
+		celibate = -10
+		chaste = -10
+		clubfooted = -2
+		detached_priest = -2
+		ecclesiastical_education = -2
+		energetic = 5
+		flamboyant_schemer = 2
+		harelip = -3
+		hunchback = -3
+		illness = -3
+		inbred = -2
+		indulgent = 5
+		intestinal_worm = -2
+		lazy = 2
+		lisp = -2
+		leper = -4
+		lustful = 15
+		martial_cleric = -2
+		mastermind_theologian = -4
+		plagueinfested = -5
+		pneumonia = -2
+		pragmatic = 3
+		proud = 2
+		reckless = 3
+		romantic = -3
+		scholarly_theologian = -4
+		stutter = -2
+		temperate = -4
+		zealous = 2 }
+	attributes = { diplomacy = -1 fertility = 2 }
+	periodic_score = { piety = -3 }
+}
+maniac = {
+
+	opinion = {
+		arbitrary = 2
+		cruel = -2
+		detached_priest = -2
+		ecclesiastical_education = -1
+		excommunicated = 3
+		forgiving = 2
+		heretic = 3
+		just = -2
+		kinslayer = 5
+		lustful = 3
+		maniac = 5
+		reckless = 3
+		schizofrenia = 4
+		stress_symptom = 1
+		 }
+	attributes = { martial = -5 diplomacy = -5 intrigue = -5 stewardship = -5 health = -1 fertility = -3 }
+}
+martial_cleric = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		arbitrary = -2
+		bastard = -5
+		blind = 2
+		brilliant_strategist = 7
+		celibate = 2
+		chaste = 5
+		clubfooted = -2
+		coward = -2
+		cruel = -4
+		crusader = 10
+		deceitful = -2
+		detached_priest = 1
+		ecclesiastical_education = 2
+		energetic = 2
+		excommunicated = -15
+		flamboyant_schemer = -2
+		forgiving = 2
+		generous = 1
+		heretic = -15
+		hole_in_the_pocket = -2
+		honest = 3
+		inbred = -1
+		indulgent = -5
+		just = 4
+		kinslayer = -15
+		knowledged_tactician = 6
+		lazy = -3
+		leper = -3
+		lustful = -4
+		martial_cleric = 8
+		martial_education = 3
+		mastermind_theologian = 9
+		merciful = 3
+		misguided_warrior = -2
+		modest = 2
+		naive_wirepuller = -2
+		prodigy = -1
+		proud = -1
+		sceptical = -5
+		scholarly_theologian = 5
+		selfish = -2
+		temperate = 4
+		tough_soldier = 4
+		trusting = 2
+		valorous = 4
+		vengeful = -4
+		war_invalid = 3
+		zealous = 6 }
+	attributes = { martial = 4 stewardship = 0 diplomacy = 2 intrigue = 2 }
+}
+martial_education = {
+	antithesis = { court_education = yes ecclesiastical_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		arbitrary = -1
+		brilliant_strategist = 5
+		clubfooted = -1
+		court_education = 1
+		coward = -1
+		cruel = -1
+		crusader = 3
+		ecclesiastical_education = 1
+		energetic = 1
+		hunchback = -2
+		illness = -2
+		inbred = -2
+		intestinal_worm = -1
+		kinslayer = -3
+		knowledged_tactician = 5
+		lazy = -2
+		lisp = -1
+		martial_cleric = 5
+		martial_education = 5
+		misguided_warrior = -1
+		pneumonia = -2
+		stutter = -2
+		tough_soldier = 5
+		valorous = 4
+		vengeful = -2
+		war_invalid = 1
+		 }
+	attributes = { martial = 2 stewardship = 0 diplomacy = 1 intrigue = 1 health = 1 }
+}
+mastermind_theologian = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -3
+		arbitrary = -3
+		bastard = -10
+		blind = 4
+		brilliant_strategist = 5
+		charismatic_negotiator = 3
+		celibate = 3
+		chaste = 3
+		court_education = 1
+		cruel = -4
+		crusader = 5
+		deceitful = -3
+		detached_priest = 3
+		ecclesiastical_education = 2
+		excommunicated = -25
+		flamboyant_schemer = -2
+		forgiving = 2
+		generous = 2
+		grey_eminence = 5
+		heretic = -25
+		hole_in_the_pocket = -2
+		honest = 3
+		illusive_shadow = 3
+		inbred = -4
+		indulgent = -5
+		just = 3
+		kinslayer = -15
+		knowledged_tactician = 3
+		lazy = -3
+		lustful = -5
+		martial_cleric = 5
+		martial_education = 1
+		mastermind_theologian = 10
+		merciful = 3
+		modest = 2
+		prodigy = 3
+		 }
+	attributes = { martial = 0 stewardship = 3 diplomacy = 4 intrigue = 5 }
+}
+merciful = {
+	antithesis = { cruel = yes }
+	opinion = {
+		amiable = 5
+		cruel = -10
+		gregarious = -3
+		hostile = -5
+		merciful = 10
+		naive_wirepuller = -2
+		pragmatic = -2
+		proud = -3
+		proven_accountant = 2
+		proven_dealbreaker = 3
+		romantic = 2
+		sceptical = -8
+		scholarly_theologian = 7
+		selfish = -2
+		shy = 3
+		temperate = 4
+		tough_soldier = 2
+		trusting = 2
+		valorous = 1
+		vengeful = -4
+		zealous = 3 }
+	attributes = { martial = -1 }
+	periodic_score = { piety = 2 }
+}
+midas_touched = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -1
+		brilliant_strategist = 3
+		charismatic_negotiator = 5
+		court_education = 1
+		deceitful = -2
+		flamboyant_schemer = 2
+		fortune_builder = 6
+		grey_eminence = 4
+		hole_in_the_pocket = -1
+		honest = 3
+		illusive_shadow = 2
+		inbred = -5
+		indulgent = -2
+		just = 2
+		lazy = -2
+		midas_touched = 10
+		prodigy = 3
+		proven_accountant = 4
+		proven_dealbreaker = 7
+		suspicious = -3
+		 }
+	attributes = { martial = 0 stewardship = 6 diplomacy = 3 intrigue = 1 }
+}
+misguided_warrior = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = 2
+		arbitrary = 1
+		brilliant_strategist = 6
+		charismatic_negotiator = 2
+		clubfooted = -2
+		court_education = 1
+		coward = -2
+		crusader = 4
+		ecclesiastical_education = 1
+		energetic = 2
+		hole_in_the_pocket = -1
+		honest = 1
+		hunchback = -2
+		illness = -2
+		inbred = -2
+		intestinal_worm = -1
+		kinslayer = -5
+		knowledged_tactician = 5
+		lazy = -2
+		leper = -2
+		lisp = -1
+		martial_cleric = 3
+		martial_education = 2
+		misguided_warrior = 5
+		plagueinfested = -5
+		pneumonia = -2
+		prodigy = -3
+		reckless = 2
+		stubborn = 1
+		stutter = -2
+		tough_soldier = 4
+		trusting = 1
+		valorous = 2
+		war_invalid = 1
+		 }
+	attributes = { martial = 2 stewardship = -1 diplomacy = -1 intrigue = 0 health = 1 }
+}
+modest = {
+	antithesis = { proud = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -3
+		charismatic_negotiator = -1
+		chaste = 5
+		cruel = -2
+		deceitful = -2
+		detached_priest = 3
+		ecclesiastical_education = 1
+		flamboyant_schemer = -5
+		forgiving = 3
+		generous = 1
+		gregarious = -2
+		honest = 2
+		indulgent = -3
+		just = 1
+		lustful = -4
+		martial_cleric = 2
+		mastermind_theologian = 3
+		modest = 10
+		pragmatic = 4
+		proud = -10
+		reckless = -5
+		romantic = -4
+		selfish = -4
+		shy = 2
+		stubborn = -2
+		temperate = 4
+		trusting = 1
+		vengeful = -3
+		weak_willed = 2
+		zealous = -2 }
+	attributes = {  }
+	periodic_score = { prestige = -2 piety = 1 }
+}
+naive_wirepuller = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = 3
+		arbitrary = 2
+		charismatic_negotiator = 5
+		court_education = 1
+		flamboyant_schemer = 3
+		grey_eminence = 5
+		illusive_shadow = 5
+		inbred = -2
+		indulgent = 3
+		intricate_webweaver = 5
+		midas_touched = 3
+		naive_wirepuller = 5
+		prodigy = -3
+		proven_accountant = 3
+		proven_dealbreaker = 4
+		 }
+	attributes = { martial = -1 stewardship = -1 diplomacy = 0 intrigue = 1 }
+}
+parental_upbringing = {
+
+}
+plagueinfested = {
+
+	opinion = {
+		detached_priest = 2
+		ecclesiastical_education = 1
+		illness = 2
+		intestinal_worm = 1
+		martial_cleric = 1
+		mastermind_theologian = 3
+		leper = 2
+		plagueinfested = 4
+		pneumonia = 1
+		scholarly_theologian = 3
+		 }
+	attributes = { martial = -5 diplomacy = -5 intrigue = -5 stewardship = -5 health = -3 fertility = -50 }
+}
+pneumonia = {
+
+	opinion = {
+		blind = 2
+		detached_priest = 1
+		ecclesiastical_education = 1
+		illness = 1
+		intestinal_worm = 1
+		leper = 1
+		plagueinfested = 1
+		pneumonia = 4
+		 }
+	attributes = { martial = -5 diplomacy = -5 intrigue = -5 stewardship = -5 health = -3 fertility = -10 }
+}
+pragmatic = {
+	antithesis = { romantic = yes }
+	opinion = {
+		chaste = -3
+		coward = 5
+		cruel = 2
+		deceitful = 4
+		generous = -2
+		honest = -4
+		indulgent = 3
+		lustful = 3
+		merciful = -2
+		modest = 4
+		pragmatic = 10
+		proud = -4
+		reckless = -2
+		romantic = -10
+		sceptical = 2
+		selfish = 2
+		stubborn = -2
+		suspicious = 2
+		temperate = -3
+		trusting = -2
+		valorous = -5
+		weak_willed = 2
+		wise = 2
+		zealous = -2
+	}
+	attributes = { martial = -1 diplomacy = -1 intrigue = 1 stewardship = 1 }
+	periodic_score = { prestige = -1 piety = -1 }
+}	
+prodigy = {
+	opinion = {
+		amateurish_pettifogger = -3
+		brilliant_strategist = 3
+		charismatic_negotiator = 1
+		detached_priest = -3
+		flamboyant_schemer = -1
+		fortune_builder = 1
+		grey_eminence = 3
+		hole_in_the_pocket = -3
+		intricate_webweaver = 1
+		illusive_shadow = 3
+		knowledged_tactician = 1
+		martial_cleric = -1
+		mastermind_theologian = 3
+		midas_touched = 3
+		misguided_warrior = -3
+		naive_wirepuller = -3
+		prodigy = 5
+		proven_dealbreaker = -1
+		proven_accountant = -1
+		reckless = -5
+		scholarly_theologian = 1
+		tough_soldier = -1
+		wise = 5
+	}
+	attributes = { martial = 3 diplomacy = 3 intrigue = 3 stewardship = 3 }
+}
+proud = {
+	antithesis = { modest = yes }
+	opinion = {
+		bastard = -3
+		charismatic_negotiator = 3
+		crusader = 3
+		excommunicated = -5
+		flamboyant_schemer = 2
+		fortune_builder = 1
+		illness = -1
+		kinslayer = -5
+		leper = -2
+		lisp = -1
+		lustful = 2
+		midas_touched = 2
+		modest = -10
+		pragmatic = -4
+		proud = 10
+		proven_accountant = 2
+		proven_dealbreaker = 2
+		romantic = 4
+		sceptical = -2
+		stubborn = 2
+		stutter = -1
+		temperate = -2
+		vengeful = 1
+		war_invalid = -1
+		weak_willed = -2
+		 }
+	attributes = {  }
+	periodic_score = { prestige = 1 piety = -2 }
+}
+proven_accountant = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		arbitrary = -1
+		charismatic_negotiator = 1
+		court_education = 1
+		deceitful = -1
+		ecclesiastical_education = 1
+		energetic = 1
+		fortune_builder = 3
+		generous = 2
+		grey_eminence = 1
+		honest = 2
+		inbred = -2
+		indulgent = -2
+		intricate_webweaver = 2
+		just = 3
+		kinslayer = -3
+		lazy = -2
+		mastermind_theologian = 3
+		merciful = 3
+		midas_touched = 5
+		naive_wirepuller = -1
+		plagueinfested = -3
+		prodigy = -1
+		proven_accountant = 5
+		proven_dealbreaker = 2
+		 }
+	attributes = { martial = 0 stewardship = 2 diplomacy = 1 intrigue = 0 }
+}
+proven_dealbreaker = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		arbitrary = -1
+		charismatic_negotiator = 3
+		court_education = 1
+		deceitful = -1
+		ecclesiastical_education = 1
+		energetic = 1
+		flamboyant_schemer = 2
+		generous = 1
+		grey_eminence = 4
+		honest = 2
+		illusive_shadow = 4
+		inbred = -2
+		intricate_webweaver = 4
+		just = 2
+		kinslayer = -3
+		lazy = -2
+		mastermind_theologian = 5
+		merciful = 2
+		midas_touched = 3
+		naive_wirepuller = -2
+		prodigy = -1
+		proven_accountant = 2
+		proven_dealbreaker = 5
+		stutter = -2
+		 }
+	attributes = { martial = 0 stewardship = 1 diplomacy = 2 intrigue = 1 }
+}
+realm_duress = {
+	antithesis = { rebellious = yes }
+	opinion_of = -5
+	opinion = {
+		loyalist = 15
+		rebellious = -25
+		 }
+	attributes = { stewardship = -1 diplomacy = -3 intrigue = -2 }
+	periodic_score = { prestige = -5 }
+}
+rebellious = {
+	antithesis = { realm_duress = yes loyalist = yes }
+	opinion_of = -5
+	opinion = {
+		loyalist = -10
+		realm_duress = -25
+		 }
+	attributes = { martial = 1 stewardship = 1 diplomacy = -2 intrigue = 1 }
+	periodic_score = { prestige = 5 }
+}
+reckless = {
+	antithesis = { wise = yes }
+	opinion = {
+		arbitrary = 2
+		blind = -2
+		chaste = -2
+		coward = -2
+		crusader = 2
+		energetic = 2
+		gregarious = 3
+		indulgent = 3
+		lazy = -1
+		lustful = 3
+		maniac = 1
+		modest = -4
+		pragmatic = -2
+		prodigy = -5
+		proud = 2
+		proven_accountant = 2
+		proven_dealbreaker = 3
+		reckless = 10
+		romantic = 2
+		shy = -3
+		temperate = -4
+		valorous = 2
+		wise = -10
+		zealous = 4 }
+	attributes = { martial = -1  intrigue = 1 }
+	periodic_score = { prestige = 1 }
+}
+romantic = {
+	antithesis = { pragmatic = yes }
+	opinion = {
+		chaste = 3
+		coward = -5
+		cruel = -2
+		deceitful = -4
+		generous = 2
+		honest = 4
+		indulgent = -3
+		lustful = -3
+		merciful = 2
+		modest = -4
+		pragmatic = -10
+		proud = 4
+		reckless = 2
+		romantic = 10
+		sceptical = -2
+		selfish = -2
+		stubborn = 2
+		suspicious = -2
+		temperate = 3
+		trusting = 2
+		valorous = 5
+		weak_willed = -2
+		wise = -2
+		zealous = 2
+	}
+	attributes = { martial = 1 diplomacy = 1 intrigue = -1 stewardship = -1 }
+	periodic_score = { prestige = 1 piety = 1 }
+}	
+saint = {
+}
+sceptical = {
+	antithesis = { zealous = yes }
+	opinion = {
+		celibate = -1
+		crusader = -3
+		detached_priest = -3
+		ecclesiastical_education = -2
+		excommunicated = 5
+		heretic = 5
+		inbred = -1
+		martial_cleric = -4
+		mastermind_theologian = -10
+		pragmatic = 2
+		romantic = -2
+		sceptical = 15
+		scholarly_theologian = -8
+		suspicious = 4
+		temperate = -4
+		trusting = -2
+		valorous = -3
+		zealous = -15 }
+	attributes = { intrigue = 1 }
+	periodic_score = { piety = -3 }
+}
+schizofrenia = {
+
+	opinion = {
+		arbitrary = 2
+		bastard = 2
+		clubfooted = 2
+		coward = 1
+		cruel = 1
+		deceitful = 1
+		excommunicated = -25
+		harelip = 1
+		hunchback = 1
+		illness = 2
+		intestinal_worm = 1
+		leper = 2
+		lisp = 1
+		maniac = 2
+		pneumonia = 1
+		schizofrenia = 5
+		stress_symptom = 1
+		war_invalid = 1
+		 }
+	attributes = { martial = -5 diplomacy = -5 intrigue = -1 stewardship = -5 health = -1 fertility = -5 }
+}
+scholarly_theologian = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes tough_soldier = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes mastermind_theologian = yes }
+	opinion = {
+		arbitrary = -4
+		bastard = -7
+		blind = 3
+		charismatic_negotiator = 2
+		celibate = 5
+		chaste = 5
+		clubfooted = 2
+		court_education = 1
+		cruel = -5
+		crusader = 5
+		deceitful = -4
+		depression = 2
+		detached_priest = 3
+		ecclesiastical_education = 2
+		excommunicated = -20
+		forgiving = 3
+		generous = 3
+		harelip = 1
+		heretic = -20
+		honest = 4
+		hunchback = 2
+		illness = 3
+		inbred = -2
+		indulgent = -4
+		intestinal_worm = 2
+		just = 4
+		kinslayer = -10
+		lazy = -3
+		leper = 3
+		lisp = 2
+		lustful = -4
+		maniac = -2
+		martial_cleric = 5
+		mastermind_theologian = 10
+		merciful = 4
+		modest = 3
+		naive_wirepuller = -2
+		plagueinfested = 2
+		pneumonia = 3
+		prodigy = 1
+		proud = -3
+		reckless = -2
+		sceptical = -10
+		schizofrenia = 3
+		scholarly_theologian = 10
+		selfish = -4
+		stress_symptom = 2
+		stutter = 2
+		temperate = 4
+		trusting = 3
+		valorous = 4
+		vengeful = -4
+		war_invalid = 2
+		zealous = 8 }
+	attributes = { martial = 0 stewardship = 2 diplomacy = 3 intrigue = 3 }
+}
+selfish = {
+	antithesis = { generous = yes }
+	opinion = {
+		arbitrary = 2
+		celibate = -2
+		charismatic_negotiator = -1
+		flamboyant_schemer = -1
+		forgiving = -3
+		generous = -5
+		indulgent = 3
+		lazy = 2
+		lustful = 3
+		merciful = -1
+		modest = -2
+		proud = 2
+		pragmatic = 2
+		romantic = -2
+		selfish = 5
+		stubborn = 2
+		trusting = -2
+		weak_willed = -2
+		 }
+	attributes = { stewardship = 1  }
+	periodic_score = { prestige = -2 piety = -1 }
+}
+shiite = {
+	antithesis = { sunni = yes }
+	opinion = {
+		sunni = -20
+	}
+}
+shy = {
+	antithesis = { gregarious = yes }
+	opinion = {
+		cruel = -3
+		energetic = -3
+		gregarious = -5
+		lazy = 3
+		merciful = 3
+		modest = 2
+		proud = -2
+		reckless = -3
+		shy = 5
+		stubborn = -2
+		suspicious = 3
+		trusting = -3
+		weak_willed = 2
+		wise = 3
+	}
+	attributes = { diplomacy = -1 intrigue = -1 stewardship = 1 }
+}
+stress_symptom = {
+
+	opinion = {
+		amateurish_pettifogger = -1
+		arbitrary = -2
+		blind = 2
+		brilliant_strategist = 1
+		charismatic_negotiator = 2
+		coward = 2
+		cruel = -3
+		crusader = -1
+		depression = 1
+		detached_priest = 2
+		ecclesiastical_education = 1
+		flamboyant_schemer = -2
+		indulgent = 1
+		just = 1
+		kinslayer = -2
+		knowledged_tactician = -1
+		lazy = 1
+		mastermind_theologian = 3
+		merciful = 1
+		modest = 1
+		plagueinfested = -3
+		pneumonia = -2
+		proud = -1
+		reckless = -3
+		schizofrenia = -1
+		scholarly_theologian = 3
+		stress_symptom = 4
+		temperate = 1
+		tough_soldier = -1
+		valorous = -1
+		vengeful = -3
+		war_invalid = 1
+		zealous = -2 }
+	attributes = { martial = -1 diplomacy = -1 intrigue = -1 stewardship = -1 health = -1 fertility = -3 }
+}
+stubborn = {
+	antithesis = { weak_willed = yes }
+	opinion = {
+		arbitrary = 2
+		coward = -3
+		deceitful = -1
+		energetic = 3
+		generous = -2
+		gregarious = 2
+		honest = 1
+		just = -2
+		lazy = -3
+		misguided_warrior = 1
+		modest = -2
+		pragmatic = -2
+		proud = 2
+		romantic = 2
+		selfish = 2
+		shy = -2
+		stubborn = 5
+		tough_soldier = 3
+		valorous = 3
+		weak_willed = -5
+	}
+	attributes = { martial = 1 intrigue = -1 }
+}
+stutter = {
+	opinion_of = -1
+	opinion = {
+		charismatic_negotiator = -1
+		clubfooted = 1
+		coward = 1
+		cruel = -4
+		depression = 1
+		detached_priest = 1
+		ecclesiastical_education = 1
+		forgiving = 1
+		harelip = 1
+		hunchback = 1
+		indulgent = -1
+		lisp = 1
+		lustful = -1
+		martial_cleric = 2
+		mastermind_theologian = 2
+		merciful = 1
+		modest = 1
+		proud = -2
+		scholarly_theologian = 3
+		stutter = 4
+		 }
+	attributes = { diplomacy = -1  }
+}
+sunni = {
+	antithesis = { shiite = yes }
+	opinion = {
+		shiite = -20
+	}
+}
+suspicious = {
+	antithesis = { trusting = yes }
+	opinion = {
+		amateurish_pettifogger = -2
+		arbitrary = -1
+		clubfooted = -1
+		deceitful = -3
+		flamboyant_schemer = -3
+		gregarious = -3
+		grey_eminence = -3
+		illusive_shadow = -2
+		inbred = -2
+		intricate_webweaver = -3
+		kinslayer = -5
+		maniac = -2
+		misguided_warrior = -2
+		naive_wirepuller = -3
+		pragmatic = 2
+		proven_accountant = 1
+		proven_dealbreaker = 1
+		reckless = -2
+		romantic = -2
+		sceptical = 2
+		shy = 3
+		suspicious = 4
+		temperate = 1
+		trusting = -5
+		wise = 2
+		zealous = -2 }
+	attributes = { diplomacy = -2 intrigue = 1  }
+}
+temperate = {
+	antithesis = { indulgent = yes }
+	opinion = {
+		arbitrary = -3
+		bastard = -2
+		charismatic_negotiator = -1
+		celibate = 2
+		chaste = 3
+		cruel = -3
+		crusader = 2
+		deceitful = -2
+		detached_priest = 1
+		ecclesiastical_education = 1
+		excommunicated = -10
+		flamboyant_schemer = -4
+		forgiving = 2
+		heretic = -8
+		honest = 3
+		inbred = -2
+		indulgent = -8
+		intricate_webweaver = -1
+		just = 2
+		kinslayer = -5
+		lazy = -2
+		lustful = -3
+		martial_cleric = 1
+		mastermind_theologian = 4
+		merciful = 2
+		modest = 2
+		naive_wirepuller = -2
+		pragmatic = -3
+		proud = -2
+		reckless = -2
+		romantic = 3
+		sceptical = -4
+		scholarly_theologian = 3
+		selfish = -2
+		suspicious = -2
+		temperate = 5
+		trusting = 2
+		valorous = 3
+		vengeful = -3
+		zealous = 4 }
+	attributes = { diplomacy = 1 fertility = -2 }
+	periodic_score = { piety = 2 }
+}
+tough_soldier = {
+	antithesis = { court_education = yes ecclesiastical_education = yes martial_education = yes naive_wirepuller = yes flamboyant_schemer = yes intricate_webweaver = yes illusive_shadow = yes amateurish_pettifogger = yes proven_dealbreaker = yes charismatic_negotiator = yes grey_eminence = yes hole_in_the_pocket = yes proven_accountant = yes fortune_builder = yes midas_touched = yes misguided_warrior = yes knowledged_tactician = yes brilliant_strategist = yes detached_priest = yes martial_cleric = yes scholarly_theologian = yes mastermind_theologian = yes }
+	opinion = {
+		amateurish_pettifogger = -1
+		arbitrary = -1
+		brilliant_strategist = 10
+		clubfooted = -3
+		court_education = 1
+		coward = -3
+		crusader = 3
+		deceitful = -1
+		depression = -1
+		energetic = 2
+		hole_in_the_pocket = -1
+		honest = 1
+		hunchback = -3
+		illness = -2
+		inbred = -3
+		intestinal_worm = -2
+		just = 1
+		kinslayer = -5
+		knowledged_tactician = 7
+		lazy = -3
+		leper = -3
+		lisp = -2
+		martial_cleric = 4
+		martial_education = 2
+		misguided_warrior = -1
+		plagueinfested = -4
+		pneumonia = -2
+		prodigy = -1
+		stubborn = 3
+		stutter = -3
+		tough_soldier = 5
+		valorous = 4
+		vengeful = -2
+		war_invalid = 3
+		 }
+	attributes = { martial = 4 stewardship = 0 diplomacy = -1 intrigue = 1 health = 1 }
+}
+trusting = {
+	antithesis = { suspicious = yes }
+	opinion_of = 5
+	opinion = {
+		arbitrary = -2
+		brilliant_strategist = 3
+		charismatic_negotiator = 2
+		cruel = -2
+		deceitful = -3
+		detached_priest = 2
+		ecclesiastical_education = 1
+		excommunicated = -5
+		flamboyant_schemer = -3
+		forgiving = 3
+		generous = 2
+		gregarious = 3
+		heretic = -5
+		honest = 3
+		intricate_webweaver = -2
+		just = 2
+		kinslayer = -5
+		knowledged_tactician = 2
+		maniac = -2
+		martial_cleric = 2
+		mastermind_theologian = 5
+		merciful = 2
+		midas_touched = 5
+		modest = 1
+		naive_wirepuller = -1
+		pragmatic = -2
+		proven_accountant = 2
+		proven_dealbreaker = 2
+		reckless = -2
+		romantic = 2
+		sceptical = -3
+		scholarly_theologian = 3
+		shy = -3
+		suspicious = -5
+		temperate = 3
+		tough_soldier = 2
+		trusting = 10
+		vengeful = -2
+		wise = 2
+		 }
+	attributes = { diplomacy = 1 intrigue = -2  }
+}
+user_defined_a = {
+}
+user_defined_b = {
+}
+user_defined_c = {
+}
+valorous = {
+	antithesis = { coward = yes }
+	opinion_of = 5
+	opinion = {
+		amateurish_pettifogger = -1
+		amiable = -2
+		brilliant_strategist = 5
+		clubfooted = -2
+		court_education = 1
+		coward = -10
+		cruel = -5
+		crusader = 5
+		deceitful = -3
+		detached_priest = 2
+		ecclesiastical_education = 1
+		energetic = 1
+		excommunicated = -5
+		flamboyant_schemer = -2
+		forgiving = 2
+		generous = 1
+		harelip = -1
+		heretic = -5
+		hole_in_the_pocket = -1
+		honest = 2
+		hostile = 2
+		hunchback = -2
+		illness = -2
+		inbred = -2
+		indulgent = -3
+		intestinal_worm = -2
+		just = 3
+		kinslayer = -5
+		knowledged_tactician = 4
+		lazy = -2
+		leper = -2
+		lisp = -2
+		martial_cleric = 3
+		martial_education = 2
+		mastermind_theologian = 4
+		merciful = 2
+		naive_wirepuller = -1
+		plagueinfested = -4
+		pneumonia = -2
+		pragmatic = -5
+		proven_accountant = 1
+		proven_dealbreaker = 1
+		reckless = 1
+		romantic = 5
+		sceptical = -4
+		schizofrenia = -2
+		scholarly_theologian = 3
+		stress_symptom = -1
+		stubborn = 3
+		stutter = -2
+		tough_soldier = 3
+		trusting = 1
+		valorous = 10
+		vengeful = -4
+		war_invalid = 2
+		weak_willed = -3
+		zealous = 4 }
+	attributes = { martial = 1 intrigue = -2 }
+	periodic_score = { prestige = 2 }
+}
+vengeful = {
+	antithesis = { forgiving = yes }
+	opinion = {
+		amiable = -3
+		arbitrary = 2
+		bastard = 2
+		coward = -2
+		cruel = 3
+		deceitful = 2
+		detached_priest = -2
+		ecclesiastical_education = -1
+		flamboyant_schemer = 1
+		forgiving = -8
+		generous = -3
+		honest = -2
+		hostile = 3
+		illusive_shadow = 2
+		inbred = 1
+		indulgent = 2
+		intricate_webweaver = 2
+		just = -3
+		kinslayer = 3
+		martial_cleric = -2
+		mastermind_theologian = -3
+		merciful = -2
+		modest = -1
+		proud = 2
+		reckless = 2
+		scholarly_theologian = -2
+		selfish = 2
+		temperate = -2
+		trusting = -2
+		valorous = -2
+		vengeful = 10
+		wise = -3
+		 }
+	attributes = {  intrigue = 1 diplomacy = -1 }
+	periodic_score = { piety = -2 }
+}
+war_invalid = {
+
+	opinion = {
+		blind = 2
+		brilliant_strategist = 3
+		charismatic_negotiator = 1
+		clubfooted = 1
+		coward = -2
+		cruel = -2
+		crusader = 3
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -1
+		generous = 2
+		hunchback = 1
+		illness = 1
+		inbred = -1
+		indulgent = -2
+		intestinal_worm = 1
+		just = 1
+		kinslayer = -5
+		knowledged_tactician = 2
+		lazy = -4
+		leper = 1
+		lisp = 1
+		lustful = -1
+		martial_cleric = 2
+		martial_education = 1
+		mastermind_theologian = 3
+		merciful = 1
+		misguided_warrior = -1
+		modest = 1
+		pneumonia = 1
+		proud = -2
+		reckless = -2
+		scholarly_theologian = 3
+		selfish = -1
+		stress_symptom = 1
+		stutter = 1
+		temperate = 2
+		tough_soldier = 3
+		valorous = 3
+		vengeful = -1
+		war_invalid = 10
+		zealous = 4 }
+	attributes = { martial = -2 health = -4  }
+	periodic_score = { piety = 1 prestige = 1 }
+}
+weak_willed = {
+	antithesis = { stubborn = yes }
+	opinion = {
+		arbitrary = -2
+		coward = 3
+		deceitful = 1
+		energetic = -3
+		generous = 2
+		gregarious = -2
+		honest = -1
+		just = 2
+		lazy = 3
+		modest = 2
+		pragmatic = 2
+		proud = -2
+		romantic = -2
+		selfish = -2
+		shy = 2
+		stubborn = -5
+		valorous = -3
+		weak_willed = 5
+	}
+	attributes = { martial = -1 intrigue = 1 }
+}
+wise = {
+	antithesis = { reckless = yes }
+	opinion_of = -5
+	opinion = {
+		amateurish_pettifogger = -3
+		arbitrary = -5
+		blind = 2
+		brilliant_strategist = 4
+		charismatic_negotiator = -2
+		chaste = 1
+		court_education = 1
+		crusader = -2
+		deceitful = -3
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = -1
+		excommunicated = -5
+		flamboyant_schemer = -4
+		forgiving = 2
+		generous = -1
+		gregarious = -3
+		heretic = -3
+		hole_in_the_pocket = -2
+		honest = 2
+		illusive_shadow = -3
+		inbred = -3
+		indulgent = -5
+		intricate_webweaver = -3
+		just = 2
+		kinslayer = -4
+		knowledged_tactician = 3
+		lazy = -2
+		lustful = -3
+		maniac = -4
+		mastermind_theologian = 4
+		merciful = 2
+		misguided_warrior = -2
+		modest = 1
+		naive_wirepuller = -2
+		pragmatic = 2
+		prodigy = 5
+		proud = -2
+		proven_accountant = 1
+		proven_dealbreaker = 1
+		reckless = -10
+		romantic = -2
+		sceptical = 3
+		schizofrenia = -4
+		scholarly_theologian = 3
+		selfish = -2
+		shy = 3
+		stress_symptom = -1
+		suspicious = 3
+		temperate = 2
+		trusting = -4
+		valorous = -2
+		vengeful = -2
+		wise = 10
+		zealous = -3 }
+	attributes = { martial = 1 diplomacy = 1 intrigue = -1 }
+}
+zealous = {
+	antithesis = { sceptical = yes }
+	opinion = {
+		amateurish_pettifogger = 2
+		bastard = -4
+		brilliant_strategist = 4
+		charismatic_negotiator = 3
+		celibate = 3
+		chaste = 2
+		clubfooted = -1
+		court_education = 1
+		coward = -3
+		cruel = -3
+		crusader = 8
+		deceitful = -4
+		detached_priest = 1
+		ecclesiastical_education = 1
+		energetic = 2
+		excommunicated = -10
+		forgiving = -2
+		heretic = -10
+		honest = 2
+		hunchback = -2
+		illness = -2
+		inbred = -2
+		indulgent = -4
+		intestinal_worm = -2
+		just = 3
+		kinslayer = -10
+		knowledged_tactician = 4
+		lazy = -3
+		leper = -2
+		lisp = -2
+		lustful = -4
+		maniac = -2
+		martial_cleric = 4
+		martial_education = 2
+		mastermind_theologian = 5
+		merciful = -3
+		misguided_warrior = 2
+		modest = -1
+		plagueinfested = -3
+		pneumonia = -2
+		pragmatic = -2
+		proud = 1
+		reckless = 1
+		romantic = 2
+		sceptical = -15
+		scholarly_theologian = 1
+		selfish = -2
+		stress_symptom = -1
+		stutter = -2
+		suspicious = -3
+		temperate = 2
+		tough_soldier = 3
+		trusting = 3
+		valorous = 4
+		vengeful = -4
+		war_invalid = 2
+		wise = -3
+		zealous = 15 }
+	attributes = { martial = 1 }
+	periodic_score = { piety = 2 }
+}

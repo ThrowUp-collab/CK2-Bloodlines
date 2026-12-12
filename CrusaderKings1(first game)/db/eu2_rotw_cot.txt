@@ -1,0 +1,33 @@
+########################################################################
+# Rest of the World COT's for EU2
+########################################################################
+
+# 557 Ganges
+cot = { location = 557 }
+
+# 765 Zanzibar
+cot = { location = 765 merchant = { TAG = OMA level = 2  } }
+
+# 169 Cuzco
+cot = { location = 169 }
+
+# 793 Ivoria
+cot = { location = 793 }
+
+# 27 Zacatecas
+cot = { location = 27 }
+
+# 686 Kansai
+cot = { location = 686 merchant = { TAG = NIP level = 4  } }
+
+# 677 Malacca
+cot = { location = 677 }
+
+# 541 Kutch
+cot = { location = 541 }
+
+# 504 Mascate
+cot = { location = 504 merchant = { TAG = OMA level = 4  } }
+
+# 653 Shanghai
+cot = { location = 653 merchant = { TAG = CHI level = 1  } }

@@ -1,0 +1,90 @@
+PI_FISHING_WHARF;Fishing Wharf;;;;;;;;;;X
+PI_FISHING_WHARF_DESC;The fishing wharf meant large scale fishing, packing and distribution. The income from fishing and its by-industries had a significant beneficial effect on provincial economy.;;;;;;;;;;X
+PI_CIVILIAN_HARBOUR;Civilian Harbour;;;;;;;;;;X
+PI_CIVILIAN_HARBOUR_DESC;The civilian harbour was a prerequisite for large scale export of finished goods that would improve the provincial economy. It also made it possible to ship military units over the sea.;;;;;;;;;;X
+PI_NAVAL_HARBOUR;Naval Harbour;;;;;;;;;;X
+PI_NAVAL_HARBOUR_DESC;The naval harbour was an expansion of its civilian variant. It was not only a gateway for new advances, but also increased the ability to send large units overseas.;;;;;;;;;;X
+PI_GRAND_SHIPYARD;Grand Shipyard;;;;;;;;;;X
+PI_GRAND_SHIPYARD_DESC;The grand shipyard was an expansion of its smaller cousin. It was not only a gateway for new advances, but also increased the ability to send armies overseas.;;;;;;;;;;X
+PI_SAWMILL;Sawmill;;;;;;;;;;X
+PI_SAWMILL_DESC;The sawmill was an organised place for the cutting of trees. It also made planks out of logs, and greatly improved the economy of the province and sped up public building.;;;;;;;;;;X
+PI_FORESTRY;Forestry;;;;;;;;;;X
+PI_FORESTRY_DESC;Forestry was the institutionalized practice of wood-cutting, hunting and the replanting of trees. It had a large benefit to the economy of both high and low society.;;;;;;;;;;X
+PI_SMITHY;Smithy;;;;;;;;;;X
+PI_SMITHY_DESC;The smithy was instrumental in producing both farming instruments and weapons. It increased all sectors of the economy.;;;;;;;;;;X
+PI_ARMORY;Armoury;;;;;;;;;;X
+PI_ARMORY_DESC;The armoury was instrumental in producing both armour and technically complex instruments such as siege equipment and crossbows. It increased all sectors of economy.;;;;;;;;;;X
+PI_MINE;Mine;;;;;;;;;;X
+PI_MINE_DESC;Mines were as old as humanity, but still they were refined to yield more and cleaner ore. Basically it was needed to craft all instruments of production and resulted in riches for its owner.;;;;;;;;;;X
+PI_IMPROVED_MINE;Improved Mine;;;;;;;;;;X
+PI_IMPROVED_MINE_DESC;The improved mine was a large venture, which used waterpower to haul up the ore and to remove excess water from the pits.;;;;;;;;;;X
+PI_WATERMILLS;Watermills;;;;;;;;;;X
+PI_WATERMILLS_DESC;This was a bladed wheel dipped into a fast-flowing river to let the force of the stream propel a mill. The mill ground seed into flour without the need for serious manual labour. It was very profitable.;;;;;;;;;;X
+PI_WINDMILLS;Windmills;;;;;;;;;;X
+PI_WINDMILLS_DESC;This was a wheel equipped with sail to let the wind propel a mill. The mill ground seed into flour without the need for serious manual labour. It was very profitable.;;;;;;;;;;X
+PI_CHEESE_DAIRY;Cheese dairy;;;;;;;;;;X
+PI_CHEESE_DAIRY_DESC;This process harkened back to the days when humanity became farmers. However at this point the process of transforming milk into cheese became proto-industrial and made it possible to gain a large turn-over from such a venture. Cheese was not only nutritious but it was also more durable than milk.;;;;;;;;;;X
+PI_BREWERY;Brewery;;;;;;;;;;X
+PI_BREWERY_DESC;This was the large scale use of distilling and brewing techniques to produce large quantities of beer, ale, wine, cider and liquor.;;;;;;;;;;X
+PI_DYEWORKS;Dye-works;;;;;;;;;;X
+PI_DYEWORKS_DESC;This technique made it possible to colour cloth on a large scale. This was the first step towards bringing clothes production out of the home and onto the factory floor.;;;;;;;;;;X
+PI_GLASSWORKS;Glass-works;;;;;;;;;;X
+PI_GLASSWORKS_DESC;Here a number of glassblowers produced glass based on a pre-designed specimen. This commercialized production of all glassware.;;;;;;;;;;X
+PI_SPINNINGMILL;Spinning-mill;;;;;;;;;;X
+PI_SPINNINGMILL_DESC;This was the place where cotton and wool were turned into clothes and tapestries. It was more effective and profitable than the production at home.;;;;;;;;;;X
+PI_TILEFACTORY;Tile-factory;;;;;;;;;;X
+PI_TILEFACTORY_DESC;Here many workers made tiles by putting the material into moulds. This was a very effective mode of manufacturing and vastly increased the production of tiles, which quickly became a dominant building material.;;;;;;;;;;X
+PI_LIBRARY;Library;;;;;;;;;;X
+PI_LIBRARY_DESC;The source of knowledge in the medieval society. Here all knowledge was classified and sorted, and available for those with authority.;;;;;;;;;;X
+PI_SCHOOL;School;;;;;;;;;;X
+PI_SCHOOL_DESC;This institution trained youngsters in simple tasks like reading, counting and reciting the bible. This was the first institution to attend in order to attain higher learning. It spread the basic instruments of understanding and knowledge throughout society.;;;;;;;;;;X
+PI_TRAININGGROUNDS;Training-grounds;;;;;;;;;;X
+PI_TRAININGGROUNDS_DESC;These large encamped fields were inspired by the 'March Fields' of Roma. Here the regiments could muster and train for war.;;;;;;;;;;X
+PI_TEMPLAR_HOUSE;Templar House;;;;;;;;;;X
+PI_TEMPLAR_HOUSE_DESC;This was a local chapter of one of the religious military orders. Its members were supranational monks of war, but they also supplied services other than martial. Their medical service was quite good and they also functioned as a bank, lending money against securities.;;;;;;;;;;X
+PI_UNIVERSITY;University;;;;;;;;;;X
+PI_UNIVERSITY_DESC;The societal institution providing higher education. It taught the seven liberal art and theology, medicine and philosophy. Higher education was a prerequisite for higher clerical appointments and most scholars and royal advisors also attended.;;;;;;;;;;X
+PI_WARACADEMY;War Academy;;;;;;;;;;X
+PI_WARACADEMY_DESC;This was not really an academy, but a loose network of competent officers and warriors who trained worthy candidates.  This system was very much based upon a master-apprentice relationship and was quite effective.;;;;;;;;;;X
+PI_MONEYLENDERS;Moneylenders;;;;;;;;;;X
+PI_MONEYLENDERS_DESC;Originally money was lent for consumption by those in desperate need and never for investments in production. Only Jews were allowed to be moneylenders because of the Christian ban on usury. This pattern changed over time. Higher production efficiency increased the need to use currency and not barter when exchanging large amounts of goods. This made trade the new factor for money-lending and this, together with less church control, made money-lending and banking a more accepted part of social life. ;;;;;;;;;;X
+PI_MONASTERY;Monastery;;;;;;;;;;X
+PI_MONASTERY_DESC;This was an order of monks or nuns who worked and prayed together. They separated themselves from secular life and tried to come closer to God and live attuned to God by focusing on what they felt were important virtues.;;;;;;;;;;X
+PI_CHURCH;Church;;;;;;;;;;X
+PI_CHURCH_DESC;A Church is the place of worship and reunion in villages and small towns. It is the first building to be built in a town, with houses and shops around it. It was also where all people gathered to socialize.;;;;;;;;;;X
+PI_LARGE_CHURCH;Large Church;;;;;;;;;;X
+PI_LARGE_CHURCH_DESC;A Large Church is the place of worship for Christian towns and burgs. It was a sign that the town was expanding and gaining importance. It also served as the hub for bishops in less important or prestigious dioceses.;;;;;;;;;;X
+PI_DOMED_CHURCH;Domed Church;;;;;;;;;;X
+PI_DOMED_CHURCH_DESC;A Domed Church is the Christian place of worship prestigious enough to have a decorated dome as a roof. It was a sign of high prestige and wealth both in the city and among other dioceses as well.;;;;;;;;;;X
+PI_CATHEDRAL;Cathedral;;;;;;;;;;X
+PI_CATHEDRAL_DESC;A Cathedral is a Christian place of worship enormous in size and prestige. It was a monumental work of architecture, engineering and art and was built only in the most important cities throughout Europe.;;;;;;;;;;X
+PI_THEATER;Theater;;;;;;;;;;X
+PI_THEATER_DESC;Its roots could be found in ancient Greek but the comedias and dramas of the ancients were not very common in the medieval time. Instead miracle plays were performed in the churches and then later on the city squares on specially arranged platforms. It later was taken over by professionals performing plays with a more profane content. In the late medieval period special houses, theatres, were erected for this purposes, firmly establishing a tradition that would be perfected in the days of Shakespeare.;;;;;;;;;;X
+PI_GRAND_PALACE;Grand Palace;;;;;;;;;;X
+PI_GRAND_PALACE_DESC;The large and richly elaborated building is the place where the ruler and his court are located and of course it is the most important spot in the realm as every major political decision is made here.;;;;;;;;;;X
+PI_ROADNET;Road network;;;;;;;;;;X
+PI_ROADNET_DESC;This was a sparse road network build most often on the ancient Roman Roads that lay across Europe. It not only increased the speed of travel, but also increased trade significantly.;;;;;;;;;;X
+PI_EXTENSIVE_ROADNET;Extensive Road Network;;;;;;;;;;X
+PI_EXTENSIVE_ROADNET_DESC;This was an extension of the road networks with junctions and side roads connecting even the smallest villages throughout the province. It further increase the speed of travel and extended trade significantly;;;;;;;;;;X
+PI_ROYAL_POST;Royal Post;;;;;;;;;;X
+PI_ROYAL_POST_DESC;The Royal Post was an institution of post riders who travelled all through the domain with orders and information from the ruler and his administration. This institution vastly improved the ruler's ability to retain control of his lands and his subjects.;;;;;;;;;;X
+PI_COURT_OF_JUSTICE;Court of Justice;;;;;;;;;;X
+PI_COURT_OF_JUSTICE_DESC;This was a permanent court which managed running judicial business. It was a very effective promoter of justice and established the tradition of rule of law among the administrators.;;;;;;;;;;X
+PI_HILL_FORT;Hill Fort;;;;;;;;;;X
+PI_HILL_FORT_DESC;Formed around a blockhouse and surrounded by a wooden palisade this building was often raised in a good defensive spot to enhance the defence of a larger area.;;;;;;;;;;X
+PI_SMALL_CASTLE;Small Castle;;;;;;;;;;X
+PI_SMALL_CASTLE_DESC;Often called a 'Motte and Bailey' this consisted of a large mound topped by a stone tower. The tower was then surrounded by a palisade and a ditch.;;;;;;;;;;X
+PI_MEDIUM_CASTLE;Medium Castle;;;;;;;;;;X
+PI_MEDIUM_CASTLE_DESC;This structue consisted of a large stone building (a keep) surrounded by a single stone wall and a ditch. Sometimes it also had towers but not always.;;;;;;;;;;X
+PI_LARGE_CASTLE;Large Castle;;;;;;;;;;X
+PI_LARGE_CASTLE_DESC;This structure consisted of a very large keep surrounded by a double stone wall and a ditch. It also had four large stone towers at its corners.;;;;;;;;;;X
+PI_HUGE_CASTLE;Huge Castle;;;;;;;;;;X
+PI_HUGE_CASTLE_DESC;This structure consisted of a huge keep surrounded by a triple stone wall and a doubled stone wall and with a deep and broad ditch. As it was concentrically built it styled eight stone towers in different sizes.;;;;;;;;;;X
+PI_THIEVES_GUILD;Thieves Guild;;;;;;;;;;X
+PI_THIEVES_GUILD_DESC;Thieves often organized themselves in gangs with an inbuilt hierarchy which enabled them to steal more systematic and effective. This was a major problem for the ruler as it cost lots of money to organize city guards and likewise to hunt down and eliminate this source of disturbance and prevented them from being used for other military purposes.;;;;;;;;;;X
+PI_SMUGGLERS_RING;Smugglers Ring;;;;;;;;;;X
+PI_SMUGGLERS_RING_DESC;As the ruler introduced special taxes and tolls many less lawful merchants organized smuggling rings to circumvent these artificial costs that the ruler had imposed upon them. This was, of course, very costly for business and extremely irritating for the ruler who lost some needed income and was forced to organize city guards to hunt them down, thus making them unavailable for other military duties.;;;;;;;;;;X
+PI_HIGHWAY_ROBBER_BAND;Highway Robber Band;;;;;;;;;;X
+PI_HIGHWAY_ROBBER_BAND_DESC;In times of great need and after major conflicts, desperate men and women went to the forests to live off the land and also rob trade caravans and merchants. This created unrest and made people fear the highways, thus the ruler often had to use his own regiments to hunt down these villains which made them unavailable for other military duties.;;;;;;;;;;X
+#EOF;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X

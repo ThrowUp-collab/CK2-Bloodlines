@@ -1,0 +1,1005 @@
+CK Province;EU2Province;CK Name
+0;0;Terra
+1;1466;Vestisland                          
+2;1466;Austisland                          
+3;231;Tir Connail                         
+4;232;Tir Eoghain                         
+5;232;Ulaid                               
+6;252;Finnveden                           
+7;231;Sligo                               
+8;231;Mayo                                
+9;231;Galway                              
+10;231;Mide                                
+11;233;Dublin                              
+12;234;Osraige                             
+13;235;Tuadmumu                            
+14;235;Desmumu                             
+15;234;Urmumu                              
+16;234;Laigin                              
+17;243;Hereford                            
+18;243;Dyfed                               
+19;243;Glamorgan                           
+20;243;Gwent                               
+21;246;Gloucester                          
+22;246;Oxford                              
+23;249;Salisbury                           
+24;248;Surrey                              
+25;248;Sussex                              
+26;249;Hampshire                           
+27;249;Dorset                              
+28;246;Somerset                            
+29;250;Devon                               
+30;250;Exeter                              
+31;250;Cornwall                            
+32;246;Bristol                             
+33;256;Faereyar                            
+34;236;Shetland                            
+35;236;Western Isles                       
+36;236;Orkney                              
+37;236;Caithness                           
+38;236;Sutherland                          
+39;236;Ross                                
+40;236;Moray                               
+41;237;Buchan                              
+42;237;Mar                                 
+43;237;Angus                               
+44;237;Atholl                              
+45;237;Argyll                              
+46;238;Fife                                
+47;239;Strathclyde                         
+48;238;Lothian                             
+49;239;Carrick                             
+50;239;Galloway                            
+51;238;Berwick                             
+52;240;Northumberland                      
+53;240;Cumberland                          
+54;233;Isle of Man                         
+55;242;Westmorland                         
+56;241;Durham                              
+57;241;York                                
+58;242;Lancaster                           
+59;242;Chester                             
+60;243;Perfeddwlad                         
+61;245;Lincoln                             
+62;245;Leicester                           
+63;244;Derby                               
+64;243;Gwynedd                             
+65;243;Powys                               
+66;244;Shrewsbury                          
+67;244;Warwick                             
+68;245;Northampton                         
+69;247;Bedford                             
+70;247;Norfolk                             
+71;247;Suffolk                             
+72;247;Essex                               
+73;248;Kent                                
+74;382;Guines                              
+75;382;Boulogne                            
+76;382;Yperen                              
+77;383;Artois                              
+78;380;Brugge                              
+79;340;Zeeland                             
+80;339;Holland                             
+81;339;Westfriesland                       
+82;338;Sticht                              
+83;338;Gelre                               
+84;337;Frisia                              
+85;335;Ostfriesland                        
+86;335;Oldenburg                           
+87;335;Osnabrück                           
+88;334;Münster                             
+89;334;Kleve                               
+90;340;Jülich                              
+91;340;Loon                                
+92;340;Breda                               
+93;380;Gent                                
+94;379;Hainaut                             
+95;383;Amiens                              
+96;383;Eu                                  
+97;384;Arques                              
+98;384;Vexin                               
+99;413;Evreux                              
+100;413;Avranches                           
+101;414;Rennes                              
+102;414;Penthievre                          
+103;415;Leon                                
+104;415;Cornouaille                         
+105;416;Vannes                              
+106;416;Nantes                              
+107;412;Anjou                               
+108;412;Maine                               
+109;412;Vendome                             
+110;411;Blois                               
+111;411;Chartres                            
+112;385;Ile de France                       
+113;379;Vermandois                          
+114;376;Reims                               
+115;377;Luxembourg                          
+116;378;Liege                               
+117;378;Brabant                             
+118;344;Andernach                           
+119;343;Köln                                
+120;333;Göttingen                           
+121;333;Nassau                              
+122;346;Leiningen                           
+123;345;Mainz                               
+124;345;Pfalz                               
+125;373;Baden                               
+126;374;Nordgau                             
+127;375;Lorraine                            
+128;375;Metz                                
+129;376;Verdun                              
+130;376;Troyes                              
+131;386;Sens                                
+132;386;Auxerre                             
+133;375;Saintois                            
+134;374;Sundgau                             
+135;387;Besancon                            
+136;409;Dijon                               
+137;409;Nevers                              
+138;411;Orleans                             
+139;410;Bourges                             
+140;410;Tourraine                           
+141;417;Poitiers                            
+142;417;Thouars                             
+143;418;Saintonge                           
+144;418;Lusignan                            
+145;419;La Marche                           
+146;420;Bourbon                             
+147;419;Limousin                            
+148;418;Angouleme                           
+149;424;Bordeaux                            
+150;424;Albret                              
+151;425;Labourd                             
+152;428;Navarra                             
+153;431;Viscaya                             
+154;431;Asturias de Santillana              
+155;432;Asturias de Oviedo                  
+156;433;Compostela                          
+157;433;Santiago                            
+158;434;Porto                               
+159;434;Coimbra                             
+160;441;Lisboa                              
+161;441;Alcacer do Sal                      
+162;442;Silves                              
+163;442;Faro                                
+164;443;Niebla                              
+165;443;Cadiz                               
+166;445;Algeciras                           
+167;444;Malaga                              
+168;444;Almeria                             
+169;438;Murcia                              
+170;438;Denia                               
+171;437;Valencia                            
+172;437;Castellon                           
+173;429;Tarragona                           
+174;429;Albarracin                          
+175;430;Calatayud                           
+176;436;Molina                              
+177;436;Cuenca                              
+178;439;La Mancha                           
+179;438;Almansa                             
+180;444;Granada                             
+181;439;Cordoba                             
+182;443;Sevilla                             
+183;443;Aracena                             
+184;440;Badajoz                             
+185;442;Mertola                             
+186;441;Evora                               
+187;434;Castelo Branco                      
+188;434;Braganza                            
+189;432;El Bierzo                           
+190;432;Leon                                
+191;435;Zamora                              
+192;435;Salamanca                           
+193;440;Alcantara                           
+194;440;Plasencia                           
+195;440;Caceres                             
+196;439;Calatrava                           
+197;436;Toledo                              
+198;435;Valladolid                          
+199;431;Burgos                              
+200;430;Soria                               
+201;430;Rioja                               
+202;430;Zaragoza                            
+203;429;Lleida                              
+204;429;Barcelona                           
+205;427;Empuries                            
+206;427;Urgell                              
+207;428;Jaca                                
+208;425;Bearn                               
+209;424;Armagnac                            
+210;426;Foix                                
+211;427;Rosello                             
+212;426;Narbonne                            
+213;422;Carcassonne                         
+214;423;Toulouse                            
+215;423;Agen                                
+216;423;Perigord                            
+217;420;Auvergne                            
+218;421;Rouergue                            
+219;421;Gevaudan                            
+220;422;Montpellier                         
+221;406;Provence                            
+222;407;Venaissin                           
+223;408;Viviers                             
+224;408;Forez                               
+225;409;Macon                               
+226;409;Charolais                           
+227;408;Lyon                                
+228;407;Dauphine Viennois                   
+229;406;Forcalquier                         
+230;404;Nice                                
+231;405;Saluces                             
+232;404;Monferrato                          
+233;403;Genoa                               
+234;389;Pavia                               
+235;389;Lombardia                           
+236;404;Piemonte                            
+237;405;Savoie                              
+238;387;Valais                              
+239;405;Geneve                              
+240;387;Chalons                             
+241;388;Neuchatel                           
+242;388;Aargau                              
+243;0;Bodensee                            
+244;388;Bern                                
+245;1612;Schwyz                              
+246;1612;Grisons                             
+247;1612;Chur                                
+248;1612;St. Gallen                          
+249;372;Schwaben                            
+250;373;Breisgau                            
+251;373;Fürstenberg                         
+252;372;Ulm                                 
+253;347;Württemberg                         
+254;347;Franken                             
+255;332;Thüringen                           
+256;332;Weimar                              
+257;310;Braunschweig                        
+258;310;Lüneburg                            
+259;336;Celle                               
+260;305;Mecklemburg                         
+261;306;Hamburg                             
+262;306;Lübeck                              
+263;306;Holstein                            
+264;309;Slesvig                             
+265;307;Fyn                                 
+266;307;Sjaelland                           
+267;309;Jylland                             
+268;256;Agder                               
+269;256;Rogaland                            
+270;256;Telemark                            
+271;255;Vestfold                            
+272;255;Akershus                            
+273;255;Oppland                             
+274;256;Bergenshus                          
+275;256;Trøndelag                           
+276;258;Hdemark                             
+277;258;Naumadal                            
+278;258;Hålogaland                          
+279;260;Lappland                            
+280;341;Västerbotten                        
+281;341;Ångermanland                        
+282;381;Jamtland                            
+283;1469;Medelpad                            
+284;381;Herjedalen                          
+285;1469;Hälsingland                         
+286;1469;Gästrikland                         
+287;257;Dalarna                             
+288;257;Värmland                            
+289;257;Västmanland                         
+290;254;Uppland                             
+291;254;Åland                               
+292;254;Södermanland                        
+293;254;Östergötland                        
+294;257;Närke                               
+295;253;Dal                                 
+296;253;Viken                               
+297;253;Västergötland                       
+298;252;Småland                             
+299;252;Kalmar Län                          
+300;252;Öland                               
+301;308;Gotland                             
+302;251;Halland                             
+303;251;Skåne                               
+304;304;Rügen                               
+305;302;Bornholm                            
+306;304;Rostock                             
+307;304;Werle                               
+308;304;Wolgast                             
+309;311;Altmark                             
+310;311;Anhalt                              
+311;331;Plauen                              
+312;331;Meissen                             
+313;347;Ansbach                             
+314;348;Nürnberg                            
+315;349;Kempten                             
+316;371;Tirol                               
+317;371;Trent                               
+318;389;Brescia                             
+319;390;Verona                              
+320;389;Cremona                             
+321;402;Parma                               
+322;402;Modena                              
+323;402;Lucca                               
+324;398;Corsica                             
+325;397;Arborea                             
+326;397;Cagliari                            
+327;401;Livorno                             
+328;401;Firenze                             
+329;391;Urbino                              
+330;400;Siena                               
+331;400;Piombino                            
+332;400;Orbetello                           
+333;399;Roma                                
+334;393;Napoli                              
+335;393;Benevento                           
+336;393;Salerno                             
+337;394;Consenza                            
+338;394;Reggio                              
+339;395;Messina                             
+340;396;Palermo                             
+341;396;Trapani                             
+342;396;Agrigento                           
+343;395;Siracusa                            
+344;394;Taranto                             
+345;394;Lecce                               
+346;394;Bari                                
+347;393;Apulia                              
+348;393;Foggia                              
+349;392;Spoleto                             
+350;391;Ancona                              
+351;391;Ravenna                             
+352;392;Bologna                             
+353;392;Ferrara                             
+354;390;Padova                              
+355;390;Mantua                              
+356;370;Venezia                             
+357;370;Treviso                             
+358;370;Aquileia                            
+359;371;Innsbruck                           
+360;349;Oberbayern                          
+361;348;Niederbayern                        
+362;330;Cheb                                
+363;330;Usti nad Labem                      
+364;312;Lausitz                             
+365;312;Brandenburg                         
+366;302;Stettin                             
+367;302;Slupsk                              
+368;302;Danzig                              
+369;301;Chelminskie                         
+370;301;Marienburg                          
+371;290;Sambia                              
+372;289;Memel                               
+373;283;Kurs                                
+374;283;Zemigalians                         
+375;282;Lettigalians                        
+376;282;Ösel                                
+377;282;Livs                                
+378;276;Reval                               
+379;276;Dorpat                              
+380;276;Narva                               
+381;265;Nyland                              
+382;342;Finland                             
+383;264;Tavasts                             
+384;342;Satakunta                           
+385;263;Österbotten                         
+386;263;Kemi                                
+387;262;Kola                                
+388;1470;Karelen                             
+389;273;Kajanaborg                          
+390;273;Savolaks                            
+391;265;Viborg                              
+392;266;Kexholm                             
+393;267;Onega                               
+394;267;Trans-portage                       
+395;269;North Dvina                         
+396;269;Bjarmia                             
+397;269;Samoyeds                            
+398;271;Ugra                                
+399;271;Syrj                                
+400;457;Zyriane                             
+401;271;Hlynov                              
+402;271;Veliky Ustug                        
+403;268;Romny                               
+404;268;Zaozerye                            
+405;268;Chud                                
+406;268;Vologda                             
+407;270;Kostroma                            
+408;270;Beloozero                           
+409;274;Bezhetsky Verh                      
+410;274;Novgorod                            
+411;275;Vodi                                
+412;275;Torzhok                             
+413;277;Pksov                               
+414;278;Starya Russa                        
+415;280;Velikiye Luki                       
+416;281;West Dvina                          
+417;280;Vitebsk                             
+418;284;Orsha                               
+419;284;Polotsk                             
+420;284;Aukshayts                           
+421;283;Zhmud                               
+422;290;Scalovia                            
+423;288;Sudovia                             
+424;288;Jacwiez                             
+425;288;Podlasie                            
+426;288;Yatvyagi                            
+427;290;Galindia                            
+428;300;Kujawy                              
+429;303;Gnieznienskie                       
+430;313;Lubusz                              
+431;303;Poznanskie                          
+432;303;Kaliskie                            
+433;300;Opole                               
+434;314;Lower Silesia                       
+435;314;Upper Silesia                       
+436;329;Liberec                             
+437;328;Praha                               
+438;328;Hradec Kralove                      
+439;328;Plzen                               
+440;315;Opava                               
+441;315;Ostrava                             
+442;316;Trencín                             
+443;325;Nitra                               
+444;325;Esztergom                           
+445;326;Pressburg                           
+446;327;Morava                              
+447;327;Passau                              
+448;350;Salzburg                            
+449;351;Österreich                          
+450;352;Sopron                              
+451;353;Fejer                               
+452;353;Pecs                                
+453;353;Szekezfehervar                      
+454;352;Vas                                 
+455;369;Steiermark                          
+456;369;Kärnten                             
+457;368;Krain                               
+458;368;Istria                              
+459;368;Veglia                              
+460;367;Varadzin                            
+461;367;Zagreb                              
+462;366;Krizevci                            
+463;366;Usora                               
+464;368;Senj                                
+465;365;Zadar                               
+466;365;Zachlumia                           
+467;365;Split                               
+468;365;Ragusa                              
+469;362;Zeta                                
+470;361;Dyrrachion                          
+471;361;Ochrid                              
+472;361;Épieros                             
+473;361;Árta                                
+474;820;Corfu                               
+475;359;Hellas                              
+476;360;Achaia                              
+477;360;Methone                             
+478;360;Monemvasia                          
+479;480;Kaneia                              
+480;480;Chandax                             
+481;360;Korinthos                           
+482;359;Atheniai                            
+483;481;Rhodos                              
+484;479;Naxos                               
+485;479;Euboia                              
+486;479;Samos                               
+487;479;Lesbos                              
+488;359;Demetrias                           
+489;359;Thessalia                           
+490;358;Thessalonike                        
+491;358;Chalkidike                          
+492;358;Strymon                             
+493;358;Philippopolis                       
+494;357;Adrianopolis                        
+495;357;Kaliopolis                          
+496;357;Byzantion                           
+497;357;Thrake                              
+498;321;Mesembria                           
+499;356;Tyrnovo                             
+500;356;Serdica                             
+501;363;Naissus                             
+502;363;Rashka                              
+503;364;Hum                                 
+504;364;Rama                                
+505;355;Belgrade                            
+506;355;Vidin                               
+507;356;Nikopolis                           
+508;321;Dorostotum                          
+509;321;Karvuna                             
+510;320;Constantia                          
+511;320;Galaz                               
+512;319;Belgorod                            
+513;318;Birlad                              
+514;322;Turnu                               
+515;322;Tirgoviste                          
+516;322;Severin                             
+517;354;Temes                               
+518;354;Bacs                                
+519;323;Feher                               
+520;323;Bihar                               
+521;324;Csanad                              
+522;324;Pest                                
+523;324;Heves                               
+524;325;Gemer                               
+525;316;Orava                               
+526;299;Cieszyn                             
+527;300;Krakowskie                          
+528;300;Sieradzko-Leczyckie                 
+529;291;Plock                               
+530;292;Czersk                              
+531;292;Sandomierskie                       
+532;299;Sacz                                
+533;316;Saris                               
+534;298;Peremyshl                           
+535;298;Vladimir Volynsky                   
+536;298;Galich                              
+537;317;Bereg                               
+538;317;Abauj                               
+539;317;Marmaros                            
+540;323;Szekelyföld                         
+541;318;Peresechen                          
+542;319;Olvia                               
+543;296;Oleshye                             
+544;297;Korsun                              
+545;318;Torki                               
+546;297;Terebovl                            
+547;295;Kiev                                
+548;293;Pinsk                               
+549;293;Beresty                             
+550;287;Minsk                               
+551;287;Mstislavl                           
+552;294;Turov                               
+553;294;Lyubech                             
+554;295;Chernigov                           
+555;295;Pereyaslavl                         
+556;462;Chortitza                           
+557;463;Lukomorie                           
+558;463;Lower Dniepr                        
+559;463;Crimea                              
+560;464;Cherson                             
+561;464;Theodosia                           
+562;464;Korchev                             
+563;463;Lower Don                           
+564;460;Desht-i-Kipchak                     
+565;461;Sharukan                            
+566;460;Sugrov                              
+567;450;Novgorod Seversky                   
+568;285;Smolensk                            
+569;279;Vyazma                              
+570;278;Tver                                
+571;270;Uglich                              
+572;270;Yaroslavl                           
+573;279;Pereyaslavl Zalessky                
+574;279;Rostov                              
+575;286;Moskva                              
+576;286;Bryansk                             
+577;450;Pronsk                              
+578;449;Kolomna                             
+579;451;Mordva                              
+580;449;Ryazan                              
+581;449;Murom                               
+582;449;Vladimir                            
+583;448;Suzdal                              
+584;448;Nizhny Novgorod                     
+585;448;Gorodez                             
+586;272;Galich Mersky                       
+587;272;Mozhaysk                            
+588;447;Merya                               
+589;447;Grassland Cheremisa                 
+590;452;Chuvash                             
+591;452;Mountain Cheremisa                  
+592;451;Burtasy                             
+593;451;Khopyor                             
+594;459;Sarkel                              
+595;459;Don portage                         
+596;466;Tana                                
+597;466;Azov                                
+598;465;Tmutarakan                          
+599;466;Kuban                               
+600;469;Abkhazia                            
+601;470;Imeretia                            
+602;469;Kasogs                              
+603;470;Alania                              
+604;471;Kuma                                
+605;468;Manych                              
+606;468;Yegorlyk                            
+607;467;Sarpa                               
+608;458;Lower Volga                         
+609;453;Syrt                                
+610;453;Bulgar                              
+611;446;Kama                                
+612;446;Votyaki                             
+613;453;Bilyar                              
+614;454;Southern Ural                       
+615;454;Bashkirs                            
+616;455;Yaik                                
+617;458;Uzens                               
+618;457;Ryn Desert                          
+619;458;Saray                               
+620;457;Itil                                
+621;515;Emba                                
+622;516;Aral                                
+623;518;Khwarizm                            
+624;519;Mangyshlak                          
+625;520;Usturt                              
+626;522;Maverannahr                         
+627;521;Kara-Kum                            
+628;523;Bukhara                             
+629;524;Turkmen                             
+630;523;Merv                                
+631;524;Dihistan                            
+632;526;Khorasan                            
+633;525;Gurgan                              
+634;525;Nishapur                            
+635;526;Qohistan                            
+636;528;Lut                                 
+637;527;Sistan                              
+638;528;Yazd                                
+639;535;Kerman                              
+640;534;Darab                               
+641;535;Hormuz                              
+642;534;Laristan                            
+643;533;Fars                                
+644;533;Shiraz                              
+645;532;Hendjan                             
+646;529;Esfahan                             
+647;532;Avhaz                               
+648;532;Khozistan                           
+649;508;Basra                               
+650;508;Kuwait                              
+651;507;Damman                              
+652;507;Al Hasa                             
+653;509;Bahrein                             
+654;508;Rummah                              
+655;508;Kufa                                
+656;531;Tigris                              
+657;531;Luristan                            
+658;531;Hamadan                             
+659;529;Qom                                 
+660;529;Qwivir                              
+661;529;Tabaristan                          
+662;530;Mazandaran                          
+663;530;Rayy                                
+664;531;Qazwin                              
+665;530;Dailam                              
+666;530;Gilan                               
+667;487;Tabriz                              
+668;487;Shirvan                             
+669;487;Shemakha                            
+670;487;Azerbaijan                          
+671;487;Suenik                              
+672;473;Dwin                                
+673;471;Albania                             
+674;471;Derbent                             
+675;471;Semender                            
+676;472;Kakheti                             
+677;470;Guria                               
+678;475;Trapezous                           
+679;472;Kartli                              
+680;472;Tao                                 
+681;473;Ani                                 
+682;473;Vaspurakan                          
+683;486;Amida                               
+684;486;Nisibin                             
+685;487;Kurdistan                           
+686;488;Oromieh                             
+687;488;Kirkuk                              
+688;531;Al Miqdadiyah                       
+689;531;Ilam                                
+690;489;Al Amarah                           
+691;489;Al Nasiryah                         
+692;489;Al Nadjaf                           
+693;489;Baghdad                             
+694;489;Karbala                             
+695;488;Deir                                
+696;488;Euphrates                           
+697;488;Mosul                               
+698;490;Al Jazira                           
+699;486;Bira                                
+700;486;Taron                               
+701;474;Mesopotamia                         
+702;474;Karin                               
+703;475;Theodosiopolis                      
+704;475;Chaldea                             
+705;474;Koloneia                            
+706;474;Melitene                            
+707;485;Edessa                              
+708;485;Tell Bashir                         
+709;490;Asas                                
+710;490;Al Bichri                           
+711;488;Sinjar                              
+712;488;Suwaida                             
+713;488;Druz                                
+714;489;Az Zarqa                            
+715;489;Al Habbariyah                       
+716;496;Ar'ar                               
+717;496;Al Jawf                             
+718;496;Medina                              
+719;496;Mecca                               
+720;496;Hijaz                               
+721;495;Tabuk                               
+722;495;Petra                               
+723;495;Madaba                              
+724;490;Amman                               
+725;490;Irbid                               
+726;490;Al Mafraq                           
+727;490;Syria                               
+728;490;Damascus                            
+729;490;Tadmor                              
+730;490;Palmyra                             
+731;490;Homs                                
+732;490;Hama                                
+733;485;Aleppo                              
+734;485;Aintab                              
+735;483;Teluch                              
+736;483;Lykandos                            
+737;476;Kaisereia                           
+738;475;Amisos                              
+739;1609;Sinope                              
+740;1609;Herakleia                           
+741;477;Nikomedeia                          
+742;477;Prusa                               
+743;478;Kyzikos                             
+744;478;Abydos                              
+745;478;Smyrna                              
+746;478;Ephesos                             
+747;1610;Lykia                               
+748;478;Laodikeia                           
+749;477;Dorylaion                           
+750;477;Nikaea                              
+751;1609;Paphlagonia                         
+752;476;Galatia                             
+753;476;Ankyra                              
+754;482;Sozopolis                           
+755;1610;Attaleia                            
+756;484;Limisol                             
+757;484;Famagusta                           
+758;1611;Seleukeia                           
+759;482;Ikonion                             
+760;482;Tyana                               
+761;483;Tarsos                              
+762;483;Adana                               
+763;485;Alexandretta                        
+764;485;Antiocheia                          
+765;491;Archa                               
+766;491;Tortosa                             
+767;491;Tripoli                             
+768;491;Baalbek                             
+769;491;Safed                               
+770;491;Beirut                              
+771;491;Tyrus                               
+772;492;Acre                                
+773;492;Tiberias                            
+774;492;Jerusalem                           
+775;492;Jaffa                               
+776;492;Hebron                              
+777;495;Kerak                               
+778;495;Monreal                             
+779;493;Beersheb                            
+780;493;Ascalon                             
+781;493;Darum                               
+782;493;Negev                               
+783;495;Maan                                
+784;495;Al 'Aqabah                          
+785;494;Sinai                               
+786;494;Eilat                               
+787;494;El-Arish                            
+788;494;Farama                              
+789;746;Pelusia                             
+790;746;Sarqihya                            
+791;747;Quena                               
+792;749;Nubia                               
+793;748;Sudan                               
+794;747;Aswan                               
+795;747;Asyut                               
+796;746;Cairo                               
+797;746;Manupura                            
+798;745;Delta                               
+799;745;Gabiyaha                            
+800;742;Gizeh                               
+801;744;Buhairya                            
+802;744;Alexandria                          
+803;742;Quattara                            
+804;742;Al Alamayn                          
+805;742;Tobruk                              
+806;741;Cyrenaica                           
+807;741;Senoussi                            
+808;741;Benghazi                            
+809;741;Syrte                               
+810;740;Leptis Magna                        
+811;740;Tripolitana                         
+812;819;Malta                               
+813;740;Djerba                              
+814;739;Gabes                               
+815;739;Kairwan                             
+816;739;Mahdia                              
+817;739;Tunis                               
+818;739;Medjerda                            
+819;739;Bizerte                             
+820;738;Annaba                              
+821;738;Constantine                         
+822;738;Bejaija                             
+823;736;Biskra                              
+824;737;Tell Atlas                          
+825;737;Beni Yanni                          
+826;821;Menorca                             
+827;821;Mallorca                            
+828;736;Kabilia                             
+829;736;Mzab                                
+830;734;Lemdiyya                            
+831;734;Al Djazair                          
+832;734;Orania                              
+833;735;Atlas Mnt                           
+834;734;Tlemcen                             
+835;735;Hanyan                              
+836;733;Snassen                             
+837;733;Figuig                              
+838;733;El Rif                              
+839;732;Cebta                               
+840;733;Fes                                 
+841;732;Tangiers                            
+842;733;Infa                                
+843;806;Marrakech                           
+844;806;Massat                              
+845;806;Anti-Atlas                          
+846;805;Ifni                                
+847;805;Tharasset                           
+848;817;Canarias                            
+849;0;Atlantic                            
+850;0;Atlantic                            
+851;0;Sea of Canarias                     
+852;0;Atlantic                            
+853;0;Sea of Azores                       
+854;0;Atlantic                            
+855;0;Golfo de Cadiz                      
+856;0;Portugal Coast                      
+857;0;Atlantic                            
+858;0;Atlantic                            
+859;0;Cabo de Finisterre                  
+860;0;Bay of Biscay                       
+861;0;Bay of Biscay                       
+862;0;Belle Ile                           
+863;0;Bay of Biscay                       
+864;0;Bretagne Coast                      
+865;0;Atlantic                            
+866;0;Atlantic                            
+867;0;Atlantic                            
+868;0;Atlantic                            
+869;0;Coast of Iceland                    
+870;0;North Atlantic                      
+871;0;North Atlantic                      
+872;0;North Atlantic                      
+873;0;North Sea                           
+874;0;North Sea                           
+875;0;North Sea                           
+876;0;North Sea                           
+877;0;Sea of Shetland                     
+878;0;North Atlantic                      
+879;0;The Minch                           
+880;0;Moray Firth                         
+881;0;Firth of Forth                      
+882;0;The Wash                            
+883;0;Dogger-bank                         
+884;0;Waddenzee                           
+885;0;North Sea                           
+886;0;Skagerrak                           
+887;0;Gulf of Helholland                  
+888;0;Kattegat                            
+889;0;Gulf of Danzig                      
+890;0;Hanö-bukten                         
+891;0;Baltic Sea                          
+892;0;Ålands Hav                          
+893;0;Gulf of Finland                     
+894;0;Gulf of Bothnia                     
+895;0;Gulf of Bothnia                     
+896;0;Ladoga Lake                         
+897;0;Mälaren                             
+898;399;Orvieto                             
+899;0;Hjälmaren                           
+900;0;Vättern                             
+901;0;Vänern                              
+902;0;White Sea                           
+903;0;Strait of Dover                     
+904;0;Channel Islands                     
+905;0;Land's End                          
+906;0;St. George's Channel                
+907;0;Irish Sea                           
+908;0;Donegal Bay                         
+909;0;Faroya                              
+910;0;Atlantic                            
+911;0;Madeira                             
+912;0;Coast of Morocco                    
+913;0;Strait of Gibraltar                 
+914;0;West of Mediterranean Sea           
+915;0;Golfo de Valencia                   
+916;0;Islas Baleares                      
+917;0;Ponant                              
+918;0;Mediterranean Sea                   
+919;0;Gulfe du Lion                       
+920;0;Lake Leman                          
+921;0;Cote d Azur                         
+922;0;Ligurian Sea                        
+923;0;Tyrrhenian Sea                      
+924;0;Coast of Sardegna                   
+925;0;Golfo di Napoli                     
+926;0;Strait di Messina                   
+927;0;Golfe de Hammamet                   
+928;0;Malta Channel                       
+929;0;Gulf of Sidra                       
+930;0;Golfo di Taranto                    
+931;0;Ionian Sea                          
+932;0;Strait of Otranto                   
+933;0;Adriatic Sea                        
+934;0;Gulf of Venice                      
+935;0;Aegean Sea                          
+936;0;Cyclades                            
+937;0;Sea of Crete                        
+938;0;Coast of Egypt                      
+939;0;Nile Delta                          
+940;0;Levant                              
+941;0;East of Mediterranean               
+942;0;Red Sea                             
+943;0;Persian Gulf                        
+944;0;Aral Sea                            
+945;0;Iskenderun Kör                      
+946;0;Gulf of Antalya                     
+947;0;Sea of Marmara                      
+948;0;Gulf of Varna                       
+949;0;Coast of Taurida                    
+950;0;Black Sea                           
+951;0;Coast of Kolkhida                   
+952;0;Azov Sea                            
+953;0;North of Caspian                    
+954;0;Gulf of Kizlyar                     
+955;0;Gulf of Kazakhs                     
+956;0;Apsheron peninsula                  
+957;0;Gulf of Krasnovodks                 
+958;0;South of Caspian                    
+959;0;Kara-Bogaz Gol                      
+960;0;Tiveriade Lake                      
+961;0;Dead Sea                            
+962;0;Duera                               
+963;0;Ebro                                
+964;0;Garonne                             
+965;0;Rhône                               
+966;0;Loire                               
+967;0;Thames                              
+968;0;Seine                               
+969;0;Schelde                             
+970;0;Rhein                               
+971;0;Wesser                              
+972;0;Elbe                                
+973;0;Oder                                
+974;0;Po                                  
+975;0;Duna                                
+976;0;Dunav                               
+977;0;Dunarea                             
+978;0;Dniester                            
+979;0;Dnepr                               
+980;0;Pripet                              
+981;0;Wisla                               
+982;0;Don                                 
+983;0;Sakarya                             
+984;0;Nile                                
+985;0;Jordan                              
+986;0;Galis                               
+987;0;Ithil                               
+988;0;Volga                               
+989;0;Kama                                
+990;0;Volkhov                             
+991;0;Dvina                               
+992;0;Danube                              
+993;0;Main                                
+994;0;Neva                                
+995;336;Bremen                              
+996;0;Galway Bay                          
+997;393;Capua                               
+998;0;Onega                               
+999;0;Black Clobucks                      
+1000;0;x
+1001;0;x
+1002;0;x
+1003;0;x

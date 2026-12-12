@@ -1,0 +1,34 @@
+PE_LOOTED;Looted;;;;;;;;;;X
+PE_HERETIC;Heretic;;;;;;;;;;X
+PE_BUBONIC_PLAGUE_IMMUNITY;Immune to Bubonic Plague;;;;;;;;;;X
+PE_BUBONIC_PLAGUE;Bubonic Plague;;;;;;;;;;X
+PE_PNEUMONIC_PLAGUE_IMMUNITY;Immune to Pneumonic Plague;;;;;;;;;;X
+PE_PNEUMONIC_PLAGUE;Pneumonic Plague;;;;;;;;;;X
+PE_MALARIA;Malaria;;;;;;;;;;X
+PE_DYSENTERY;Dysentery;;;;;;;;;;X
+PE_SMALL_POX;Small Pox;;;;;;;;;;X
+PE_TYPHOID;Typhoid;;;;;;;;;;X
+PE_STRUGGLING;Struggling;;;;;;;;;;X
+PE_POOR;Poor;;;;;;;;;;X
+PE_PROSPEROUS;Prosperous;;;;;;;;;;X
+PE_RICH;Rich;;;;;;;;;;X
+PE_NORMAL;Normal;;;;;;;;;;X
+PE_REVOLT;Revolt;;;;;;;;;;X
+#;;;;;;;;;;;X
+PEX_LOOTED;The province has been looted by a trespassing regiment or army. As a result of their plunder and pillage, the economic resources of the province will be exhausted for some time.;;;;;;;;;;X
+PEX_HERETIC;The population of the province has turned away form the formal version of their old religion. Instead they have changed and reformed the teachings and liturgy in a way that will never be accepted by the Mother Church.;;;;;;;;;;X
+PEX_BUBONIC_PLAGUE_IMMUNITY;Eventually the immunity system of the population evolved defenses against the bubonic plague and it died out.;;;;;;;;;;X
+PEX_BUBONIC_PLAGUE;The bubonic plague is spreading throughout the province. Rats carried the bacillus of the bubonic plague to men. The illness spread to Europe from Asia and only a few areas were spared. The first stage of the illness was the growth of bubas and the second was the appearance of black spots. After that death ensued in a few days.;;;;;;;;;;X
+PEX_PNEUMONIC_PLAGUE_IMMUNITY;Eventually the immunity system of the population evolved defenses against the pneumonic plague and it died out.;;;;;;;;;;X
+PEX_PNEUMONIC_PLAGUE;The pneumonic plague is spreading throughout the province. It evolved in the aftermath of the bubonic plague and was spread from man to man. Its death rate was even higher than the bubonic plague as it had no known treatment. It effected the lungs and the person coughed until the lungs were destroyed or the blood was poisoned by the illness.;;;;;;;;;;X
+PEX_MALARIA;Malaria is spreading throughout the province. Malaria is spread by a parasite using a mosquito as a host. Malaria is a serious illness characterized by fever, headache, weakness, and can be fatal. Different versions also give different side-effects such as brain dysfunctions and coma.;;;;;;;;;;X
+PEX_DYSENTERY;Dysentery is spreading throughout the province. Dysentery is spread by organisms living in contaminated food or water. It results in diarrhea, general weakness, abdominal pain, fever, and can lead to death.;;;;;;;;;;X
+PEX_SMALL_POX;Smallpox is spreading in the province. Smallpox is a very contagious and deadly disease caused by a virus. Most of the few who survive the disease are left blind and scared by the pox.;;;;;;;;;;X
+PEX_TYPHOID;Typhoid Fever is spreading throughout the province. Typhoid Fever is an illness caused by a bacterium named Salmonella Typhi. It is very common and can only be carried in the human bloodstream and intestinal tract. Typhoid fever persists for three weeks to a month and may lead to death.;;;;;;;;;;X
+PEX_STRUGGLING;The province is experiencing decreased agricultural production, the abandonment of land, and the degeneration of cities. People are very pessimistic about their future and the average wage is falling rapidly.;;;;;;;;;;X
+PEX_POOR;The province is experiencing decreased agricultural production and the abandonment of land. People are generally pessimistic about their future and the average wage is falling.;;;;;;;;;;X
+PEX_PROSPEROUS;The province is experiencing increased agricultural production and the clearing of land. People are generally optimistic about their future and the average wage is rising.;;;;;;;;;;X
+PEX_RICH;The province is experiencing increased agricultural production, the clearing of land, and major investments in production of goods. People are very optimistic about their future and the average wage is rising rapidly. ;;;;;;;;;;X
+PEX_REVOLT;The province is experiencing a revolt. Revolters and factioneers have taken control of parts of society and oppose the current lord and his administration. This chaos makes the economy stagnate and will cause the ruler to rapidly loose prestige due to his inability to put down these villains.;;;;;;;;;;X
+#EOF;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X

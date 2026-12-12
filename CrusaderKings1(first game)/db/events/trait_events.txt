@@ -1,0 +1,811 @@
+#######################################
+# TRAIT event series                  #
+# Original bastard events by Cat Lord #
+#######################################
+
+#####################################
+# A pretty wench catches your eyes  #
+#####################################
+character_event = {
+	id = 1160
+
+	picture = "event_intrigue2"
+
+	trigger = {
+		condition = { type = ruler }
+		condition = { type = gender value = male }
+		condition = { type = age value = 16 }
+		condition = { type = not value = { type = age value = 80 } }
+		condition = { type = not value = { type = trait value = chaste } }
+		condition = { type = not value = { type = trait value = celibate } }
+	}
+
+	mean_time_to_happen = {
+		months = 360
+
+		modifier = {
+			condition = { type = trait value = depression }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = trait value = detached_priest }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = energetic }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = illness }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = indulgent }
+			factor = 0.6
+		}
+		modifier = {
+			condition = { type = trait value = lustful }
+			factor = 0.4
+		}
+		modifier = {
+			condition = { type = trait value = mastermind_theologian }
+			factor = 3
+		}
+		modifier = {
+			condition = { type = trait value = modest }
+			factor = 1.2
+		}
+		modifier = {
+			condition = { type = trait value = plagueinfested}
+			factor = 10
+		}
+		modifier = {
+			condition = { type = trait value = pneumonia }
+			factor = 5
+		}
+		modifier = {
+			condition = { type = trait value = scholarly_theologian }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = trait value = temperate }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = zealous }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = any_friend condition = { type = gender value = female } } # Has lover already
+			factor = 2.0
+		}
+		modifier = {
+			condition = { type = spouse condition = { type = is_rival } } # Marital problems
+			factor = 0.5
+		}
+
+	}
+
+	action_a = {#Indulge in the passion
+		ai_chance = 25
+		effect = { type = create_courtier value = bastard }
+		effect = {
+			type = random
+			chance = 25
+			effect = {
+				type = add_trait
+				value = lustful
+			}
+		}
+	}
+
+	action_b = {#Try to resist the passion
+		ai_chance = 25
+		effect = {
+				type = random
+				chance = 10
+				effect = {
+						type = add_trait
+						value = lustful
+						}
+				}
+	}
+
+	action_c = {#Try to restrain the passion
+		ai_chance = 25
+		effect = {
+				type = random
+				chance = 10
+				effect = {
+						type = add_trait
+						value = chaste
+						}
+				}
+	}
+	action_d = {#Refuse the passion
+		ai_chance = 25
+		effect = { type = piety value = 25 }
+		effect = {
+				type = random
+				chance = 25
+				effect = {
+						type = add_trait
+						value = chaste
+				}
+		}
+	}
+}
+############################################
+# A strapping young man catches your eyes  #
+############################################
+character_event = {
+	id = 1161
+
+	picture = "event_intrigue2"
+
+	trigger = {
+		condition = { type = ruler }
+		condition = { type = gender value = female }
+		condition = { type = age value = 16 }
+		condition = { type = not value = { type = age value = 40 } }
+		condition = { type = not value = { type = trait value = chaste } }
+		condition = { type = not value = { type = trait value = celibate } }
+		condition = { type = not value = { type = pregnant } }
+	}
+
+	mean_time_to_happen = {
+		months = 360
+
+		modifier = {
+			condition = { type = trait value = depression }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = trait value = detached_priest }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = energetic }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = illness }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = indulgent }
+			factor = 0.6
+		}
+		modifier = {
+			condition = { type = trait value = lustful }
+			factor = 0.4
+		}
+		modifier = {
+			condition = { type = trait value = mastermind_theologian }
+			factor = 3
+		}
+		modifier = {
+			condition = { type = trait value = modest }
+			factor = 1.2
+		}
+		modifier = {
+			condition = { type = trait value = plagueinfested}
+			factor = 10
+		}
+		modifier = {
+			condition = { type = trait value = pneumonia }
+			factor = 5
+		}
+		modifier = {
+			condition = { type = trait value = scholarly_theologian }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = trait value = temperate }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = zealous }
+			factor = 2
+		}
+		modifier = {
+			condition = { type = any_friend condition = { type = gender value = male } } # Has lover already
+			factor = 2.0
+		}
+		modifier = {
+			condition = { type = spouse condition = { type = is_rival } } # Marital problems
+			factor = 0.5
+		}
+
+	}
+
+	action_a = {#Indulge in the passion
+		ai_chance = 25
+		effect = {
+				type = random
+				chance = 10
+				effect = {
+						type = create_courtier
+						value = bastard
+						}
+				}
+		effect = {
+				type = random
+				chance = 25
+				effect = {
+						type = add_trait
+						value = lustful
+						}
+				}
+	}
+
+	action_b = {#Try to resist the passion
+		ai_chance = 25
+		effect = {
+				type = random
+				chance = 10
+				effect = {
+						type = add_trait
+						value = lustful
+						}
+				}
+	}
+
+	action_c = {#Try to restrain the passion
+		ai_chance = 25
+		effect = {
+				type = random
+				chance = 10
+				effect = {
+						type = add_trait
+						value = chaste
+						}
+				}
+	}
+	action_d = {#Refuse the passion
+		ai_chance = 25
+		effect = { type = piety value = 25 }
+		effect = {
+				type = random
+				chance = 25
+				effect = {
+						type = add_trait
+						value = chaste
+				}
+		}
+	}
+}
+
+###############################################################
+# Prestige and piety resulting from traits for ruler children #
+# Events written by Jinnai and added Jan 29/06                #
+# Reserved ID RANGE 8900-8999                                 #
+###############################################################
+
+character_event = { #bastard
+	id = 8901
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = trait value = bastard }
+	}
+	mean_time_to_happen = { months = 300 }
+	immidiate = { #I frown upon society too
+		effect = { type = prestige value = -10 }
+	}
+}
+character_event = { #Chaste
+	id = 8902
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = chaste }
+	}
+	mean_time_to_happen = { months = 200 }
+	immidiate = { # Indeed I am
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #Cruel
+	id = 8903
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = cruel }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = -10 }
+	}
+}
+character_event = { #Deceitful
+	id = 8904
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = deceitful }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = -10 }
+	}
+}
+character_event = { #Forgiving
+	id = 8905
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = forgiving }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #Generous
+	id = 8906
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = generous }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = 20 }
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #honest
+	id = 8907
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = honest }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = 10 }
+	}
+}
+character_event = { #Indulgent
+	id = 8908
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = indulgent }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = -10 }
+	}
+}
+character_event = { #lustful
+	id = 8909
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = lustful }
+		condition = { type = age value = 12 }
+	}
+	mean_time_to_happen = { months = 200 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = -10 }
+	}
+}
+character_event = { #merciful
+	id = 8910
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = merciful }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #modest
+	id = 8911
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = modest }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = -20 }
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #proud
+	id = 8912
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = proud }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = 10 }
+		effect = { type = piety value = -20 }
+	}
+}
+character_event = { #reckless
+	id = 8913
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = reckless }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = 10 }
+	}
+}
+character_event = { #sceptical
+	id = 8914
+	picture = "event_religion"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = sceptical }
+	}
+	mean_time_to_happen = { months = 200 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = -10 }
+	}
+}
+character_event = { #temperate
+	id = 8915
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = temperate }
+	}
+	mean_time_to_happen = { months = 300 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #valorous
+	id = 8916
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = valorous }
+	}
+	mean_time_to_happen = { months = 300 }
+	immidiate = { #Indeed I am
+		effect = { type = prestige value = 10 }
+	}
+}
+character_event = { #Vengeful
+	id = 8917
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = vengeful }
+	}
+	mean_time_to_happen = { months = 300 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = -10 }
+	}
+}
+character_event = { #war_invalid
+	id = 8918
+	picture = "event_intrigue"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = war_invalid }
+	}
+	mean_time_to_happen = { months = 600 }
+	immidiate = { #Indeed they do
+		effect = { type = prestige value = 10 }
+		effect = { type = piety value = 10 }
+	}
+}
+character_event = { #zealous
+	id = 8919
+	picture = "event_religion"
+	trigger = {
+		condition = { type = not value = { type = ruler } }
+		condition = { type = ruler_child }
+		condition = { type = gender value = male }
+		condition = { type = not value = { type = trait value = bastard } }
+		condition = { type = trait value = zealous }
+	}
+	mean_time_to_happen = { months = 300 }
+	immidiate = { #Indeed I am
+		effect = { type = piety value = 10 }
+	}
+}
+
+###############################
+# Celibacy event, by Byakhiam #
+###############################
+
+character_event = { # A celibate lifestyle is appealing to you
+	id = 8920
+
+	picture = "event_religion"
+
+	trigger = {
+		condition = { type = age value = 16 }
+		condition = { type = not value = { type = trait value = celibate } }
+		condition = { type = or
+			condition = { type = trait value = chaste }
+			condition = { type = and
+				condition = { type = religion value = catholic }
+				condition = { type = or
+					condition = { type = chaplain }
+					condition = { type = and
+						condition = { type = ruler }
+						condition = { type = or
+							condition = { type = form_of_goverment value = ecclestical }
+							condition = { type = form_of_goverment value = knight_order }
+						}
+					}
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 300
+
+		modifier = {
+			condition = { type = trait value = lustful }
+			factor = 2.0
+		}
+		modifier = {
+			condition = { type = trait value = indulgent }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = sceptical }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = trait value = energetic }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = trait value = reckless }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = trait value = lazy }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = temperate }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = illness }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = intestinal_worm }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = stress_symptom }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = depression }
+			factor = 0.66
+		}
+		modifier = {
+			condition = { type = trait value = leper }
+			factor = 0.66
+		}
+		modifier = {
+			condition = { type = trait value = pneumonia }
+			factor = 0.66
+		}
+		modifier = {
+			condition = { type = trait value = plagueinfested }
+			factor = 0.66
+		}
+		modifier = {
+			condition = { type = trait value = zealous }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = trait value = chaste }
+			condition = { type = religion value = catholic }
+			condition = { type = or
+				condition = { type = chaplain }
+				condition = { type = and
+					condition = { type = ruler }
+					condition = { type = or
+						condition = { type = form_of_goverment value = ecclestical }
+						condition = { type = form_of_goverment value = knight_order }
+					}
+				}
+			}
+			factor = 0.5
+		}
+		modifier = {
+			condition = { type = is_married }
+			factor = 2.0
+		}
+		modifier = {
+			condition = { type = not value = { type = age value = 25 } }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = age value = 35 }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = age value = 45 }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = age value = 55 }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = ruler }
+			condition = { type = title value = PAPA }
+			factor = 0.5
+		}
+		modifier = {
+			condition = { type = fertility value = 9 }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = fertility value = 7 }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = not value = { type = fertility value = 4 } }
+			factor = 0.8
+		}
+		modifier = {
+			condition = { type = not value = { type = fertility value = 2 } }
+			factor = 0.8
+		}
+	}
+
+	action_a = { # No sexual relations for me anymore
+		ai_chance = 50
+			modifier = {
+				condition = { type = is_married }
+				condition = { type = or
+					condition = { type = ruler }
+					condition = { type = spouse condition = { type = ruler } }
+				}
+				factor = 0.5
+			}
+		effect = { type = add_trait value = celibate }
+		effect = { type = piety value = 50 }
+	}
+	action_b = { # Celibacy? No way!
+		ai_chance = 50
+		effect = { type = piety value = -25 }
+		effect = { type = random chance = 33
+			effect = { type = remove_trait value = chaste }
+		}
+	}
+}
+
+character_event = { # Maybe I should reconsider my conviction of celibacy?
+	id = 8921
+
+	picture = "event_intrigue"
+
+	trigger = {
+		condition = { type = trait value = celibate }
+		condition = { type = not value = { type = or
+			condition = { type = chaplain }
+			condition = { type = and
+				condition = { type = ruler }
+				condition = { type = or
+					condition = { type = form_of_goverment value = ecclestical }
+					condition = { type = form_of_goverment value = knight_order }
+				}
+			}
+		} }
+	}
+
+	mean_time_to_happen = {
+		months = 300
+
+		modifier = {
+			condition = { type = not value = { type = is_married } }
+			factor = 2.0
+		}
+		modifier = {
+			condition = { type = trait value = chaste }
+			factor = 1.5
+		}
+		modifier = {
+			condition = { type = not value = { type = age value = 25 } }
+			factor = 0.5
+		}
+		modifier = {
+			condition = { type = age value = 35 }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = age value = 45 }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = age value = 55 }
+			factor = 1.25
+		}
+		modifier = {
+			condition = { type = trait value = selfish }
+			factor = 0.8
+		}
+	}
+
+	action_a = { # Maybe I should reconsider indeed?
+		ai_chance = 50
+		effect = { type = remove_trait value = celibate }
+		effect = { type = piety value = -25 }
+	}
+	action_b = { # I'm set on my ways
+		ai_chance = 50
+		effect = { type = piety value = 25 }
+	}
+}		
+
+#
+#ID's free in this range 8922-8999
+#
