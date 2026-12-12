@@ -1,0 +1,1281 @@
+﻿#k_sapmi
+##d_aarjetje
+###c_sjeltie
+####b_sjeltie
+430 = { #SJELTIE
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_gaaltoe
+431 = { #GAALTOE
+
+	holding = none
+
+}
+####b_vualtjere
+432 = { #VUALTJERE
+
+	holding = none
+
+}
+###c_ubmejeiednuo
+####b_uddjaur
+428 = { #UDDJAUR
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_lusspie
+429 = { #LUSSPIE
+
+	holding = none
+
+}
+####b_ume
+8781 = { #UME
+	holding = none
+}
+####b_lais
+381 = { #LAIS
+	holding = none
+}
+###c_pite
+####b_luokta
+374 = { #LUOKTA
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+}
+####b_arjepluovve
+427 = { #ARJEPLUOVVE
+
+	holding = none
+
+}
+####b_semisjaur
+377 = { #SEMISJAUR
+
+	holding = none
+
+}
+###c_jahkamakke
+####b_jahkamakke
+373 = { #JAHKAMAKKE
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_tuorpon
+376 = { #TUORPON
+
+	holding = none
+
+}
+##d_vuovdisamieana
+###c_biton
+####b_biton
+422 = { #BITON
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_arviesjavrrie
+375 = { #ARVIESJAVRRIE
+
+	holding = none
+
+}
+####b_ubmeje
+382 = { #UBMEJE
+	holding = none
+}
+###c_julevadno
+####b_julevu
+421 = { #JULEVU
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_galaseatnu
+423 = { #GALASEATNU
+
+	holding = none
+
+}
+####b_duortnus
+424 = { #DUORTNUS
+	holding = none
+}
+###c_kittila
+####b_kittal
+385 = { #KITTAL
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_suadigil
+387 = { #SUADIGIL
+	holding = none
+}
+####b_roavvenjarga
+8785 = { #ROAVVENJARGA
+	holding = none
+}
+###c_torne
+####b_vettanen
+8782 = { #VETTANEN
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_ylikainuu
+8783 = { #YLIKAINUU
+	holding = none
+}
+####b_kangos
+8784 = { #KANGOS
+	holding = none
+}
+##d_duortnoseatnu
+###c_siggevara
+####b_siggevara
+380 = { #SIGGEVARA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_sirkas
+379 = { #SIRKAS
+
+	holding = none
+
+}
+####b_sjokksjokk
+378 = { #SJOKKSJOKK
+
+	holding = none
+
+}
+###c_suondavara
+####b_suondavara
+384 = { #SUONDAVARA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_peldojavri
+392 = { #PELDOJAVRI
+	holding = none
+}
+###c_rounala
+####b_rounala
+393 = { #ROUNALA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+}
+####b_tingevara
+383 = { #TINGEVARA
+
+	holding = none
+
+}
+###c_aviovara
+####b_aviovara
+397 = { #AVIOVARA
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+}
+####b_guovdageaidnu
+394 = { #GUOVDAGEAIDNU
+
+	holding = none
+
+}
+####b_iesjavri
+395 = { #IESJAVRI
+
+	holding = none
+
+}
+###c_karasjohka
+####b_karasjohka
+396 = { #KARASJOHKA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_laggujakka
+398 = { #LAGGUJAKKA
+
+	holding = none
+
+}
+####b_ohcejohka
+399 = { #OHCEJOHKA
+
+	holding = none
+
+}
+##d_giemajohka
+###c_peaccam
+####b_giempa
+425 = { #GIEMPA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_kemijavri
+388 = { #KEMIJAVRI
+	holding = none
+}
+####b_iijoki
+426 = { #IIJOKI
+	holding = none
+}
+####b_kuusama
+8786 = { #KUUSAMA
+	holding = none
+}
+###c_kitka
+####b_kitka
+419 = { #KITKA
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_koulajavri
+418 = { #KOULAJAVRI
+	holding = none
+}
+####b_maanselka
+420 = { #MAANSELKA
+	holding = none
+}
+###c_koutajoki
+####b_koutajoki
+454 = { #KOUTAJOKI
+	culture = karelian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_tiiksjarvi
+455 = { #TIIKSJARVI
+	holding = none
+}
+###c_akkel
+####b_akkel
+409 = { #AKKEL
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_cukksual
+407 = { #CUKKSUAL
+
+	holding = none
+
+}
+####b_kaddlhutt
+8787 = { #KADDLHUTT
+	holding = none
+}
+###c_sombio
+####b_sombio
+390 = { #SOMBIO
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_suonnjel
+401 = { #SUONNJEL
+
+	holding = none
+
+}
+####b_nuottjaurr
+403 = { #NUOTTJAURR
+
+	holding = none
+
+}
+####b_saarvesjaurr
+408 = { #SAARVESJAURR
+
+	holding = none
+
+}
+###c_inari
+####b_aanaarjavri
+391 = { #AANAARJAVRI
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_peaccam
+400 = { #PEACCAM
+	holding = none
+}
+####b_suenekele
+8788 = { #SUENEKELE
+	holding = none
+}
+###c_skolt
+####b_skolt
+8789 = { #SKOLT
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_kiilt
+404 = { #KIILT
+
+	holding = none
+
+}
+####b_muetkk
+402 = { #MUETKK
+
+	holding = none
+
+}
+##d_guoldat
+###c_ter
+####b_sosnevke
+417 = { #SOSNEVKE
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_jovvkuj
+415 = { #JOVVKUJ
+
+	holding = none
+
+}
+####b_penne
+416 = { #PENNE
+
+	holding = none
+
+}
+####b_peliza
+8790 = { #PELIZA
+	holding = none
+}
+###c_jovvkuj
+####b_guoddemjavvr
+413 = { #GUODDEMJAVVR
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+}
+####b_lejjavvr
+411 = { #LEJJAVVR
+
+	holding = none
+
+}
+####b_arsjogk
+412 = { #ARSJOGK
+
+	holding = none
+
+}
+###c_east_kiilt
+####b_lujavvr
+410 = { #LUJAVVR
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_koardegk
+405 = { #KOARDEGK
+
+	holding = none
+
+}
+####b_maselk
+406 = { #MASELK
+
+	holding = none
+
+}
+###c_kintus
+####b_kintus
+414 = { #KINTUS
+
+	culture = sami
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_varsiga
+8791 = { #VARSIGA
+	holding = none
+}
+####b_cascarena
+8792 = { #CASCARENA
+	holding = none
+}

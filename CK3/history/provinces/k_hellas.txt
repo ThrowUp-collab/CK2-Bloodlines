@@ -1,0 +1,1521 @@
+﻿#k_hellas
+##d_athens
+###c_attica
+####b_athens
+482 = { #ATHENS
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	500.1.1 = {
+		special_district_slot = church_of_the_theotokos_district
+		districts = {
+			district = {
+				type = church_of_the_theotokos_district
+				level = 1
+			}
+		}
+	}
+	867.1.1 = {
+
+		province_size = 4
+		districts = {
+			district = {
+				type = silk_district
+				level = 2
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = church_of_the_theotokos_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = silk_district
+				level = 4
+				buildings = {
+					textiles_silk_building_2
+					fishing_villages_2
+				}
+			}
+			district = {
+				type = church_of_the_theotokos_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = silk_district
+				level = 6
+				buildings = {
+					fishing_villages_2
+				}
+			}
+			district = {
+				type = church_of_the_theotokos_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+
+}
+####b_thebeshellas
+3730 = { #THEBESHELLAS
+	holding = city_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					civic_projects_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					fabric_market_2
+					merchant_lodging_houses_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_megara
+3731 = { #MEGARA
+	holding = church_holding
+	#Set as church_holding to have all 3 holding types
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_boeotia
+####b_levadia
+3728 = { #LEVADIA
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_boudounitsa
+3727 = { #BOUDOUNITSA
+	holding = none
+}
+####b_amfissa
+3729 = { #AMFISSA
+	holding = city_holding
+
+	866.1.1 = {
+		special_district_slot = hosios_loukas_district
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	910.1.1 = {
+		districts = {
+			district = {
+				type = hosios_loukas_district
+				level = 1
+			}
+		}
+	}
+	1000.1.1 = {
+		holding = church_holding
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = hosios_loukas_district
+				level = 1
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = hosios_loukas_district
+				level = 1
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_euboea
+####b_chalkis
+485 = { #CHALKIS
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fruit_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fruit_district
+				level = 4
+				buildings = {
+					drying_terraces_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fruit_district
+				level = 4
+				buildings = {
+					drying_terraces_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_skopelos
+3725 = { #SKOPELOS
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_oreoi
+3726 = { #OREOI
+	holding = none
+}
+##d_achaia
+###c_achaia
+####b_patras
+476 = { #PATRAS
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	552.1.1 = {
+		special_district_slot = patras_castle_district
+		districts = {
+			district = {
+				type = patras_castle_district
+				level = 1
+			}
+		}
+	}
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = patras_castle_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = port_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = patras_castle_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = patras_castle_district
+				level = 1
+			}
+
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+
+	}
+
+}
+####b_vostitsa
+3801 = { #VOSTITSA (Aigio)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					blacksmiths_forge_1
+				}
+			}
+		}
+	}
+
+}
+####b_andravida
+3737 = { #ANDRAVIDA
+	holding = none
+	#Unmentionned before 1205
+}
+####b_kalavryta
+3738 = { #KALAVRYTA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		#Existed some time in the Middle Age (unsure when exactly)
+		#Set as church_holding to have all 3 holding types
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_korinthos
+####b_corinth
+481 = { #CORINTH
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 1
+				buildings = {
+					castle_citadel_1
+				}
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 6
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+					burgage_plots_2
+				}
+			}
+		}
+
+	}
+
+}
+####b_nikli
+3732 = { #NIKLI (Tegea)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_granaries_1
+				}
+			}
+		}
+	}
+
+}
+####b_argos
+3798 = { #ARGOS
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_damala
+3799 = { #DAMALA (Troezen)
+	holding = church_holding
+	#Set as church_holding to have all 3 holding types
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_messenia
+####b_karytaina
+3733 = { #KARYTAINA
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = oil_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = oil_district
+				level = 3
+				buildings = {
+					minor_grazing_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = oil_district
+				level = 6
+				buildings = {
+					minor_grazing_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_arcadia
+3734 = { #ARCADIA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_kalamata
+3800 = { #KALAMATA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_modon
+477 = { #MODON
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_laconia
+####b_mistra
+3736 = { #MISTRA
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+	special_district_slot = despot_palace_district
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					fruit_gardens_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					fruit_gardens_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					ramparts_1
+				}
+			}
+		}
+	}
+
+}
+####b_monemvasia
+478 = { #MONEMVASIA
+	holding = city_holding
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					day_market_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+
+	}
+}
+####b_lacedaemonia
+3735 = { #LACEDAEMONIA
+	holding = castle_holding
+	867.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+}

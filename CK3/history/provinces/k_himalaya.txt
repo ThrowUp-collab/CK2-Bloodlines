@@ -1,0 +1,2379 @@
+﻿#k_himalaya
+##d_kurmanchal
+###c_garwhal
+####b_dehradun
+9087 = { #DEHRADUN
+	rite = vaishnavism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_uttarkashi
+9088 = { #UTTARKASHI
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_srinagar
+9089 = { #SRINAGAR
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					terrace_gardens_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_devalgarh
+9090 = { #DEVALGARH
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					stone_cutters_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kumaon
+####b_kartikeyapura
+9091 = { #KARTIKEYAPURA
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = hemp_district
+				level = 4
+				buildings = {
+					hemp_weaving_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_kali_kumaon
+####b_champawat
+9092 = { #CHAMPAWAT
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					spice_gardens_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+###c_kumaon
+####b_almora
+9093 = { #ALMORA
+	rite = vaishnavism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kali_kumaon
+####b_bhimtal
+9094 = { #BHIMTAL
+	rite = shaivism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_doti
+####b_doti
+9095 = { #DOTI
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+####b_godawari
+9096 = { #GODAWARI
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kumaon
+####b_askot
+9097 = { #ASKOT
+	rite = shaivism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_doti
+####b_baitadi
+9098 = { #BAITADI
+	rite = vaishnavism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_khasa
+###c_bajura
+####b_bajura
+9099 = { #BAJURA
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					military_elephant_compound_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+####b_simikot
+9100 = { #SIMIKOT
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_jumla
+####b_sinja
+9101 = { #SINJA
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+####b_jumla
+9102 = { #JUMLA
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_dullu
+9103 = { #DULLU
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_jagatipur
+####b_jagatipur
+9104 = { #JAGATIPUR
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					sacred_elephant_compound_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_gautamkot
+9105 = { #GAUTAMKOT
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_rukum
+9106 = { #RUKUM
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_dang
+####b_gulariya
+9107 = { #GULARIYA
+	rite = vaishnavism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_dang
+9108 = { #DANG
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = rice_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = rice_district
+				level = 4
+				buildings = {
+					rice_winery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+###c_lumbini
+####b_lumbini
+9109 = { #LUMBINI
+
+	# Misc
+	culture = nepali
+	rite = mahayana
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+####b_gulmi
+9110 = { #GULMI
+
+	# Misc
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kaski
+####b_kaski
+9111 = { #KASKI
+
+	# Misc
+	culture = nepali
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+					# ivory_labor_elephants_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_tanahun
+9112 = { #TANAHUN
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_gorkha
+9113 = { #GORKHA
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_limbuwan
+###c_khotang
+####b_dolakha
+9114 = { #DOLAKHA
+	rite = kiratism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_nepal
+###c_kathmandu
+####b_hetauda
+9115 = { #HETAUDA
+	rite = shaivism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_kathmandu
+9116 = { #KATHMANDU
+
+	# Misc
+	culture = nepali #Maithili-Newars
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+}
+###c_bhaktapur
+####b_bhaktapur
+9117 = { #BHAKTAPUR
+
+	# Misc
+	culture = nepali #Newar
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+					# rug_weaving_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+}
+###c_janakpur
+####b_janakpur
+9118 = { #JANAKPUR
+
+	# Misc
+	culture = nepali #Maithili
+	rite = vaishnavism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+##d_limbuwan
+###c_khotang
+####b_okhaldhunga
+9119 = { #OKHALDHUNGA
+	rite = kiratism
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_khotang
+9120 = { #KHOTANG
+
+	# Misc
+	culture = kirati
+	rite = kiratism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_yangwarok
+####b_bhojpur_tibet
+9121 = { #BHOJPUR_TIBET
+	rite = kiratism
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+##d_nepal
+###c_janakpur
+####b_rajbiraj
+9122 = { #RAJBIRAJ
+	rite = shaivism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kathmandu
+####b_bharatpur
+9123 = { #BHARATPUR
+	rite = shaivism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+##d_limbuwan
+###c_ilam
+####b_gograha
+9124 = { #GOGRAHA
+	rite = krishnaism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_ilam
+9125 = { #ILAM
+
+	# Misc
+	culture = kirati
+	rite = kiratism
+	rite = krishnaism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_yangwarok
+####b_dhankuta
+9126 = { #DHANKUTA
+	rite = kiratism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_ilam
+####b_panchthar
+9127 = { #PANCHTHAR
+	rite = kiratism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_nepal
+###c_kathmandu
+####b_kirtipur
+9130 = { #KIRTIPUR
+	rite = shaivism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_bhaktapur
+####b_lalitpur
+9131 = { #LALITPUR
+	rite = shaivism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_dhulikhel
+9132 = { #DHULIKHEL
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_limbuwan
+###c_yangwarok
+####b_yangwarok
+9136 = { #YANGWAROK
+
+	# Misc
+	culture = kirati
+	rite = kiratism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}

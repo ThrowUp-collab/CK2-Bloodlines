@@ -1,0 +1,239 @@
+﻿###MAPS REFERENCES
+#AAA : https://www.wdl.org/fr/item/11753/view/1/1/
+#BBB : https://www.wdl.org/fr/item/15037/view/1/1/
+#CCC : https://upload.wikimedia.org/wikipedia/commons/3/38/Zakaukazie-Turkestan1903.jpg
+
+#k_kipchak
+##d_semey
+###c_semey
+####b_semey
+7346 = { #SEMEY
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
+}
+####b_uba_KAZ
+7347 = { #UBA_KAZ
+	holding = none
+}
+####b_oskemen
+7348 = { #OSKEMEN (Ust-Kamenogorsk)
+	holding = none
+}
+###c_koksemey
+####b_ridder
+7349 = { #RIDDER
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1050.1.2 = {
+		culture = naiman
+		rite = nestorian
+	}
+}
+####b_bukhtarma
+7350 = { #BUKHTARMA
+	#Based on eponymous river
+	holding = none
+}
+####b_zyryan
+7351 = { #ZYRYAN (AKA Altai AKA Zyryanovsk)
+	holding = none
+}
+###c_kalbin
+####b_kalbin
+7342 = { #KALBIN
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_ayrtau
+7341 = { #AYRTAU (As "A�r-Taou" on map BBB, south-east of Semipalatinsk)
+	holding = none
+}
+###c_sasyk_kul
+####b_sasyk_kul
+7340 = { #SASYK_KUL (As "Sasyk Koul" on map BBB, south of Semipalatinsk)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_arkalyk_KAZe
+7336 = { #ARKALYK_KAZE ("Mts Arkalyk" on map BBB, south of Semipalatinsk)
+	holding = none
+}
+##d_jinghiz
+###c_jinghiz
+####b_jinghiz
+7332 = { #JINGHIZ ("Tchinghiz" mountains on map BBB, north of lake Balkhash)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_aljan
+7345 = { #ALJAN ("Mts Aldjan" on map BBB, between "Cha�ne Tchinghiz" & "Mts Kandygata�")
+	holding = none
+}
+###c_kandygatai
+####b_kandygatai
+7343 = { #KANDYGATAI (As "Mts Kandygata�" on map BBB, east of the "Cha�ne Tchinghiz")
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	#1066
+
+	#1178
+
+	1057.1.1 = {
+		holding = herder_holding
+	}
+	1166.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_altyn-kolekis
+7344 = { #ALTYN-KOLEKIS
+	holding = none
+}
+###c_tekar
+####b_tekar
+7355 = { #TEKAR (River Tekar on map BBB, south of Semipalatinsk, just east of "Mts Arkalyk")
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1166.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_chulak-terek
+7339 = { #CHULAK-TEREK (Lake "Tchoulak-Terek" on map BBB, north-east of "Cha�ne Tchingiz")
+	holding = none
+}
+##d_degelen
+###c_degelen
+####b_degelen
+7333 = { #DEGELEN (On map BBB, north-west of "Cha�ne Tchinghiz")
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_dogolan
+7319 = { #DOGOLAN (On map BBB, north of "Cha�ne Tchinghiz")
+	holding = none
+}
+###c_ak-taylak
+####b_ak-taylak
+7334 = { #AK-TAYLAK ("Mts Ak-Ta�liak" on map BBB, north of Degelen)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_mukhor
+7335 = { #MUKHOR (River Mukhor on map BBB, just west of Semipalatinsk)
+	holding = none
+}
+###c_arkat
+####b_arkat
+7338 = { #ARKAT ("Mts Arkat" on map BBB, east of "Cha�ne Tchingiz")
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_urta_tau
+7337 = { #URTA_TAU (As "Ourta Taou" on map BBB, north of "Cha�ne Tchingiz")
+	holding = none
+}
+##d_kentarlau (Plain of Kentarlau region, can be seen on map BBB)
+###c_kulan_uynak
+####b_bakanas
+7327 = { #BAKANAS
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_serek
+7328 = { #SEREK (On map BBB, just north of Ak-Tchekou)
+	holding = none
+}
+####b_akjeku
+7329 = { #AKJEKU ("Ak-Tchekou" on map BBB, north of lake Balkhash)
+	holding = none
+}
+###c_aigun
+####b_tulkulam
+7330 = { #TULKULAM ("Tulkoulam" on map BBB, north of lake Balkhash)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_kyzyl_kusku
+7331 = { #KYZYL_KUSKU (As "Kyxyl K�sk�" on map BBB, north of Tulkoulam)
+	holding = none
+}
+###c_jiren_suat
+####b_jiren_suat
+7324 = { #JIREN_SUAT (As "Mts Djiren Souat" on map BBB, just north of lake Balkash)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_kalmek-imel
+7325 = { #KALMEK-IMEL ("Mts Kalmek-Imel" on map BBB, north of lake Balkhash)
+	holding = none
+}
+####b_jorga
+7326 = { #JORGA (As "Djorga" on map BBB, north of "Mts Kalmek-Imel")
+	holding = none
+}
+####b_kokchetau
+7320 = { #KOKCHETAU ("Koktch�-Taou" on map BBB, north of "Djorga")
+	holding = none
+}
+###c_koi-bagar
+####b_koy-bagar
+7322 = { #KOY-BAGAR (On map BBB, as "Sopki Ko�-Bagar" north of lake Balkhash)
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_akcha-adyr
+7323 = { #AKCHA-ADYR (On map BBB, north of lake Balkhash)
+	holding = none
+}
+####b_jildi
+7321 = { #JILDI (As "Djildy" on map BBB, north of lake Balkhash and "Sopki Ko� Bagar")
+	holding = none
+}

@@ -1,0 +1,1522 @@
+﻿#k_finland
+##d_karelia
+###c_kakisalmi
+####b_rautu
+171 = { #RAUTU
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_kakisalmi
+172 = { #KAKISALMI
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+
+	1292.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+####b_koivisto
+173 = { #KOIVISTO
+
+	# History
+
+}
+###c_sortavala
+####b_sortavala
+174 = { #SORTAVALA
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
+
+	1292.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+##d_finland
+###c_nyland
+####b_porvoo
+175 = { #PORVOO
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1158.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+		#holding = castle_holding
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_espoo
+176 = { #ESPOO
+
+	# Misc
+
+	# History
+
+}
+####b_raseborg
+177 = { #RASEBORG
+
+	# Misc
+
+	# History
+
+}
+###c_finland
+####b_rikala
+178 = { #RIKALA
+	rite = finnish_pagan
+
+	# Misc
+
+	# History
+
+	1158.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_turku
+179 = { #TURKU
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1158.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+		#holding = castle_holding
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_rauma
+180 = { #RAUMA
+
+	# Misc
+
+	# History
+
+}
+##d_karelia
+###c_viipuri
+####b_parikkala
+181 = { #PARIKKALA
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_viipuri
+182 = { #VIIPURI
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
+
+	1292.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+##d_finland
+###c_satakunta
+####b_liinmaa
+183 = { #LIINMAA
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1158.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_telja
+184 = { #TELJA
+
+	# Misc
+
+
+	# History
+
+}
+####b_ulvila
+185 = { #ULVILA
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1158.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+		#holding = castle_holding
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_pirkkala
+186 = { #PIRKKALA
+
+	# Misc
+
+
+	# History
+
+}
+##d_karelia
+###c_viipuri
+####b_savitaipale
+187 = { #SAVITAIPALE
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+##d_savo
+###c_olavinlinna
+####b_mikkeli
+188 = { #MIKKELI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_sulkava
+189 = { #SULKAVA
+
+	# Misc
+
+
+	# History
+
+}
+####b_olavinlinna
+190 = { #OLAVINLINNA
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1292.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+##d_karelia
+###c_sortavala
+####b_kidila
+191 = { #KIDILA
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+###c_salinis
+####b_salinis
+192 = { #SALINIS
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_onega
+####b_aunus
+193 = { #AUNUS
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+###c_kontupohja
+####b_seesjarvi
+194 = { #SEESJARVI
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+###c_onega
+####b_onegaborg
+195 = { #ONEGABORG
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_soutjarvi
+196 = { #SOUTJARVI
+
+	# History
+
+}
+##d_finland
+###c_nyland
+####b_vehkalahti
+197 = { #VEHKALAHTI
+	rite = finnish_pagan
+
+	# Misc
+
+	# History
+
+	1158.1.1 = {
+		rite = roman_rite
+	}
+}
+##d_karelia
+###c_kontupohja
+####b_kontupohja
+198 = { #KONTUPOHJA
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_lizmajarvi
+199 = { #LIZMAJARVI
+
+	# History
+
+}
+###c_sortavala
+####b_tovajarvi
+200 = { #TOVAJARVI
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+###c_salinis
+####b_suojarvi
+201 = { #SUOJARVI
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+###c_kontupohja
+####b_vatselanjarvi
+202 = { #VATSELANJARVI
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+##d_savo
+###c_olavinlinna
+####b_suoparsaari
+203 = { #SUOPARSAARI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1292.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_tohmajarvi
+204 = { #TOHMAJARVI
+
+	# Misc
+
+
+	# History
+
+}
+##d_finland
+###c_tavasts
+####b_hameenlinna
+205 = { #HAMEENLINNA
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+####b_somero
+206 = { #SOMERO
+
+	# Misc
+
+
+	# History
+
+}
+##d_savo
+###c_sysma
+####b_sysma
+207 = { #SYSMA
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+##d_finland
+###c_tavasts
+####b_lahti
+208 = { #LAHTI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+##d_savo
+###c_sysma
+####b_paijala
+209 = { #PAIJALA
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+##d_pohjanmaa
+###c_pedersore
+####b_vuohijarvi
+210 = { #VUOHIJARVI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+##d_finland
+###c_messukyla
+####b_messukyla
+211 = { #MESSUKYLA
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1158.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+		#holding = castle_holding
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_ruovesi
+212 = { #RUOVESI
+
+	# Misc
+
+
+	# History
+
+}
+##d_pohjanmaa
+###c_mustasaari
+####b_mustasaari
+213 = { #MUSTASAARI
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+####b_merikarvia
+214 = { #MERIKARVIA
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_levanluhta
+215 = { #LEVANLUHTA
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+#k_sweden
+##d_svealand
+###c_aland
+####b_sund
+216 = { #SUND
+
+	# Misc
+	culture = norse
+	rite = norse_pagan
+
+	# History
+
+	1066.1.1 = {
+		culture = swedish
+	}
+	1085.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_jomala
+217 = { #JOMALA
+
+	# Misc
+
+	# History
+
+}
+#k_finland
+##d_karelia
+###c_viena
+####b_soma
+218 = { #SOMA
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+####b_kem
+219 = { #KEM
+
+	# Misc
+	culture = karelian
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				buildings = {
+					walrus_hunting_camp_1
+				}
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+				buildings = {
+					walrus_hunting_camp_2
+				}
+			}
+		}
+	}
+
+}
+##d_pohjanmaa
+###c_pedersore
+####b_pedersore
+442 = { #PEDERSORE
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		rite = roman_rite #Northern Crusades
+	}
+}
+###c_oulu
+####b_veteli
+443 = { #VETELI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_oulu
+444 = { #OULU
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		rite = roman_rite #Northern Crusades
+	}
+}
+####b_liminka
+445 = { #LIMINKA
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+
+	}
+}
+####b_puolanka
+446 = { #PUOLANKA
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+}
+##d_savo
+###c_sysma
+####b_konnevesi
+447 = { #KONNEVESI
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+###c_pielinen
+####b_keitele
+448 = { #KEITELE
+	rite = finnish_pagan
+
+	# Misc
+
+
+	# History
+
+	1250.1.1 = {
+		rite = roman_rite
+	}
+}
+####b_pielinen
+449 = { #PIELINEN
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+		}
+	}
+
+	1250.1.1 = {
+		#Northern Crusades
+		rite = roman_rite
+	}
+}
+##d_pohjanmaa
+###c_kainuu
+####b_kajaani
+450 = { #KAJAANI
+
+	# Misc
+	culture = finnish
+	rite = finnish_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1250.1.1 = {
+		rite = roman_rite #Northern Crusades
+	}
+}
+####b_nuokkijarvi
+451 = { #NUOKKIJARVI
+
+	# Misc
+
+
+	holding = none
+
+	# History
+
+	1178.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+}
+##d_karelia
+###c_viena
+####b_tungut
+452 = { #TUNGUT
+
+	# History
+
+	1150.1.1 = {
+		rite = slavic_rite
+	}
+}
+####b_kuusema
+453 = { #KUUSEMA
+
+	# History
+
+}

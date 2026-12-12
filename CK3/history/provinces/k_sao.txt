@@ -1,0 +1,843 @@
+﻿#k_sao
+##d_baguirmi
+###c_baguirmi
+####b_baguirmi-west
+6804 = { #BAGUIRMI-WEST
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_baguirmi
+6805 = { #BAGUIRMI
+
+	# Misc
+
+	# History
+}
+####b_massenya
+6806 = { #MASSENYA
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_biddiri
+6807 = { #BIDDIRI
+
+	# Misc
+
+	# History
+}
+###c_barma
+####b_dam_barma
+6808 = { #DAM_BARMA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_barma2
+6809 = { #BARMA2
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+}
+###c_banre
+####b_migri
+6810 = { #MIGRI
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_banre
+6811 = { #BANRE
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_logone-birni
+6812 = { #LOGONE-BIRNI
+
+	# Misc
+
+	# History
+}
+##d_wandala
+###c_kotoko
+####b_makari
+6813 = { #MAKARI
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					small_rice_paddies_1
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_ngala
+6814 = { #NGALA
+
+	# Misc
+
+	# History
+}
+###c_wandala
+####b_bama
+6815 = { #BAMA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_kotoko
+####b_kousseri
+6816 = { #KOUSSERI
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_wandala
+####b_duolo
+6817 = { #DUOLO
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_diamare
+####b_bogo
+6818 = { #BOGO
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_mindif
+6819 = { #MINDIF
+
+	# Misc
+
+	# History
+}
+####b_kalfou
+6820 = { #KALFOU
+
+	# Misc
+
+	# History
+}
+###c_wandala
+####b_dagwamba
+6821 = { #DAGWAMBA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_garoua
+####b_garoua
+6823 = { #GAROUA
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_bibemi
+6824 = { #BIBEMI
+
+	# Misc
+
+	# History
+}
+###c_diamare
+####b_bindir
+6825 = { #BINDIR
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_garoua
+####b_babur
+6827 = { #BABUR
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_kera
+####b_kera
+6828 = { #KERA
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = hemp_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_diamare
+####b_gizey
+6829 = { #GIZEY
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_kera
+####b_marba
+6830 = { #MARBA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_ngambay
+6831 = { #NGAMBAY
+
+	# Misc
+
+	# History
+}
+##d_baguirmi
+###c_kuku
+####b_kim
+6832 = { #KIM
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_tumak
+####b_miltou
+6833 = { #MILTOU
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_kuku
+####b_kwang
+6834 = { #KWANG
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cotton_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cotton_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cotton_district
+			}
+		}
+	}
+
+}
+###c_masa
+####b_masa
+6835 = { #MASA
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_mbara
+6836 = { #MBARA
+
+	# Misc
+
+	# History
+}
+####b_lafana
+6837 = { #LAFANA
+
+	# Misc
+
+	# History
+}
+###c_kuku
+####b_bousso
+6838 = { #BOUSSO
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+###c_tumak
+####b_tumak
+6839 = { #TUMAK
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+		}
+	}
+
+}
+####b_sumray
+6840 = { #SUMRAY
+
+	# Misc
+
+	# History
+}
+####b_niellim
+6841 = { #NIELLIM
+
+	# Misc
+
+	# History
+}
+##d_salamat
+###c_dar_rashid
+####b_boa
+6842 = { #BOA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+##d_baguirmi
+###c_barma
+####b_sarwa
+6843 = { #SARWA
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+##d_salamat
+###c_dar_rashid
+####b_melfi_sao
+6844 = { #MELFI_SAO
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_dar_rashid
+6857 = { #DAR_RASHID
+
+	# Misc
+	culture = sao
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+###c_salamat
+####b_iro
+6858 = { #IRO
+	rite = west_african_bori_pagan
+
+	# Misc
+
+	# History
+}
+####b_salamat
+6859 = { #SALAMAT
+
+	# Misc
+	culture = zaghawa
+	rite = west_african_bori_pagan
+
+	holding = tribal_holding
+
+	# History
+	#1097.1.1 = { religion = sunni }
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+}

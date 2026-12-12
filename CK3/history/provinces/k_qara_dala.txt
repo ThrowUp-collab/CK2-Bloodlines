@@ -1,0 +1,200 @@
+﻿###MAPS REFERENCES
+#AAA : https://www.wdl.org/fr/item/11753/view/1/1/
+#BBB : https://www.wdl.org/fr/item/15037/view/1/1/
+#CCC : https://upload.wikimedia.org/wikipedia/commons/3/38/Zakaukazie-Turkestan1903.jpg
+#DDD : https://www.wdl.org/fr/item/11775/view/1/1/
+
+#k_qara_dala
+##d_atbasar
+###c_atbasar
+####b_atbasar
+7038 = { #ATBASAR
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_chargaldzin
+7039 = { #CHARGALDZIN
+	#On map DDD, as "Dzargain-agaezj" (rough translation)
+	holding = none
+}
+###c_jangyztau
+####b_jangyztau
+7357 = { #JANGYZTAU
+	#As "Djangyz Taou" on map BBB, north of Atbasar, latitude 49�
+	culture = kimek
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1032.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_burluk
+7358 = { #BURLUK
+	#Mostly placeholder
+	holding = none
+}
+###c_kafa
+####b_kafa
+7036 = { #KAFA
+	#Mostly placeholder
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1176.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_kokchetav
+7037 = { #KOKCHETAV
+	holding = none
+}
+##d_kurgan
+###c_kurgan
+####b_kurgan
+895 = { #KURGAN (city Kurgan from Kurgan Oblast)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_ukavskaya
+5890 = { #UKAVSKAYA
+	#Mostly placeholder
+	holding = none
+}
+####b_baklansky
+5891 = { #BAKLANSKY
+	#Mostly placeholder
+	holding = none
+}
+###c_sabakyul
+####b_sabakyul
+5892 = { #SABAKYUL
+	#Can be found on map on Bolghar settlements
+	culture = bashkir
+	rite = tengri_pagan
+	holding = herder_holding
+
+	886.2.16 = {
+		holding = nomad_holding
+	}
+}
+####b_tobol_bis
+5895 = { #TOBOL_BIS
+	#Named after Tobol river on map BBB, the river flows through "Koustana�"
+	holding = none
+}
+###c_kostanay
+####b_kostanay
+5893 = { #KOSTANAY (Koustana)
+	culture = bashkir
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1047.2.5 = {
+		holding = herder_holding
+	}
+	1072.7.16 = {
+		holding = nomad_holding
+	}
+}
+####b_ore
+5894 = { #ORE
+	#Mostly placeholder
+	holding = none
+}
+##d_kush-murun
+###c_kush-murun
+####b_kush-murun
+7025 = { #KUSH-MURUN
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_auliekol
+7024 = { #AULIEKOL
+	holding = none
+}
+####b_kamichly_kul
+7253 = { #KAMICHLY_KUL
+	#Lake "Kamychly Koul" on map BBB, south-west of "Koustana�"
+	holding = none
+}
+###c_abugan
+####b_abugan
+7356 = { #ABUGAN
+	#Mostly placeholder
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_skramlrak
+7022 = { #SKRAMLRAK
+	#Mostly placeholder
+	holding = none
+}
+###c_karasu
+####b_karasu
+7026 = { #KARASU
+	culture = kimek
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1059.7.28 = {
+		holding = nomad_holding
+	}
+}
+####b_kak
+7023 = { #KAK
+	#Mostly placeholder
+	holding = none
+}
+##d_tobol-ishim
+###c_petropavl
+####b_petropavl
+7035 = { #PETROPAVL
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+}
+####b_uktuz
+7019 = { #UKTUZ
+	holding = none
+}
+####b_mamlyutka
+7021 = { #MAMLYUTKA
+	holding = none
+}
+###c_vargashi
+####b_vargashi
+7020 = { #VARGASHI
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1045.5.26 = {
+		holding = herder_holding
+	}
+	1088.2.13 = {
+		holding = nomad_holding
+	}
+}
+####b_mostovskoye
+7018 = { #MOSTOVSKOYE
+	#Small settlement north of Vargashi
+	holding = none
+}
+####b_shchuchye
+7058 = { #SHCHUCHYE
+	holding = none
+}

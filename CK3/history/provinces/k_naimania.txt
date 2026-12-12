@@ -1,0 +1,514 @@
+﻿# Many of the duchies, counties & baronies are named after geographical features and overall regions
+# The vast majority of cities are fairly modern, at the very least from Renaissance era
+
+#vrkhangai region
+#k_naimania
+##d_ovorkhangai
+###c_tovkhon
+####b_tovkhon
+7573 = { #TOVKHON
+	#Monastery established in the XVIIth century
+	culture = kerait
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_guchin_us
+7571 = { #GUCHIN_US
+	#Provincial district
+	holding = none
+}
+####b_avraikheer
+7572 = { #AVRAIKHEER
+	#Local settlement
+	holding = none
+}
+####b_khuisiin_naiman_nuur
+7567 = { #KHUISIIN_NAIMAN_NUUR
+	#Named after local lake
+	holding = none
+}
+###c_ongi
+####b_ongi
+7570 = { #ONGI
+	#XVIIth century monasteries
+	culture = kerait
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_taatsiin_tsagaan
+7568 = { #TAATSIIN_TSAGAAN
+	#Named after local lake
+	holding = none
+}
+####b_myangan_yamaat
+7569 = { #MYANGAN_YAMAAT
+	#Named after local mountain
+	holding = none
+}
+###c_ikh_bogd
+####b_ikh_bogd
+1456 = { #IKH_BOGD
+	#Named after local mountain
+	culture = kerait
+	rite = tengri_pagan
+	holding = herder_holding
+
+	885.6.13 = {
+		holding = nomad_holding
+	}
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_tuin
+7565 = { #TUIN
+	#Named after local river
+	holding = none
+}
+####b_orog
+7566 = { #OROG
+	#Named after local lake
+	holding = none
+}
+###c_bombogor
+####b_bombogor
+7562 = { #BOMBOGOR
+	#Provincial district
+	culture = kerait
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_boon_tsagaan
+7563 = { #BOON_TSAGAAN
+	#Named after local lake
+	holding = none
+}
+####b_khutag
+7564 = { #KHUTAG
+	#Named after local lake
+	holding = none
+}
+###c_khasagt_khairkhan
+####b_khasagt_khairkhan
+7559 = { #KHASAGT_KHAIRKHAN
+	culture = kerait
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+	1171.10.12 = {
+		holding = herder_holding
+	}
+	1180.1.6 = {
+		holding = nomad_holding
+	}
+}
+####b_gegeen
+7560 = { #GEGEEN
+	#Named after local lake
+	holding = none
+}
+####b_taigan
+7561 = { #TAIGAN
+	#Named after local lake
+	holding = none
+}
+###c_gobi_gurvan_saikhan
+####b_gobi_gashunn
+12563 = { #GOBI_GASHUNN
+	culture = kerait
+	rite = nestorian
+	holding = nomad_holding
+
+}
+####b_gobi_gurvan_saikhan
+12562 = { #GOBI_GURVAN_SAIKHAN
+	holding = none
+}
+####b_gobi_khatan_suudal
+12561 = { #GOBI_KHATAN_SUUDAL
+	holding = none
+}
+##d_arkhangai
+###c_tarvagatai
+####b_tarvagatai
+1458 = { #TARVAGATAI
+	#Named after local mountain
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_galt
+7581 = { #GALT
+	#Provincial district
+	holding = none
+}
+####b_tariat
+7582 = { #TARIAT
+	#Named after local lake
+	holding = none
+}
+###c_oigon
+####b_oigon
+7574 = { #OIGON
+	#Named after local lake
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_tsetsen_khairkhan
+7577 = { #TSETSEN_KHAIRKHAN
+	#Named after local mountain
+	holding = none
+}
+###c_telmen
+####b_telmen
+7575 = { #TELMEN
+	#Named after local lake
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_ikh_uul
+7576 = { #IKH_UUL
+	#Provincial district
+	holding = none
+}
+##d_zavkhan
+###c_uliastai
+####b_uliastai
+7579 = { #ULIASTAI
+	#Local settlement
+	culture = mongol
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_ulaagchiin_khar
+7578 = { #ULAAGCHIIN_KHAR
+	#Named after local lake
+	holding = none
+}
+####b_otgontenger
+7580 = { #OTGONTENGER
+	#Named after local mountain
+	holding = none
+}
+##d_khovsgol
+###c_darkhad_valley
+####b_darkhad
+7588 = { #DARKHAD
+	#Named after the local Darkhad valley
+	culture = oirat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_khoridol_saridag
+7589 = { #KHORIDOL_SARIDAG
+	#Named after local mountain
+	holding = none
+}
+####b_tsagaanuur
+1455 = { #TSAGAANUUR
+	#Named after local lake
+	holding = none
+}
+###c_tomorbulag
+####b_tomorbulag
+7585 = { #TOMORBULAG
+	#Provincial district
+	culture = oirat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1060.2.25 = {
+		holding = herder_holding
+	}
+	1094.8.15 = {
+		holding = nomad_holding
+	}
+}
+####b_karates
+7583 = { #KARATES
+	#Entirely fictional
+	holding = none
+}
+####b_sangiin_dalai
+7584 = { #SANGIIN_DALAI
+	#Named after local lake
+	holding = none
+}
+###c_ulantaiga
+####b_dood_tsagaan_nuur
+7586 = { #DOOD_TSAGAAN_NUUR
+	#Named after local lake
+	culture = oirat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_ulaantaiga
+7587 = { #ULAANTAIGA
+	#Named after local mountain
+	holding = none
+}
+##d_gobi_altai
+###c_tseel
+####b_tseel
+7592 = { #TSEEL
+	#Provincial district
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_alag_khairkhan
+7591 = { #ALAG_KHAIRKHAN
+	#Named after local mountain
+	holding = none
+}
+####b_aj_bogd
+1453 = { #AJ_BOGD
+	#Named after local mountain
+	holding = none
+}
+###c_sharga
+####b_sharga
+1450 = { #SHARGA
+	#Provincial district
+	culture = naiman
+	rite = tengri_pagan
+	holding = herder_holding
+
+	884.5.12 = {
+		holding = nomad_holding
+	}
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_bumbag_hayrhan_uul
+7590 = { #BUMBAG_HAYRHAN_UUL
+	#Named after local mountain
+	holding = none
+}
+###c_zarman
+####b_nutsgen_uul
+7593 = { #NUTSGEN_UUL
+	#Entirely fictional
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_eej_khairkhan
+7594 = { #EEJ_KHAIRKHAN
+	#Named after local mountain
+	holding = none
+}
+####b_zarman
+7595 = { #ZARMAN
+	holding = none
+}
+##d_ubsunur_hollow
+###c_uvs_nuur
+####b_uvs_nuur
+7596 = { #UVS_NUUR
+	#Named after local lake
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1172.4.4 = {
+		holding = herder_holding
+	}
+}
+####b_khan_khokhii
+7603 = { #KHAN_KHOKHII
+	#Named after local mountain
+	holding = none
+}
+####b_khan_huhiin
+7604 = { #KHAN_HUHIIN
+	#Named after local mountain
+	holding = none
+}
+###c_ulaangom
+####b_ulaangom
+7597 = { #ULAANGOM
+	#Local city
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_turgen
+7598 = { #TURGEN
+	#Named after local mountain
+	holding = none
+}
+####b_khyarhgas
+7599 = { #KHYARHGAS
+	#Named after local lake
+	holding = none
+}
+###c_tesiin_gol
+####b_tesiin_gol
+7600 = { #TESIIN_GOL
+	#Named after local mountain
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1092.7.18 = {
+		holding = nomad_holding
+	}
+	1172.4.4 = {
+		holding = herder_holding
+	}
+}
+####b_bayan_UVS
+7601 = { #BAYAN_UVS
+	#Named after local lake
+	holding = none
+}
+####b_altan_els
+7602 = { #ALTAN_ELS
+	#Named after local desert
+	holding = none
+}
+##d_zavkhan
+###c_urgamal
+####b_airag
+7605 = { #AIRAG
+	#Named after local lake
+	culture = mongol
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_urgamal
+7606 = { #URGAMAL
+	#Provincial district
+	holding = none
+}
+####b_setsen_sart
+7607 = { #SETSEN_SART
+	#Named after local mountain
+	holding = none
+}
+###c_khar_us
+####b_khar_us
+7610 = { #KHAR_US
+	#Named after local lake
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_durgun
+7608 = { #DURGUN
+	#Named after local lake
+	holding = none
+}
+####b_elsen_tasarkhai
+7609 = { #ELSEN_TASARKHAI
+	#Named after local desert
+	holding = none
+}
+##d_khovd
+###c_harhiraa
+####b_achit_nuur
+7611 = { #ACHIT_NUUR
+	#Named after local lake
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1020.1.2 = {
+		rite = nestorian
+	}
+}
+####b_tsagan_shibetu
+7612 = { #TSAGAN_SHIBETU
+	#Named after local mountain
+	holding = none
+}
+####b_turgen_uul
+7613 = { #TURGEN_UUL
+	#Named after local mountain
+	holding = none
+}
+###c_tsambagarau
+####b_tsambagarau
+7615 = { #TSAMBAGARAU
+	#Named after local mountain
+	culture = naiman
+	rite = tengri_pagan
+	holding = herder_holding
+
+	884.5.12 = {
+		holding = nomad_holding
+	}
+	1020.1.2 = {
+		rite = nestorian
+	}
+	1176.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_tal_tugal
+7614 = { #TAL_TUGAL
+	#Named after local lakes
+	holding = none
+}
+####b_munkh_khairkhan
+7616 = { #MUNKH_KHAIRKHAN
+	#Named after local mountain
+	holding = none
+}

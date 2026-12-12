@@ -1,0 +1,364 @@
+﻿###MAPS REFERENCES
+#AAA : https://www.wdl.org/fr/item/11753/view/1/1/
+#BBB : https://www.wdl.org/fr/item/15037/view/1/1/
+#CCC : https://upload.wikimedia.org/wikipedia/commons/3/38/Zakaukazie-Turkestan1903.jpg
+#DDD : https://www.wdl.org/fr/item/11775/view/1/1/
+
+#k_cuman
+##d_turgay (Aqturgay)
+###c_turgay
+####b_turgay
+1273 = { #TURGAY (As "Tourga�" on map BBB, north-east of Aral Sea)
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1175.1.2 = {
+		holding = nomad_holding
+	}
+}
+####b_jaman_akkul
+7260 = { #JAMAN_AKKUL (As "Djaman Ak Koul" on map BBB, south of "Tourga�")
+	holding = none
+}
+###c_chumkar_kia
+####b_chumkar_kia
+7261 = { #CHUMKAR_KIA (As "Choumkar Kia" on map BBB, between Aral Sea & "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1039.2.22 = {
+		holding = nomad_holding
+	}
+}
+####b_tusum_kum
+7259 = { #TUSUM_KUM (As "Tousoum Koum", on map BBB, south-west of "Tourga�")
+	holding = none
+}
+###c_tumar
+####b_tumar
+7256 = { #TUMAR (As "Toumar", on map BBB, between "Tourga�" and "Irgiz")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+}
+####b_tibis_sor
+7254 = { #TIBIS_SOR (On map BBB, west-north-west of "Tourga�")
+	holding = none
+}
+####b_kyzyl_yar
+7255 = { #KYZYL_YAR (As "Kyxyk-Iar", on map BBB, just north weast of Irgiz)
+	holding = none
+}
+###c_murun_tomis
+####b_murun_tomis
+7257 = { #MURUN_TOMIS (As "L. Kos Mouroun Tomis", on map BBB, just west of "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1039.2.22 = {
+		holding = nomad_holding
+	}
+}
+####b_tatyr_kul
+7258 = { #TATYR_KUL (As "Tatyr Koul", on map BBB, north of "Tourga�")
+	holding = none
+}
+##d_kokturgay
+###c_jilali
+####b_jilali
+7263 = { #JILALI (River "Djilali" on map BBB, between "Tourga�" and "Djana� Tchekou")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1175.1.2 = {
+		holding = nomad_holding
+	}
+}
+####b_janai_cheku
+7262 = { #JANAI_CHEKU (As "Djana� Tchekou", on map BBB, south of "Tourga�")
+	holding = none
+}
+###c_achu
+####b_achu
+7267 = { #ACHU (River "Achou" or "Achou Chouchan" on map BBB, south-east of "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_kyzyl_cheku
+7268 = { #KYZYL_CHEKU (As "Kyzyl Tchekou", on map BBB, south-east of "Tourga�")
+	holding = none
+}
+###c_ulu_jitanjik
+####b_ulu_jitanjik
+7266 = { #ULU_JITANJIK (River "Oulou Djitantchik" on map BBB, south-east of "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1175.1.2 = {
+		holding = nomad_holding
+	}
+}
+####b_karalbak
+7264 = { #KARALBAK (On map BBB, just south of "Tourga�")
+	holding = none
+}
+####b_sor_kuduk
+7265 = { #SOR_KUDUK (As "Sor Koudouk" on map BBB, east of "Tourga�")
+	holding = none
+}
+##d_saryarka (Qarasaryarka)
+###c_teniz
+####b_karu_samys
+7042 = { #KARU_SAMYS (Lake "Karaou Samys", south-east of lake Teniz)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kokjetau
+7278 = { #KOKJETAU
+	#NOT modern Kokshetau
+	holding = none
+}
+####b_koja_kul
+7280 = { #KOJA_KUL (Lake "Koja Koul" on map BBB, just north of lake Teniz)
+	holding = none
+}
+####b_nura
+7281 = { #NURA (River "Noura" on map BBB, just east of lake Teniz)
+	holding = none
+}
+###c_qyzylteniz
+####b_chubar_kul
+7277 = { #CHUBAR_KUL (Lake "Tchoubar Koul" on map BBB just south-west of lake Teniz)
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kimek
+	}
+}
+####b_konek
+7284 = { #KONEK (Mount Konek, on map BBB, just south-east of lake Teniz)
+	holding = none
+}
+####b_jaksy_kyzy_kurt
+7285 = { #JAKSY_KYZY_KURT (As "Djasky Kyzy Kourt" on map BBB, south-east of lake Teniz)
+	holding = none
+}
+###c_kaska
+####b_kaska
+7274 = { #KASKA (Lake Kaska on map BBB, north-west of lake Teniz)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_junkur_kul
+7279 = { #JUNKUR_KUL (Lake "tchounkour-Koul" north of lake Teniz)
+	holding = none
+}
+###c_togotai
+####b_kaptadyr
+7275 = { #KAPTADYR (as "Kaptadyrsko�" on map BBB, south-west of lake Teniz)
+	culture = cuman
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		culture = kimek
+	}
+}
+####b_ajutasty
+7273 = { #AJUTASTY (River Achoutastai on map BBB, between "Tourga�" and lake Teniz)
+	holding = none
+}
+##d_qyzylsaryarka
+###c_eghiz_kara
+####b_eghiz_kala
+7282 = { #EGHIZ_KALA (On map BBB, south of lake Teniz)
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kimek
+	}
+	1199.6.23 = {
+		holding = herder_holding
+	}
+}
+####b_terekti
+1433 = { #TEREKTI (Mountains Terekty on map BBB, south of lake Teniz)
+	holding = none
+}
+####b_kara_sor
+7283 = { #KARA_SOR (On map BBB, south of lake Teniz, between Eghiz Kara & Mts Terekty)
+	holding = none
+}
+###c_ulytau
+####b_ulytau
+7272 = { #ULYTAU (As "Oulou Taou" mountains on map BBB, south-east of "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+}
+####b_tamdins
+7271 = { #TAMDINS (As "Tamdinsko�", just north of "Oulou Taou" mountains)
+	holding = none
+}
+####b_jaman_arganaty
+7276 = { #JAMAN_ARGANATY (As "Djaman Arganaty", on map BBB, south-west of lake Teniz)
+	holding = none
+}
+###c_jilanjik
+####b_jilanjik
+7270 = { #JILANJIK (Mountains "Djilantchik" south-east of "Tourga�")
+	culture = cuman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = kipchak
+	}
+}
+####b_tuzdyn
+7269 = { #TUZDYN (As "Touzdyn", between "Tourga�" and "Oulou Taou")
+	holding = none
+}
+##d_kazakh
+###c_astana
+####b_astana
+1435 = { #ASTANA (Nur-Sultan)
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1032.1.1 = {
+		holding = herder_holding
+	}
+	1169.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_erementau
+7041 = { #EREMENTAU
+	holding = none
+}
+####b_dombraly
+7359 = { #DOMBRALY (Dombyraly)
+	holding = none
+}
+###c_astrakhanka
+####b_astrakhanka
+7040 = { #ASTRAKHANKA
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1032.1.1 = {
+		holding = herder_holding
+	}
+	1169.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_bulandy
+7288 = { #BULANDY
+	holding = none
+}
+###c_shchuchinsk
+####b_shchuchinsk
+7059 = { #SHCHUCHINSK
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1032.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_koksengrisor
+7060 = { #KOKSENGRISOR ("Kok Sengir Sor" on map BBB, between Omsk and "Boulandy")
+	holding = none
+}
+####b_seletyteniz
+7061 = { #SELETYTENIZ ("Selety Dengiz" on map BBB, south of Omsk)
+	holding = none
+}
+###c_teke
+####b_teke
+7062 = { #TEKE (Lake Teke on map BBB, south of Omsk)
+	culture = laktan
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1042.8.13 = {
+		holding = herder_holding
+	}
+	1097.1.14 = {
+		holding = nomad_holding
+	}
+}
+####b_ertis
+7063 = { #ERTIS
+	#Mostly placeholder
+	holding = none
+}
+####b_karaoba
+7064 = { #KARAOBA
+	#Mostly placeholder
+	holding = none
+}

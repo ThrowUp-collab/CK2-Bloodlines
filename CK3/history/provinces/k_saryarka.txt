@@ -1,0 +1,284 @@
+﻿###MAPS REFERENCES
+#AAA : https://www.wdl.org/fr/item/11753/view/1/1/
+#BBB : https://www.wdl.org/fr/item/15037/view/1/1/
+#CCC : https://upload.wikimedia.org/wikipedia/commons/3/38/Zakaukazie-Turkestan1903.jpg
+
+#k_saryarka
+##d_karkaraly
+###c_karkaraly
+####b_karkaraly
+1434 = { #KARKARALY
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kent_KAZ
+7307 = { #KENT_KAZ
+	#As "Mts Kent" on map BBB, between lake Balkhash and "Karkaralinsk"
+	holding = none
+}
+####b_edrei
+7318 = { #EDREI
+	#As "Mts Edre�" on map BBB, north-east of "Karkaralinsk"
+	holding = none
+}
+###c_uch_katyn
+####b_uch_katyn
+7297 = { #UCH_KATYN
+	#As "Mts Outch Katyn" on map BBB, north of "Karkaralinsk"
+	culture = kimek
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1148.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_bol_agach
+7296 = { #BOL_AGACH
+	#As "Mts Bol Agatch" on map BBB, north-west of "Karkaralinsk"
+	holding = none
+}
+###c_nurtay
+####b_nurtay
+7305 = { #NURTAY
+	#As "Nourta�" on map BBB, north of Balkhash, west of "Djildy"
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_kyzyl_ray
+7306 = { #KYZYL_RAY
+	#As "Mts Kyzyl Ra�" on map BBB, north of Balkhash and "Djildy"
+	holding = none
+}
+####b_kara_urunkay
+7317 = { #KARA_URUNKAY
+	#As "Mts Kara-Ourounka�" on map BBB, north of Balkhash and west of "Sopki Ko�-Bagar"
+	holding = none
+}
+##d_tokumbay
+###c_tokumbay
+####b_tokumbay
+7304 = { #TOKUMBAY
+	#As "Tokoumba�" on map BBB, north of lake Balkhash
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1032.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_mautan_tas
+7303 = { #MAUTAN_TAS
+	#As "Maoutan-Tas" on map BBB, south of "Karkaralinsk"
+	holding = none
+}
+###c_arkalyk
+####b_arkalyk
+7300 = { #ARKALYK
+	#As "Mts Arkalyk" on map BBB, coordinates 46�;68�
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_bugaly
+7301 = { #BUGALY
+	#As "Mts Bougaly" on map BBB, coordinates 46�;69�
+	holding = none
+}
+###c_kulan_utmas
+####b_kulan_utmas
+7287 = { #KULAN_UTMAS
+	#As "Koulan Outmas" on map BBB, south-west of Karabas
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1032.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_sopak_sor
+7286 = { #SOPAK_SOR
+	#River "Sopak Sor" on map BBB, west of Karabas
+	holding = none
+}
+##d_karabas
+###c_karabas
+####b_karabas
+7299 = { #KARABAS
+	#On map BBB, west of "Karkaralinsk"
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_sokur
+7298 = { #SOKUR
+	#River "Sokour" on map BBB, just north of Karabas
+	holding = none
+}
+####b_altyn_su
+7302 = { #ALTYN_SU
+	#River "Altyn Sou" on map BBB, just east of Karabas
+	holding = none
+}
+###c_jasky_kart
+####b_jasky_kart
+7290 = { #JASKY_KART
+	#As "Djasky Kart" on map BBB, north-west of Karabas
+	culture = kimek
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1170.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_ak_tasty
+7289 = { #AK_TASTY
+	#On map BBB, north-west of Karabas
+	holding = none
+}
+###c_ku_jeku
+####b_ku_jeku
+7294 = { #KU_JEKU
+	#As "Kouou-Tchekou" on map BBB, north of Karabas
+	culture = kimek
+	rite = tengri_pagan
+	holding = herder_holding
+
+}
+####b_juzbay
+7291 = { #JUZBAY
+	#As "Mts Tchouzba�" on map BBB, north-west of Karabas
+	holding = none
+}
+###c_uliuty
+####b_uliuty
+7293 = { #ULIUTY
+	#As "Ouliouty" on map BBB, north-west of "Karkaralinsk"
+	culture = kimek
+	rite = tengri_pagan
+	holding = herder_holding
+
+}
+####b_ulenty
+7292 = { #ULENTY
+	#River "Oulenty" on map BBB", along the green border, west of "Ouliouty"
+	holding = none
+}
+####b_bayan_aulska
+7295 = { #BAYAN_AULSKA
+	#As "Ba�an-Aoulska�a" on map BBB, south of "Ouliouty"
+	holding = none
+}
+##d_betpa
+###c_betpa
+####b_betpa
+7310 = { #BETPA
+	#On map BBB, coordinates 45�;66�
+	culture = kipchak
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_bos-tau
+7308 = { #BOS-TAU
+	#On map BBB, north-west of Betpa
+	holding = none
+}
+####b_tokobay
+7309 = { #TOKOBAY
+	#As "Tokoba�" on map BBB, north-west of Betpa
+	holding = none
+}
+###c_manaka
+####b_manaka
+7311 = { #MANAKA
+	#River "Manaka" on map BBB, north of Betpa
+	culture = kipchak
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1032.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_kuntun_kul
+7312 = { #KUNTUN_KUL
+	#Lake "kontoun Koul" on map BBB, north-east of Betpa
+	holding = none
+}
+###c_targyl
+####b_targyl
+7316 = { #TARGYL
+	#On map BBB, on the north-west coast of lake Balkhash
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+}
+####b_baykara
+7315 = { #BAYKARA
+	#As "Ba� Kara" on map BBB, west of lake Balkhash
+	holding = none
+}
+###c_bulat
+####b_bulat
+7314 = { #BULAT
+	#As "Mt Boulat" on map BBB, west of Targyl
+	culture = kipchak
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.1 = {
+		culture = kimek
+	}
+	1177.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_asaybay
+7313 = { #ASAYBAY
+	#River "Asa�ba�" on map BBB, north-west of lake Balkhash
+	holding = none
+}

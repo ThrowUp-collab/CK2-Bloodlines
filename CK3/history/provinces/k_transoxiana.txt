@@ -1,0 +1,5040 @@
+﻿#k_transoxiana
+##d_soghd ###################################
+###c_bukhara
+####b_bukhara
+4394 = { #BUKHARA
+	culture = sogdian
+	rite = hanafi
+	holding = castle_holding
+
+	450.1.1 = {
+		districts = {
+			district = {
+				type = ark_of_bukhara_01_district
+				level = 1
+			}
+		}
+	}
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_citadel_1
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = ark_of_bukhara_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = temple_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = household_district
+				level = 2
+				buildings = {
+					royal_great_hall_1
+				}
+			}
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					minor_grain_farms_1
+				}
+			}
+			district = {
+				type = ark_of_bukhara_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_2
+					noble_townhouses_2
+					suburb_2
+					cereal_stockpile_2
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		province_size = 7
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_3
+					castle_great_hall_2
+					castle_citadel_3
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 6
+				buildings = {
+					minor_grain_farms_2
+				}
+			}
+			district = {
+				type = ark_of_bukhara_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_3
+					gatehouses_3
+					ceremony_office_3
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_3
+					burgage_plots_3
+					noble_townhouses_3
+					suburb_3
+					cereal_stockpile_3
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					market_court_3
+					wholesale_market_3
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+				buildings = {
+					guild_parchment_workshop_3
+					blacksmiths_guild_3
+				}
+			}
+		}
+
+	}
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_varakhsha
+4395 = { #VARAKHSHA
+	holding = none
+	#Destroyed during the muslim conquest
+}
+####b_ramitan
+4396 = { #RAMITAN
+	holding = city_holding
+	#Ancient big centre
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					blacksmiths_forge_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					blacksmiths_forge_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+####b_ghujduvan
+4397 = { #GHUJDUVAN
+	holding = church_holding
+	#Educational & religious center
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_plantations_1
+				}
+			}
+		}
+	}
+
+}
+####b_tavavis
+4398 = { #TAVAVIS
+	holding = none
+}
+###c_kishsh
+####b_kishsh
+4388 = { #KISHSH
+	culture = sogdian
+	rite = hanafi
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					fruit_gardens_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					fruit_gardens_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_kandak
+4385 = { #KANDAK
+	holding = none
+}
+####b_al_musala
+4387 = { #AL_MUSALA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_kalif
+####b_kalif
+4384 = { #KALIF
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_akhsisak
+4248 = { #AKHSISAK (rban center from the IXth century onward)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_subakh
+4386 = { #SUBAKH
+	holding = none
+}
+###c_nakhshab
+####b_nakhshab
+4390 = { #NAKHSHAB
+	culture = sogdian
+	rite = hanafi
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fruit_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fruit_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = fruit_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_nawqad_qureish
+4389 = { #NAWQAD_QUREISH
+	holding = none
+}
+####b_ribat_malik
+4391 = { #RIBAT_MALIK
+	holding = none
+	#Ancient caravanserai
+}
+####b_bezda
+4392 = { #BEZDA
+	holding = none
+}
+###c_firabr
+####b_paykend
+4393 = { #PAYKEND
+	culture = sogdian
+	rite = hanafi
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1000.1.1 = {
+		culture = turkish
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					local_pottery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_firabr
+4242 = { #FIRABR
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_barzam
+4243 = { #BARZAM
+	holding = none
+}
+####b_nevida
+4244 = { #NEVIDA
+	holding = none
+}
+###c_dabusiya
+####b_dabusiya
+4402 = { #DABUSIYA
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					local_pottery_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					local_pottery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_kushaniya
+4399 = { #KUSHANIYA (Important city already in the IXth century)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_noor_bukhara
+4400 = { #NOOR_BUKHARA (Set as church_holding to have all 3 types)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kerminiya
+4401 = { #KERMINIYA
+	holding = none
+}
+###c_samarkand
+####b_samarkand
+4404 = { #SAMARKAND
+	culture = sogdian
+	rite = hanafi
+	rite = hanafi
+	holding = castle_holding
+
+	867.1.1 = {
+		special_district_slot = shah_i_zinda_01_district
+
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = household_district
+				level = 1
+				buildings = {
+					royal_chapel_1
+				}
+			}
+			district = {
+				type = entrepot_location_district
+				level = 1
+				buildings = {
+					entrepot_mercers_market_1
+				}
+			}
+			district = {
+				type = ceramics_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					noble_townhouses_2
+					suburb_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+				buildings = {
+					blacksmiths_guild_1
+					guild_butchery_1
+				}
+			}
+		}
+
+	}
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+	1066.1.1 = {
+
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = entrepot_location_district
+				level = 1
+				buildings = {
+					entrepot_mercers_market_1
+				}
+			}
+			district = {
+				type = ceramics_district
+				level = 4
+				buildings = {
+					fritware_workshops_2
+				}
+			}
+			district = {
+				type = shah_i_zinda_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_1
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+				buildings = {
+					guild_parchment_workshop_2
+					guild_butchery_1
+				}
+			}
+		}
+		province_size = 6
+	}
+	1178.1.1 = {
+		province_size = 7
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = entrepot_location_district
+				level = 3
+				buildings = {
+					entrepot_mercers_market_3
+					entrepot_jewelers_market_2
+					entrepot_fabric_market_1
+				}
+			}
+			district = {
+				type = ceramics_district
+				level = 6
+				buildings = {
+					fritware_workshops_3
+				}
+			}
+			district = {
+				type = shah_i_zinda_01_district
+				level = 1
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_3
+					gatehouses_3
+					ceremony_office_3
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_3
+					burgage_plots_3
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_3
+					moneychangers_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+				buildings = {
+					guild_parchment_workshop_3
+					blacksmiths_guild_2
+					guild_butchery_1
+				}
+			}
+		}
+
+	}
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_arbinjan
+4403 = { #ARBINJAN (Medieval town on the road between Samarkand & Bukhara)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+}
+####b_ishtikhan
+4405 = { #ISHTIKHAN (Settlement from the IXth onward, set as church_holding to have all 3 holding types)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_qatwan
+4406 = { #QATWAN
+	holding = none
+}
+####b_wadhar
+4407 = { #WADHAR
+	holding = none
+}
+##d_badakhshan
+###c_badakhshan
+####b_badakhshan
+4355 = { #BADAKHSHAN
+	culture = sogdian #represents the Pamir and Bactrian cultures that seems to have been present here in this period
+	rite = mahayana
+	holding = castle_holding
+
+	1.1.1 = {
+		districts = {
+			district = {
+				type = sar_i_sang_mines_01_district
+				level = 1
+			}
+			district = {
+				type = mine_district
+			}
+		} #famous lapis lazuli mine, in use since prehistorical times
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+			district = {
+				type = sar_i_sang_mines_01_district
+				level = 1
+			}
+		}
+	}
+
+	1000.1.1 = {
+		culture = tajik
+	}
+	1060.1.1 = {
+		rite = ismaili
+		rite = ismaili
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = sar_i_sang_mines_01_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+
+				buildings = {
+					jewellers_workshop_2
+					sheep_pastures_2
+				}}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+			district = {
+				type = sar_i_sang_mines_01_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_rustaq
+4353 = { #RUSTAQ (Medieval settlement, left empty to let players construct the holding themselves)
+	holding = none
+}
+####b_kishm
+4354 = { #KISHM
+	holding = church_holding
+	#Medieval settlement
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_jerm
+4356 = { #JERM
+	holding = city_holding
+	#Medieval settlement
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_munjan
+####b_munjan
+4357 = { #MUNJAN
+	culture = sogdian #represents the Pamir and Bactrian cultures that seems to have been present here in this period
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1000.1.1 = {
+		culture = tajik
+	}
+	1062.1.1 = {
+		rite = ismaili
+		rite = ismaili
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_court_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 6
+				buildings = {
+					stone_masons_2
+					stone_statue_workshop_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+####b_sanglich
+4358 = { #SANGLICH
+	holding = none
+}
+####b_zaybak
+4359 = { #ZAYBAK
+	holding = none
+}
+###c_wakhan
+####b_wakhan
+4362 = { #WAKHAN
+	culture = saka #represents the Pamir and Bactrian cultures that seems to have been present here in this period
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = ismaili
+		rite = ismaili
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_ishkamish
+4360 = { #ISHKAMISH
+	holding = city_holding
+	#Medieval holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_dar-i-tubbat
+4361 = { #DAR-I-TUBBAT (Medieval holding, set as church to have all 3 types prebuilt)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_shughnan
+####b_shughnan
+4363 = { #SHUGHNAN
+	culture = saka #represents the Pamir and Bactrian cultures that seems to have been present here in this period
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = ismaili
+		rite = ismaili
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+			}
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+					textiles_wool_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_alichur
+4364 = { #ALICHUR
+	holding = none
+}
+####b_murghab
+4365 = { #MURGHAB
+	holding = none
+}
+####b_muji
+7964 = { #MUJI
+	holding = none
+}
+####b_badakhshan_TARIM
+7965 = { #BADAKHSHAN_TARIM
+	holding = none
+}
+###c_karran
+####b_upper_karran
+4366 = { #UPPER_KARRAN
+	culture = sogdian #represents the Pamir and Bactrian cultures that seems to have been present here in this period
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1000.1.1 = {
+		culture = tajik
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = ismaili
+		rite = ismaili
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = wool_district
+				level = 6
+				buildings = {
+					textiles_wool_building_2
+					fulling_mill_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+
+	}
+}
+####b_lower_karran
+4367 = { #LOWER_KARRAN
+	holding = none
+}
+##d_khuttal
+###c_khuttal
+####b_pargar
+4378 = { #PARGAR
+	culture = sogdian
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = tajik
+	}
+	1000.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_1
+					butchery_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+
+}
+####b_hulbuk
+4379 = { #HULBUK (Already existed in the IXth)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_munk
+4380 = { #MUNK (Already existed in the IXth; Set as church_holding to have all 3 types prebuilt)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_wakhsh
+####b_halavand
+4376 = { #HALAVAND
+	culture = sogdian
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = tajik
+	}
+	1000.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 6
+				buildings = {
+					fruit_gardens_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_awzaj
+4374 = { #AWZAJ (Already large settlement in IXth century; Set as church to have all 3 types prebuilt)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_qobadiyan
+4375 = { #QOBADIYAN (Already large settlement in IXth century)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_livkand
+4377 = { #LIVKAND
+	holding = none
+}
+###c_chaghaniyan
+####b_chaghaniyan
+4369 = { #CHAGHANIYAN
+	culture = sogdian
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = tajik
+	}
+	1000.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 6
+				buildings = {
+					fruit_gardens_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_termez
+4368 = { #TERMEZ (Already large settlement in IXth century)
+	holding = city_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					noble_townhouses_2
+					civic_projects_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					day_market_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+					city_town_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					burgage_plots_2
+					noble_townhouses_2
+					civic_projects_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+			}
+		}
+
+	}
+}
+####b_rigar
+4370 = { #RIGAR
+	holding = none
+}
+####b_darzanji
+4371 = { #DARZANJI
+	holding = none
+}
+####b_basand
+4372 = { #BASAND
+	holding = none
+}
+####b_charmanjan
+4373 = { #CHARMANJAN
+	holding = none
+}
+###c_rasht
+####b_rasht
+4383 = { #RASHT
+	culture = sogdian
+	rite = mahayana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = tajik
+	}
+	1000.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					bronze_artisan_workshop_2
+					bell_foundry_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_shuman
+4381 = { #SHUMAN
+	holding = none
+}
+####b_vashjird
+4382 = { #VASHJIRD (Medieval settlement)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_osrushana
+###c_oshrusana
+####b_bunjiket
+4414 = { #BUNJIKET
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		culture = tajik
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					fruit_gardens_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 6
+				buildings = {
+					fruit_gardens_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_bottaman
+4411 = { #BOTTAMAN
+	holding = none
+}
+####b_dizak
+4412 = { #DIZAK (Medieval settlement on main trade route)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_council_hall_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_zamin
+4413 = { #ZAMIN (On main trade route, set as church to have all 3 types prebuilt)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_khawas
+4417 = { #KHAWAS
+	holding = none
+}
+####b_kurkath
+4416 = { #KURKATH
+	holding = none
+}
+###c_zarafshan
+####b_panjikand
+4409 = { #PANJIKAND
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = hanafi
+		culture = tajik
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					pit_mining_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					bronze_artisan_workshop_2
+					bell_foundry_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = turkish
+	}
+}
+####b_barkat
+4408 = { #BARKAT
+	holding = none
+}
+####b_varaghshar
+4410 = { #VARAGHSHAR
+	holding = city_holding
+	#large settlement on main trade route
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					market_fairs_1
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+##d_ferghana
+###c_ferghana
+####b_akhsikath
+4438 = { #AKHSIKATH
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+				buildings = {
+}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_khaylam
+4434 = { #KHAYLAM
+	holding = none
+}
+####b_najm
+4435 = { #NAJM
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_ardalankath
+4436 = { #ARDALANKATH
+	holding = none
+}
+####b_kasan
+4437 = { #KASAN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+###c_khojand
+####b_khojand
+4418 = { #KHOJAND
+	culture = sogdian
+	rite = hanafi
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = flax_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_kend-i-badam
+4419 = { #KEND-I-BADAM (Settlement on main trade route; Set as church holding to have all 3 types prebuilt)
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_asht
+4420 = { #ASHT
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_wankath
+4421 = { #WANKATH
+	holding = none
+}
+####b_afrasiyab
+903 = { #AFRASIYAB (Ancient settlement destroyed by the mongols)
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_isfara
+####b_varukh
+4422 = { #VARUKH
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_isfara
+4423 = { #ISFARA
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_hoshyar
+4425 = { #HOSHYAR
+	holding = none
+}
+###c_nasaiya
+####b_andijan
+4429 = { #ANDIJAN
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_quba
+4427 = { #QUBA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_khokand
+4428 = { #KHOKAND
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_marghinan
+4439 = { #MARGHINAN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_sukh
+4424 = { #SUKH (Medieval settlement on main trade route)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_aval
+4426 = { #AVAL
+	holding = none
+}
+###c_nasrabad
+####b_nasrabad
+1423 = { #NASRABAD
+	culture = sogdian
+	rite = manichean
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_arslanbob
+7216 = { #ARSLANBOB
+	holding = none
+}
+####b_sarybulak
+7217 = { #SARYBULAK
+	holding = none
+}
+###c_uzgend
+####b_uzgend
+4432 = { #UZGEND
+	culture = sogdian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = karluk
+	}
+	1050.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		culture = mongol
+	}
+}
+####b_osh
+4430 = { #OSH
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_naqad
+4431 = { #NAQAD
+	holding = none
+}
+####b_miyan-rudan
+4433 = { #MIYAN-RUDAN
+	holding = none
+}
+##d_khorezm
+###c_gurganj
+####b_gurganj
+4456 = { #GURGANJ
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					minor_grain_farms_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_3
+					gatehouses_3
+				}
+			}
+		}
+	}
+
+	1240.1.1 = {
+		#FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_nazvar
+4454 = { #NAZVAR
+	holding = none
+}
+####b_jith
+4457 = { #JITH
+	holding = none
+}
+####b_madminiya
+4458 = { #MADMINIYA
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					local_bailiffs_1
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_urgench
+1378 = { #URGENCH
+	holding = church_holding
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = guild_district
+				level = 1
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = guild_district
+				level = 2
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					fabric_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 6
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = guild_district
+				level = 3
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_3
+					noble_townhouses_3
+					foreigners_quarter_3
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					fabric_market_3
+					tailor_shops_3
+				}
+			}
+		}
+
+	}
+}
+####b_vezir
+7089 = { #VEZIR
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+###c_darghan
+####b_darghan
+4441 = { #DARGHAN
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+	1240.1.1 = {
+		#FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_tahiriya
+4440 = { #TAHIRIYA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_jigirbend
+4442 = { #JIGIRBEND
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_granaries_1
+					local_bailiffs_1
+				}
+			}
+		}
+	}
+
+}
+####b_sadvar
+4443 = { #SADVAR
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_kath
+####b_kath
+4448 = { #KATH
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					burgage_plots_1
+				}
+			}
+		}
+
+	}
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+					burgage_plots_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+					burgage_plots_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+
+	}
+	1230.1.1 = {
+		#FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_nukfagh
+4444 = { #NUKFAGH
+	holding = none
+}
+####b_ardakhivah
+4445 = { #ARDAKHIVAH
+	holding = none #FP3 change from placeholder city, swapped for Ghardaman below
+}
+###c_ghardaman
+####b_ghardaman
+4447 = {	#Ghardaman #town mentioned in historical sources, had two gates
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					tool_smith_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					armorer_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = { #FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_wayikhan
+4446 = { #WAYIKHAN
+	holding = none
+}
+###c_khiva
+####b_khiva
+4452 = { #KHIVA
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+					tallow_rendering_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1230.1.1 = { #FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_rakhushmitan
+4449 = { #RAKHUSHMITAN
+	holding = none
+}
+####b_hazarasp
+4450 = { #HAZARASP
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_karduran-khas
+4451 = { #KARDURAN-KHAS
+	holding = none
+}
+###c_zamakhshar
+####b_zamakhshar
+4455 = { #ZAMAKHSHAR
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = grain_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = {
+					irrigation_network_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		#FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_ruzvand
+4453 = { #RUZVAND
+	holding = none
+	867.1.1 = {
+		province_size = 4
+	}
+	1066.1.1 = {
+		province_size = 2
+	}
+	1178.1.1 = {
+		province_size = 1
+	}
+}
+###c_kurdar
+####b_kurdar
+4460 = { #KURDAR
+	culture = khwarezmian
+	rite = khurmazta
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = horses_district
+				level = 4
+				buildings = {
+					fishing_villages_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1230.1.1 = {
+		#FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
+		culture = turkish
+	}
+}
+####b_baratigin
+4459 = { #BARATIGIN
+	holding = none
+}
+####b_mizdahqan
+4461 = { #MIZDAHQAN
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_north_kurdar
+4462 = { #NORTH_KURDAR
+	holding = none
+}
+##d_uzboy
+###c_kurtysh
+####b_kurtysh
+4528 = { #KURTYSH
+	culture = khwarezmian
+	rite = khurmazta
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+		rite = hanafi
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_bala_iskem
+4527 = { #BALA_ISKEM
+	holding = none
+}
+####b_igdy
+4529 = { #IGDY
+	holding = none
+}
+###c_sarykamysh
+####b_sarykamysh
+4524 = { #SARYKAMYSH
+	culture = khwarezmian
+	rite = khurmazta
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_ortakuyu
+4525 = { #ORTAKUYU
+	holding = none
+}
+####b_kugunek
+4526 = { #KUGUNEK
+	holding = none
+}
+###c_uzboy
+####b_burgun
+4530 = { #BURGUN
+	culture = khwarezmian
+	rite = khurmazta
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_dekcha
+4531 = { #DEKCHA
+	holding = none
+}
+####b_yashkan
+4532 = { #YASHKAN
+	holding = none
+}
+###c_nebit_dag
+####b_nebit_dag
+4533 = { #NEBIT_DAG
+	culture = khwarezmian
+	rite = khurmazta
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+		}
+	}
+
+	1060.1.1 = {
+		culture = turkish
+		rite = hanafi
+		rite = hanafi
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_cheleken
+4415 = { #CHELEKEN
+	holding = none
+}

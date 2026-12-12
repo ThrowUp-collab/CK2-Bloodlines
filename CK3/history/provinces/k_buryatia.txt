@@ -1,0 +1,340 @@
+﻿# Many of the duchies, counties & baronies are named after geographical features and overall regions
+# The vast majority of cities are fairly modern, at the very least from Renaissance era
+
+# Northern & western sides of the Ba�kal are set as shamanic instead of tengri
+# In reality, it's difficult to say because of the lack of records, and because there very likely was a lot of shamano-tengric syncretism
+# Olkhon and very northern lands are set as shamanic, while the Uda Valley and close-by Dauria are set as Tengri
+
+#k_buryatia
+##d_uda_valley
+###c_ulan_ude
+####b_ulan_ude
+7690 = { #ULAN_UDE
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_altaichei
+7691 = { #ALTAICHEI
+	holding = none
+}
+####b_khudan_BUR
+7692 = { #KHUDAN_BUR
+	#Named after local river
+	holding = none
+}
+####b_saranka
+7693 = { #SARANKA
+	#Named after local river
+	holding = none
+}
+###c_chikoy
+####b_chikoy
+7694 = { #CHIKOY
+	#Named after local river
+	culture = mongol
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_khilok
+7695 = { #KHILOK
+	#Named after local river
+	holding = none
+}
+####b_oungo
+7696 = { #OUNGO
+	#Named after local river
+	holding = none
+}
+##d_dauria
+###c_bargajan
+####b_bargajan
+
+#Dauria is an alternative name for Transba�kal
+7704 = { #BARGAJAN
+	#Named after local river
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_khilem_khamar
+1460 = { #KHILEM_KHAMAR
+	#local settlement
+	holding = none
+}
+####b_frolikha
+7705 = { #FROLIKHA
+	#Named after local lake
+	holding = none
+}
+###c_muya
+####b_muya
+7707 = { #MUYA
+	#Named after local river & mountain
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_jergin
+7706 = { #JERGIN
+	holding = none
+}
+####b_vitimkan
+7703 = { #VITIMKAN
+	#Named after local river
+	holding = none
+}
+###c_kotokel
+####b_kotokel
+7699 = { #KOTOKEL
+	#Named after local lake
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kabans
+7697 = { #KABANS
+	#Entirely fictional
+	holding = none
+}
+####b_itantsa
+7698 = { #ITANTSA
+	#Named after local river
+	holding = none
+}
+###c_yera
+####b_yera
+7700 = { #YERA
+	#Named after local lake
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_shilmuustoi
+7701 = { #SHILMUUSTOI
+	#Entirely fictional
+	holding = none
+}
+####b_zuunbaykal
+7702 = { #ZUUNBAYKAL
+	#Entirely fictional
+	holding = none
+}
+##d_bargujin_tukum (Bargujin Tukum means "End of the world", the northern "edge" of the world according to local people at the time)
+###c_kotera
+####b_kotera
+7708 = { #KOTERA
+	#Named after local river
+	culture = buryat
+	rite = siberian_pagan
+	holding = nomad_holding
+
+}
+####b_gants_khondii
+7709 = { #GANTS_KHONDII
+	#Entirely fictional
+	holding = none
+}
+####b_mamakhondii
+7710 = { #MAMAKHONDII
+	#Entirely fictional
+	holding = none
+}
+####b_shugel_ondor
+7711 = { #SHUGEL_ONDOR
+	#Entirely fictional
+	holding = none
+}
+###c_vitim
+####b_vitim
+7714 = { #VITIM
+	culture = buryat
+	rite = siberian_pagan
+	holding = herder_holding
+
+	889.8.20 = {
+		holding = nomad_holding
+	}
+}
+####b_vitimkhad
+7712 = { #VITIMKHAD
+	#Entirely fictional
+	holding = none
+}
+####b_karamuya
+7713 = { #KARAMUYA
+	#Entirely fictional
+	holding = none
+}
+###c_karabaigal
+####b_chuulunuruu
+7715 = { #CHUULUNURUU
+	#Entirely fictional
+	culture = buryat
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1063.3.12 = {
+		holding = herder_holding
+	}
+	1095.1.26 = {
+		holding = nomad_holding
+	}
+}
+####b_chonoshud
+7716 = { #CHONOSHUD
+	#Entirely fictional
+	holding = none
+}
+####b_karaoi
+7717 = { #KARAOI
+	#Entirely fictional
+	holding = none
+}
+###c_chuya
+####b_chuya
+7719 = { #CHUYA
+	#Named after local river
+	culture = buryat
+	rite = siberian_pagan
+	holding = herder_holding
+
+	892.4.25 = {
+		holding = nomad_holding
+	}
+}
+####b_alsholoi
+7718 = { #ALSHOLOI
+	#Entirely fictional
+	holding = none
+}
+##d_baigaluuls
+###c_baigaluuls
+####b_kirenga
+7720 = { #KIRENGA
+	#Named after local river
+	culture = buryat
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1158.12.6 = {
+		holding = herder_holding
+	}
+	1179.1.2 = {
+		holding = nomad_holding
+	}
+}
+####b_cherskogo
+7722 = { #CHERSKOGO
+	#Named after local mountain
+	holding = none
+}
+####b_baigalan_chaya
+7723 = { #BAIGALAN_CHAYA
+	#Based on local river & mountain
+	holding = none
+}
+###c_uulynkhol
+####b_nogoon_naluu
+7721 = { #NOGOON_NALUU
+	#Entirely fictional
+	culture = buryat
+	rite = siberian_pagan
+	holding = herder_holding
+
+	892.4.25 = {
+		holding = nomad_holding
+	}
+}
+####b_daoroouul
+7724 = { #DAOROOUUL
+	#Entirely fictional
+	holding = none
+}
+####b_khilgazar
+7725 = { #KHILGAZAR
+	#Entirely fictional
+	holding = none
+}
+####b_khuldursgal
+7726 = { #KHULDURSGAL
+	#Entirely fictional
+	holding = none
+}
+##d_tsagaanbaigal (Fictional name, can be translated to "White Baikal" to mean "Western Baikal")
+###c_olkhon
+####b_olkhon
+7778 = { #OLKHON
+	#The island is an important place for siberian shamanism
+	culture = buryat
+	rite = siberian_pagan
+	holding = herder_holding
+
+	891.3.26 = {
+		holding = nomad_holding
+	}
+}
+####b_bugulde
+7779 = { #BUGULDE
+	#Named after local river
+	holding = none
+}
+####b_manzurka
+7777 = { #MANZURKA
+	#Named after local river
+	holding = none
+}
+###c_irkutsk
+####b_irkutsk
+7780 = { #IRKUTSK
+	culture = buryat
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = tengri_pagan
+	}
+}
+####b_osa_MON
+7775 = { #OSA_MON
+	#Named after local river
+	holding = none
+}
+####b_KUDA_MON
+7776 = { #KUDA_MON
+	#Named after local river
+	holding = none
+}
+###c_ryty
+####b_ryty
+7727 = { #RYTY
+	culture = buryat
+	rite = siberian_pagan
+	holding = herder_holding
+
+	891.9.13 = {
+		holding = nomad_holding
+	}
+	1159.1.27 = {
+		holding = herder_holding
+	}
+	1190.1.13 = {
+		holding = nomad_holding
+	}
+}
+####b_berikul
+7728 = { #BERIKUL
+	#Named after local lake
+	holding = none
+}
+####b_chikan
+7729 = { #CHIKAN
+	#Named after local river
+	holding = none
+}

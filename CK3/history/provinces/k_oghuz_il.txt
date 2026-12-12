@@ -1,0 +1,462 @@
+﻿###MAPS REFERENCE
+#AAA = https://www.wdl.org/fr/item/11753/view/1/1/
+
+#Most of the settlements with no specific notes are somewhat placeholder-ish
+#Because of the lack of population density and relevant settlements in the area, there are many placeholders named after small settlements or geographical features
+#So, for a potential future update, assume that all settlements with no specific note can be safely changed/updated
+
+#k_oghuz_il
+##d_transcaspiana
+###c_mangyshlak
+####b_aktau
+624 = { #AKTAU
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_karasye
+7080 = { #KARASYE
+	holding = none
+}
+####b_fort_aleksandrovkiy
+7081 = { #FORT_ALEKSANDROVKIY
+	holding = none
+}
+####b_porsu-burun
+7083 = { #PORSU-BURUN
+	holding = none
+}
+###c_buzachi
+####b_kajdak
+7078 = { #KAJDAK
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1055.1.2 = {
+		holding = herder_holding
+	}
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1093.10.30 = {
+		holding = nomad_holding
+	}
+}
+####b_koizak
+7079 = { #KOIZAK
+	holding = none
+}
+###c_qaraustyurt
+####b_fort_novoaleksandrovkiy
+7077 = { #FORT_NOVOALEKSANDROVKIY (Based on "Novo Alexandrovsk", found on map reference AAA)
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_busaga
+7082 = { #BUSAGA
+	holding = none
+}
+###c_qyzylustyurt
+####b_bailjar
+625 = { #BAILJAR
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1055.1.2 = {
+		holding = nomad_holding
+	}
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_sai-kule
+7084 = { #SAI-KULE
+	holding = none
+}
+##d_garabogazkol
+###c_garabogazkol
+####b_kyzyl-su
+627 = { #KYZYL-SU
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_yangadzha
+631 = { #YANGADZHA
+	holding = none
+}
+###c_bekdas
+####b_bekdas
+7085 = { #BEKDAS
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1055.1.2 = {
+		holding = nomad_holding
+	}
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_sumbe
+7086 = { #SUMBE
+	holding = none
+}
+###c_oglamych
+####b_oglamych
+7088 = { #OGLAMYCH
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_kum-sebszen
+7087 = { #KUM-SEBSZEN
+	holding = none
+}
+##d_jemba
+###c_qoshagyl
+####b_qoshagyl
+7065 = { #QOSHAGYL
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1060.1.1 = {
+		holding = herder_holding
+	}
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+		holding = nomad_holding
+	}
+}
+####b_azgyl
+7066 = { #AZGYL
+	holding = none
+}
+####b_kumstan
+7072 = { #KUMSTAN
+	holding = none
+}
+###c_tengiz
+####b_tengiz
+7073 = { #TENGIZ
+	#small settlement
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1060.1.1 = {
+		holding = herder_holding
+	}
+	1178.1.1 = {
+		holding = nomad_holding
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_beyneu
+7074 = { #BEYNEU
+	#small settlement
+	holding = none
+}
+###c_akkityk
+####b_akkityk
+621 = { #AKKITYK
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1178.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_issenjau
+7067 = { #ISSENJAU
+	holding = none
+}
+###c_namastau
+####b_namastau
+7068 = { #NAMASTAU
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kashkarata
+7093 = { #KASHKARATA
+	holding = none
+}
+####b_asheh-atrik
+7069 = { #ASHEH-ATRIK
+	holding = none
+}
+###c_kos-buwak
+####b_kos-buwak
+7070 = { #KOS-BUWAK (Based on Kos-boolak lake, found on map reference AAA)
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_chumishtikul
+7071 = { #CHUMISHTIKUL (Based on Chumwitwi lake, found on map reference AAA)
+	holding = none
+}
+###c_churuk
+####b_churuk
+7076 = { #CHURUK
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_sam
+7075 = { #SAM
+	holding = none
+}
+##d_aral_il
+###c_yangikent
+####b_yangikent
+900 = { #YANGIKENT (A "Yangikent" can be found here from the Xth to XIIIth century, as seen in the Historical Atlas of Central Asia by Yuri Bregel)
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+	1100.1.1 = {
+		culture = kipchak
+	}
+	1170.1.1 = {
+		culture = turkish
+	}
+}
+####b_kazalinsk
+7110 = { #KAZALINSK
+	holding = none
+}
+####b_buzai
+7114 = { #BUZAI (Found as "Bousa�" south-east quadrant of Aral Sea on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	holding = none
+}
+####b_koskul
+7115 = { #KOSKUL (Found as "Kos Koul" south of Kazalinsk on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	holding = none
+}
+###c_raimskoe
+####b_raimskoe
+7111 = { #RAIMSKOE
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_dzangent
+7109 = { #DZANGENT
+	holding = none
+}
+###c_kara-mugai
+####b_kara-mugai
+7112 = { #KARA-MUGAI
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_tailyak-kul
+7108 = { #TAILYAK-KUL
+	holding = none
+}
+###c_ak-dzulpas
+####b_ak-dzulpas
+622 = { #AK-DZULPAS (Found as "Ak-Djoulpas" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_agypse
+7097 = { #AGYPSE
+	holding = none
+}
+####b_zhelanash
+7102 = { #ZHELANASH
+	holding = none
+}
+###c_aralkizil
+####b_kassarma
+623 = { #KASSARMA (Found as "Kasarma" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_kulandy
+7091 = { #KULANDY (Found as "Koulandy" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	holding = none
+}
+####b_kugaral
+7092 = { #KUGARAL (Found as "Koug-Aral" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	holding = none
+}
+####b_davlet-girei
+7090 = { #DAVLET-GIREI
+	holding = none
+}
+##d_aral_karakum
+###c_terekli
+####b_terekli
+7103 = { #TEREKLI (Found as "Terekli" on map reference AAA)
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		culture = kipchak
+	}
+}
+####b_irgis
+7100 = { #IRGIS (Fictional based on Irgiz river)
+	holding = none
+}
+##d_barsuki
+###c_airyuk
+####b_airyuk
+7099 = { #AIRYUK
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		culture = kipchak
+	}
+}
+####b_jelavi
+7101 = { #JELAVI
+	holding = none
+}
+###c_barsuki
+####b_barsuki
+7096 = { #BARSUKI
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		rite = hanafi
+		rite = hanafi
+	}
+}
+####b_chushka-kol
+7098 = { #CHUSHKA-KOL
+	holding = none
+}
+###c_jamantau
+####b_jamantau
+7094 = { #JAMANTAU
+	culture = turkish
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1066.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		culture = kipchak
+	}
+}
+####b_emba
+7095 = { #EMBA (Based on Emba river, there's also a settlement of that name)
+	holding = none
+}
+##d_aral_karakum
+###c_aral_karakum
+####b_kalmas
+7104 = { #KALMAS
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		culture = kipchak
+	}
+}
+####b_arys-kum
+7107 = { #ARYS-KUM
+	holding = none
+}
+###c_chalkar
+####b_chalkar
+7105 = { #CHALKAR (Found as "Chalkar Tenis" on map reference AAA)s
+	culture = turkish
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1178.1.1 = {
+		culture = kipchak
+	}
+}
+####b_chubar
+7106 = { #CHUBAR
+	holding = none
+}

@@ -1,0 +1,304 @@
+﻿# Many of the duchies, counties & baronies are named after geographical features and overall regions
+# The vast majority of cities are fairly modern, at the very least from Renaissance era
+
+#AKA Minusinsk Hollow
+#k_khakassia
+##d_khakass_hollow
+###c_abakan
+####b_abakan
+1454 = { #ABAKAN
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_ulugkol
+7646 = { #ULUGKOL (Named after local lake)
+	holding = none
+}
+####b_sosno
+7647 = { #SOSNO (Named after local lake)
+	holding = none
+}
+###c_julym
+####b_julym
+7643 = { #JULYM (Named after local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1065.1.1 = {
+		holding = herder_holding
+	}
+	1170.10.26 = {
+		holding = nomad_holding
+	}
+}
+####b_yezagash
+7644 = { #YEZAGASH (Named after local river)
+	holding = none
+}
+####b_uchum
+7645 = { #UCHUM (Named after local lake)
+	holding = none
+}
+###c_jerjul
+####b_jerjul
+7648 = { #JERJUL (Named after local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1170.10.26 = {
+		holding = herder_holding
+	}
+}
+####b_argyjek
+7649 = { #ARGYJEK (Named after local mountain)
+	holding = none
+}
+####b_sisim
+7650 = { #SISIM (Named after local river)
+	holding = none
+}
+##d_blue_khakassia
+###c_kizir
+####b_kizir
+7653 = { #KIZIR (Named after local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_tuba_TUV
+7651 = { #TUBA_TUV (Named after local river)
+	holding = none
+}
+####b_shina
+7652 = { #SHINA (Named after local river)
+	holding = none
+}
+####b_tiberkul
+7656 = { #TIBERKUL (Named after local lake)
+	holding = none
+}
+###c_anja
+####b_anja_TUV
+7654 = { #ANJA_TUV (Named after local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	889.5.2 = {
+		holding = nomad_holding
+	}
+}
+####b_tofa_nuruud
+7655 = { #TOFA_NURUUD (Named after local mountain)
+	holding = none
+}
+###c_kyzylkul
+####b_bolsho_kyzylkul
+7657 = { #BOLSHO_KYZYLKUL (Named after local lake)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_amyl
+7659 = { #AMYL (Named after local river)
+	holding = none
+}
+####b_borus
+7660 = { #BORUS (Named after local mountain)
+	holding = none
+}
+####b_kop_golyn
+7658 = { #KOP_GOLYN (Named after local river)
+	holding = none
+}
+##d_shoria (Based on the local Shors people)
+###c_kuzbas
+####b_kuznetsk
+7663 = { #KUZNETSK
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kuztom
+7661 = { #KUZTOM (Entirely fictional)
+	holding = none
+}
+####b_kuzalatau
+7662 = { #KUZALATAU
+	holding = none
+}
+###c_shor
+####b_kondoma_MON
+7664 = { #KONDOMA_MON (Named after local river)
+	culture = uriankhai	#Shors
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_mrassu
+7665 = { #MRASSU (Named after local river)
+	holding = none
+}
+####b_shor
+7667 = { #SHOR (Fictional settlement, located in the heartland of Shors people, so we named it after them)
+	holding = none
+}
+###c_uul_chors
+####b_abaza
+7668 = { #ABAZA
+	culture = uriankhai	#Shors
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_khartomor_uul
+7666 = { #KHARTOMOR_UUL
+	holding = none
+}
+####b_granuul
+7669 = { #GRANUUL
+	#Entirely fictional
+	holding = none
+}
+##d_kargassia (Duchy based on the language/ethnic group present in the area, known as Karagas)
+###c_burugu_aallar
+####b_tofalaria
+7670 = { #TOFALARIA (Fictional settlement, located in the heartland of Tofalar people, so we named it after them)
+	culture = uriankhai		#Tofas / Kharagas
+	rite = tengri_pagan
+	holding = herder_holding
+
+	879.7.13 = {
+		holding = nomad_holding
+	}
+}
+####b_miirchun
+7671 = { #MIIRCHUN (Named after local river)
+	holding = none
+}
+####b_ikh_orgil
+7672 = { #IKH_ORGIL (Named after local mountain)
+	holding = none
+}
+###c_chagdy_aallar
+####b_kandat_uul
+7673 = { #KANDAT_UUL (Named after local mountain)
+	culture = uriankhai		#Tofas / Kharagas
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_kazyr
+7674 = { #KAZYR (Named after local river)
+	holding = none
+}
+####b_kazas
+7675 = { #KAZAS (Named after local river)
+	holding = none
+}
+###c_songuu_aallar
+####b_ergaki
+7676 = { #ERGAKI (Named after local mountain)
+	culture = uriankhai		#Tofas / Kharagas
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1063.9.17 = {
+		holding = herder_holding
+	}
+	1108.1.2 = {
+		holding = nomad_holding
+	}
+}
+####b_orgogdon_rok
+7677 = { #ORGOGDON_ROK
+	#Entirely fictional
+	holding = none
+}
+####b_baldyrgannyg
+7678 = { #BALDYRGANNYG
+	#Named after local mountain
+	holding = none
+}
+##d_eastern_sayan
+###c_karauda
+####b_karauda
+
+#Sayan = Sayan mountains
+7679 = { #KARAUDA (Named after local river)
+	culture = buryat
+	rite = tengri_pagan
+	holding = herder_holding
+
+	889.3.16 = {
+		holding = nomad_holding
+	}
+	1047.6.27 = {
+		holding = herder_holding
+	}
+	1074.4.18 = {
+		holding = nomad_holding
+	}
+}
+####b_iya_TUV
+7680 = { #IYA_TUV (Named after local river)
+	holding = none
+}
+####b_doloon_nuur
+7681 = { #DOLOON_NUUR (Named after local lake)
+	holding = none
+}
+###c_shityy
+####b_shityy
+7682 = { #SHITYY (Named after local river)
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1150.1.2 = {
+		culture = oirat
+	}
+}
+####b_tsagaan_kropot
+7683 = { #TSAGAAN_KROPOT (Named after local region)
+	holding = none
+}
+####b_dibi_TUV
+7684 = { #DIBI_TUV (Named after local river)
+	holding = none
+}
+###c_kropot
+####b_kropot
+7685 = { #KROPOT (Named after local mountain)
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_urik
+7686 = { #URIK (Named after local river)
+	holding = none
+}
+####b_setgel_uul
+7687 = { #SETGEL_UUL (Named after local mountain)
+	holding = none
+}
+###c_monkh_saridag
+####b_monkh_saridag
+7689 = { #MONKH_SARIDAG (Named after local mountain)
+	culture = buryat
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_khurel_uul
+7688 = { #KHUREL_UUL (Named after local mountain)
+	holding = none
+}
