@@ -1,0 +1,821 @@
+﻿#k_pontic_steppe
+##d_yedisan
+###c_ladyzyn
+####b_ladyzyn
+5257 = { #LADYZYN
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+			}
+		}
+
+	}
+}
+####b_birzula
+5258 = { #BIRZULA (Podilsk)
+	holding = none
+}
+####b_liubashivka
+5259 = { #LIUBASHIVKA
+	holding = none
+}
+###c_uman
+####b_yary
+5260 = { #YARY
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = horses_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_buky
+5261 = { #BUKY
+	holding = none
+}
+####b_uman
+5262 = { #UMAN
+	holding = none
+}
+###c_cherkassy
+####b_cherkassy
+5263 = { #CHERKASSY
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+			}
+		}
+
+	}
+}
+####b_sacacatce
+5264 = { #SACACATCE
+	holding = none
+}
+####b_kashan
+5265 = { #KASHAN
+	holding = none
+}
+####b_pervomaisk
+5266 = { #PERVOMAISK
+	holding = none
+}
+###c_dnipro
+####b_dnipro
+5274 = { #DNIPRO
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_salmacatce
+5275 = { #SALMACATCE
+	holding = none
+}
+##d_kizilyedisan
+###c_odessa
+####b_okachiv
+543 = { #OKACHIV
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+
+	}
+
+}
+####b_tiraspol
+5267 = { #TIRASPOL
+	holding = none
+}
+####b_odessa
+5268 = { #ODESSA
+	holding = none
+}
+####b_olbia_ETEL
+542 = { #OLBIA_ETEL
+	holding = church_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+		}
+	}
+
+}
+###c_kherson
+####b_kherson
+5269 = { #KHERSON
+	culture = mogyer
+	rite = magyar_pagan
+	holding = herder_holding
+
+	867.1.1 = {
+		province_size = 4
+	}
+	895.1.1 = {
+		holding = nomad_holding
+	}
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1066.1.1 = {
+		province_size = 1
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		province_size = 3
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+}
+####b_kazanka
+5270 = { #KAZANKA
+	holding = none
+}
+####b_voznessensk
+5271 = { #VOZNESSENSK
+	holding = none
+}
+###c_lower_dniepr
+####b_beryslav
+5272 = { #BERYSLAV
+	culture = mogyer
+	rite = magyar_pagan
+	holding = nomad_holding
+
+	895.1.2 = {
+		culture = pecheneg
+		rite = tengri_pagan
+	}
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1091.1.1 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = wool_district
+			}
+		}
+
+	}
+}
+####b_nikopol
+5273 = { #NIKOPOL
+	holding = none
+}
+##d_red_levedia
+###c_khortytsia
+####b_khortytsia
+557 = { #KHORTYTSIA
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_mariupol
+5280 = { #MARIUPOL
+	holding = none
+}
+####b_kutur-ogly
+5281 = { #KUTUR-OGLY (Berdyansk)
+	holding = none
+}
+####b_donetsk
+5324 = { #DONETSK
+	holding = none
+}
+###c_oleshye
+####b_oleshye
+558 = { #OLESHYE
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_kakovka
+5278 = { #KAKOVKA
+	holding = none
+}
+####b_kyzyl_jar
+5279 = { #KYZYL_JAR (Melitopol)
+	holding = none
+}
+##d_levedia
+###c_bakhmut
+####b_bakhmut
+564 = { #BAKHMUT
+	culture = khazar
+	rite = tengri_pagan
+	holding = herder_holding
+
+	889.1.1 = {
+		holding = nomad_holding
+	}
+	1000.1.2 = {
+		culture = cuman
+	}
+}
+####b_tor
+5322 = { #TOR (Sloviansk)
+	holding = none
+}
+####b_volcha
+5323 = { #VOLCHA (Volchansk)
+	holding = none
+}
+###c_lozova
+####b_lozova
+5320 = { #LOZOVA
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+		holding = herder_holding
+	}
+}
+####b_pokrovsk
+5321 = { #POKROVSK
+	holding = none
+}
+###c_samar
+####b_samar
+556 = { #SAMAR
+	culture = khazar
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = cuman
+	}
+	1060.1.1 = {
+		holding = herder_holding
+	}
+	1178.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_karlivka
+5282 = { #KARLIVKA
+	holding = none
+}
+####b_kharka
+565 = { #KHARKA
+	holding = none
+}
+####b_bohodukhiv
+5283 = { #BOHODUKHIV
+	holding = none
+}
+##d_don_valley
+###c_golden_hills
+####b_golden_hills
+5290 = { #GOLDEN_HILLS
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+}
+####b_siyahtepe
+5291 = { #SIYAHTEPE (semi-fictional, based on probable location of Khazar settlement)
+	holding = none
+}
+####b_ust-donvokhi
+5292 = { #UST-DONVOKHI
+	#mostly fictional
+	holding = none
+}
+####b_kazarki
+594 = { #KAZARKI (probable location of khazar settlement)
+	holding = none
+}
+###c_kazanskaya
+####b_kazanskaya
+5287 = { #KAZANSKAYA
+	culture = khazar
+	rite = tengri_pagan
+	holding = herder_holding
+
+	886.1.1 = {
+		holding = nomad_holding
+	}
+	1000.1.2 = {
+		culture = cuman
+	}
+}
+####b_boguchar
+5325 = { #BOGUCHAR
+	holding = none
+}
+###c_millerovo
+####b_millerovo
+5326 = { #MILLEROVO
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_podgornye
+5327 = { #PODGORNYE
+	holding = none
+}
+###c_sarysyn
+####b_sarysyn
+595 = { #SARYSYN
+	culture = khazar
+	rite = kabarism
+	holding = nomad_holding
+
+	1066.1.1 = {
+		culture = mordvin
+		rite = finnish_pagan
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+			}
+		}
+
+	}
+	1178.1.1 = {
+		culture = cuman
+		rite = tengri_pagan
+		holding = nomad_holding
+	}
+}
+####b_frolovo
+5293 = { #FROLOVO
+	holding = none
+}
+####b_kamyshin
+5294 = { #KAMYSHIN
+	holding = none
+}
+####b_yelan
+5295 = { #YELAN
+	holding = none
+}
+##d_tana
+###c_tana
+####b_tana
+596 = { #TANA
+	culture = khazar
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = cuman
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+	1183.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_taganrog
+563 = { #TAGANROG
+	holding = none
+}
+###c_kuzeytorg
+####b_kuzeytorg
+5328 = { #KUZEYTORG (fictional)
+	culture = khazar
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = cuman
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+	1183.1.1 = {
+		holding = nomad_holding
+	}
+}
+####b_ivanovskoye
+5329 = { #IVANOVSKOYE
+	holding = none
+}
+##d_crimea
+###c_kerch
+####b_kerch
+562 = { #KERCH
+	culture = greek
+	rite = byzantine_rite
+	holding = castle_holding
+
+	867.1.1 = {
+
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+		}
+
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 6
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_chersonesus
+560 = { #CHERSONESUS
+	holding = castle_holding
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = guild_district
+				level = 1
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					merchant_lodging_houses_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					noble_townhouses_2
+					communal_wells_1
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					day_market_2
+					fabric_market_2
+				}
+			}
+		}
+
+	}
+}
+####b_theodosia
+561 = { #THEODOSIA (Feodosia)
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_town_watch_2
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+###c_kalos_limen
+####b_kerkinitis
+5276 = { #KERKINITIS (Yevpatoria)
+	culture = khazar
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1000.1.2 = {
+		culture = cuman
+	}
+
+}
+####b_kalos_limen
+559 = { #KALOS_LIMEN (Chornomorske)
+	holding = none
+	#holding = city_holding
+}
+###c_perekop
+####b_aqmescit
+5330 = { #AQMESCIT (Simferopol)
+	holding = nomad_holding
+	culture = khazar
+	rite = tengri_pagan
+
+	1000.1.2 = {
+		culture = cuman
+	}
+
+}
+####b_perekop
+5277 = { #PEREKOP
+	holding = none
+}
+####b_dzhankoi
+5331 = { #DZHANKOI
+	holding = none
+}

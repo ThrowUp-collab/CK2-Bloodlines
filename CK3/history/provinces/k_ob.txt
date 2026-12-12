@@ -1,0 +1,769 @@
+﻿#k_ob
+##d_salair
+###c_ob
+####b_ob
+7427 = { #OB (AKA Novossibirsk)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1066.1.1 = {
+		holding = herder_holding
+	}
+	1102.9.14 = {
+		holding = nomad_holding
+	}
+}
+####b_obchikanak
+7430 = { #OBCHIKANAK (Fictional)
+	holding = none
+}
+####b_berd
+7428 = { #BERD (Fictional, based on local river)
+	holding = none
+}
+####b_inia
+7429 = { #INIA (Fictional, based on local river)
+	holding = none
+}
+###c_biia
+####b_biia
+1132 = { #BIIA (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
+}
+####b_chumych
+7413 = { #CHUMYCH (Fictional, based on local river)
+	holding = none
+}
+####b_yeshil_chumych
+7414 = { #YESHIL_CHUMYCH (Fictional, based on local river)
+	holding = none
+}
+###c_torema
+####b_torema
+7426 = { #TOREMA (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_iaya
+7425 = { #IAYA (Fictional, based on local river)
+	holding = none
+}
+####b_kalym
+7424 = { #KALYM (Fictional, based on local river)
+	holding = none
+}
+###c_sorok
+####b_sorok
+7422 = { #SOROK (Fictional)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	894.7.1 = {
+		holding = nomad_holding
+	}
+	1177.10.6 = {
+		holding = herder_holding
+	}
+}
+####b_our
+7423 = { #OUR (Fictional, based on local river)
+	holding = none
+}
+####b_kara_chumych
+7420 = { #KARA_CHUMYCH (Fictional, based on local river)
+	holding = none
+}
+###c_kyin
+####b_kyin
+7419 = { #KYIN (Fictional, based on local mountain)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_mus_tagh
+7418 = { #MUS_TAGH (Fictional, based on local mountain)
+	holding = none
+}
+####b_bilbe
+7417 = { #BILBE (Fictional, based on local mountain)
+	holding = none
+}
+##d_aley
+###c_aley
+####b_aley
+7406 = { #ALEY (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_poperech
+7403 = { #POPERECH (Fictional, based on local river)
+	holding = none
+}
+####b_charych
+7407 = { #CHARYCH (Fictional, based on local river)
+	holding = none
+}
+####b_anyu
+7408 = { #ANYU (Fictional, based on local river)
+	holding = none
+}
+###c_kondoma
+####b_kondoma
+7421 = { #KONDOMA (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_sary_chumych
+7415 = { #SARY_CHUMYCH (Fictional, based on river Chumych)
+	holding = none
+}
+####b_ojin
+7416 = { #OJIN (Fictional)
+	holding = none
+}
+###c_korgon
+####b_korgon
+7405 = { #KORGON (Fictional)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	1045.3.6 = {
+		holding = nomad_holding
+	}
+}
+####b_korginia
+7404 = { #KORGINIA (Fictional)
+	holding = none
+}
+####b_anuy
+7409 = { #ANUY (Fictional, based on local river)
+	holding = none
+}
+##d_altaishan
+###c_terektai
+####b_terektai
+7412 = { #TEREKTAI (Fictional, based on local mountain)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1045.3.6 = {
+		holding = herder_holding
+	}
+	1067.8.2 = {
+		holding = nomad_holding
+	}
+}
+####b_ongutai
+7411 = { #ONGUTAI (Fictional)
+	holding = none
+}
+####b_katun
+7410 = { #KATUN (Fictional, based on local river)
+	holding = none
+}
+###c_tavan_bogd
+####b_khuiten
+7514 = { #KHUITEN (Fictional, based on local mountain)
+	culture = naiman
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1050.1.2 = {
+		rite = nestorian
+	}
+}
+####b_khoton
+7515 = { #KHOTON (Fictional, based on local lake)
+	holding = none
+}
+####b_dayan
+7516 = { #DAYAN (Fictional, based on local lake)
+	holding = none
+}
+##d_ala_tau
+###c_tomsk
+####b_tomsk
+1463 = { #TOMSK (AKA Erchis)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	892.3.16 = {
+		holding = nomad_holding
+	}
+	1170.3.8 = {
+		holding = herder_holding
+	}
+	1227.1.1 = {
+		culture = mongol
+		rite = tengri_pagan
+	}
+}
+####b_ket
+1329 = { #KET (Fictional, based on local river)
+	holding = none
+}
+####b_salim
+7431 = { #SALIM (Fictional, based on local river)
+	holding = none
+}
+####b_yaia
+7433 = { #YAIA (Fictional, based on local river)
+	holding = none
+}
+###c_kiia
+####b_kiia
+7432 = { #KIIA (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_krolu
+7434 = { #KROLU (Fictional, based on local mountain)
+	holding = none
+}
+####b_kitat
+7438 = { #KITAT (Fictional, based on local river)
+	holding = none
+}
+###c_taskyl
+####b_taskyl
+7436 = { #TASKYL (Fictional, based on local mountain)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	892.3.16 = {
+		holding = nomad_holding
+	}
+	1057.9.8 = {
+		holding = herder_holding
+	}
+	1086.4.7 = {
+		holding = nomad_holding
+	}
+}
+####b_perasku
+7435 = { #PERASKU (Fictional)
+	holding = none
+}
+####b_yogoran
+7437 = { #YOGORAN (Fictional)
+	holding = none
+}
+###c_kojuk
+####b_kojuk
+7443 = { #KOJUK (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1065.7.14 = {
+		holding = herder_holding
+	}
+	1095.8.29 = {
+		holding = nomad_holding
+	}
+}
+####b_biriku
+7441 = { #BIRIKU (AKA Birikoulskoie)
+	holding = none
+}
+###c_chulym
+####b_chulym_bis
+7439 = { #CHULYM_BIS (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_chet
+7440 = { #CHET (Fictional, based on local river)
+	holding = none
+}
+####b_shurysh
+7442 = { #SHURYSH (Fictional)
+	holding = none
+}
+###c_narim
+####b_narim
+1205 = { #NARIM (AKA Narym)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+	1050.1.15 = {
+		holding = herder_holding
+	}
+	1098.4.24 = {
+		holding = nomad_holding
+	}
+}
+####b_tym
+7444 = { #TYM (Fictional, based on local river)
+	holding = none
+}
+####b_keljiga
+7445 = { #KELJIGA (Fictional, based on local river)
+	holding = none
+}
+####b_yutur
+7446 = { #YUTUR (Fictional)
+	holding = none
+}
+###c_sochur
+####b_sochur
+7448 = { #SOCHUR (Fictional, based on local river)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = nomad_holding
+
+}
+####b_jorugul
+7447 = { #JORUGUL (Fictional)
+	holding = none
+}
+###c_yenisei
+####b_yenisei
+7449 = { #YENISEI (AKA Yeniseysk)
+	culture = kirghiz
+	rite = tengri_pagan
+	holding = herder_holding
+
+	892.7.11 = {
+		holding = nomad_holding
+	}
+}
+####b_yahtin
+7450 = { #YAHTIN (Fictional)
+	holding = none
+}
+####b_belska
+7451 = { #BELSKA (Fictional)
+	holding = none
+}
+##d_vasyugan_mire
+###c_vasyugan
+####b_vasyugan
+7368 = { #VASYUGAN (Based on the local Vasyugan Mire)
+	culture = khanty
+	rite = siberian_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_parabel
+7372 = { #PARABEL (Fictional, based on local river)
+	holding = none
+}
+####b_yonoir
+7371 = { #YONOIR (Fictional)
+	holding = none
+}
+####b_yugar
+7369 = { #YUGAR (Fictional)
+	holding = none
+}
+###c_umiai
+####b_umiai
+
+###umiai
+7367 = { #UMIAI (Fictional)
+	culture = khanty
+	rite = siberian_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_sayak
+7366 = { #SAYAK (Fictional)
+	holding = none
+}
+####b_chergana
+7370 = { #CHERGANA (Fictional)
+	holding = none
+}
+###c_tartas_SIB
+####b_tartas_SIB
+7363 = { #TARTAS_SIB (Fictional, based on local river)
+	culture = khanty
+	rite = siberian_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_om
+7365 = { #OM (Fictional, based on local river)
+	holding = none
+}
+####b_gulyus
+7364 = { #GULYUS (Fictional)
+	holding = none
+}
+###c_chich
+####b_chich
+7360 = { #CHICH (Fictional, based on local river)
+	culture = khanty
+	rite = siberian_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_olyn
+7361 = { #OLYN (Fictional)
+	holding = none
+}
+####b_kargalin
+7362 = { #KARGALIN (Fictional)
+	holding = none
+}
+##d_baraba_steppe
+###c_kolyvan
+####b_kolyvan
+7381 = { #KOLYVAN
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1065.8.7 = {
+		holding = herder_holding
+	}
+	1093.9.3 = {
+		holding = nomad_holding
+	}
+}
+####b_chik
+7382 = { #CHIK (Fictional, based on local river)
+	holding = none
+}
+####b_kayask
+7383 = { #KAYASK (Fictional, based on local lake)
+	holding = none
+}
+####b_karas_SIB
+7384 = { #KARAS_SIB (Fictional, based on local river)
+	holding = none
+}
+###c_sartlan
+####b_sartlan
+7386 = { #SARTLAN (Fictional, based on local lake)
+	culture = khanty
+	rite = siberian_pagan
+	holding = herder_holding
+
+	1065.8.7 = {
+		holding = nomad_holding
+	}
+}
+####b_bagan
+7387 = { #BAGAN	(#AKA "Bagan'" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader)
+	holding = none
+}
+####b_chulym
+7385 = { #CHULYM (Fictional, based on local river)
+	holding = none
+}
+###c_ubins
+####b_ubins
+7373 = { #UBINS (Fictional, based on local lake)
+	culture = khanty
+	rite = siberian_pagan
+	holding = herder_holding
+
+	874.2.16 = {
+		holding = nomad_holding
+	}
+	1178.1.1 = {
+		holding = herder_holding
+	}
+}
+####b_kargat
+7374 = { #KARGAT (Fictional, based on local river)
+	holding = none
+}
+####b_baksa
+7380 = { #BAKSA (Fictional, based on local river)
+	holding = none
+}
+###c_igaran
+####b_igaran
+7375 = { #IGARAN (Fictional)
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1041.4.19 = {
+		holding = herder_holding
+	}
+	1068.11.16 = {
+		holding = nomad_holding
+	}
+}
+####b_iau
+7376 = { #IAU (Fictional, based on local river)
+	holding = none
+}
+####b_chegarka
+7377 = { #CHEGARKA (Fictional, based on local river)
+	holding = none
+}
+###c_konda_ob
+####b_konda_ob
+7378 = { #KONDA_OB (Fictional, based on local river "Konda")
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+}
+####b_toya
+7379 = { #TOYA (Fictional, based on local river)
+	holding = none
+}
+##d_kulyndy_steppe
+###c_kulunda
+####b_kulunda
+7393 = { #KULUNDA (Fictional, based on local river)
+	culture = khanty
+	rite = siberian_pagan
+	holding = herder_holding
+
+	1063.9.11 = {
+		holding = nomad_holding
+	}
+}
+####b_kuria
+7394 = { #KURIA (Fictional, based on local river)
+	holding = none
+}
+####b_gorko
+7395 = { #GORKO (Fictional, based on local lake)
+	holding = none
+}
+####b_dolgo
+7392 = { #DOLGO (Fictional, based on local lake)
+	holding = none
+}
+###c_barnaul
+####b_barnaul
+7397 = { #BARNAUL
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+	1064.6.28 = {
+		holding = herder_holding
+	}
+	1108.12.29 = {
+		holding = nomad_holding
+	}
+}
+####b_kasmala
+7396 = { #KASMALA (Fictional, based on local river)
+	holding = none
+}
+####b_barnaii
+7398 = { #BARNAII (Fictional)
+	holding = none
+}
+####b_gorkoalei
+7399 = { #GORKOALEI (Fictional)
+	holding = none
+}
+###c_kachu
+####b_kachu
+7400 = { #KACHU (Fictional, based on local lake)
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+}
+####b_dolons
+7401 = { #DOLONS
+	#AKA "Dolonska�a" on map of Turkestan by Vivien of Saint-Martin & Fr.Schrader
+	holding = none
+}
+####b_molibay
+7402 = { #MOLIBAY (Fictional, based on local lake)
+	holding = none
+}
+###c_kuchuk
+####b_kuchuk
+7391 = { #KUCHUK (Fictional, based on local lake)
+	culture = khanty
+	rite = siberian_pagan
+	holding = nomad_holding
+
+}
+####b_lamych
+7390 = { #LAMYCH (Fictional, based on local lake)
+	holding = none
+}
+####b_kacharsku
+7389 = { #KACHARSKU (Fictional)
+	holding = none
+}
+####b_topolno
+7388 = { #TOPOLNO (Fictional, based on local lake)
+	holding = none
+}

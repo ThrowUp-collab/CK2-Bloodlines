@@ -1,0 +1,785 @@
+﻿#k_bjarmaland
+##d_biarmia
+###c_kholmogory
+####b_kholmogory
+5798 = { #KHOLMOGORY
+	culture = samoyed
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_arkhangelsk
+5799 = { #ARKHANGELSK
+	holding = none
+}
+####b_brin_navolok
+5800 = { #BRIN_NAVOLOK
+	holding = none
+}
+####b_pertominsk
+5801 = { #PERTOMINSK
+	holding = none
+}
+####b_lopshenga
+5802 = { #LOPSHENGA
+	holding = none
+}
+###c_onega_BJA
+####b_onega
+5803 = { #ONEGA
+	culture = samoyed
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_pole
+5804 = { #POLE
+	#Small settlement, mostly placeholder
+	holding = none
+}
+####b_korelskoye
+5805 = { #KORELSKOYE
+	holding = none
+}
+####b_malashuyka
+5806 = { #MALASHUYKA
+	#Appears on XIXth century Russian Empire atlas, as Malochouyskaia, other side of Onega, Archangel province
+	holding = none
+}
+###c_povenets
+####b_povenets
+5807 = { #POVENETS
+	culture = samoyed
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_malenga
+5808 = { #MALENGA
+	holding = none
+}
+####b_yangary
+5809 = { #YANGARY
+	#Mostly placeholder
+	holding = none
+}
+####b_kustranda
+5810 = { #KUSTRANDA
+	#Can be found on map of Muscovy in XVIIIth century
+	holding = none
+}
+###c_pudozh
+####b_pudozh
+5811 = { #PUDOZH
+	culture = samoyed
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_vershinino
+5812 = { #VERSHININO
+	holding = none
+}
+####b_yarnema
+5813 = { #YARNEMA
+	holding = none
+}
+##d_chudia
+###c_kargopol
+####b_kargopol
+5814 = { #KARGOPOL
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_vitzgora
+5815 = { #VITZGORA
+	holding = none
+}
+####b_ostrov_BJA
+5816 = { #OSTROV_BJA
+	holding = none
+}
+###c_kirillov
+####b_kirillov
+5817 = { #KIRILLOV
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_dvinitza
+5818 = { #DVINITZA
+	#Can be found on map of Muscovy in XVIIIth century
+	holding = none
+}
+####b_pelsina
+5819 = { #PELSINA
+	#Can be found on map of Muscovy in XVIIIth century
+	holding = none
+}
+###c_totma
+####b_totma
+5820 = { #TOTMA
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_tasta
+5821 = { #TASTA
+	#Mostly placeholder
+	holding = none
+}
+####b_tischna
+5822 = { #TISCHNA
+	#Can be found on map of Muscovy in XVIIIth century
+	holding = none
+}
+####b_kadnikov
+5823 = { #KADNIKOV
+	holding = none
+}
+##d_vologda
+###c_vologda
+####b_vologda
+5824 = { #VOLOGDA
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_sheksna
+5825 = { #SHEKSNA
+	holding = none
+}
+####b_gryazovets
+5826 = { #GRYAZOVETS
+	holding = none
+}
+####b_danilov
+5827 = { #DANILOV
+	holding = none
+}
+####b_vyatskoye
+5828 = { #VYATSKOYE
+	holding = none
+}
+###c_lyubim
+####b_lyubim
+5829 = { #LYUBIM
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_razlivnoye
+5830 = { #RAZLIVNOYE
+	#small settlement, mostly placeholder
+	holding = none
+}
+####b_soligalich
+5831 = { #SOLIGALICH
+	holding = none
+}
+###c_onsthia
+####b_onsthia
+5832 = { #ONSTHIA
+	#Can be found on XVIIth century map (Grande Blanche Russie 1677)
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_karitsa
+5833 = { #KARITSA
+	holding = none
+}
+####b_suday
+5834 = { #SUDAY
+	#mostly placeholder
+	holding = none
+}
+###c_choklema
+####b_choklema
+5835 = { #CHOKLEMA
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_gorodek
+5836 = { #GORODEK
+	holding = none
+}
+####b_boborossa
+5837 = { #BOBOROSSA
+	#Can be found on XVIIth century map (Grande Blanche Russie 1677)
+	holding = none
+}
+##d_ustyug
+###c_ustyug
+####b_veliky_ustyug
+5838 = { #VELIKY_USTYUG
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_nyuksenitsa
+5839 = { #NYUKSENITSA
+	holding = none
+}
+####b_kotlas
+5840 = { #KOTLAS
+	holding = none
+}
+####b_usyorga
+5841 = { #USYORGA
+	#mostly placeholder
+	holding = none
+}
+###c_shenkursk
+####b_shenkursk
+5842 = { #SHENKURSK
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_krasny_bor
+5843 = { #KRASNY_BOR
+	holding = none
+}
+####b_bereznik
+5844 = { #BEREZNIK
+	holding = none
+}
+###c_velsk
+####b_velsk
+5845 = { #VELSK
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_verkhovazhye
+5846 = { #VERKHOVAZHYE
+	holding = none
+}
+####b_ous_vaga
+5847 = { #OUS_VAGA
+	#Based on river Vaga
+	holding = none
+}
+####b_yemetsk
+5848 = { #YEMETSK
+	holding = none
+}
+###c_kevrola
+####b_kevrola
+5849 = { #KEVROLA
+	culture = vepsian
+	rite = finnish_pagan
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_verkola
+5850 = { #VERKOLA
+	holding = none
+}
+####b_osmova
+5851 = { #OSMOVA
+	#mostly placeholder
+	holding = none
+}

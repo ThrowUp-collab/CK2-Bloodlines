@@ -1,0 +1,1067 @@
+﻿#k_amur
+##d_eman_boli
+###c_eman_boli
+####b_eman_boli
+11877 = { #EMAN_BOLI
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = jurchen
+	}
+}
+####b_fic_eman_nanshuian
+11866 = { #FIC_EMAN_NANSHUIAN
+	holding = none
+}
+####b_fic_eman_alimenan
+11867 = { #FIC_EMAN_ALIMENAN
+	holding = none
+}
+####b_fic_eman_khorhe
+11894 = { #FIC_EMAN_KHORHE
+	holding = none
+}
+###c_eman_molihewen
+####b_eman_molihewen
+11881 = { #EMAN_MOLIHEWEN
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_shangkhor
+11880 = { #FIC_EMAN_SHANGKHOR
+	holding = none
+}
+####b_fic_eman_heishanan
+11882 = { #FIC_EMAN_HEISHANAN
+	holding = none
+}
+####b_fic_eman_bolon
+12479 = { #FIC_EMAN_BOLON
+	holding = none
+}
+###c_eman_mohean
+####b_fic_eman_mohean
+11893 = { #FIC_EMAN_MOHEAN
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = jurchen
+	}
+}
+####b_fic_eman_wuguijiang
+11878 = { #FIC_EMAN_WUGUIJIANG
+	holding = none
+}
+####b_fic_eman_yemanshui
+11879 = { #FIC_EMAN_YEMANSHUI
+	holding = none
+}
+###c_eman_choripi
+####b_fic_eman_choripi
+12481 = { #FIC_EMAN_CHORIPI
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_uada_alin
+12480 = { #FIC_EMAN_UADA_ALIN
+	holding = none
+}
+####b_fic_eman_kuru
+12482 = { #FIC_EMAN_KURU
+	holding = none
+}
+##d_eman_sikhotebei
+###c_eman_yerenhe
+####b_fic_eman_yerenhe
+11892 = { #FIC_EMAN_YERENHE
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = jurchen
+	}
+}
+####b_fic_eman_elejiang
+11888 = { #FIC_EMAN_ELEJIANG
+	holding = none
+}
+####b_fic_eman_bixinshang
+11891 = { #FIC_EMAN_BIXINSHANG
+	holding = none
+}
+###c_eman_wuguihai
+####b_fic_eman_wuguihai
+11887 = { #FIC_EMAN_WUGUIHAI
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_shuishanpu
+11885 = { #FIC_EMAN_SHUISHANPU
+	holding = none
+}
+####b_fic_eman_xiaoheijiang
+11886 = { #FIC_EMAN_XIAOHEIJIANG
+	holding = none
+}
+###c_eman_heishuiyang
+####b_fic_eman_heishuiyang
+11884 = { #FIC_EMAN_HEISHUIYANG
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_senkele
+12455 = { #FIC_EMAN_SENKELE
+	holding = none
+}
+####b_fic_eman_melersuki
+12456 = { #FIC_EMAN_MELERSUKI
+	holding = none
+}
+###c_eman_beihean
+####b_fic_eman_beihean
+11883 = { #FIC_EMAN_BEIHEAN
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_silbaki
+12457 = { #FIC_EMAN_SILBAKI
+	holding = none
+}
+##d_eman_samagero
+###c_eman_tudali
+####b_fic_eman_tudali
+12478 = { #FIC_EMAN_TUDALI
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_evoron
+12476 = { #FIC_EMAN_EVORON
+	holding = none
+}
+####b_fic_eman_bureya
+12477 = { #FIC_EMAN_BUREYA
+	holding = none
+}
+###c_eman_yam_alin
+####b_fic_eman_yam_alin
+12472 = { #FIC_EMAN_YAM_ALIN
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = rice_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_imelen
+12471 = { #FIC_EMAN_IMELEN
+	holding = none
+}
+####b_fic_eman_dusse_alin
+12473 = { #FIC_EMAN_DUSSE_ALIN
+	holding = none
+}
+###c_eman_khadul
+####b_fic_eman_khadul
+12474 = { #FIC_EMAN_KHADUL
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_chayatin
+12475 = { #FIC_EMAN_CHAYATIN
+	holding = none
+}
+####b_fic_eman_henkon
+12464 = { #FIC_EMAN_HENKON
+	holding = none
+}
+###c_eman_kerin
+####b_fic_eman_kerin
+12467 = { #FIC_EMAN_KERIN
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = furs_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_pilda
+12466 = { #FIC_EMAN_PILDA
+	holding = none
+}
+##d_eman_nivkhia
+###c_eman_nurgan
+####b_eman_nurgan
+12460 = { #EMAN_NURGAN
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_kamer
+12458 = { #FIC_EMAN_KAMER
+	holding = none
+}
+####b_fic_eman_ekiti
+12459 = { #FIC_EMAN_EKITI
+	holding = none
+}
+####b_fic_eman_chagal
+12465 = { #FIC_EMAN_CHAGAL
+	holding = none
+}
+###c_eman_amgun
+####b_fic_eman_amgun
+12463 = { #FIC_EMAN_AMGUN
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_chlya
+12461 = { #FIC_EMAN_CHLYA
+	holding = none
+}
+####b_fic_eman_orel
+12462 = { #FIC_EMAN_OREL
+	holding = none
+}
+###c_eman_tugur
+####b_fic_eman_tugur
+12469 = { #FIC_EMAN_TUGUR
+	culture = nivkh
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_usalgin
+12468 = { #FIC_EMAN_USALGIN
+	holding = none
+}
+####b_fic_eman_ymila
+12470 = { #FIC_EMAN_YMILA
+	holding = none
+}
+##d_eman_amar
+###c_eman_murkonno
+####b_fic_eman_bira
+10493 = { #FIC_EMAN_BIRA
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		culture = jurchen
+		holding = tribal_holding
+	}
+}
+####b_fic_eman_pichan
+10491 = { #FIC_EMAN_PICHAN
+	holding = none
+}
+####b_fic_eman_khimin
+10492 = { #FIC_EMAN_KHIMIN
+	holding = none
+}
+####b_fic_eman_chulabira
+10494 = { #FIC_EMAN_CHULABIRA
+	holding = none
+}
+###c_eman_urmi
+####b_fic_eman_urmi
+10495 = { #FIC_EMAN_URMI
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_kirga
+10496 = { #FIC_EMAN_KIRGA
+	holding = none
+}
+###c_eman_vanda
+####b_fic_eman_vandarin
+12439 = { #FIC_EMAN_VANDARIN
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_konnovanda
+10489 = { #FIC_EMAN_KONNOVANDA
+	holding = none
+}
+####b_fic_eman_hulavanda
+10490 = { #FIC_EMAN_HULAVANDA
+	holding = none
+}
+###c_eman_nimen
+####b_fic_eman_nimen
+12437 = { #FIC_EMAN_NIMEN
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_hara
+12438 = { #FIC_EMAN_HARA
+	holding = none
+}
+####b_fic_eman_oronmu
+12436 = { #FIC_EMAN_ORONMU
+	holding = none
+}
+##d_eman_bureya
+###c_eman_turma
+####b_fic_eman_turma
+12435 = { #FIC_EMAN_TURMA
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_uroure
+12434 = { #FIC_EMAN_UROURE
+	holding = none
+}
+####b_fic_eman_molamu
+10499 = { #FIC_EMAN_MOLAMU
+	holding = none
+}
+###c_eman_birija
+####b_fic_eman_birija
+12433 = { #FIC_EMAN_BIRIJA
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_fic_eman_birigugda
+12432 = { #FIC_EMAN_BIRIGUGDA
+	holding = none
+}
+###c_eman_urehokto
+####b_fic_eman_umilimo
+10497 = { #FIC_EMAN_UMILIMO
+	culture = mohe
+	rite = shamanism
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+		}
+	}
+
+}
+####b_fic_eman_kulikansiggu
+10500 = { #FIC_EMAN_KULIKANSIGGU
+	holding = none
+}

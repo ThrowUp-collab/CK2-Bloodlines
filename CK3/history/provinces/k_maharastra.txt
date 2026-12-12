@@ -1,0 +1,3822 @@
+﻿#k_maharastra
+##d_vidharba
+###c_acalapura
+####b_gawilgarh
+920 = { #GAWILGARH
+	rite = shaivism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_weaver_1
+				}
+			}
+		}
+	}
+
+}
+##d_konkana
+###c_kanara
+####b_honnore
+1124 = { #HONNORE
+	rite = shaivism
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_surparaka
+####b_thana
+1125 = { #THANA
+
+	# County Title
+	#title = c_thana
+
+	# Settlements
+	#max_settlements = 6
+	#b_thana = castle
+	#b_dabhol = city
+	#b_kanhagiri = temple
+	#b_chaul = city
+	#b_mahim = castle
+	#b_bassein = city
+	#b_janjira = castle
+
+	# Misc
+	culture = marathi
+	rite = mahayana
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fruit_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fruit_district
+				level = 3
+				buildings = {
+					drying_terraces_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = fruit_district
+				level = 4
+				buildings = {
+					drying_terraces_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+##d_devagiri
+###c_mulaka
+####b_pratishthana
+1142 = { #PRATISHTHANA
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		rite = shaivism
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_masons_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+}
+###c_devagiri
+####b_devagiri
+1145 = { #DEVAGIRI
+
+	# County Title
+	#title = c_devagiri
+
+	# Settlements
+	#max_settlements = 5
+	#b_devagiri = castle
+	#b_ellora = temple # Buddhist Holy Site
+	#b_khuldabad = city
+	#b_grishneshwar = temple
+	#b_sillod = temple
+	#b_vaijapur = temple
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					firewood_collection_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					fabric_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+
+	}
+}
+##d_rattapadi
+###c_naldurg
+####b_naldurg
+1146 = { #NALDURG
+
+	# County Title
+	#title = c_naldurg
+
+	# Settlements
+	#max_settlements = 5
+	#b_naldurg = castle
+	#b_sonnalagi = city
+	#b_tuljapur = temple
+	#b_paranda = castle
+	#b_karmala = city
+	#b_dharaseo = castle
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cotton_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cotton_district
+				level = 3
+				buildings = {
+					textiles_cotton_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cotton_district
+				level = 4
+				buildings = {
+					textiles_cotton_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_vidharba
+###c_ramagiri
+####b_ramagiri
+1159 = { #RAMAGIRI
+
+	# County Title
+	#title = c_ramagiri
+
+	# Settlements
+	#max_settlements = 4
+	#b_ramagiri = temple
+	#b_pavnar = city
+	#b_nandivardhana = temple
+	#b_mansar = temple
+
+	# Misc
+	holding = tribal_holding
+	culture = gond
+	rite = digambara
+	rite = svetambara
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_kundina_SOUTHINDIA
+7928 = { #KUNDINA_SOUTHINDIA
+	holding = none
+}
+##d_rattapadi
+###c_taradavadi
+####b_taradavadi
+1206 = { #TARADAVADI
+
+	# County Title
+	#title = c_taradavadi
+
+	# Settlements
+	#max_settlements = 4
+	#b_taradavadi = castle
+	#b_viyapura = city
+	#b_saundatti = temple
+	#b_hastikundi = castle
+	#b_pandharpur = temple
+	#b_sangole = city
+
+	# Misc
+	culture = kannada
+	rite = digambara
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+###c_ashmaka
+####b_lattalura
+1212 = { #LATTALURA
+
+	# County Title
+	#title = c_lattalura
+
+	# Settlements
+	#max_settlements = 4
+	#b_lattalura = castle
+	#b_bir = temple
+	#b_barshi = city
+	#b_udgir = castle
+	#b_tagara = castle
+	#b_darur = city
+
+	# Misc
+	culture = marathi
+	rite = vaishnavism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					cheesemaker_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					cheesemaker_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+##d_nasikya
+###c_kondana
+####b_kondana
+1213 = { #KONDANA
+
+	# County Title
+	#title = c_kondana
+
+	# Settlements
+	#max_settlements = 5
+	#b_kondana = castle
+	#b_puna = city
+	#b_bhimashankara = temple
+	#b_chakan = temple
+	#b_junir = castle
+	#b_raigad = castle
+	#b_purandar = castle
+	#b_tikona = city
+	#b_rajmachi = city
+	#b_sudhagad = temple
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 3
+				buildings = {
+					honey_waxworks_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					honey_apothecary_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+##d_konkana
+###c_kanara
+####b_gopakapattana
+1220 = { #GOPAKAPATTANA
+	rite = shaivism
+
+	# County Title
+	#title = c_goa
+
+	# Settlements
+	#max_settlements = 6
+	#b_gopakapattana = castle
+	#b_kapardikadvipa = city
+	#b_mathagram = temple
+	#b_gheria = castle
+	#b_chandrapur = castle
+	#b_chitrakul = castle
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_vidharba
+###c_vairagara
+####b_vairagara
+1254 = { #VAIRAGARA
+
+	# County Title
+	#title = c_vairagara
+
+	# Settlements
+	#max_settlements = 3
+	#b_vairagara = castle
+	#b_bhandugara = city
+	#b_cikamburika = temple
+	#b_gondia = city
+
+	# Misc
+	holding = tribal_holding
+	culture = gond
+	rite = digambara
+	rite = svetambara
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		rite = digambara
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					minor_forestry_1
+				}
+			}
+		}
+	}
+
+}
+##d_rattapadi
+###c_ashmaka
+####b_nanded
+1258 = { #NANDED
+	rite = vaishnavism
+
+	# County Title
+	#title = c_nanded
+
+	# Settlements
+	#max_settlements = 4
+	#b_nanded = castle
+	#b_aurad = temple
+	#b_qandhar = castle
+	#b_shelgaon = temple
+	#b_pathri = city
+	#b_parbhani = city
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_devagiri
+###c_vatsagulma
+####b_vatsagulma
+1259 = { #VATSAGULMA
+
+	# County Title
+	#title = c_vatsagulma
+
+	# Settlements
+	#max_settlements = 4
+	#b_vatsagulma = castle
+	#b_jalna = city
+	#b_satgaon = temple
+	#b_lonar = temple
+	#b_manora = temple
+	#b_nandura = city
+
+	# Misc
+	culture = marathi
+	rite = vaishnavism
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					sorghum_stalk_builder_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+##d_nasikya
+###c_trikuta
+####b_nasikya
+1260 = { #NASIKYA
+
+	# County Title
+	#title = c_nasikya
+
+	# Settlements
+	#max_settlements = 5
+	#b_seunapura = castle
+	#b_nasikya = temple
+	#b_patta = castle
+	#b_saptashrungi = temple
+	#b_ratangad = castle
+	#b_igatpuri = castle
+	#b_tryambaka = temple
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_devagiri
+###c_vatsagulma
+####b_parnakheta
+1261 = { #PARNAKHETA
+	rite = vaishnavism
+
+	# County Title
+	#title = c_parnakheta
+
+	# Settlements
+	#max_settlements = 4
+	#b_parnakheta = castle
+	#b_akola = city
+	#b_mahkar = temple
+	#b_ambadapura = city
+	#b_karanja = temple
+	#b_buldhana = city
+
+	# Misc
+
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					market_fairs_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_vidharba
+###c_canda
+####b_canda
+1269 = { #CANDA
+
+	# County Title
+	#title = c_canda
+
+	# Settlements
+	#max_settlements = 4
+	#b_canda = castle
+	#b_ballarpur = city
+	#b_nagbhid = temple
+	#b_rajura = temple
+	#b_gadchiroli = city
+
+	# Misc
+	culture = gond
+	rite = digambara
+	rite = svetambara
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		rite = digambara
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = millet_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = millet_district
+				level = 4
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_acalapura
+####b_acalapura
+1285 = { #ACALAPURA
+
+	# Misc
+	culture = gond
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					sacred_elephant_compound_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+###c_ramagiri
+####b_kherla
+1286 = { #KHERLA
+	rite = svetambara
+
+	# County Title
+	#title = c_kherla
+
+	# Settlements
+	#max_settlements = 3
+	#b_kherla = castle
+	#b_pachmarhi = temple
+	#b_anjangaon = city
+	#b_gawilghar = castle
+
+	# Misc
+
+	# History
+
+	1066.1.1 = {
+		rite = shaivism
+	}
+}
+##d_rattapadi
+###c_kolhapur
+####b_kolhapur
+1416 = { #KOLHAPUR
+
+	# County Title
+	#title = c_kolhapur
+
+	# Settlements
+	#max_settlements = 5
+	#b_kolhapur = castle
+	#b_kurundaka = temple
+	#b_karahataka = city
+	#b_pranala = castle
+	#b_satara = city
+	#b_manapura = castle
+	#b_miraj = city
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					hunting_lodges_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_konkana
+###c_surparaka
+####b_suraparaka
+7788 = { #SURAPARAKA
+	rite = mahayana
+
+	# County Title
+	#title = c_thana
+
+	# Settlements
+	#max_settlements = 6
+	#b_thana = castle
+	#b_dabhol = city
+	#b_kanhagiri = temple
+	#b_chaul = city
+	#b_mahim = castle
+	#b_bassein = city
+	#b_janjira = castle
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_ambaranatha
+7789 = { #AMBARANATHA
+
+	# County Title
+	#title = c_thana
+
+	# Settlements
+	#max_settlements = 6
+	#b_thana = castle
+	#b_dabhol = city
+	#b_kanhagiri = temple
+	#b_chaul = city
+	#b_mahim = castle
+	#b_bassein = city
+	#b_janjira = castle
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_chaul
+7790 = { #CHAUL
+
+	# County Title
+	#title = c_thana
+
+	# Settlements
+	#max_settlements = 6
+	#b_thana = castle
+	#b_dabhol = city
+	#b_kanhagiri = temple
+	#b_chaul = city
+	#b_mahim = castle
+	#b_bassein = city
+	#b_janjira = castle
+
+	# Misc
+
+	# History
+}
+###c_panaji
+####b_dabhol
+7791 = { #DABHOL
+	rite = shaivism
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_chiplun
+7792 = { #CHIPLUN
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_kollapura
+7793 = { #KOLLAPURA
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+
+	# History
+}
+####b_panaji
+7794 = { #PANAJI
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+	culture = marathi
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_kanara
+####b_hinawr
+7795 = { #HINAWR
+
+	# County Title
+	#title = c_honnore
+
+	# Settlements
+	#max_settlements = 5
+	#b_honnore = castle
+	#b_bhatkal = city
+	#b_gokarna = temple
+	#b_barkur = castle
+	#b_mookambika = temple
+	#b_karwar = city
+
+	# Misc
+	culture = kannada
+	rite = shaivism
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					spice_gardens_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					spice_gardens_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+##d_rattapadi
+###c_kolhapur
+####b_kurundaka
+7868 = { #KURUNDAKA
+	rite = digambara
+
+	# County Title
+	#title = c_kolhapur
+
+	# Settlements
+	#max_settlements = 5
+	#b_kolhapur = castle
+	#b_kurundaka = temple
+	#b_karahataka = city
+	#b_pranala = castle
+	#b_satara = city
+	#b_manapura = castle
+	#b_miraj = city
+
+	# Misc
+
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_pranala
+7869 = { #PRANALA
+
+	# County Title
+	#title = c_kolhapur
+
+	# Settlements
+	#max_settlements = 5
+	#b_kolhapur = castle
+	#b_kurundaka = temple
+	#b_karahataka = city
+	#b_pranala = castle
+	#b_satara = city
+	#b_manapura = castle
+	#b_miraj = city
+
+	# Misc
+
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_karahataka
+####b_karahataka
+7879 = { #KARAHATAKA
+
+	# County Title
+	#title = c_kolhapur
+
+	# Settlements
+	#max_settlements = 5
+	#b_kolhapur = castle
+	#b_kurundaka = temple
+	#b_karahataka = city
+	#b_pranala = castle
+	#b_satara = city
+	#b_manapura = castle
+	#b_miraj = city
+
+	# Misc
+	culture = marathi
+	rite = digambara
+
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cotton_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cotton_district
+				level = 3
+				buildings = {
+					textiles_cotton_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cotton_district
+				level = 4
+				buildings = {
+					textiles_cotton_building_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					armorer_1
+				}
+			}
+		}
+	}
+
+}
+##d_nasikya
+###c_kondana
+####b_bhimashankara
+7880 = { #BHIMASHANKARA
+	rite = digambara
+
+	# County Title
+	#title = c_kondana
+
+	# Settlements
+	#max_settlements = 5
+	#b_kondana = castle
+	#b_puna = city
+	#b_bhimashankara = temple
+	#b_chakan = temple
+	#b_junir = castle
+	#b_raigad = castle
+	#b_purandar = castle
+	#b_tikona = city
+	#b_rajmachi = city
+	#b_sudhagad = temple
+
+	# Misc
+
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+##d_rattapadi
+###c_karahataka
+####b_pundarika
+7881 = { #PUNDARIKA
+	rite = digambara
+
+	# County Title
+	#title = c_taradavadi
+
+	# Settlements
+	#max_settlements = 4
+	#b_taradavadi = castle
+	#b_viyapura = city
+	#b_saundatti = temple
+	#b_hastikundi = castle
+	#b_pandharpur = temple
+	#b_sangole = city
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_karhada
+7882 = { #KARHADA
+
+	# County Title
+	#title = c_taradavadi
+
+	# Settlements
+	#max_settlements = 4
+	#b_taradavadi = castle
+	#b_viyapura = city
+	#b_saundatti = temple
+	#b_hastikundi = castle
+	#b_pandharpur = temple
+	#b_sangole = city
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_miraj
+7883 = { #MIRAJ
+
+	# County Title
+	#title = c_taradavadi
+
+	# Settlements
+	#max_settlements = 4
+	#b_taradavadi = castle
+	#b_viyapura = city
+	#b_saundatti = temple
+	#b_hastikundi = castle
+	#b_pandharpur = temple
+	#b_sangole = city
+
+	# Misc
+
+	# History
+}
+###c_taradavadi
+####b_hastikundi
+7884 = { #HASTIKUNDI
+	rite = digambara
+
+	# County Title
+	#title = c_taradavadi
+
+	# Settlements
+	#max_settlements = 4
+	#b_taradavadi = castle
+	#b_viyapura = city
+	#b_saundatti = temple
+	#b_hastikundi = castle
+	#b_pandharpur = temple
+	#b_sangole = city
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_nasikya
+###c_kondana
+####b_jirnanagara
+7888 = { #JIRNANAGARA
+	rite = digambara
+
+	# County Title
+	#title = c_kondana
+
+	# Settlements
+	#max_settlements = 5
+	#b_kondana = castle
+	#b_puna = city
+	#b_bhimashankara = temple
+	#b_chakan = temple
+	#b_junir = castle
+	#b_raigad = castle
+	#b_purandar = castle
+	#b_tikona = city
+	#b_rajmachi = city
+	#b_sudhagad = temple
+
+	# Misc
+
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_patkapur
+7889 = { #PATKAPUR
+
+	# County Title
+	#title = c_kondana
+
+	# Settlements
+	#max_settlements = 5
+	#b_kondana = castle
+	#b_puna = city
+	#b_bhimashankara = temple
+	#b_chakan = temple
+	#b_junir = castle
+	#b_raigad = castle
+	#b_purandar = castle
+	#b_tikona = city
+	#b_rajmachi = city
+	#b_sudhagad = temple
+
+	# Misc
+
+
+	# History
+}
+##d_rattapadi
+###c_naldurg
+####b_sholapur
+7890 = { #SHOLAPUR
+	rite = digambara
+
+	# County Title
+	#title = c_naldurg
+
+	# Settlements
+	#max_settlements = 5
+	#b_naldurg = castle
+	#b_sonnalagi = city
+	#b_tuljapur = temple
+	#b_paranda = castle
+	#b_karmala = city
+	#b_dharaseo = castle
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_purnagiri
+7891 = { #PURNAGIRI
+
+	# County Title
+	#title = c_naldurg
+
+	# Settlements
+	#max_settlements = 5
+	#b_naldurg = castle
+	#b_sonnalagi = city
+	#b_tuljapur = temple
+	#b_paranda = castle
+	#b_karmala = city
+	#b_dharaseo = castle
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ausa
+7892 = { #AUSA
+
+	# County Title
+	#title = c_naldurg
+
+	# Settlements
+	#max_settlements = 5
+	#b_naldurg = castle
+	#b_sonnalagi = city
+	#b_tuljapur = temple
+	#b_paranda = castle
+	#b_karmala = city
+	#b_dharaseo = castle
+
+	# Misc
+
+	# History
+}
+##d_nasikya
+###c_trikuta
+####b_ahmadnagar
+7893 = { #AHMADNAGAR
+	rite = digambara
+
+	# County Title
+	#title = c_nasikya
+
+	# Settlements
+	#max_settlements = 5
+	#b_seunapura = castle
+	#b_nasikya = temple
+	#b_patta = castle
+	#b_saptashrungi = temple
+	#b_ratangad = castle
+	#b_igatpuri = castle
+	#b_tryambaka = temple
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_rattapadi
+###c_ashmaka
+####b_bhid
+7894 = { #BHID
+	rite = vaishnavism
+
+	# County Title
+	#title = c_lattalura
+
+	# Settlements
+	#max_settlements = 4
+	#b_lattalura = castle
+	#b_bir = temple
+	#b_barshi = city
+	#b_udgir = castle
+	#b_tagara = castle
+	#b_darur = city
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_darur
+7895 = { #DARUR
+
+	# County Title
+	#title = c_lattalura
+
+	# Settlements
+	#max_settlements = 4
+	#b_lattalura = castle
+	#b_bir = temple
+	#b_barshi = city
+	#b_udgir = castle
+	#b_tagara = castle
+	#b_darur = city
+
+	# Misc
+
+	# History
+}
+####b_qandhar
+7896 = { #QANDHAR
+
+	# County Title
+	#title = c_lattalura
+
+	# Settlements
+	#max_settlements = 4
+	#b_lattalura = castle
+	#b_bir = temple
+	#b_barshi = city
+	#b_udgir = castle
+	#b_tagara = castle
+	#b_darur = city
+
+	# Misc
+
+	# History
+}
+##d_nasikya
+###c_trikuta
+####b_seunapura
+7897 = { #SEUNAPURA
+	rite = digambara
+
+	# County Title
+	#title = c_nasikya
+
+	# Settlements
+	#max_settlements = 5
+	#b_seunapura = castle
+	#b_nasikya = temple
+	#b_patta = castle
+	#b_saptashrungi = temple
+	#b_ratangad = castle
+	#b_igatpuri = castle
+	#b_tryambaka = temple
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ankai
+7898 = { #ANKAI
+
+	# County Title
+	#title = c_nasikya
+
+	# Settlements
+	#max_settlements = 5
+	#b_seunapura = castle
+	#b_nasikya = temple
+	#b_patta = castle
+	#b_saptashrungi = temple
+	#b_ratangad = castle
+	#b_igatpuri = castle
+	#b_tryambaka = temple
+
+	# Misc
+
+	# History
+}
+##d_devagiri
+###c_devagiri
+####b_elapura
+7899 = { #ELAPURA
+	rite = digambara
+
+	# County Title
+	#title = c_devagiri
+
+	# Settlements
+	#max_settlements = 5
+	#b_devagiri = castle
+	#b_ellora = temple # Buddhist Holy Site
+	#b_khuldabad = city
+	#b_grishneshwar = temple
+	#b_sillod = temple
+	#b_vaijapur = temple
+
+	# Misc
+
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_jhodga
+7900 = { #JHODGA
+
+	# County Title
+	#title = c_devagiri
+
+	# Settlements
+	#max_settlements = 5
+	#b_devagiri = castle
+	#b_ellora = temple # Buddhist Holy Site
+	#b_khuldabad = city
+	#b_grishneshwar = temple
+	#b_sillod = temple
+	#b_vaijapur = temple
+
+	# Misc
+
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_jalna
+7917 = { #JALNA
+
+	# County Title
+	#title = c_devagiri
+
+	# Settlements
+	#max_settlements = 5
+	#b_devagiri = castle
+	#b_ellora = temple # Buddhist Holy Site
+	#b_khuldabad = city
+	#b_grishneshwar = temple
+	#b_sillod = temple
+	#b_vaijapur = temple
+
+	# Misc
+
+
+	# History
+}
+###c_mulaka
+####b_sindkhed
+7918 = { #SINDKHED
+	rite = digambara
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = shaivism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_bhainsa
+7919 = { #BHAINSA
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+#k_telingana
+##d_warangal
+###c_mahur
+####b_nirmal
+7920 = { #NIRMAL
+	rite = digambara
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+	holding = none
+
+	# History
+}
+####b_mahur
+7921 = { #MAHUR
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+	holding = none
+
+	# History
+}
+####b_kerimeri
+7922 = { #KERIMERI
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+	holding = none
+
+	# History
+}
+####b_mancherial
+7923 = { #MANCHERIAL
+
+	# County Title
+	#title = c_pratishthana
+
+	# Settlements
+	#max_settlements = 5
+	#b_pratishthana = castle
+	#b_harishchandragad = city
+	#b_chambargonda = temple
+	#b_patkapur = city
+	#b_bhingar = city
+	#b_ahmednagar = castle
+
+	# Misc
+	culture = gond
+	rite = shaivism
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+#k_maharastra
+##d_devagiri
+###c_vatsagulma
+####b_mekhar
+7924 = { #MEKHAR
+	rite = vaishnavism
+
+	# County Title
+	#title = c_vatsagulma
+
+	# Settlements
+	#max_settlements = 4
+	#b_vatsagulma = castle
+	#b_jalna = city
+	#b_satgaon = temple
+	#b_lonar = temple
+	#b_manora = temple
+	#b_nandura = city
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+##d_vidharba
+###c_acalapura
+####b_amraoti
+7925 = { #AMRAOTI
+	rite = shaivism
+
+	# County Title
+	#title = c_acalapura
+
+	# Settlements
+	#max_settlements = 5
+	#b_acalapura = castle
+	#b_kalam = city
+	#b_amravati = temple
+	#b_narnala = castle
+	#b_yavatmal = city
+	#b_bhojapur = city
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+####b_kalam
+7926 = { #KALAM
+
+	# County Title
+	#title = c_acalapura
+
+	# Settlements
+	#max_settlements = 5
+	#b_acalapura = castle
+	#b_kalam = city
+	#b_amravati = temple
+	#b_narnala = castle
+	#b_yavatmal = city
+	#b_bhojapur = city
+
+	# Misc
+
+	# History
+}
+####b_wun
+7927 = { #WUN
+
+	# County Title
+	#title = c_acalapura
+
+	# Settlements
+	#max_settlements = 5
+	#b_acalapura = castle
+	#b_kalam = city
+	#b_amravati = temple
+	#b_narnala = castle
+	#b_yavatmal = city
+	#b_bhojapur = city
+
+	# Misc
+
+	# History
+}
+###c_canda
+####b_nagpur
+7929 = { #NAGPUR
+	rite = svetambara
+
+	# County Title
+	#title = c_canda
+
+	# Settlements
+	#max_settlements = 4
+	#b_canda = castle
+	#b_ballarpur = city
+	#b_nagbhid = temple
+	#b_rajura = temple
+	#b_gadchiroli = city
+
+	# Misc
+	holding = none
+
+	# History
+
+	1066.1.1 = {
+		rite = vaishnavism
+	}
+}
+####b_bhandara
+7930 = { #BHANDARA
+
+	# County Title
+	#title = c_canda
+
+	# Settlements
+	#max_settlements = 4
+	#b_canda = castle
+	#b_ballarpur = city
+	#b_nagbhid = temple
+	#b_rajura = temple
+	#b_gadchiroli = city
+
+	# Misc
+	holding = none
+
+	# History
+
+}
+###c_ramagiri
+####b_seoni
+7931 = { #SEONI
+	rite = svetambara
+
+	# County Title
+	#title = c_ramagiri
+
+	# Settlements
+	#max_settlements = 4
+	#b_ramagiri = temple
+	#b_pavnar = city
+	#b_nandivardhana = temple
+	#b_mansar = temple
+
+	# Misc
+
+	# History
+
+	1066.1.1 = {
+		rite = shaivism
+	}
+}
+###c_vairagara
+####b_gondia
+7935 = { #GONDIA
+	rite = svetambara
+
+	# County Title
+	#title = c_vairagara
+
+	# Settlements
+	#max_settlements = 3
+	#b_vairagara = castle
+	#b_bhandugara = city
+	#b_cikamburika = temple
+	#b_gondia = city
+
+	# Misc
+	holding = none
+
+	# History
+
+	1066.1.1 = {
+		rite = vaishnavism
+	}
+}

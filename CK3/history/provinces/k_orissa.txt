@@ -1,0 +1,2546 @@
+﻿#k_orissa
+##d_tosali
+###c_kataka
+####b_bhubaneswar
+927 = { #BHUBANESWAR
+	rite = mahayana
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_konarak
+928 = { #KONARAK
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		province_size = 2
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 3
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_magistrate_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+			}
+		}
+
+	}
+}
+####b_dhauli
+929 = { #DHAULI
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_sakshigopal
+930 = { #SAKSHIGOPAL
+
+	# Misc
+
+	holding = none #church_holding
+
+	# History
+}
+####b_athgarh
+931 = { #ATHGARH
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_viraja
+####b_ratnagiri
+932 = { #RATNAGIRI
+	rite = mahayana
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_kalinga
+###c_vizagipatam
+####b_vizagipatam
+1128 = { #VIZAGIPATAM
+
+	# County Title
+	#title = c_vizagipatam
+
+	# Settlements
+	#max_settlements = 4
+	#b_vizagipatam = castle
+	#b_simhachalam = temple
+	#b_anakapalle = castle
+	#b_kotipalli = temple
+	#b_bavikonda = temple
+	#b_bheemunipatnam = castle
+
+	# Misc
+	culture = telugu
+	rite = mahayana
+
+
+	holding = castle_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					communal_plantations_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 4
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+##d_tosali
+###c_kataka
+####b_katak
+1129 = { #KATAK
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = castle_holding
+
+	# History
+	#1066.1.1 = {
+	#	holding = temple_citadel_holding
+	#}
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+			district = {
+				type = guild_district
+				level = 2
+				buildings = {
+					weavers_guild_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = household_district
+				level = 2
+				buildings = {
+					ambassadorial_residences_2
+				}
+			}
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					stone_statue_workshop_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = household_district
+				level = 2
+				buildings = {
+					ambassadorial_residences_2
+				}
+			}
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 4
+				buildings = {
+					stone_statue_workshop_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+
+	}
+}
+##d_daksina_kosala
+###c_sripuri
+####b_sripuri
+1155 = { #SRIPURI
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = honey_district
+				level = 3
+				buildings = {
+					honey_waxworks_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = honey_district
+				level = 4
+				buildings = {
+					honey_apothecary_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+##d_tosali
+###c_kodalaka_mandala
+####b_kodalaka
+1156 = { #KODALAKA
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+				level = 2
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = rice_district
+				level = 3
+				buildings = {
+					rice_winery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = rice_district
+				level = 4
+				buildings = {
+					rice_winery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_daksina_kosala
+###c_rayapura
+####b_rayapura
+1160 = { #RAYAPURA
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					beehives_1
+				}
+			}
+		}
+	}
+
+}
+##d_kalinga
+###c_kalinganagar
+####b_mandasa
+1224 = { #MANDASA
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = fish_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 3
+				buildings = {
+					netmakers_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = fish_district
+				level = 4
+				buildings = {
+					fish_saltery_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+###c_puri
+####b_puri
+1225 = { #PURI
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = rice_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = rice_district
+				level = 3
+				buildings = {
+					rice_winery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					day_market_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		rite = vaishnavism
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = rice_district
+				level = 4
+				buildings = {
+					rice_straw_weaving_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_1
+				}
+			}
+		}
+
+	}
+}
+###c_vizagipatam
+####b_nandapur
+1226 = { #NANDAPUR
+	rite = mahayana
+
+	# County Title
+	#title = c_nandapur
+
+	# Settlements
+	#max_settlements = 4
+	#b_nandapur = castle
+	#b_dharamgarh = city
+	#b_koraput = temple
+	#b_junagarh = castle
+	#b_jeypore = castle
+
+	# Misc
+
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_dandakaranya
+###c_cakrakuta
+####b_cakrakuta
+1227 = { #CAKRAKUTA
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					local_hemp_1
+				}
+			}
+		}
+	}
+
+}
+##d_kalinga
+###c_swetaka_mandala
+####b_swetakapura
+1228 = { #SWETAKAPURA
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_tosali
+###c_khinjali_mandala
+####b_khinjali
+1229 = { #KHINJALI
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cotton_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cotton_district
+				level = 3
+				buildings = {
+					minor_forestry_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = cotton_district
+				level = 4
+				buildings = {
+					textiles_cotton_building_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_daksina_kosala
+###c_suvarnapura
+####b_suvarnapura
+1230 = { #SUVARNAPURA
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = rice_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = rice_district
+				level = 3
+				buildings = {}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_court_2
+				}
+			}
+			district = {
+				type = rice_district
+				level = 4
+				buildings = {
+					rice_winery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_tosali
+###c_viraja
+####b_viraja
+1231 = { #VIRAJA
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = salt_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = salt_district
+				level = 3
+				buildings = {
+					pan_smith_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = salt_district
+				level = 4
+				buildings = {
+					pan_smith_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+###c_khijjingakota
+####b_khijjinga
+1247 = { #KHIJJINGA
+
+	# Misc
+	culture = oriya
+	rite = mahayana
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					small_rice_paddies_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 4
+				buildings = {
+					small_rice_paddies_1
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_daksina_kosala
+###c_sambalpur
+####b_sambalpur
+1249 = { #SAMBALPUR
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					minor_cotton_fields_1
+				}
+			}
+		}
+	}
+
+}
+##d_dandakaranya
+###c_barasuru
+####b_barasuru
+1252 = { #BARASURU
+
+	# County Title
+	#title = c_barasuru
+
+	# Settlements
+	#max_settlements = 2
+	#b_barasuru = castle
+	#b_dantewada = temple
+	#b_barsoor = temple
+
+	# Misc
+	culture = oriya
+	rite = vaishnavism
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = ivory_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = ivory_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = ivory_district
+				level = 4
+				buildings = {
+					local_hemp_1
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+##d_daksina_kosala
+###c_kiranapura
+####b_kiranapura
+1270 = { #KIRANAPURA
+
+	# County Title
+	#title = c_kiranapura
+
+	# Settlements
+	#max_settlements = 2
+	#b_kiranapura = castle
+	#b_balaghat = temple
+	#b_lanji = castle
+
+	# Misc
+	culture = gond
+	rite = vaishnavism
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_tosali
+###c_viraja
+####b_bhadrak
+3980 = { #BHADRAK
+	rite = mahayana
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_market_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+####b_baleshvara
+3981 = { #BALESHVARA
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_raibania
+3982 = { #RAIBANIA
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_khijjingakota
+####b_asanapat
+3983 = { #ASANAPAT
+	rite = mahayana
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_bahalda
+3984 = { #BAHALDA
+
+	# Misc
+
+	holding = none #city_holding
+
+	# History
+}
+####b_ghatagaon
+3985 = { #GHATAGAON
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_malayagiri
+3986 = { #MALAYAGIRI
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_kodalaka_mandala
+####b_bajrakot
+3987 = { #BAJRAKOT
+	rite = mahayana
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_deogarh
+3988 = { #DEOGARH
+
+	# Misc
+
+	holding = none #city_holding
+
+	# History
+}
+###c_khinjali_mandala
+####b_nilamadhav
+3989 = { #NILAMADHAV
+	rite = mahayana
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+####b_nayagarh
+3990 = { #NAYAGARH
+
+	# Misc
+
+	holding = none #city_holding
+
+	# History
+}
+##d_daksina_kosala
+###c_rayapura
+####b_shivapura
+3991 = { #SHIVAPURA
+	rite = srikula_shaktism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_camparanya
+3992 = { #CAMPARANYA
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_sripuri
+####b_rajiva_lochana
+3993 = { #RAJIVA_LOCHANA
+	rite = srikula_shaktism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_suvarnapura
+####b_yajatinagara
+3994 = { #YAJATINAGARA
+	rite = srikula_shaktism
+
+	# Misc
+
+	#holding = city_holding
+
+	holding = city_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+}
+####b_vinitapura
+3995 = { #VINITAPURA
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+####b_ranipur
+3996 = { #RANIPUR
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_sambalpur
+####b_rajgangpur
+3997 = { #RAJGANGPUR
+	rite = mahayana
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_bikramkhol
+3998 = { #BIKRAMKHOL
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+##d_dandakaranya
+###c_cakrakuta
+####b_umerkote
+3999 = { #UMERKOTE
+	rite = srikula_shaktism
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+#k_telingana
+##d_warangal
+###c_katukuru
+####b_bhadracala
+7913 = { #BHADRACALA
+	rite = srikula_shaktism
+
+	# County Title
+	#title = c_barasuru
+
+	# Settlements
+	#max_settlements = 2
+	#b_barasuru = castle
+	#b_dantewada = temple
+	#b_barsoor = temple
+
+	# Misc
+
+
+	holding = church_holding
+
+	# History
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+#k_orissa
+##d_dandakaranya
+###c_barasuru
+####b_malkangiri
+7914 = { #MALKANGIRI
+	rite = srikula_shaktism
+
+	# County Title
+	#title = c_barasuru
+
+	# Settlements
+	#max_settlements = 2
+	#b_barasuru = castle
+	#b_dantewada = temple
+	#b_barsoor = temple
+
+	# Misc
+
+
+	holding = none
+
+	# History
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+
+	}
+	1178.1.1 = {
+		holding = tribal_holding
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+		}
+
+	}
+}
+####b_chutur
+7915 = { #CHUTUR
+
+	# County Title
+	#title = c_barasuru
+
+	# Settlements
+	#max_settlements = 2
+	#b_barasuru = castle
+	#b_dantewada = temple
+	#b_barsoor = temple
+
+	# Misc
+
+
+	holding = none
+
+	# History
+	1066.1.1 = {
+		holding = church_holding
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		holding = none
+	}
+}
+##d_daksina_kosala
+###c_kiranapura
+####b_lanjika
+7932 = { #LANJIKA
+	rite = vaishnavism
+
+	# County Title
+	#title = c_kiranapura
+
+	# Settlements
+	#max_settlements = 2
+	#b_kiranapura = castle
+	#b_balaghat = temple
+	#b_lanji = castle
+
+	# Misc
+
+	# History
+}
+####b_mungeli
+7933 = { #MUNGELI
+
+	# County Title
+	#title = c_kiranapura
+
+	# Settlements
+	#max_settlements = 2
+	#b_kiranapura = castle
+	#b_balaghat = temple
+	#b_lanji = castle
+
+	# Misc
+
+	# History
+}
+####b_nandgram
+7934 = { #NANDGRAM
+
+	# County Title
+	#title = c_kiranapura
+
+	# Settlements
+	#max_settlements = 2
+	#b_kiranapura = castle
+	#b_balaghat = temple
+	#b_lanji = castle
+
+	# Misc
+
+	# History
+}
+##d_kalinga
+###c_kalinganagar
+####b_kalinganagara
+9648 = { #KALINGANAGARA
+	rite = mahayana
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_town_watch_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+####b_srikakulam
+9649 = { #SRIKAKULAM
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+###c_puri
+####b_ganjam
+9650 = { #GANJAM
+	rite = mahayana
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = vaishnavism
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_gopalpur
+9651 = { #GOPALPUR
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+###c_swetaka_mandala
+####b_rayagada
+9652 = { #RAYAGADA
+	rite = vaishnavism
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+####b_asurgarh
+9653 = { #ASURGARH
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+##d_dandakaranya
+###c_cakrakuta
+####b_kanker
+9659 = { #KANKER
+	rite = srikula_shaktism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 3
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}

@@ -1,0 +1,1328 @@
+﻿# Maghrebi Arabs - Arab speaking dynasties, Arabized Maghreb non-Berbers and other non-Hilali Arabs
+
+# Bashirids, Sheikhs of Qasiryana 867
+
+6885 = {
+	name = Bashir # Fantasy
+	dynasty = 844
+	rite = shafii
+	culture = maghrebi
+	830.1.1 = {
+		birth = yes
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+# Mdinids, Sheikhs of Malta 1066
+
+20828 = {
+	name = "Ramadan"
+	dynasty = 12241
+	martial = 7
+	diplomacy = 7
+	intrigue = 4
+	stewardship = 7
+	rite = shafii
+	culture = maghrebi
+	1039.1.1 = {
+		birth = "1039.1.1"
+	}
+	1092.1.1 = {
+		death = "1092.1.1"
+	}
+}
+
+73314 = {
+	name = "Muhammad"
+	dynasty = 12241
+	rite = shafii
+	culture = maghrebi
+	father = 20828
+	1065.1.1 = {
+		birth = "1065.1.1"
+	}
+	1120.1.1 = {
+		death = "1120.1.1"
+	}
+}
+
+# Mankudids, Sheikhs of Palermo 1066
+
+20831 = {
+	name = "Yusuf" # Yusuf ibn Abdallah Mankudid
+	dynasty = 12236
+	rite = shafii
+	culture = maghrebi
+	father = 73310
+	1035.1.1 = {
+		birth = "1035.1.1"
+	}
+	1071.1.1 = {
+		death = "1071.1.1"
+	}
+}
+
+73310 = {
+	name = "Abdallah" # Abdallah Mankudid
+	dynasty = 12236
+	rite = shafii
+	culture = maghrebi
+	1012.1.1 = {
+		birth = "1012.1.1"
+	}
+	1062.1.1 = {
+		death = "1062.1.1"
+	}
+}
+
+# al-Hawasid, Sheikhs of Agrigento 1066
+
+73312 = {
+	name = "Ali" # Ali ibn Al-Hawas
+	dynasty = 12239
+	rite = shafii
+	culture = maghrebi
+	father = maghrebi0012 # al-Hawas
+	1013.1.1 = {
+		birth = yes
+	}
+	1063.1.1 = {
+		death = {
+			death_reason = death_battle
+			killer = baranis0027 # Ayyub ibn Tamim
+		}
+	}
+}
+
+# Kalbids, Governors of Sicily
+
+159183 = {
+	name = "Hassan" # al-Hasan Kalbid
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159195
+	880.1.1 = {
+		birth = "880.1.1"
+	}
+	964.1.1 = {
+		death = "964.1.1"
+	}
+}
+
+159184 = {
+	name = "Ahmad" # Ahmad I of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159183
+	910.1.1 = {
+		birth = "910.1.1"
+	}
+	970.1.1 = {
+		death = "970.1.1"
+	}
+}
+
+159185 = {
+	name = "Ali_Abu_l_Qasim" # Ali Ab'l-Qasim of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159183
+	911.1.1 = {
+		birth = "911.1.1"
+	}
+	982.1.1 = {
+		death = "982.1.1"
+	}
+}
+
+159186 = {
+	name = "Jabir" # Jabir of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159183
+	930.1.1 = {
+		birth = "930.1.1"
+	}
+	983.1.1 = {
+		death = "983.1.1"
+	}
+}
+
+159187 = {
+	name = "Muhammad" # son of al-Hasan Kalbid
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159183
+	916.1.1 = {
+		birth = yes
+	}
+	980.1.1 = {
+		death = "980.1.1"
+	}
+}
+
+159188 = {
+	name = "Jafar" # Jafar I of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159187
+	950.1.1 = {
+		birth = "950.1.1"
+	}
+	986.1.1 = {
+		death = "986.1.1"
+	}
+}
+
+159189 = {
+	name = "Abdallah" # Abdallah of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159187
+	951.1.1 = {
+		birth = "951.1.1"
+	}
+	986.6.1 = {
+		death = "986.6.1"
+	}
+}
+
+159190 = {
+	name = "Yusuf" # Yusuf of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159187
+	932.1.1 = {
+		birth = yes
+	}
+	998.1.1 = {
+		death = "998.1.1"
+	}
+}
+
+159191 = {
+	name = "Jafar" # Jafar II of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159190
+	957.1.1 = {
+		birth = yes
+	}
+	1019.1.1 = {
+		death = "1019.1.1"
+	}
+}
+
+159192 = {
+	name = "Ahmad" # Ahmad II of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159190
+	963.1.1 = {
+		birth = "960.1.1"
+	}
+	1020.1.1 = {
+		death = "1020.1.1"
+	}
+}
+
+159193 = {
+	name = "Hassan" # Hassan II of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159192
+	1000.1.1 = {
+		birth = "1000.1.1"
+	}
+	1053.1.1 = {
+		death = "1053.1.1"
+	}
+}
+
+159194 = {
+	name = "Ibrahim" # son of Ahmad II of Sicily
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	father = 159192
+	1001.1.1 = {
+		birth = "1001.1.1"
+	}
+	1050.1.1 = {
+		death = "1050.1.1"
+	}
+}
+
+159195 = {
+	name = "Ali" # father of al-Hasan Kalbid
+	dynasty = 12240
+	rite = ismaili
+	culture = maghrebi
+	850.1.1 = {
+		birth = "850.1.1"
+	}
+	900.1.1 = {
+		death = "900.1.1"
+	}
+}
+
+#Rustamids
+
+163097 = {
+	name = "Aflah"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 210030 #added father
+	800.1.1 = {
+		birth = "800.1.1"
+	}
+	872.1.1 = {
+		death = "872.1.1"
+	}
+}
+
+163148 = {
+	name = "Abu_Bakr"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 163097
+	830.1.1 = {
+		birth = "830.1.1"
+	}
+	873.1.1 = {
+		death = "873.1.1"
+	}
+}
+
+163149 = {
+	name = "Muhammad"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 163097
+	832.1.1 = {
+		birth = "832.1.1"
+	}
+	894.1.1 = {
+		death = "894.1.1"
+	}
+}
+
+163150 = {
+	name = "Yaqub"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 163097
+	834.1.1 = {
+		birth = "834.1.1"
+	}
+	901.1.1 = {
+		death = "901.1.1"
+	}
+}
+
+210028 = {
+	name = "Rustam"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	708.1.1 = {
+		birth = "708.1.1"
+	}
+	755.1.1 = {
+		death = "755.1.1"
+	}
+}
+
+210029 = {
+	name = "Abdul-Rahman"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 210028
+	728.1.1 = {
+		birth = "728.1.1"
+	}
+	784.1.1 = {
+		death = "784.1.1"
+	}
+}
+
+210030 = {
+	name = "Wahab"
+	dynasty = 808
+	rite = ibadi
+	culture = maghrebi
+	father = 210029
+	750.1.1 = {
+		birth = "750.1.1"
+	}
+	823.1.1 = {
+		death = "823.1.1"
+	}
+}
+
+
+############
+
+# Salimids, Emirs of Sicily
+
+maghrebi0001 = {
+	name = "Khafaja" # Khafaja ibn Sufyan, Aghlabid Governor of Sicily (862-869)
+	dynasty = salimid # Create Salimid Dynasty
+	rite = shafii
+	culture = "maghrebi"
+	trait = education_martial_1
+
+	father = maghrebi0005
+
+	810.1.1 = {
+		birth = yes
+	}
+	869.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0002 = {
+	name = "Muhammad" # Muhammad ibn Khafaja, Aghlabid Governor of Sicily (869-871)
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+	trait = education_diplomacy_3
+
+	father = maghrebi0001
+
+	832.1.1 = {
+		birth = yes
+	}
+	871.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0003 = {
+	name = "Jaffar" # Dja'far ibn Muhammad, Aghlabid Governor of Sicily (875-878)
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+	trait = education_intrigue_2
+
+	father = maghrebi0002
+
+	852.1.1 = {
+		birth = yes
+	}
+	878.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0004 = {
+	name = "Sawada" # Sawada ibn Muhammad, Aghlabid Governor of Sicily (885-887 & 890-892)
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+	trait = education_diplomacy_2
+
+	father = maghrebi0002
+
+	854.1.1 = {
+		birth = yes
+	}
+	902.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0005 = {
+	name = "Sufyan" # Sufyan ibn Sawada
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+
+	father = maghrebi0006
+
+	773.1.1 = {
+		birth = yes
+	}
+	822.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0006 = {
+	name = "Sawada" # Sawada ibn Salim
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+
+	748.1.1 = {
+		birth = yes
+	}
+	798.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0007 = {
+	name = "Modha" # Modha ibn Sawada
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+
+	father = maghrebi0006
+
+	785.1.1 = {
+		birth = yes
+	}
+	841.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0008 = {
+	name = "Ya_qub" # Ya'qub ibn Modha
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi"
+
+	father = maghrebi0007
+
+	814.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0009 = {
+	name = "Ahmad" # Ahmad ibn Ya'qub, Aghlabid Governor of Sicily (872)
+	dynasty = salimid
+	rite = shafii
+	culture = "maghrebi" # changed to Maghrebi
+	trait = education_stewardship_4
+
+	father = maghrebi0008
+
+	832.1.1 = {
+		birth = yes
+	}
+	872.5.1 = {
+		death = yes
+	}
+}
+
+# at-Timnahids, Sheikhs of Syracuse 1050s
+
+maghrebi0010 = {
+	name = "at-Timnah"
+	dynasty = maghrebi_at-timnahid
+	rite = shafii
+	culture = maghrebi
+	987.1.1 = {
+		birth = yes
+	}
+	1054.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0011 = {
+	name = "Ali" # ibn at-Timnah
+	dynasty = maghrebi_at-timnahid
+	rite = shafii
+	culture = maghrebi
+	father = maghrebi0010
+	1015.1.1 = {
+		birth = yes
+	}
+	1062.1.1 = {
+		death = yes
+	}
+}
+
+# Nimacvid
+
+maghrebi0012 = {
+	name = "al-Hawas"
+	dynasty = 12239
+	rite = shafii
+	culture = maghrebi
+	989.1.1 = {
+		birth = yes
+	}
+	1056.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0013 = {
+	name = "Paywand" # sister of Ibn al-Hawas, wife of Ibn al-Thumna
+	female = yes
+	dynasty = 12239
+	rite = shafii
+	culture = maghrebi
+	father = maghrebi0012
+	1026.1.1 = {
+		birth = yes
+	}
+	1080.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi0014 = {
+	name = "Hamid" # Hamud ibn al-Hawas
+	dynasty = 12239
+	rite = shafii
+	culture = maghrebi
+	father = maghrebi0012
+	1018.1.1 = {
+		birth = yes
+	}
+	1063.6.1 = {
+		death = yes
+	}
+}
+
+maghrebi0015 = {
+	name = "Najib"
+	dynasty = 12239
+	rite = shafii
+	culture = maghrebi
+	father = maghrebi0014
+	1036.1.1 = {
+		birth = yes
+	}
+	1063.1.1 = {
+		add_unpressed_claim = title:c_siracusa # claims of ibn al-Hawas
+		add_unpressed_claim = title:c_caltagirone
+		add_unpressed_claim = title:c_palermo # claims of ibn al-Hawas
+		add_unpressed_claim = title:c_trapani
+	}
+	1087.1.1 = {
+		rite = roman_rite
+	}
+	1095.1.1 = {
+		death = yes
+	}
+}
+
+# Abbadids, Sheikhs of Syracuse 1066
+
+20829 = {
+	name = "Ali"
+	dna = "20829_ali_siracusa"
+	dynasty = 12237
+	martial = 8
+	diplomacy = 6
+	intrigue = 4
+	stewardship = 6
+	rite = shafii
+	culture = maghrebi
+	trait = education_intrigue_1
+	trait = brave
+	trait = zealous
+	trait = impatient
+	1025.1.1 = {
+		birth = "1025.1.1"
+	}
+	1063.1.1 = {
+		give_nickname = nick_benavert
+	}
+	1086.1.1 = {
+		death = "1086.1.1"
+	}
+}
+
+maghrebi_taherti_1 = {
+	name = "Is_mail"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_14 # Barhun
+	960.1.1 = {
+		birth = yes
+	}
+	1026.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_2 = {
+	name = "Ibrahim"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_1 # Ismail
+	985.1.1 = {
+		birth = yes
+	}
+	1040.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_3 = {
+	name = "Is_mail"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1008.1.1 = {
+		birth = yes
+	}
+	1080.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_4 = { 
+	name = "Reshawna"
+	female = yes
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1005.1.1 = {
+		birth = yes
+	}
+	1078.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_5 = {
+	name = "Salih"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1016.1.1 = {
+		birth = yes
+	}
+	1086.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_6 = { # wife of Nissim ben Jacob Shahinid
+	name = "Asiya"
+	female = yes
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1009.1.1 = {
+		birth = yes
+	}
+	1084.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_7 = {
+	name = "Isaac"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1017.1.1 = {
+		birth = yes
+	}
+	1088.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_8 = {
+	name = "Musa"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_2 # Ibrahim
+	1028.1.1 = {
+		birth = yes
+	}
+	1094.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_9 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_5 # Salih
+	1035.1.1 = {
+		birth = yes
+	}
+	1075.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_10 = {
+	name = "Yehudah"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_5 # Salih
+	1039.1.1 = {
+		birth = yes
+	}
+	1104.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_11 = {
+	name = "Shararah"
+	female = yes
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_5 # Salih
+	1043.1.1 = {
+		birth = yes
+	}
+	1099.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_12 = {
+	name = "Elchanan"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_3 # Ismail
+	1038.1.1 = {
+		birth = yes
+	}
+	1062.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_13 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_3 # Ismail
+	1042.1.1 = {
+		birth = yes
+	}
+	1095.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_14 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	935.1.1 = {
+		birth = yes
+	}
+	998.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_15 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_7 # Ishaq
+	1038.1.1 = {
+		birth = yes
+	}
+	1110.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_16 = {
+	name = "Abu_Ishaq" # Barhun
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_7 # Ishaq
+	1041.1.1 = {
+		birth = yes
+	}
+	1104.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_17 = {
+	name = "Nissim"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_7 # Ishaq
+	1044.1.1 = {
+		birth = yes
+	}
+	1110.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_18 = {
+	name = "_Ata"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_7 # Ishaq
+	1047.1.1 = {
+		birth = yes
+	}
+	1062.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_19 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_8 # Musa
+	1050.1.1 = {
+		birth = yes
+	}
+	1104.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_20 = {
+	name = "Yosef"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_8 # Musa
+	1053.1.1 = {
+		birth = yes
+	}
+	1110.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_21 = {
+	name = "Barhun"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_24 # Musa
+	trait = education_stewardship_4
+	trait = diligent
+	1010.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1075.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_22 = {
+	name = "Yusuf"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_24 # Musa
+	1013.1.1 = {
+		birth = yes
+	}
+	1078.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_23 = {
+	name = "Ishaq"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_24 # Musa
+	1016.1.1 = {
+		birth = yes
+	}
+	1081.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_taherti_24 = {
+	name = "Musa"
+	dynasty = maghrebi_taherti
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_taherti_1 # Ismail
+	985.1.1 = {
+		birth = yes
+	}
+	1050.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_fasi_1 = {
+	name = "Nissim"
+	dynasty = maghrebi_al_fasi
+	rite = rabbinism
+	culture = mustaarabi
+	1029.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1088.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_fasi_2 = {
+	name = "Eliezer"
+	dynasty = maghrebi_al_fasi
+	rite = rabbinism
+	culture = mustaarabi
+	1134.1.1 = {
+		birth = yes
+	}
+	1200.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_qattan_1 = {
+	name = "Ammi"
+	dynasty = maghrebi_al_qattan
+	rite = rabbinism
+	culture = mustaarabi
+	1031.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_artisan } }
+				add_realm_law_skip_effects = company_purpose_artisan
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1092.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_qattan_2 = {
+	name = "Chelbo"
+	dynasty = maghrebi_al_qattan
+	rite = rabbinism
+	culture = mustaarabi
+	1139.1.1 = {
+		birth = yes
+	}
+	1197.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_hariri_1 = {
+	name = "Boaz"
+	dynasty = maghrebi_al_hariri
+	rite = rabbinism
+	culture = mustaarabi
+	1027.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1095.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_hariri_2 = {
+	name = "Reuven"
+	dynasty = maghrebi_al_hariri
+	rite = rabbinism
+	culture = mustaarabi
+	1144.1.1 = {
+		birth = yes
+	}
+	1201.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_qayrawan_1 = {
+	name = "Berekhya"
+	dynasty = maghrebi_al_qayrawan
+	rite = rabbinism
+	culture = mustaarabi
+	1003.1.1 = {
+		birth = yes
+	}
+	1030.1.1 = {
+		add_spouse = maghrebi_taherti_4 # Reshawna
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1072.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_qayrawan_2 = {
+	name = "Nissim"
+	dynasty = maghrebi_al_qayrawan
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_qayrawan_1 # Berekhya
+	mother = maghrebi_taherti_4 # Reshawna
+	1031.1.1 = {
+		birth = yes
+	}
+	1100.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_qayrawan_3 = {
+	name = "Yosef"
+	dynasty = maghrebi_al_qayrawan
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_qayrawan_1 # Berekhya
+	mother = maghrebi_taherti_4 # Reshawna
+	1034.1.1 = {
+		birth = yes
+	}
+	1105.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_1 = {
+	name = "Nissim"
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_8 # Ya_qub
+	990.1.1 = {
+		birth = yes
+	}
+	1024.1.1 = {
+		add_spouse = maghrebi_taherti_6 # Asiya
+	}
+	1062.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_2 = {
+	name = "Nehorai" # AKA Nahrai
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_1 # Nissim
+	mother = maghrebi_taherti_6 # Asiya
+	1025.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1098.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_3 = { # wife of Joseph HaLevi HaNagid ibn Nagrela
+	name = "Rachel"
+	female = yes
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_1 # Nissim
+	mother = maghrebi_taherti_6 # Asiya
+	1028.1.1 = {
+		birth = yes
+	}
+	1089.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_4 = { # wife of Yosef ben Shlomo ibn 'Awkal'
+	name = "Mariam"
+	female = yes
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_1 # Nissim
+	mother = maghrebi_taherti_6 # Asiya
+	1032.1.1 = {
+		birth = yes
+	}
+	1096.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_5 = { # wife of _Ata ibn Isaac al-Tāhertī
+	name = "Sitt"
+	female = yes
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_2 # Nehorai
+	1049.1.1 = {
+		birth = yes
+	}
+	1123.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_6 = { # wife of Yahya ben Hiyya al-Tulaytula
+	name = "Mansukha"
+	female = yes
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_2 # Nehorai
+	1055.1.1 = {
+		birth = yes
+	}
+	1119.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_7 = {
+	name = "Nissim"
+	female = yes
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	father = maghrebi_al_israili_2 # Nehorai
+	1058.1.1 = {
+		birth = yes
+	}
+	1128.1.1 = {
+		death = yes
+	}
+}
+
+maghrebi_al_israili_8 = {
+	name = "Ya_qub"
+	dynasty = maghrebi_al_israili
+	rite = rabbinism
+	culture = mustaarabi
+	960.1.1 = {
+		birth = yes
+	}
+	1027.1.1 = {
+		death = yes
+	}
+}
+
+#Fictional
+ghazi_5 = {
+	name = "Abdallah"
+	rite = shafii
+	culture = maghrebi
+	trait = order_member
+	trait = education_martial_3
+	trait = reaver
+	832.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}

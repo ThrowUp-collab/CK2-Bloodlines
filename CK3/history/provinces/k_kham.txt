@@ -1,0 +1,3720 @@
+﻿#k_kham
+##d_nyingchi
+###c_nyingchi
+####b_burqug
+9271 = { #BURQUG
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+	650.1.1 = {
+		rite = lamaism
+	}
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_gongbo
+####b_nyang
+9272 = { #NYANG
+	rite = old_bon
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = lamaism
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_gongbo
+9273 = { #GONGBO
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	598.1.1 = {
+		#The Sumpa are pushed out of the Lhasa region by Namri Songtsen
+		culture = bodpa
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1045.1.1 = {
+		# Atisa's renewal of Buddhism in Central Tibet
+		rite = lamaism
+	}
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_pagsum
+9274 = { #PAGSUM
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+###c_nyingchi
+####b_nyingchi
+9275 = { #NYINGCHI
+
+	# Misc
+	culture = lhomon #Monpa
+	rite = bon
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	650.1.1 = {
+		#Approximate date of Bodpa moving into to region and establishment of Lamaling Monastery
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_lunang
+9276 = { #LUNANG
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_boyul
+###c_bome
+####b_zhamog
+9277 = { #ZHAMOG
+	rite = old_bon
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	850.1.1 = {
+		rite = lamaism
+	}
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_baxoi
+####b_rawu
+9278 = { #RAWU
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1000.1.1 = {
+		rite = lamaism
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_bome
+####b_bome
+9279 = { #BOME
+
+	# Misc
+	culture = lhomon #Lhoba
+	rite = bon
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	850.1.1 = {
+		#Era of Fragmentation/Approximate rise of Boyul Kingdom, relatives of the Tibetan Imperial Family
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+##d_nyingchi
+###c_nyingchi
+####b_yiong
+9280 = { #YIONG
+	rite = old_bon
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+##d_boyul
+###c_baxoi
+####b_baxoi
+9281 = { #BAXOI
+
+	# Misc
+	culture = lhomon #Lhoba
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_zogang
+####b_zogang
+9282 = { #ZOGANG
+
+	# Misc
+	culture = lhomon #Lhoba
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1050.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_kagong
+9283 = { #KAGONG
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+					communal_woodland_1
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_qamdo
+###c_qamdo
+####b_yiqen
+9284 = { #YIQEN
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_boyul
+###c_bome
+####b_kangyu
+9285 = { #KANGYU
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1150.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_qundo
+9286 = { #QUNDO
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+##d_qamdo
+###c_banbar
+####b_banbar
+9287 = { #BANBAR
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+####b_jaggang
+9288 = { #JAGGANG
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_lhorong
+9289 = { #LHORONG
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_dengqen
+####b_qizhu
+9290 = { #QIZHU
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_damdoi
+9291 = { #DAMDOI
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_sog
+####b_xamqu
+9292 = { #XAMQU
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_biru
+9293 = { #BIRU
+
+	# Misc
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_sog
+9294 = { #SOG
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_riwar
+9295 = { #RIWAR
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_baqen
+####b_arxog
+9296 = { #ARXOG
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+}
+####b_baqen
+9297 = { #BAQEN
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_lhaxi
+9298 = { #LHAXI
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_dengqen
+####b_dengqen
+9299 = { #DENGQEN
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_qamdo
+####b_riwoqe
+9300 = { #RIWOQE
+	rite = old_bon
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	770.1.1 = {
+		rite = lamaism
+	}
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = religious_community_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_karub
+9301 = { #KARUB
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					market_fairs_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_qamdo
+9302 = { #QAMDO
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	770.1.1 = {
+		#Trisong Detsen promotes Buddhism in the Tibetan Empire
+		rite = lamaism
+	}
+	800.1.1 = {
+		culture = bodpa
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_lhatok
+###c_lhatok
+####b_lhatok
+9303 = { #LHATOK
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+##d_nangqen
+###c_nangqen
+####b_nangqen
+9304 = { #NANGQEN
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_nyangla
+9305 = { #NYANGLA
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_gyegumdo
+####b_gyegumdo
+9306 = { #GYEGUMDO
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_longbaoco
+9307 = { #LONGBAOCO
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+##d_lhatok
+###c_lhatok
+####b_jomda
+9308 = { #JOMDA
+	rite = old_bon
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_derdoin
+9309 = { #DERDOIN
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+###c_gonjo
+####b_bolo
+9310 = { #BOLO
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1000.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+	}
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					meadowlands_pastures_1
+				}
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_bumgye
+9311 = { #BUMGYE
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_zhagyab
+####b_yendum
+9312 = { #YENDUM
+
+	# Misc
+	culture = sumpa
+	rite = bon
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+	}
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_rongzhub
+9313 = { #RONGZHUB
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_batang
+###c_markam
+####b_markam
+9314 = { #MARKAM
+
+	# Misc
+	culture = qiang #Nakhi
+	rite = rrmeaism
+	rite = old_bon #Dongba
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = bodpa
+		rite = old_bon
+	}
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_jangpa
+9315 = { #JANGPA
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_deqen
+####b_deqen
+9316 = { #DEQEN
+
+	# Misc
+	culture = qiang #Nakhi
+	rite = rrmeaism
+	rite = old_bon #Dongba
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	900.1.1 = {
+		culture = bodpa
+		rite = old_bon
+	}
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1300.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+}
+####b_balung
+9317 = { #BALUNG
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_gyaitang
+####b_gyaitang
+9318 = { #GYAITANG
+
+	# Misc
+	culture = qiang #Nakhi
+	rite = rrmeaism
+	rite = lamaism #Dongba
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_derong
+9319 = { #DERONG
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+}
+##d_litang
+###c_lenggu
+####b_dabba_tibet
+9320 = { #DABBA_TIBET
+	rite = rrmeaism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_batang
+###c_batang
+####b_qagcheng
+9321 = { #QAGCHENG
+	rite = rrmeaism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}
+###c_gyaitang
+####b_takchongrong
+9322 = { #TAKCHONGRONG
+	rite = rrmeaism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_reliquary_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_batang
+####b_batang
+9323 = { #BATANG
+
+	# Misc
+	culture = qiang #Pumi
+	rite = rrmeaism
+	rite = lamaism #Dingba
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		#Era of Fragmentation/Approximate rise of Batang kingdom
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_litang
+###c_lenggu
+####b_lenggu
+9324 = { #LENGGU
+
+	# Misc
+	culture = qiang #Pumi
+	rite = rrmeaism
+	rite = lamaism #Dingba
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+###c_litang
+####b_litang
+9325 = { #LITANG
+
+	# Misc
+	culture = qiang #Pumi
+	rite = rrmeaism
+	rite = lamaism #Dingba
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_dege
+###c_pelyul
+####b_katok
+9326 = { #KATOK
+	rite = rrmeaism
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	800.1.1 = {
+		rite = old_bon
+	}
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_religious_fairs_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_litang
+###c_litang
+####b_nyagqu
+9327 = { #NYAGQU
+	rite = rrmeaism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1000.1.1 = {
+		rite = old_bon
+	}
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_nyagrong
+####b_nyagrong
+9336 = { #NYAGRONG
+
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = honey_district
+				level = 2
+				buildings = {
+					# minor_forestry_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1200.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		culture = bodpa
+		rite = lamaism
+	}
+}
+####b_jalhaxi
+9339 = { #JALHAXI
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+##d_dege
+###c_garze
+####b_garze
+9340 = { #GARZE
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = old_bon
+
+	holding = tribal_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+			}
+		}
+	}
+
+	900.1.1 = {
+		rite = old_bon
+	}
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = stone_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					minor_forestry_1
+				}
+			}
+		}
+	}
+
+	1300.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+}
+####b_axu
+9347 = { #AXU
+	holding = none #church_holding
+}
+###c_dege
+####b_dege
+9343 = { #DEGE
+
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = lamaism
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_palpung
+9344 = { #PALPUNG
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hospices_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+}
+####b_dzogchen
+9345 = { #DZOGCHEN
+
+	# Misc
+
+	holding = none
+}
+###c_pelyul
+####b_manigango
+9346 = { #MANIGANGO
+	rite = rrmeaism
+
+	# Misc
+
+	holding = none
+
+	# History
+}
+##d_lingtsang
+###c_lingtsang
+####b_serxu
+9348 = { #SERXU
+	rite = rrmeaism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	800.1.1 = {
+		rite = old_bon
+	}
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+####b_lingtsang
+9349 = { #LINGTSANG
+
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = lamaism
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+				buildings = {
+					communal_woodland_1
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+###c_ariksar
+####b_ariksar
+9350 = { #ARIKSAR
+
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = old_bon
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = wool_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = military_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+####b_tromsa_genma
+9351 = { #TROMSA_GENMA
+
+	# Misc
+
+	holding = church_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = temple_holding_district
+				level = 2
+				buildings = {
+					temple_hostels_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+			district = {
+				type = manor_houses_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_dege
+###c_pelyul
+####b_pelyul
+9352 = { #PELYUL
+
+	# Misc
+	culture = qiang
+	rite = rrmeaism
+	rite = old_bon
+
+	holding = castle_holding
+
+	# History
+
+	800.1.1 = {
+		culture = bodpa
+		rite = old_bon
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1050.1.1 = {
+		#The Eternal Bon School begins to take hold
+		rite = bon #Yungdrung
+	}
+	1066.1.1 = {
+		rite = bon
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1100.1.1 = {
+		#Tibetan culture continues to spread in Kham and Amdo
+		rite = lamaism
+	}
+	1178.1.1 = {
+		rite = lamaism
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+##d_batang
+###c_batang
+####b_dewu
+9353 = { #DEWU
+	rite = rrmeaism
+
+	# Misc
+
+	holding = city_holding
+
+	# History
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	900.1.1 = {
+		rite = old_bon
+	}
+	1050.1.1 = {
+		rite = bon
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					terrace_gardens_1
+				}
+			}
+		}
+	}
+
+	1100.1.1 = {
+		rite = lamaism
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+}
+##d_litang
+###c_lenggu
+####b_muli
+11454 = {
+	holding = city_holding
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+				level = 1
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}

@@ -1,0 +1,733 @@
+﻿144628 = {
+	name = "Litto"
+	dynasty = 9534
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 28020
+	1100.1.1 = {
+		birth = "1100.1.1"
+	}
+	1170.1.1 = {
+		death = "1170.1.1"
+	}
+}
+
+144629 = {
+	name = "Darbeslave"
+	dynasty = 100374
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 20603
+	1100.1.1 = {
+		birth = "1100.1.1"
+	}
+	1170.1.1 = {
+		death = "1170.1.1"
+	}
+}
+
+20603 = {
+	name = "KurlemuS_e"
+	# AKA: Kurlemuse
+	dynasty = 100374
+	martial = 6
+	diplomacy = 8
+	intrigue = 6
+	stewardship = 7
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	trait = education_martial_3
+	1050.1.1 = {
+		birth = "1050.1.1"
+	}
+	1120.1.1 = {
+		death = "1120.1.1"
+	}
+}
+
+220603 = {
+	name = "Kurlemuse"
+	dynasty = 100374
+	martial = 6
+	diplomacy = 8
+	intrigue = 6
+	stewardship = 7
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	trait = education_martial_3
+	father = 144629
+	1150.1.1 = {
+		birth = "1150.1.1"
+	}
+	1199.1.1 = {
+		death = "1199.1.1"
+	}
+}
+
+228020 = {
+	name = "Erasts"
+	dynasty = 9534
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 144628
+	1150.1.1 = {
+		birth = "1150.1.1"
+	}
+	1202.1.1 = {
+		death = "1202.1.1"
+	}
+}
+
+228022 = {
+	name = "Dovyat"
+	dynasty = 100372
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	1150.1.1 = {
+		birth = "1150.1.1"
+	}
+	1210.1.1 = {
+		death = "1210.1.1"
+	}
+}
+
+228024 = {
+	name = "Shutr"
+	dynasty = 100378
+	martial = 7
+	diplomacy = 8
+	intrigue = 5
+	stewardship = 5
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	trait = education_martial_3
+	1150.1.1 = {
+		birth = "1150.1.1"
+	}
+	1200.1.1 = {
+		death = "1200.1.1"
+	}
+}
+
+228075 = {
+	name = "Sabe"
+	dynasty = 100373
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 143133
+	1150.1.1 = {
+		birth = "1150.1.1"
+	}
+	1202.1.1 = {
+		death = "1202.1.1"
+	}
+}
+
+28020 = {
+	name = "Erasts"
+	dynasty = 9534
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	1050.1.1 = {
+		birth = "1050.1.1"
+	}
+	1120.1.1 = {
+		death = "1120.1.1"
+	}
+}
+
+28075 = {
+	name = "Sabe"
+	dynasty = 100373
+	martial = 7
+	diplomacy = 7
+	intrigue = 6
+	stewardship = 7
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	trait = education_martial_2
+	1039.1.1 = {
+		birth = "1039.1.1"
+	}
+	1066.1.1 = {
+		contract_disease_effect = { DISEASE = ill TREATMENT_EVENT = yes }
+	}
+	1089.1.1 = {
+		death = "1089.1.1"
+	}
+}
+
+143132 = {
+	name = "Sabe"
+	dynasty = 100373
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 28075
+	1069.1.1 = {
+		birth = "1069.1.1"
+	}
+	1139.1.1 = {
+		death = "1139.1.1"
+	}
+}
+143133 = {
+	name = "Sabe"
+	dynasty = 100373
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	stewardship = 6
+	father = 143132
+	1119.1.1 = {
+		birth = "1119.1.1"
+	}
+	1187.1.1 = {
+		death = "1187.1.1"
+	}
+}
+
+143149 = {
+	name = "Dovyat"
+	dynasty = 100372
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 228022
+	1190.1.1 = {
+		birth = "1190.1.1"
+	}
+	1253.6.30 = {
+		death = "1253.6.30"
+	}
+}
+
+167730 = {
+	name = "Kodere"
+	dynasty = 9530
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = 194112
+	830.1.1 = {
+		birth = yes
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+6892 = {
+	name = Darate
+	female = yes
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 167730
+	849.1.1 = {
+		birth = yes
+	}
+	899.1.1 = {
+		death = yes
+	}
+}
+
+167731 = {
+	name = Bikshe
+	dynasty = 9531
+	rite = baltic_pagan
+	culture = latgalian
+	840.1.1 = {
+		birth = yes
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+167732 = {
+	name = Narvait
+	dynasty = 9532
+	rite = baltic_pagan
+	culture = latgalian
+	844.1.1 = {
+		birth = yes
+	}
+	865.1.1 = {
+		add_spouse = 6892
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+167733 = {
+	name = "Valikaila"
+	dynasty = 9533
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	840.1.1 = {
+		birth = "840.1.1"
+	}
+	890.1.1 = {
+		death = "890.1.1"
+	}
+}
+170351 = {
+	name = "Pukuveras"
+	dynasty = 1040229
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	737.1.1 = {
+		birth = yes
+	}
+	788.1.1 = {
+		death = yes
+	}
+}
+194105 = {
+	name = "Ankad"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 220998
+	733.1.1 = {
+		birth = yes
+	}
+	799.1.1 = {
+		death = yes
+	}
+}
+194106 = {
+	name = "Ako"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 194105
+	770.1.1 = {
+		birth = yes
+	}
+	822.1.1 = {
+		death = yes
+	}
+}
+194107 = {
+	name = "Ringaudas"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 194106
+	810.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		death = yes
+	}
+}
+194110 = {
+	name = "Balodis"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 220998
+	735.2.5 = {
+		birth = yes
+	}
+	799.1.1 = {
+		death = yes
+	}
+}
+194111 = {
+	name = "Vetseke"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 194110
+	770.1.1 = {
+		birth = yes
+	}
+	822.1.1 = {
+		death = yes
+	}
+}
+194112 = {
+	name = "Vishikut"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	father = 194111
+	810.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		death = yes
+	}
+}
+220998 = {
+	name = "Pliksov"
+	dynasty = 9530
+	rite = baltic_pagan
+	culture = latgalian
+	710.5.12 = {
+		birth = yes
+	}
+	750.8.15 = {
+		death = yes
+	}
+}
+
+bandava_1 = {
+	name = "Klavess"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	838.9.17 = {
+		birth = yes
+	}
+	910.3.16 = {
+		death = yes
+	}
+}
+
+bandava_2 = {
+	name = "Steikint"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_1
+	866.5.28 = {
+		birth = yes
+	}
+	932.10.17 = {
+		death = yes
+	}
+}
+
+bandava_3 = {
+	name = "Kerstigens"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_2
+	893.5.18 = {
+		birth = yes
+	}
+	948.4.17 = {
+		death = yes
+	}
+}
+
+bandava_4 = {
+	name = "Erdzivil"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_3
+	915.5.1 = {
+		birth = yes
+	}
+	969.3.17 = {
+		death = yes
+	}
+}
+
+bandava_5 = {
+	name = "Ankad"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_4
+	951.12.13 = {
+		birth = yes
+	}
+	1005.11.10 = {
+		death = yes
+	}
+}
+
+bandava_6 = {
+	name = "Cirulis"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_5
+	975.2.23 = {
+		birth = yes
+	}
+	1044.11.14 = {
+		death = yes
+	}
+}
+
+bandava_7 = {
+	name = "Kerstigens"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_6
+	1006.1.20 = {
+		birth = yes
+	}
+	1059.2.8 = {
+		death = yes
+	}
+}
+
+bandava_8 = {
+	name = "Sabe"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_7
+	1035.7.16 = {
+		birth = yes
+	}
+	1083.9.10 = {
+		death = yes
+	}
+}
+
+bandava_9 = {
+	name = "Sargun"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_8
+	1057.5.1 = {
+		birth = yes
+	}
+	1129.9.26 = {
+		death = yes
+	}
+}
+
+bandava_10 = {
+	name = "Vishly"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_9
+	1080.12.11 = {
+		birth = yes
+	}
+	1152.3.2 = {
+		death = yes
+	}
+}
+
+bandava_11 = {
+	name = "Gunvald"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_10
+	1112.1.23 = {
+		birth = yes
+	}
+	1172.4.15 = {
+		death = yes
+	}
+}
+
+bandava_12 = {
+	name = "Tautvila"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_11
+	1145.11.12 = {
+		birth = yes
+	}
+	1200.12.27 = {
+		death = yes
+	}
+}
+
+bandava_13 = {
+	name = "Kaupo"
+	dynasty = latgalian_kerstigens_bandava
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = bandava_12
+	1168.6.3 = {
+		birth = yes
+	}
+	1221.5.6 = {
+		death = yes
+	}
+}
+
+mezotne_1 = {
+	name = "Mendune"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	843.9.7 = {
+		birth = yes
+	}
+	891.10.18 = {
+		death = yes
+	}
+}
+
+mezotne_2 = {
+	name = "Borut"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_1
+	868.8.12 = {
+		birth = yes
+	}
+	937.1.9 = {
+		death = yes
+	}
+}
+
+mezotne_3 = {
+	name = "Rushky"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_2
+	894.4.16 = {
+		birth = yes
+	}
+	952.5.18 = {
+		death = yes
+	}
+}
+
+mezotne_4 = {
+	name = "Kerstigens"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_3
+	921.12.2 = {
+		birth = yes
+	}
+	975.7.2 = {
+		death = yes
+	}
+}
+
+mezotne_5 = {
+	name = "Litto"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_4
+	951.1.15 = {
+		birth = yes
+	}
+	1021.8.18 = {
+		death = yes
+	}
+}
+
+mezotne_6 = {
+	name = "Sabe"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_5
+	975.4.20 = {
+		birth = yes
+	}
+	1036.11.23 = {
+		death = yes
+	}
+}
+
+mezotne_7 = {
+	name = "Kiten"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_6
+	1010.7.6 = {
+		birth = yes
+	}
+	1068.2.11 = {
+		death = yes
+	}
+}
+
+mezotne_8 = {
+	name = "Skornand"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_7
+	1040.12.20 = {
+		birth = yes
+	}
+	1096.8.7 = {
+		death = yes
+	}
+}
+
+mezotne_9 = {
+	name = "Ako"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_8
+	1073.10.19 = {
+		birth = yes
+	}
+	1133.2.15 = {
+		death = yes
+	}
+}
+
+mezotne_10 = {
+	name = "Sabe"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_9
+	1101.12.15 = {
+		birth = yes
+	}
+	1155.9.19 = {
+		death = yes
+	}
+}
+
+mezotne_11 = {
+	name = "Jedetus"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_10
+	1121.2.18 = {
+		birth = yes
+	}
+	1184.11.18 = {
+		death = yes
+	}
+}
+
+mezotne_12 = {
+	name = "Lammekinus"
+	dynasty = latgalian_viesturs_mezotne
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	father = mezotne_11
+	1153.11.4 = {
+		birth = yes
+	}
+	1222.5.16 = {
+		death = yes
+	}
+}
+
+latgalian_vassal_1 = {
+	name = "Stegut"
+	rite = "baltic_pagan"
+	culture = "latgalian"
+	1028.5.9 = {
+		birth = yes
+	}
+	1091.10.30 = {
+		death = yes
+	}
+}
