@@ -1,0 +1,22 @@
+#################################
+# Test Event				    #
+#################################
+
+province_event = {
+	id = 31993
+	
+	trigger = { 
+		condition = { 
+			type = province
+			value = 290 # Uppland
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+	
+	action_a = {
+		effect = { type = prosperity value = -1 }
+	}
+}

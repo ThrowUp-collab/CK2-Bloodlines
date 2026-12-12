@@ -1,0 +1,347 @@
+##;;;;;;;;;;;X
+HEAVY_CAV_BASE_WEAPON_NAME;Tribal Sword;;;;;;;;;;x
+HEAVY_CAV_BASE_ARMOR_NAME;Plated Hauberk;;;;;;;;;;x
+LIGHT_CAV_BASE_WEAPON_NAME;Woodman Axe;;;;;;;;;;x
+LIGHT_CAV_BASE_ARMOR_NAME;Chain Hauberk;;;;;;;;;;x
+ARCHERS_CAV_BASE_WEAPON_NAME;Woodman Bow;;;;;;;;;;x
+ARCHERS_CAV_BASE_ARMOR_NAME;Padded Cloth;;;;;;;;;;x
+ARCHERS_BASE_WEAPON_NAME;Woodman Bow;;;;;;;;;;x
+ARCHERS_BASE_ARMOR_NAME;Padded Cloth;;;;;;;;;;x
+HEAVY_INF_BASE_WEAPON_NAME;Woodman Axe;;;;;;;;;;x
+HEAVY_INF_BASE_ARMOR_NAME;Plated Hauberk;;;;;;;;;;x
+PIKEMEN_BASE_WEAPON_NAME;Shortspear;;;;;;;;;;x
+PIKEMEN_BASE_ARMOR_NAME;Chain Hauberk;;;;;;;;;;x
+MILITIA_BASE_WEAPON_NAME;Hayfork;;;;;;;;;;x
+MILITIA_BASE_ARMOR_NAME;Cloth;;;;;;;;;;x
+ADV_GROUP_NAME_0;Bows;;;;;;;;;;x
+ADV_GROUP_NAME_1;Crossbows;;;;;;;;;;x
+ADV_GROUP_NAME_2;Leather Armour;;;;;;;;;;x
+ADV_GROUP_NAME_3;Chain Armour;;;;;;;;;;x
+ADV_GROUP_NAME_4;Plate Armour;;;;;;;;;;x
+ADV_GROUP_NAME_5;Crush Weapons;;;;;;;;;;x
+ADV_GROUP_NAME_6;Slash Weapons;;;;;;;;;;x
+ADV_GROUP_NAME_7;Piercing Weapons;;;;;;;;;;x
+ADV_GROUP_NAME_8;Siege Equipment;;;;;;;;;;x
+ADV_GROUP_NAME_9;Castles;;;;;;;;;;x
+ADV_GROUP_NAME_10;Defensive Tactics;;;;;;;;;;x
+ADV_GROUP_NAME_11;Offensive Tactics;;;;;;;;;;x
+ADV_GROUP_NAME_12;Farming Techniques;;;;;;;;;;x
+ADV_GROUP_NAME_13;Farming Equipment;;;;;;;;;;x
+ADV_GROUP_NAME_14;Cattle Herding;;;;;;;;;;x
+ADV_GROUP_NAME_15;Handicraft;;;;;;;;;;x
+ADV_GROUP_NAME_16;Mining;;;;;;;;;;x
+ADV_GROUP_NAME_17;Architecture;;;;;;;;;;x
+ADV_GROUP_NAME_18;Power;;;;;;;;;;x
+ADV_GROUP_NAME_19;Commerce Institutions;;;;;;;;;;x
+ADV_GROUP_NAME_20;Trade Practices;;;;;;;;;;x
+ADV_GROUP_NAME_21;Fairs and Routes;;;;;;;;;;x
+ADV_GROUP_NAME_22;Noble Customs;;;;;;;;;;x
+ADV_GROUP_NAME_23;Popular Customs;;;;;;;;;;x
+ADV_GROUP_NAME_24;Schools;;;;;;;;;;x
+ADV_GROUP_NAME_25;Thought;;;;;;;;;;x
+ADV_GROUP_NAME_26;Profane Art;;;;;;;;;;x
+ADV_GROUP_NAME_27;Spiritual Art;;;;;;;;;;x
+ADV_GROUP_NAME_28;Religious Stringency;;;;;;;;;;x
+ADV_GROUP_NAME_29;Religious Flexibility;;;;;;;;;;x
+SHORTBOW_NAME;Shortbow;;;;;;;;;;x
+SHORTBOW_DESC;This weapon is made of wood and easy to use and very quick to fire. It has a short range and poor punch against armour.;;;;;;;;;;x
+LONGBOW_NAME;Longbow;;;;;;;;;;x
+LONGBOW_DESC;This weapon is made of wood and moderately easy to use. It is quick to fire, has medium range and a good punch against armour.;;;;;;;;;;x
+COMPOSITE_LONGBOW_NAME;Composite Bow;;;;;;;;;;x
+COMPOSITE_LONGBOW_DESC;This weapon is made of wood, horn and sinew and moderately easy to use. It is quick to fire, has long range and a good punch against armour.;;;;;;;;;;x
+REINFORCED_LONGBOW_NAME;Reinforced Longbow;;;;;;;;;;x
+REINFORCED_LONGBOW_DESC;This weapon is made of wood, horn, sinew and reinforced with steel and is rather cumbersome to use. Its rate of fire is rather slow, but it has a very long range and a very good punch against armour.;;;;;;;;;;x
+MARKSMAN_LONGBOW_NAME;Marksman Longbow;;;;;;;;;;x
+MARKSMAN_LONGBOW_DESC;This weapon is made of wood, horn, sinew and reinforced with steel and is rather cumbersome to use. Its rate of fire is very slow, but it can hit targets at extreme ranges with excellent accuracy and armour penetration.;;;;;;;;;;x
+SLINGED_JAVELIN_NAME;Slinged Javelin;;;;;;;;;;x
+SLINGED_JAVELIN_DESC;This is basically a thrown short spear propelled by a sling, increasing thrust power and range. It is normally used in one large volley against the enemy, and thereafter the throwers continue fighting in normal melee.;;;;;;;;;;x
+LIGHT_CROSSBOW_NAME;Light Crossbow;;;;;;;;;;x
+LIGHT_CROSSBOW_DESC;This weapon is made of wood and rather easy to use and quick to fire. It has a medium range but a poor punch against armour.;;;;;;;;;;x
+MEDIUM_CROSSBOW_NAME;Medium Crossbow;;;;;;;;;;x
+MEDIUM_CROSSBOW_DESC;This weapon is made of wood and sinew and easy to use but slow to fire. It has a long range and a good punch against armour.;;;;;;;;;;x
+HEAVY_CROSSBOW_NAME;Heavy Crossbow;;;;;;;;;;x
+HEAVY_CROSSBOW_DESC;This weapon is a composite of wood, iron and sinew and easy to use but slow to fire. It has a very long range and a  very good punch against armour.;;;;;;;;;;x
+ARBALEST_NAME;Arbalest;;;;;;;;;;x
+ARBALEST_DESC;This weapon is made of steel and cumbersome to use. It is very slow to fire, but it can hit targets at extreme ranges with excellent accuracy and armour penetration.;;;;;;;;;;x
+SOFT_LEATHER_NAME;Soft Leather;;;;;;;;;;x
+SOFT_LEATHER_DESC;This is a leather suit, softened with oil to let the warrior keep his agility in battle. It stops only the weakest strikes or punctures.;;;;;;;;;;x
+REINFORCED_LEATHER_NAME;Reinforced Leather;;;;;;;;;;x
+REINFORCED_LEATHER_DESC;This is a leather suit, softened with oil to let the warrior keep his agility in battle. It is reinforced with padding to give better protection against heavier blows and punctures. Still, it only stops weaker strikes or punctures.;;;;;;;;;;x
+BOILED_LEATHER_NAME;Boiled Leather;;;;;;;;;;x
+BOILED_LEATHER_DESC;This is a leather suit, softened with oil and then boiled to make it stiff. It stops more strikes and punctures than its softer cousins at the expense of agility, and is inferior to chainmail.;;;;;;;;;;x
+RIGID_LEATHER_NAME;Rigid Leather;;;;;;;;;;x
+RIGID_LEATHER_DESC;This is a leather suit, softened with oil and then boiled for a short time to make it stiffer, and then reinforced with padding.  It is as effective as boiled leather but does not hamper agility as much. It is still inferior to most chainmail.;;;;;;;;;;x
+SCALED_LEATHER_NAME;Scaled Leather;;;;;;;;;;x
+SCALED_LEATHER_DESC;This is a leather suit made by taking small scales of first class leather and boiling them for a very long time, then adding them together on a padding. This is the best leather armour and more effective than even some chainmail, but leather crafting will not go much further in development.;;;;;;;;;;x
+CHAINED_LEATHER_NAME;Chained Leather;;;;;;;;;;x
+CHAINED_LEATHER_DESC;This is a leather suit with chains attached to it to make it more protective against slashes.;;;;;;;;;;x
+LIGHT_CHAINMAIL_NAME;Light Chainmail;;;;;;;;;;x
+LIGHT_CHAINMAIL_DESC;This is a light hauberk made of interlocking loops of iron. Parts other than the torso are protected by leather.;;;;;;;;;;x
+CHAINMAIL_NAME;Chainmail;;;;;;;;;;x
+CHAINMAIL_DESC;This is a hauberk made of interlocking loops of iron. Parts other than the torso and arms are protected by leather.;;;;;;;;;;x
+FULL_CHAINMAIL_NAME;Full Chainmail;;;;;;;;;;x
+FULL_CHAINMAIL_DESC;This is a full suit made of interlocking loops of iron or steel, covering all parts of the body.;;;;;;;;;;x
+PLATED_CHAINMAIL_NAME;Plated Chainmail;;;;;;;;;;x
+PLATED_CHAINMAIL_DESC;This is a full suit made of interlocking loops of metal, covering all parts of the body. Armour plates have been added to this to protect parts of the torso.;;;;;;;;;;x
+QUILTED_COAT_NAME;Scalemail;;;;;;;;;;x
+QUILTED_COAT_DESC;This is a leather suit with armour plates added to it to give extra protection for the torso, biceps, and thighs.;;;;;;;;;;x
+SCALEMAIL_NAME;Banded Mail;;;;;;;;;;x
+SCALEMAIL_DESC;This is an armoured leather suit with armour plates crafted in circles around the body. The protection is generally very good, but it leaves naked spots and decreases agility considerably.;;;;;;;;;;x
+HALF_PLATE_NAME;Half Plate;;;;;;;;;;x
+HALF_PLATE_DESC;This is a chainmail suit with armour plates added to it to give extra protection for the torso, biceps, and thighs.;;;;;;;;;;x
+PLATEMAIL_NAME;Platemail;;;;;;;;;;x
+PLATEMAIL_DESC;This is a platemail suit where the plates are shaped to work in unison with normal bodily movement. It covers head, torso, biceps, and thighs, while the rest of the body is covered by chainmail.;;;;;;;;;;x
+FULL_PLATE_NAME;Full Plate;;;;;;;;;;x
+FULL_PLATE_DESC;This is a platemail suit where the plates are shaped to work in unison with normal bodily movement. It covers the whole body.;;;;;;;;;;x
+HANDAXE_NAME;Handaxe;;;;;;;;;;x
+HANDAXE_DESC;This is the smallest of crush weapons. It is easy to use and doesn't require special training. It also has some slashing qualities which make it an excellent weapon for lighter infantry units.;;;;;;;;;;x
+WARHAMMER_NAME;Warhammer;;;;;;;;;;x
+WARHAMMER_DESC;This is a light crush weapon. It is easy to use and doesn't require special training. It is particularly effective against heavily armoured opponents and is often used by infantry.;;;;;;;;;;x
+MACE_NAME;Mace;;;;;;;;;;x
+MACE_DESC;This is a medium crush weapon. It is rather easy to use and doesn't require much special training. It is particularly effective against heavily armoured opponents and is often used by infantry.;;;;;;;;;;x
+MORNINGSTAR_NAME;Morningstar;;;;;;;;;;x
+MORNINGSTAR_DESC;This is a heavy crush weapon. It is rather cumbersome to use and requires some special training. It is particularly effective against heavily armoured opponents and often used by infantry.;;;;;;;;;;x
+BATTLEAXE_NAME;Battleaxe;;;;;;;;;;x
+BATTLEAXE_DESC;This is a heavy crush weapon. It is cumbersome to use and needs special training. It is extremely effective against heavily armoured opponents and is often used by infantry. This is the best crush weapon.;;;;;;;;;;x
+SHORTSWORD_NAME;Shortsword;;;;;;;;;;x
+SHORTSWORD_DESC;This is the smallest of slash weapons. This one-handed blade is easily used together with a shield for extra protection. The shortsword is the classical infantry melee weapon developed from the Roman Spatha.;;;;;;;;;;x
+BROADSWORD_NAME;Broadsword;;;;;;;;;;x
+BROADSWORD_DESC;This is the standard medium slash weapon. This one-handed blade is easily used together with a shield for extra protection. The broader and slightly longer blade gives its wielder better reach than the wielder of a short sword.;;;;;;;;;;x
+LONGSWORD_NAME;Longsword;;;;;;;;;;x
+LONGSWORD_DESC;This is the supreme medium slash weapon. This one-handed blade is easily used together with a shield for extra protection. The longer blade gives its wielder better reach and balance than the wielder of a broad sword.;;;;;;;;;;x
+BASTARDSWORD_NAME;Bastard Sword;;;;;;;;;;x
+BASTARDSWORD_DESC;This is the most flexible medium-heavy slash weapon. This blade is easily used together with a shield for extra protection if used one-handed and will then have better punch than the longsword. If used two-handed a shield is no longer an option but the power of its strikes will rival those of the greatsword.;;;;;;;;;;x
+GREATSWORD_NAME;Greatsword;;;;;;;;;;x
+GREATSWORD_DESC;This is the supreme slash weapon. This blade is easily used two-handed – though a shield is no longer an option - but the power of its strikes is rivalled by none but the greataxe and the heavy lance.;;;;;;;;;;x
+LONGSPEAR_NAME;Longspear;;;;;;;;;;x
+LONGSPEAR_DESC;This is a standard medium pierce weapon. It is easy to use and doesn't require special training. It is also a good weapon against a mounted opponent and is therefore primarily used by infantry.;;;;;;;;;;x
+PIKE_NAME;Pike;;;;;;;;;;x
+PIKE_DESC;This is an advanced medium pierce weapon. It is easy to use but requires considerable special training. It is a very good weapon against a mounted opponent and is therefore primarily used by infantry.;;;;;;;;;;x
+LANCE_NAME;Lance;;;;;;;;;;x
+LANCE_DESC;This is an advanced medium pierce weapon. It is relatively easy to use after some special training. It is a very good weapon against a dismounted opponent and is therefore primarily used by heavy cavalry.;;;;;;;;;;x
+POLEARM_NAME;Polearm;;;;;;;;;;x
+POLEARM_DESC;This is a heavy pierce weapon. It is rather cumbersome to use and requires considerable special training. It is an excellent weapon against a mounted opponent and is therefore primarily used by infantry.;;;;;;;;;;x
+HEAVY_LANCE_NAME;Heavy Lance;;;;;;;;;;x
+HEAVY_LANCE_DESC;This is a heavy pierce weapon. It is cumbersome to use and requires extensive special training, however it is an excellent weapon when used against a dismounted opponent and is therefore primarily used by heavy cavalry.;;;;;;;;;;x
+BATTERING_RAM_NAME;Battering Ram;;;;;;;;;;x
+BATTERING_RAM_DESC;This is the most basic and simple piece of siege equipment. It consists of a large wooden pole which is used to batter down a section of the wall or, if possible, the castle entrance.;;;;;;;;;;x
+SIEGE_LADDERS_NAME;Siege Ladders;;;;;;;;;;x
+SIEGE_LADDERS_DESC;These are tall ladders which are raised against a wall to enable the attacker to overrun the defenders on top of the wall and take the castle.;;;;;;;;;;x
+SIEGE_TOWERS_NAME;Siege Towers;;;;;;;;;;x
+SIEGE_TOWERS_DESC;These large structures are a form of armoured siege ladder. They protect soldiers from archers on the wall and are sometimes fitted with battering rams.;;;;;;;;;;x
+TREBUCHET_NAME;Mangonel;;;;;;;;;;x
+TREBUCHET_DESC;This is a medium sized catapult, used for throwing large rocks against the wall and thus break it. It can also be used to lob burning material or disease-stricken animals or corpses over the wall to weaken the defenders.;;;;;;;;;;x
+MANGONEL_NAME;Trebuchet;;;;;;;;;;x
+MANGONEL_DESC;This is a large catapult, used for throwing large rocks against the wall and thus break it. It can also be used to lob burning material or disease-stricken animals or corpses over the wall to weaken the defenders.;;;;;;;;;;x
+HILL_FORT_NAME;Hill Fort;;;;;;;;;;x
+HILL_FORT_DESC;The hill fort was often built around the ruins of older fortifications. It was very small but used its defensive location to maximum effect.;;;;;;;;;;x
+SMALL_CASTLE_NAME;Small Castle;;;;;;;;;;x
+SMALL_CASTLE_DESC;The small castle was often built around the foundations of a hill fort. It was rather small but had a garrison throughout the year. Any ruler striving to prove his importance had to have at least a small castle.;;;;;;;;;;x
+MEDIUM_CASTLE_NAME;Medium Castle;;;;;;;;;;x
+MEDIUM_CASTLE_DESC;The medium castle was often built around the foundations of a small castle. It was of an average size with a small hamlet within its walls and it maintained a garrison throughout the year. It also provided its owner a stronger political and defensive position.;;;;;;;;;;x
+LARGE_CASTLE_NAME;Large Castle;;;;;;;;;;x
+LARGE_CASTLE_DESC;The large castle was often built around the foundations of a medium castle. It was quite sizeable, with a small town within its walls and housed a large garrison throughout the year. It had very strong durability and could withstand sieges for quite a long time.;;;;;;;;;;x
+HUGE_CASTLE_NAME;Huge Castle;;;;;;;;;;x
+HUGE_CASTLE_DESC;Huge castles were often built around the foundations of a large castle. They were vast complexes with a small domain within its walls and could sustain a very large garrison throughout the year. These massive fortifications had enormous durability and were nigh-on-impossible for anyone other than the armies of Kings or Emperors to capture.;;;;;;;;;;x
+DEFENSIVE_TERRAIN_NAME;Defensive Terrain;;;;;;;;;;x
+DEFENSIVE_TERRAIN_DESC;This tactic evolved by training units to take advantage of defensive terrain and to use it effectively. It also included scouting and specially prepared equipment.;;;;;;;;;;x
+POSITIONAL_COMBAT_NAME;Positional Combat;;;;;;;;;;x
+POSITIONAL_COMBAT_DESC;This tactic made it easy to defend a smaller area by defending a chain of positions with earthworks and obstacles.;;;;;;;;;;x
+MISSILE_BARRAGE_NAME;Missile Barrage;;;;;;;;;;x
+MISSILE_BARRAGE_DESC;This tactic meant that archers were drilled and disciplined enough to release barrages of arrows or bolts onto the onrushing enemies. The effect could be devastating and was much more effective than each man firing at will.;;;;;;;;;;x
+DRILLED_PIKERS_NAME;Drilled Pikemen;;;;;;;;;;x
+DRILLED_PIKERS_DESC;This tactic involved training and drilling pikemen in units. These units could swiftly change from march order to battle formation and thus become small fortresses in the sea of battle. They worked in squares and had great stopping power against infantrymen and cavalry alike.;;;;;;;;;;x
+UNITORGANIZATION_NAME;Unit Organisation;;;;;;;;;;x
+UNITORGANIZATION_DESC;This was the organisation of un-coordinated masses of infantry into cohesive military units. Instead of acting as a mob they began to work in unison, with much greater efficiency.;;;;;;;;;;x
+OFFENSIVE_TERRAIN_NAME;Offensive Terrain;;;;;;;;;;x
+OFFENSIVE_TERRAIN_DESC;This meant training units to take advantage of terrain suited for attack and to use it effectively. It also included scouting and specially prepared equipment.;;;;;;;;;;x
+FRONTAL_CHARGE_NAME;Frontal Charge;;;;;;;;;;x
+FRONTAL_CHARGE_DESC;This tactic made maximum use of the shock power of a tight cavalry formation. Units were trained to charge against the enemy front without regard to casualties, in order to break enemy morale by sheer terror.;;;;;;;;;;x
+RESERVES_NAME;Reserves;;;;;;;;;;x
+RESERVES_DESC;This tactic involved keeping a small reserve at hand which could be used to change the balance at key points in the battle.;;;;;;;;;;x
+DISMOUNTED_KNIGHTS_NAME;Dismounted Knights;;;;;;;;;;x
+DISMOUNTED_KNIGHTS_DESC;Eventually, knights were trained to act as infantry in addition to their cavalry role. This made them much more flexible in combat, and their superior morale and skill made them excellent multipurpose units.;;;;;;;;;;x
+HIERARKIC_COMMAND_NAME;Hierarchical Command;;;;;;;;;;x
+HIERARKIC_COMMAND_DESC;This evolved in response to the need for clear leadership on the battlefield. Previously, unclear and conflicting feudal duties often decided when and why a direct order on the battlefield would be obeyed. Now a hierarchical command system was implemented, where each man knew his place, and disobeying an order meant a swift and disgraceful death.;;;;;;;;;;x
+TWO_FIELD_SYSTEM_NAME;Two Field System;;;;;;;;;;x
+TWO_FIELD_SYSTEM_DESC;This method meant that at any one time half of the village farmland was under cultivation and the other half lay fallow. The length of the fallow period was usually one year. Every peasant farmer had strips scattered in both halves. One part of the land under cultivation was sown with winter cereals, such as wheat and rye, the other with spring crops, such as peas, beans and barley. There were local deviations from this system, particularly where the land was exceptionally fertile, and a biennial system would be used instead.;;;;;;;;;;x
+THREE_FIELD_SYSTEM_NAME;Three Field System;;;;;;;;;;x
+THREE_FIELD_SYSTEM_DESC;This method meant that at any one time two thirds of the village farmland was under cultivation with different crop types and the other third lay fallow. The length of the fallow period was usually one year. Every peasant farmer had strips scattered in all thirds. One part of the land under cultivation was sown with winter cereals, such as wheat and rye, the other with spring crops, such as peas, beans and barley. ;;;;;;;;;;x
+STRIPE_PLOUGHING_NAME;Stripe Ploughing;;;;;;;;;;x
+STRIPE_PLOUGHING_DESC;This method involved smoothing out the soil after it had been broken up. This not only meant that the seeds were planted more deeply, protecting them from excessive rain and wind, but also that the speed at which the farmers could plant the seed increased.;;;;;;;;;;x
+SOIL_AMELIORATION_NAME;Soil Amelioration;;;;;;;;;;x
+SOIL_AMELIORATION_DESC;This was a combination of many techniques such as fertilisation, regular ploughing and river irrigation. The effect was to aid the recovery of the earth and thus significantly improve the farmlands’ yield.;;;;;;;;;;x
+ROOTING_OUT_NAME;Rooting Out;;;;;;;;;;x
+ROOTING_OUT_DESC;This method involved using bigger and heavier harrows to dig even more deeply into the soil, and using spades, pitchforks and axes to cut out tree root systems which drained the fields of water and nourishment. This also made the land easier to plough and work with.;;;;;;;;;;x
+WOOD_PLOWS_NAME;Wood Ploughs;;;;;;;;;;x
+WOOD_PLOWS_DESC;These tools were made of wood and were the single most important instrument in medieval agriculture.  Ploughing enabled the farmers to plant their crops with greater speed and ease.;;;;;;;;;;x
+IRONEDGED_WOOD_PLOWS_NAME;Iron-edged Wood Ploughs;;;;;;;;;;x
+IRONEDGED_WOOD_PLOWS_DESC;This meant that the ploughs were fitted with ploughshares made of iron. These cut the soil much more deeply, and were not as easily stopped by root systems. They were clearly superior to the older wood ploughs.;;;;;;;;;;x
+IRONPLOWS_NAME;Iron Ploughs;;;;;;;;;;x
+IRONPLOWS_DESC;This meant that the whole plough was crafted from iron. These ploughs were much more durable and effective and were quite superior to ploughs made of wood.;;;;;;;;;;x
+PITCHFORKS_AND_HARROWS_NAME;Pitchforks and Harrows;;;;;;;;;;x
+PITCHFORKS_AND_HARROWS_DESC;These instruments made it easier to overcome more difficult passages in the fields. Thus farmers could lay even more land under the plough.;;;;;;;;;;x
+PADDED_HORSECOLLARS_NAME;Padded Horse Collars;;;;;;;;;;x
+PADDED_HORSECOLLARS_DESC;The development of the padded horse collar, resting on the horse's shoulders and attached to the loads by shafts, led to an agricultural revolution. Horses' greater strength brought greater efficiency to farming, but they were also an enormous investment - perhaps comparable to a modern tractor.;;;;;;;;;;x
+CHICKENS_NAME;Poultry Domestication;;;;;;;;;;x
+CHICKENS_DESC;This meant that chickens had become very common as household animals among all peasants. This not only meant better and more varied food, but also that the peasant family herded and sold chickens for cash and thus acquired a supply of currency. Although a staple since ancient times, this was the first time that chickens were produced on a large-scale, commercial basis.;;;;;;;;;;x
+GOATS_NAME;Goatherding;;;;;;;;;;x
+GOATS_DESC;This meant that goats had become very common as household animals among all peasants. This not only meant better and more varied food, but also that the peasant family herded and sold goats for cash and thus acquired a supply of currency. Although a staple since ancient times, this was the first time that goats were produced on a large-scale, commercial basis.;;;;;;;;;;x
+PIGS_NAME;Meat Livestock;;;;;;;;;;x
+PIGS_DESC;This meant that pigs had become very common as household animals among all peasants. This not only meant better and more varied food, but also that the peasant family herded and sold pigs for cash and thus acquired a supply of currency. Although a staple since ancient times, this was the first time that pigs were produced on a large-scale, commercial basis.;;;;;;;;;;x
+SHEEP_NAME;Weaving;;;;;;;;;;x
+SHEEP_DESC;This meant that sheep had become very common as household animals among all peasants. This not only meant better and more varied food, but also that the peasant family herded and sold sheep for cash and thus acquired a supply of currency. Although a staple since ancient times, this was the first time that sheep were produced on a large-scale, commercial basis.;;;;;;;;;;x
+COWS_NAME;Dairy Farming;;;;;;;;;;x
+COWS_DESC;This meant that cows had become very common as household animals among all peasants. This not only meant better and more varied food, but also that the peasant family herded and sold cows for cash and thus acquired a supply of currency. Although a staple since ancient times, this was the first time that cows were produced on a large-scale, commercial basis.;;;;;;;;;;x
+SALTREFINERY_NAME;Salt Refinery;;;;;;;;;;x
+SALTREFINERY_DESC;This was an industry that refined salt either from sea water or from rock salt buried in the ground. Salt was the single most important mineral of this era and was used to extend the life of food. By salting food it could be stored and used during winter even in the warmest areas of Europe.;;;;;;;;;;x
+GLASSBLOWING_NAME;Glassblowing;;;;;;;;;;x
+GLASSBLOWING_DESC;This meant the production of fine glass which was used in everything from windows in churches to the drinking glasses of the nobility.;;;;;;;;;;x
+CLOTHMAKING_NAME;Clothmaking;;;;;;;;;;x
+CLOTHMAKING_DESC;This meant the production of cloth from wool and silk. The cloth was then used to produce clothes and material for furniture and tapestries.;;;;;;;;;;x
+SUGERREFINERY_NAME;Sugar Refinery;;;;;;;;;;x
+SUGERREFINERY_DESC;This meant refining sugar from beets. Sugar was quite a luxury used to sweeten food, but was also used to produce the strongest and finest kinds of alcohol.;;;;;;;;;;x
+PAPERMAKING_NAME;Papermaking;;;;;;;;;;x
+PAPERMAKING_DESC;Paper was made from rags, usually linen. The rags were dampened and left to rot for four or five days, then placed in a stamping mill which transformed the rotting rags into a pulp of long fibres. The pulp was transferred into a large vat which was kept agitated and warm. Next pulp was poured into a mould which was rolled onto a piece of felt. The pile of wet paper and felt, known as the post, was placed in a screw press and much of the water pressed out. It was then dried and ready to be cut into the right format. Paper was in high demand by clergy, scholars and the administration of rulers.;;;;;;;;;;x
+STONEPIT_NAME;Stonepit;;;;;;;;;;x
+STONEPIT_DESC;At this place stone was cut into pieces and formed into different sized blocks to be used in the building of houses, walls and churches.;;;;;;;;;;x
+COALPIT_NAME;Charcoal ;;;;;;;;;;x
+COALPIT_DESC;Charcoal was created from wood in a low oxygen burning process. The coal was acceptable but the process was very time consuming and consumed a lot of wood.;;;;;;;;;;x
+IRONWORKS_NAME;Ironworks;;;;;;;;;;x
+IRONWORKS_DESC;At this place iron was cleaned and worked into pieces for later usage as materials for objects and armour, weapons and instruments.;;;;;;;;;;x
+PERCUSSION_DRILLING_NAME;Percussion Drilling;;;;;;;;;;x
+PERCUSSION_DRILLING_DESC;This was a technique in which a rod with a hard iron cutting edge was placed in a bore hole and repeatedly struck with a hammer. It improved the efficiency of mining and boring water wells.;;;;;;;;;;x
+CAST_IRON_NAME;Cast Iron;;;;;;;;;;x
+CAST_IRON_DESC;Cast iron was produced from the molten metal and was much more durable and easily worked than the iron produced with older methods.;;;;;;;;;;x
+BASILICAN_STRUCTURES_NAME;Basilican Structures;;;;;;;;;;x
+BASILICAN_STRUCTURES_DESC;Large basilican structures, in a continuation of a tradition inaugurated by the early Christian basilica, were topped by wooden roofs.;;;;;;;;;;x
+BRICKWORK_STRUCTURES_NAME;Brickwork Structures;;;;;;;;;;x
+BRICKWORK_STRUCTURES_DESC;The vaults and cylindrical pillars used in medieval churches needed this technique of bricklaying to form their structures without angles.;;;;;;;;;;x
+ROMANESQUE_VAULTING_NAME;Romanesque Vaulting;;;;;;;;;;x
+ROMANESQUE_VAULTING_DESC;Romanesque churches sustained massive barrel vaults, requiring reinforcement of the load-bearing walls in order to parry the lateral outward thrust.;;;;;;;;;;x
+CYLINDRICAL_STRUCTURES_NAME;Cylindrical Structures;;;;;;;;;;x
+CYLINDRICAL_STRUCTURES_DESC;Castles and churches expanded in grace and power through the introduction of cylindrical structures such as round towers and cupolas.;;;;;;;;;;x
+GOTHIC_BUTTRESSES_NAME;Gothic Buttresses;;;;;;;;;;x
+GOTHIC_BUTTRESSES_DESC;Gothic construction, particularly in its later phase, is characterised by lightness and soaring spaces. The introduction of a system of flying buttresses made possible the reduction of wall surfaces by relieving them of part of their structural function.;;;;;;;;;;x
+ROAD_BUILDING_NAME;Road Building;;;;;;;;;;x
+ROAD_BUILDING_DESC;This was a tradition from Roman times that was reintroduced in this era. Building road networks was a very important step in increasing the communication and trade of all areas.;;;;;;;;;;x
+LARGE_SHIP_BUILDING_NAME;Large Ship Building;;;;;;;;;;x
+LARGE_SHIP_BUILDING_DESC;This was a ship building technique that allowed very large ships. It could be used to build ships as different as the Dutch cog and the Venetian galley.;;;;;;;;;;x
+WINDWHEEL_NAME;Wind Wheel;;;;;;;;;;x
+WINDWHEEL_DESC;This was a wheel equipped with sails to let the wind propel a mill. The mill could then grind seed into flour without the need for serious manual labour.;;;;;;;;;;x
+WATERWHEEL_NAME;Water Wheel;;;;;;;;;;x
+WATERWHEEL_DESC;This was a bladed wheel dipped into a fast-moving river to let the force of the stream propel a mill. The mill could then grind seed into flour without the need for serious manual labour.;;;;;;;;;;x
+BLACK_COAL_NAME;Black Coal;;;;;;;;;;x
+BLACK_COAL_DESC;Black coal was dug out of the ground and used in large furnaces in smithies. Coal was essential both for the refining of ore into iron and crude steel, and to craft these metals into practical objects.;;;;;;;;;;x
+MINOR_MERCHANT_HOUSES_NAME;Minor Merchant Houses;;;;;;;;;;x
+MINOR_MERCHANT_HOUSES_DESC;This meant that the business structure had developed in such fashion that the area contained a number of minor merchant houses which entertained commercial enterprises on a local basis and rather small scale.;;;;;;;;;;x
+LOCAL_MERCHANT_HOUSES_NAME;Local Merchant Houses;;;;;;;;;;x
+LOCAL_MERCHANT_HOUSES_DESC;This meant that the business structure had developed in such fashion that the area contained a number of local merchant houses which entertained commercial enterprises doing distant trading on a large scale.;;;;;;;;;;x
+MINT_NAME;Mint;;;;;;;;;;x
+MINT_DESC;With a regulated system of minting and certain official representatives running the mints, an effective coinage system could be imposed. The importance of this cannot be overstated. This was a vital step away from the barter economy and towards a protocapitalist society.;;;;;;;;;;x
+GUILDS_NAME;Guilds;;;;;;;;;;x
+GUILDS_DESC;The craft guilds came about by increased specialisation of industry. A group of artisans engaged in the same occupation, e.g., bakers, cobblers, stone masons, carpenters, etc. would form an association for mutual protection and aid. As these craft associations became more important than the older merchant guilds, their leaders began to demand a share in civic leadership. Soon no one within a town could practice a craft without belonging to the appropriate guild. The purpose of the guilds was to maintain a monopoly of a particular craft, especially against outsiders. For example the harness makers would get together and estimate what the owners of business needed from that trade, then allow as many masters to set up shop as the market could support.  At the time of their creation they strengthened and protected the production side of economy, but at the end of the medieval period guilds hampered economic development into protocapitalistic production because of their monopolistic tendencies.;;;;;;;;;;x
+REKNOWN_MERCHANT_HOUSES_NAME;Renowned Merchant Houses;;;;;;;;;;x
+REKNOWN_MERCHANT_HOUSES_DESC;This meant that the business structure had developed in such fashion that the area contained a number of well-established merchant houses which entertained commercial enterprises dominating trade in one or several areas. These families were renowned throughout Europe for their riches and power.;;;;;;;;;;x
+BUSINESS_CONTRACTS_NAME;Business Contracts;;;;;;;;;;x
+BUSINESS_CONTRACTS_DESC;Formalising and setting down on paper a business deal in legislative language decreased the risks involved in a transaction, and it also became possible to settle trade disputes in court. This regulated business and trade and made the informal rules of the market more transparent and enforceable.;;;;;;;;;;x
+PROMISSORY_NOTE_NAME;Promissory Note;;;;;;;;;;x
+PROMISSORY_NOTE_DESC;This was an unconditional promise in writing to pay a certain sum of money at a definite time to bearer or to a specified person on his order. Promissory notes were generally used as evidence of debt. This innovation made it easer to do large scale economic transactions and thus vastly increased the ability to trade in large quantities of goods.;;;;;;;;;;x
+LETTERS_OF_CREDIT_NAME;Letters of Credit;;;;;;;;;;x
+LETTERS_OF_CREDIT_DESC;These were originally devised to give credit to a customer, but came to be used to pay any debt - domestic or foreign. Letters of credit or drafts were usually used in commercial transactions in which buyer and seller were distant from one another. This particularly simplified large scale trade as the buyer did not need to bring a treasury in gold which would have to be defended by a small army of mercenaries. Letters of credit revolutionised business.;;;;;;;;;;x
+DOUBLE_ENTRY_BOOKKEEPING_NAME;Double Entry Bookkeeping;;;;;;;;;;x
+DOUBLE_ENTRY_BOOKKEEPING_DESC;This was a new form of bookkeeping first introduced by the Italian bankers to get a clear picture of all transactions, both money coming in and money leaving. This made large scale business feasible and reduced fraud by lower clerks.;;;;;;;;;;x
+FOREIGN_ACCREDITATION_NAME;Foreign Accreditation;;;;;;;;;;x
+FOREIGN_ACCREDITATION_DESC;Merchant houses making a lot of transactions in large volumes of goods and at distant places soon started to put up accreditations, or offices, abroad on a permanent basis. This made their economic ventures far more flexible, and the in- and outflow of goods along the trade routes became constant.;;;;;;;;;;x
+ANNUAL_SAILING_NAME;Annual Sailing;;;;;;;;;;x
+ANNUAL_SAILING_DESC;Upon development of tough and seaworthy vessels, traders started regulated annual sailings between the North Atlantic and the Mediterranean Sea, allowing a consistent large-scale exchange of commodities within Europe.;;;;;;;;;;x
+LOCAL_FAIRS_NAME;Local Fairs;;;;;;;;;;x
+LOCAL_FAIRS_DESC;Local Fairs were held in towns on religious high days and holidays. These fairs not only became a place where people met and enjoyed themselves, but also a very important temporary market where peasants and burghers could buy and sell more cash-intensive goods that they did not need as often. Sometimes these fairs, as in the case of Luxemburg, became quite specialised and thus grew in size and renown.;;;;;;;;;;x
+DISTANT_TRADING_NAME;Distant Trading;;;;;;;;;;x
+DISTANT_TRADING_DESC;The opening up of trade on distant markets was not only very profitable, it also gave people the opportunity to purchase novel goods and to get common goods cheaply. Trading routes such as London-Venice, Lübeck-Novgorod, Paris-Danzig, or Seville-Florence were rated as “distant trade routes” for the merchants involved.;;;;;;;;;;x
+EXOTIC_TRADING_NAME;Exotic Trading;;;;;;;;;;x
+EXOTIC_TRADING_DESC;The opening up of trade on exotic markets was not only extremely profitable, it also gave people the opportunity to consume novel luxury goods (at exorbitant prices), and to get exotic goods more cheaply and in larger quantities. Trading routes from any West or East European city to any city in the Middle East and Egypt was rated as exotic trade routes for the merchants involved. Actually this was only transitory trade as the goods often came from Persia, China and India. There was historically a large trade deficit that resulted from this as the commodities sold in the East were rarely as expensive as the goods purchased there.;;;;;;;;;;x
+INTERNATIONAL_FAIRS_NAME;International Fairs;;;;;;;;;;x
+INTERNATIONAL_FAIRS_DESC;As the volume of trade expanded and great harbours were built in trading cities, local fairs in different regions developed into specialised international fairs offering every known product relating to their particular item. ;;;;;;;;;;x
+DIVINE_RIGHTS_NAME;Divine Rights;;;;;;;;;;x
+DIVINE_RIGHTS_DESC;The fabric of feudal society was built on the divine dogma of the division between those who fought, those who prayed and those who worked. Those who fought were a small fraction of the population, and they were very cosmopolitan - nobility transcending any border. Members of the nobility enjoyed special legal status and had immunity from almost all outside authorities. As a result of their liberty they also assumed special rights and responsibilities. They acted as protectors and arbiters of those who worked. To the peasant, if the King was the gather in the eyes of God, the nobleman was the eldest brother.;;;;;;;;;;x
+CHRONICLE_WRITING_NAME;Chronicle Writing;;;;;;;;;;x
+CHRONICLE_WRITING_DESC;This was often official history writing, but to call it history in a modern sense would be quite wrong as there was very little or no critique of sources. Most often this was the ideological propaganda of the medieval era. The Chronicler tried to prove the exceptional qualities of his lord or his realm, often with references to divine intervention.;;;;;;;;;;x
+ROMANTIC_POETRY_NAME;Romantic Poetry;;;;;;;;;;x
+ROMANTIC_POETRY_DESC;Romantic poetry had its origin in the tough consequences of formal marriages. Marriages were mostly politico-economic affairs and love rarely played a part in the bargain. Thus this form of poetry became an acceptable outlet of emotional and sometimes erotic pressure. Over time it evolved into an art form and was consumed as modern novels are. An expensive pleasure for the rich and literate.;;;;;;;;;;x
+HERALDRY_NAME;Heraldry;;;;;;;;;;x
+HERALDRY_DESC;Heraldry was a feudal institution developed by noblemen using personal insignia on seals and shields that came to be transmitted to their families. It is thought to have originated in the late 12th century both as a way of controlling property and as an insignia of recognition in battle.;;;;;;;;;;x
+OBLIGE_NOBLESSE_NAME;Noblesse Oblige;;;;;;;;;;x
+OBLIGE_NOBLESSE_DESC;The basic ideology of the noble class which meant that certain rules of hospitality, honour and compassion must be followed by a Good Knight. It was reasoned that the fulfillment of the noblesse oblige also gave the nobleman a higher human value in the eyes of God.;;;;;;;;;;x
+DIVINE_DUTY_NAME;Divine Duty;;;;;;;;;;x
+DIVINE_DUTY_DESC;The fabric of feudal society was built on the divine dogma of the division between those who fought, those who prayed, and those who worked. Most people were those who worked, and their horizon rarely went beyond the manor on which they were born. People knew what their life's work would be - the same as their mother's or father's. They had a sense of place, and pride in that place was reflected in adornment of the village church. Religion and the village gave the people a sure sense of identity and with it a psychological peace. ;;;;;;;;;;x
+JONGLEURS_NAME;Jongleurs;;;;;;;;;;x
+JONGLEURS_DESC;Jongleurs evolved from tribal bards and kept on their traditions as news-spreaders and traders-in-knowledge to the simple folk. Their repertoire included dancing, conjuring, acrobatics, the feats of the modern juggler, singing, and storytelling. Many were skilled in playing musical instruments.;;;;;;;;;;x
+TROUBADOURS_NAME;Troubadours;;;;;;;;;;x
+TROUBADOURS_DESC;Originally evolved from the aristocratic poet-musicians of Provence, many of whom were noblemen and crusader knights. The favourite subjects of their poems were courtly love, war, and nature. However, over time troubadours became less gentle. As the medieval period ended, they became artists who produced societal critique, writing songs about impious priests, lecherous monks, and cruel noblemen.;;;;;;;;;;x
+MIRACLE_PLAYS_NAME;Miracle Plays;;;;;;;;;;x
+MIRACLE_PLAYS_DESC;Miracle plays or mystery plays were a form of medieval drama that came from dramatisation of the liturgy of the Church. Eventually the performance was moved to the churchyard and the marketplace and soon became secular in nature. ;;;;;;;;;;x
+CARNIVALS_NAME;Carnivals;;;;;;;;;;x
+CARNIVALS_DESC;In Europe the tradition of spring fertility celebrations persisted well into Christian times where carnivals reached their peak during the 14th and 15th century. Carnivals were deeply rooted in pagan superstitions and the folklore of Europe. The Church absorbed and revitalised them by connecting them to Saints.;;;;;;;;;;x
+THE_SEVEN_LIBERAL_ARTS_NAME;The Seven Liberal Arts;;;;;;;;;;x
+THE_SEVEN_LIBERAL_ARTS_DESC;The basic higher education in your realm has been divided into seven branches of learning to achieve maximum efficiency in learning: the trivium of grammar, logic, and rhetoric, and the quadrivium of arithmetic, geometry, astronomy, and music.;;;;;;;;;;x
+MONASTIC_SCHOOLS_NAME;Monastic Schools;;;;;;;;;;x
+MONASTIC_SCHOOLS_DESC;When the Roman Empire collapsed formal education in Western Europe disappeared along with it. Most of the few schools that managed to survive were connected with monasteries. The monasteries did good service in keeping learning alive and in preserving libraries, but their schools were intended for monks and were inaccessible to most people. What little education did occur was normally personal and informal. Until the 13th century monks were mostly drafted from the nobility, and it was not until well into that century that the middle class backgrounds of monks eclipsed those of the noble monks.;;;;;;;;;;x
+CATHEDRAL_SCHOOLS_NAME;Cathedral Schools;;;;;;;;;;x
+CATHEDRAL_SCHOOLS_DESC;Cathedral schools did not exist at every cathedral, but many cathedrals did become centers of what we would call elementary education. Bishops who wanted to encourage learning could appoint a schoolmaster - if they could find someone qualified. Education was often based on old Roman texts and over time tended to divide into a concentration on music (which prepared boys for service in the cathedral liturgy) and on grammar and rhetoric (which prepared boys to serve as parish priests or in the church bureaucracy). There are few records of early cathedral schools since the emphasis was on education and not on degrees. Often the schools were not permanent, being forced to close when a schoolmaster could not be found. At other cathedrals, such as Paris, schools attracted scholars and teachers and eventually became the nucleus of universities.;;;;;;;;;;x
+UNIVERSITIES_NAME;Universities;;;;;;;;;;x
+UNIVERSITIES_DESC;The medieval university was a 'community of scholars' with the authority to confer degrees. The origins of the earliest universities are obscure. The University of Bologna seems to have evolved from an eleventh-century centre for the study of Roman law. Irnerius, its most distinguished teacher, attracted students from all over Europe. The University of Paris grew out of the schools originally situated on the Ile de la Cité around the Cathedral of Notre Dame, but began to achieve its independence when teachers and students withdrew to the left bank of the Seine River, to the Street of Straw, in the vicinity of the Church of St. Genevieve. Oxford was allegedly founded by a group of scholars who seceded from Paris. Cambridge, in turn, was formed by a group that seceded from Oxford. The first university to be founded by a secular ruler was Naples. Frederick II, King of Sicily and Germany and Emperor of the Holy Roman Empire, wanted trained judges and other administrators so he organised the university to provide their essential training. Later, the main function of the universities was to produce competent administrators and officials to assist a ruler in governing his country. Still, research became a more and more important feature as rulers found that theoretical breakthroughs could be transformed into practical applications.;;;;;;;;;;x
+ACADEMIC_DISCIPLINES_NAME;Academic Disciplines;;;;;;;;;;x
+ACADEMIC_DISCIPLINES_DESC;The academic disciplines developed from the existence of university faculties. The first of these was the faculty of arts which included subjects such as grammar, logics, math, philosophy, and astronomy, and the higher faculty divided into the subjects of law, theology and medicine. It was the subject called philosophy that soon exploded and left a trail of 'new' subjects behind it as it moved on to what it is today. The specialisation of knowledge meant focus and status that improved prestige and knowledge output considerably. The diversification also meant that older authorities, such as the church, lost some of their stranglehold over paths to knowledge and learning.;;;;;;;;;;x
+ARISTOTELIAN_LOGICS_NAME;Aristotelian Logic;;;;;;;;;;x
+ARISTOTELIAN_LOGICS_DESC;The scholars of your realm have rediscovered and digested Aristotelian Logic. Debating and discussing its application is helping them to structure and understand the world.;;;;;;;;;;x
+SCHOLASTICS_NAME;Scholastics;;;;;;;;;;x
+SCHOLASTICS_DESC;Based on the rediscovered Aristotelian Logic, the scholars of your realm use reason and applied dialectic to study nature, human nature and supernatural truth. This Rationalism or Scholasticism consists of the conviction that reason is to be used in the elucidation of spiritual truth and in defence of the dogmas of Faith. It is opposed to mysticism, which distrusts reason and places emphasis on intuition and contemplation. This is a very important step toward later scientific methods.;;;;;;;;;;x
+ASTROLOGY_NAME;Astrology and Astronomy;;;;;;;;;;x
+ASTROLOGY_DESC;As the two traditions of reason and intuition meet, your scholars might pursue different research strategies within the bounds of the same discipline. Your scholars can therefore analyse the world, describe it and predict its future - both through the method of astronomy and astrology.;;;;;;;;;;x
+NATURAL_PHILOSOPHY_NAME;Natural Philosophy;;;;;;;;;;x
+NATURAL_PHILOSOPHY_DESC;Until this day your scholars have viewed knowledge as a complex mixture of theology and philosophy, but at this time the bounds of knowledge have exploded. Natural philosophy has evolved out of the philosophical discipline and is no longer severely constrained by theology. Another great step towards the scientific method has been taken by the scholars of your realm.;;;;;;;;;;x
+SCIENCE_NAME;Science;;;;;;;;;;x
+SCIENCE_DESC;The scholars of your realm have now accepted the diversification of knowledge. One branch – science – applies reason and experience to uncover the laws of nature. The quest to bind the laws of nature to the almighty power of the One God is not a task of scientists, but of theologians. This is the final breaking point between two world views: the theological and the scientific.;;;;;;;;;;x
+SCULPTURES_NAME;Sculptures;;;;;;;;;;x
+SCULPTURES_DESC;Fine sculpturing in stone was essential for the men and houses of religion, and many such artefacts increased the glory and beauty of a multitude of buildings - both public and private.;;;;;;;;;;x
+MUSICAL_INSTRUMENTS_NAME;Musical Instruments;;;;;;;;;;x
+MUSICAL_INSTRUMENTS_DESC;Music played a large role in medieval people's lives. Medieval artwork, whether depicting nobles or peasants, often shows people with musical instruments - particularly stringed instruments (usually harps or the forebears of today's guitar), and pipes (generally bagpipes). Medieval Europe was alive with dance and song. Not only was it a world packed with religious and secular festivals, but peasants filled their work breaks in the fields with pipe music and dance, and culture was largely passed on through tales and songs.;;;;;;;;;;x
+BALLADS_NAME;Ballads;;;;;;;;;;x
+BALLADS_DESC;These were formalised stories - often choral, and told in a situational rather than a narrative style - which were sung to a tune. Ballads were or became part of many traditions. It was literature and it was music, but it was also education. It was knowledge about the world spread through tone and word to people who could not read. Later on, the ballad became more of an art form in itself and lost its older tribal connections, coming to be much fancied by the well-to-do.;;;;;;;;;;x
+FASHION_CLOTHES_NAME;Fashionable Clothes;;;;;;;;;;x
+FASHION_CLOTHES_DESC;In all periods, luxury consumption had been part of showing who one was and of reinforcing one's status. During the Medieval period materials such as silk and sammit were used to make elaborate clothes worn by the ultra rich.;;;;;;;;;;x
+VERNACULAR_LITERATURE_NAME;Vernacular Literature;;;;;;;;;;x
+VERNACULAR_LITERATURE_DESC;This was a new form of literature written not in high languages such as Latin or Greek, but in the national languages. It was also intended for a broader public that was not all that interested in reading Aquinas 'Summae Theologica' as bedside literature. Instead such writers as Dante Alighieri, Geoffrey Chaucer, Francois Villon, not to mention the excellent Christine de Pisan, opened a new front in literature and intellectual life.;;;;;;;;;;x
+RELICS_NAME;Relics;;;;;;;;;;x
+RELICS_DESC;The monotheistic belief in the power of relics, the physical remains of a holy site or holy person, or objects with which they had contact, is as old as the faith itself and developed alongside it. Relics were more than mementos. The New Testament for example refers to the healing power of objects that were touched by Christ or his apostles. The body of the saint provided a spiritual link between life and death, between man and God. 'Because of the grace remaining in the martyr, they were an inestimable treasure for the holy congregation of the faithful.' Fuelled by the Christian belief in the afterlife and resurrection, in the power of the soul, and in the role of saints as advocates for humankind in heaven, the veneration of relics in the Middle Ages came to rival the sacraments in the daily life of the medieval church.;;;;;;;;;;x
+MUSIC_NOTATION_SYSTEM_NAME;Music Notation System;;;;;;;;;;x
+MUSIC_NOTATION_SYSTEM_DESC;In the tenth, eleventh and twelfth centuries, composers and performers expanded the liturgy in a number of ways. New feasts were created (with their attendant music for mass and office), and new music was created for chants of the ordinary. Moreover, the liturgical practice of the past was copied down and spread through staff notation. Previous notational styles assumed that the reader had an aural familiarity with the piece at hand, but Guido of Arezzo (ca. 991-d. after 1033) helped to create this new notation which specified the pitches of a melody precisely through a combination of the staff (a set of horizontal lines and spaces) with one or more clefs to identify the pitches C, F or (sometimes) G. Guido also developed a system for sightsinging that involved solemnisation, using pre-assigned syllables for particular pitches. Guido's system used hexachords, made up of six notes with only a half-step between the third and fourth and a whole-step elsewhere (ut--re--mi-fa--sol--la) to sing a melody with a larger range, one 'mutated' or shifted from one hexachord to another. The so-called Guidonian hand assigned each pitch and its hexachordal names to a knuckle of the hand, serving as a mnemonic device. Notes lying outside of the hand, including all accidentals except B-flat, were called musica ficta. ;;;;;;;;;;x
+CHOIR_SONG_NAME;Choir Songs;;;;;;;;;;x
+CHOIR_SONG_DESC;Choir songs were developed by monks and clergymen. The songs were very elaborate and were a way of direct communion with God. Christianity was not the only monotheistic religion to use choirs, for Islam also had them. However, Christianity was the religion that took the choir song to its heights as literally the whole service was a combination of choir songs and solos. ;;;;;;;;;;x
+TAPESTRIES_NAME;Tapestries;;;;;;;;;;x
+TAPESTRIES_DESC;Tapestries became an important means of keeping warmth within stone buildings. Mostly these were used by nobles and clergymen as simple people couldn't afford them. However simple folk often had better insulation in their wooden cottages.;;;;;;;;;;x
+EXTRAVAGANT_DECORATION_NAME;Extravagant Decoration;;;;;;;;;;x
+EXTRAVAGANT_DECORATION_DESC;The extravagant decoration of many churches symbolised full submission to God. It also fulfilled the ideological task of impressing the masses with the might of the Church and of God. A negative aspect of this extravagance was what could be viewed as a waste of money at a time when the majority of the population lived in a state of poverty and starvation.;;;;;;;;;;x
+CLERICAL_CELIBACY_NAME;Clerical Celibacy;;;;;;;;;;x
+CLERICAL_CELIBACY_DESC;Clerical celibacy was introduced to check the growing habit of bishops and clergymen of allowing their church land to be inherited by their children. Celibacy stopped churchmen from producing heirs, and the general idea was that the church lands would go back into the hands of the Church upon the death of a prelate.;;;;;;;;;;x
+LETTERS_OF_INDULGENCE_NAME;Letters of Indulgence;;;;;;;;;;x
+LETTERS_OF_INDULGENCE_DESC;Letters of Indulgence was a way to simplify the process of receiving forgiveness for one's sins (waiting in lines in the church for absolution was a time-consuming and cumbersome process). However this practice soon became commercialised and came to be viewed as repugnant by the meek.;;;;;;;;;;x
+INQUISITION_NAME;The Inquisition;;;;;;;;;;x
+INQUISITION_DESC;This institution was created to keep the flock in line, to stop heresy, and to get people who had misunderstood the holy scripture to walk a better path. However the Inquisition soon became an apparatus of oppression and terror. It began to induce confessions by employing gruesome tortures, and finally condemned many unfortunates to be burnt alive.;;;;;;;;;;x
+FORMALIZED_LITHURGY_NAME;Formalised Liturgy;;;;;;;;;;x
+FORMALIZED_LITHURGY_DESC;During the Medieval era the refinement of canon law and practice created a unified liturgy and stabilised the function of the Church, particularly its sermons. This was viewed as an advance by some but as sclerotic conservatism by others.;;;;;;;;;;x
+JUBILEE_NAME;Jubilee;;;;;;;;;;x
+JUBILEE_DESC;This was a large feast or festival cherishing something important in the life of a Saint or an apostle. It was also an opportunity to solve internal conflicts within the church.;;;;;;;;;;x
+ASCETISM_NAME;Ascetism;;;;;;;;;;x
+ASCETISM_DESC;This meant following one's moral inclination with strict discipline. This was mostly important to monks, but ascetism was viewed by the masses as a virtue in a clergyman. On the other hand, the antithesis of ascetism was seen in an ill light by most people.;;;;;;;;;;x
+APOSTOLIC_POVERTY_NAME;Apostolic Poverty;;;;;;;;;;x
+APOSTOLIC_POVERTY_DESC;This was the principle that the Church and the clergy - as well as the monks - should be without any temporal possessions and, like Christ and the Apostles, live from the tithes and voluntary offerings of the people. This calling was purely spiritual. All the things of this earth belonged to the laity and the civil government. If this principle could be upheld then the Church would not be corrupted by worldly possessions, but on the other hand, neither would it be able to compete effectively with the secular lords for power in Europe.;;;;;;;;;;x
+CRITICAL_BIBLE_INTERPRETATIONS_NAME;Critical Bible Interpretations;;;;;;;;;;x
+CRITICAL_BIBLE_INTERPRETATIONS_DESC;These were interpretations of the bible that focused on things other than the official teachings and were often highly critical in tone and voice of the official church interpretations. This developed religion but at the same time it weakened unity and created conflict.;;;;;;;;;;x
+BIBLE_TRANSLATIONS_NAME;Bible Translations;;;;;;;;;;x
+BIBLE_TRANSLATIONS_DESC;These were translations of the bible into local language. This made it possible for ordinary people to read the bible and think theologically for themselves. The official church fervently opposed this as it made the Church lose control of the masses.;;;;;;;;;;x
+CRITICAL_THINKING_NAME;Critical Thinking;;;;;;;;;;x
+CRITICAL_THINKING_DESC;Critical thought has always been present, but after the introduction of Bible translations critical thinking took new paths, eventually leading to the reformation of the Church.;;;;;;;;;;x
+#EOF;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X

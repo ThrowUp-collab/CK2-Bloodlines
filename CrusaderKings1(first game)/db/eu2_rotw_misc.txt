@@ -1,0 +1,3898 @@
+#Yemen/Aden#
+
+country = { 
+    tag = ADE 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = arabic }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                      357 358 359 360 441 470 471 472 473 474 475 476 477 478 479 480 
+                      481 482 483 484 485 486 487 488 489 490 491 492 493 494 495 496 
+                      497 498 499 500 501 502 503 504 505 506 507 508 509 525 526 527 
+                      528 529 530 531 532 533 534 535 536 537 538 539 540 541 547 568 
+                      741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 
+                      757 759 760 820 997 1002 1003 1004 1005 1006 1007 1008 1009 1010 
+                      1011 1012 1059 1060 1061 1062 1063 1064 1065 1066 1067 1068 1069 
+                      1070 1071 1134 1135 1136 1331 1359 1363 1525 1526 1529 1530 1592 
+                      1609 1610 1611 1613 
+                      }
+
+    ownedprovinces = { 
+        499 500 501 } 
+    controlledprovinces = { 
+        499 500 501 } 
+    nationalprovinces = { 
+        499 500 501 } 
+    city = {
+    	fortress = { level = 1 }   
+        population = 2000
+        location = 500 
+        } 
+    city = {
+    	fortress = { level = 1 }   
+        population = 1200
+        location = 501 
+        } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 2000
+        location = 499 
+        capital = yes 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 690 } 
+        name = "Aden Army" 
+        location = 500 
+        infantry = 40000 
+        cavalry = 20000 
+        artillery = 0 
+        } 
+    navalunit = { 
+        id = { type = 9423 id = 692 } 
+        name = "Aden Fleet" 
+        location = 500 
+        warships = 5 
+        galleys = 0 
+        transports = 0 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 1 value = 50 }
+		trade = { level = 1 value = 50 }
+      	land = { level = 1 value = 0 } 
+      	naval = { level = 1 value = 0 } 
+    } 
+} 
+
+
+
+#Annam#
+
+country = { 
+    tag = ANN 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0.000000 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200.000000 
+    inflation = 0.000000 
+    merchants = 0.000000 
+    religion = { type = buddhism }
+    culture = { type = vietnamese }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		 270 272 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 382 383 384 385 386 387 388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441 442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459 460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477 478 479 480 481 482 483 484 485 486 487 488 489 490 491 492 493 494 508 530 531 532 533 732 733 734 737 738 739 740 741 742 744 745 746 819 820 821 982 983 984 985 986 987 988 989 990 991 992 993 994 995 996 997 998 999 1000 1001 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1326 1327 1361 } 
+    ownedprovinces = { 
+        662 663 1554 } 
+    controlledprovinces = { 
+        662 663 1554 } 
+    nationalprovinces = { 
+        662 663 664 665 1554 } 
+    city = {         fortress = { level = 1.000000 }  
+        population = 8000
+        location = 662 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1.000000 }  
+        population = 5000
+        location = 663
+        } 
+    city = {         fortress = { level = 1.000000 }  
+        population = 5000
+        location = 1554
+        } 
+    technology = {
+	stability = { level = 2 value = 42 }
+      infra = { level = 0 value = 10 }
+	trade = { level = 0 value = 70 }
+      land = { level = 0 value = 50 } 
+      naval = { level = 0 value = 0 } 
+        } 
+    } 
+
+# Navajo/Apache/Ute #
+
+country = { 
+    tag = APA 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = navajo }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+      	14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 822 1477 1478 1479
+    }
+    ownedprovinces = { 
+        19 1477 1478 1479 } 
+    controlledprovinces = { 
+        19 1477 1478 1479 } 
+    nationalprovinces = { 
+        19 1477 1478 1479 } 
+    city = {         fortress = { level = 1 }  
+        population = 2000
+        location = 1477 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 1478 
+        } 
+    city = {
+        population = 1000
+        location = 1479 
+        } 
+    city = {
+        population = 1000
+        location = 19 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Arakan #
+
+country = { 
+    tag = ARK 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = burmanese }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 
+                               653 654 655 656 657 658 659 660 661 662 663 664 665 666 667 
+                               668 669 670 671 672 673 674 675 676 677 678 679 680 1018 
+                               1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 
+                               1084 1085 1141 1142 1143 1144 1145 1146 1147 1149 1351 1356 
+                               1357 1358 1543 1544 1545 1546 1547 1548 1549 1550 1551 1552 
+                               1553 1554 1555 1556 1557 1606  
+	}
+    ownedprovinces = { 
+        556 671 672 } 
+    controlledprovinces = { 
+        556 671 672 } 
+    nationalprovinces = { 
+        556 671 672 } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 556 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 671 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 672
+        capital = yes
+    } 
+    landunit = { 
+        id = { type = 9423 id = 835 } 
+        name = "Arakan Army"
+        location = 556
+        infantry = 9000
+        cavalry = 500
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+#Ashanti#
+
+country = { 
+    tag = ASH 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = ashanti }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+		791 792 793 794 795 1487 1488 1489 1490 1491 1492 1493 1494 1495 1496 1497 1498 1499 1500 1501 1502 } 
+    ownedprovinces = { 
+        795 1493 } 
+    controlledprovinces = { 
+        795 1493 } 
+    nationalprovinces = { 
+        795 1493} 
+    city = {         fortress = { level = 1 }  
+        population = 28000
+        location = 1493 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 795
+        } 
+    technology = {
+	stability = { level = 3 value = 42 }
+      infra = { level = 0 value = 10 }
+	trade = { level = 0 value = 70 }
+      land = { level = 0 value = 50 } 
+      naval = { level = 0 value = 0 } 
+        } 
+    } 
+
+
+# Assam #
+
+country = { 
+    tag = ASS 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = buddhism }
+    culture = { type = bengali }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                              543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 653 
+                              654 655 656 657 658 659 660 661 662 663 664 665 666 667 668 669 
+                              670 671 672 673 674 675 676 677 678 679 680 1018 1072 1073 1074 
+                              1075 1076 1077 1078 1079 1080 1081 1082 1083 1084 1085 1141 
+                              1142 1143 1144 1145 1146 1147 1149 1351 1356 1357 1358 1543 
+                              1544 1545 1546 1547 1548 1549 1550 1551 1552 1553 1554 1555 
+                              1556 1557 1606 
+	}
+    ownedprovinces = { 
+        1545 1546 } 
+    controlledprovinces = { 
+        1545 1546 } 
+    nationalprovinces = { 
+        1545 1546 } 
+    city = {
+    	fortress = { level = 1 }
+        population = 15000
+        location = 1546
+        capital = yes 
+    }
+    city = {
+    	fortress = { level = 1 }
+        population = 7000
+        location = 1545 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 833 } 
+        name = "Assam Army"
+        location = 1546
+        infantry = 9000
+        cavalry = 1000
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 50 }
+	  	trade = { level = 1 value = 50 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Atjeh #
+
+country = { 
+    tag = ATJ 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = indonesian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 641
+                               642 649 650 652 653 654 655 656 657 658 659 660 661 662 663 664 
+                               665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 
+                               681 682 685 686 687 688 695 696 697 698 699 700 701 702 703 704 
+                               705 706 707 708 709 710 711 940 941 942 944 1018 1019 1020 1021 
+                               1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 
+                               1084 1085 1086 1087 1141 1142 1143 1144 1145 1146 1147 1148 
+                               1149 1150 1205 1206 1207 1208 1209 1210 1211 1213 1214 1215 
+                               1216 1221 1222 1345 1346 1347 1348 1349 1350 1351 1352 1353 
+                               1354 1355 1356 1357 1358 1544 1545 1546 1547 1548 1549 1550 
+                               1551 1552 1553 1554 1555 1556 
+	}
+    ownedprovinces = { 
+        679 680 } 
+    controlledprovinces = { 
+        679 680 } 
+    nationalprovinces = { 
+        677 678 679 680 681 682} 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 679 
+        capital = yes
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 680
+    } 
+    landunit = { 
+        id = { type = 9423 id = 842 } 
+        name = "Atjeh Army"
+        location = 679
+        infantry = 10000
+        cavalry = 2000
+        artillery = 0 
+    } 
+    technology = {
+      	stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 1 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+}
+
+# Ayutthaya #
+
+country = { 
+    tag = AYU 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = thai }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 641
+                               642 649 650 652 653 654 655 656 657 658 659 660 661 662 663 664 
+                               665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 
+                               681 682 685 686 687 688 695 696 697 698 699 700 701 702 703 704 
+                               705 706 707 708 709 710 711 940 941 942 944 1018 1019 1020 1021 
+                               1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 
+                               1084 1085 1086 1087 1141 1142 1143 1144 1145 1146 1147 1148 
+                               1149 1150 1205 1206 1207 1208 1209 1210 1211 1213 1214 1215 
+                               1216 1221 1222 1345 1346 1347 1348 1349 1350 1351 1352 1353 
+                               1354 1355 1356 1357 1358 1544 1545 1546 1547 1548 1549 1550 
+                               1551 1552 1553 1554 1555 1556 
+	}
+    ownedprovinces = { 
+        670 674 675 } 
+    controlledprovinces = { 
+        670 674 675 } 
+    nationalprovinces = { 
+        670 674 675 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 670 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 674
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 6000
+        location = 675
+        } 
+    landunit = { 
+        id = { type = 9423 id = 836 } 
+        name = "Ayutthayan Army"
+        location = 670
+        infantry = 10000
+        cavalry = 1000
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Aztek Empire #
+
+country = { 
+    tag = AZT 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 120 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = aztek }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+        14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 822 1477 1478 1479 } 
+    ownedprovinces = { 
+        24 25 26 27 } 
+    controlledprovinces = { 
+        24 25 26 27 } 
+    nationalprovinces = { 
+        24 25 26 27 28 } 
+    city = {          
+        population = 5000
+        location = 24 
+        } 
+    city = {          
+        population = 5000
+        location = 25 
+        } 
+    city = {         
+        population = 5000
+        location = 26 
+         } 
+    city = {
+    	fortress = { level = 1 }
+        population = 40000
+        location = 27 
+        capital = yes 
+        }
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Brunei #
+
+country = { 
+    tag = BEI
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = indonesian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 641 642 649 650 652 653 654 655 656 657 658 659 660 
+                               661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 
+                               677 678 679 680 681 682 685 686 687 688 695 696 697 698 699 700 
+                               701 702 703 704 705 706 707 708 709 710 711 940 941 942 944 1018 
+                               1019 1020 1021 1078 1079 1080 1081 1082 1083 1084 1085 1086 
+                               1087 1143 1144 1145 1146 1147 1148 1149 1150 1205 1206 1207 
+                               1208 1209 1210 1211 1213 1214 1215 1216 1221 1222 1345 1346 
+                               1347 1348 1349 1350 1351 1352 1353 1354 1355 1356 1357 1358 
+                               1544 1545 1546 1547 1548 1549 1550 1551 1552 1553 1554 1555 
+                               1556 
+	}
+    ownedprovinces = { 
+        695 696 }
+    controlledprovinces = { 
+        695 696 }
+    nationalprovinces = { 
+        695 696 697 }
+    city = {
+    	fortress = { level = 1 }
+        population = 5000
+        location = 695
+    }
+    city = {
+    	fortress = { level = 1 }
+        population = 11000
+        location = 696
+        capital = yes
+    }
+    landunit = { 
+        id = { type = 6001 id = 235 }
+        name = "Brunei Army"
+        location = 696
+        infantry = 5000
+        cavalry = 1000
+        artillery = 0 
+    }
+    navalunit = { 
+        id = { type = 6001 id = 236 }
+        name = "Brunei Fleet" 
+        location = 696
+        warships = 0
+        galleys = 5
+        transports = 5
+    } 
+    technology = {
+      	stability = { level = 2 value = 0 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 }
+      	naval = { level = 0 value = 100 }
+    } 
+}
+
+
+
+#Benin#
+
+country = { 
+    tag = BEN 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = yorumba }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		791 792 793 794 795 1487 1488 1489 1490 1491 1492 1493 1494 1495 1496 1497 1498 1499 1500 1501 1502 } 
+    ownedprovinces = { 
+        791 792 793 1500 1501 1502 } 
+    controlledprovinces = { 
+        791 792 793 1500 1501 1502 } 
+    nationalprovinces = { 
+        791 792 793 1500 1501 1502 } 
+    city = {         fortress = { level = 1 }  
+        population = 18000
+        location = 1501 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 15000
+        location = 1500
+        capital = yes
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 15000
+        location = 1502
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 15000
+        location = 791
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 15000
+        location = 792
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 15000
+        location = 793
+    } 
+    technology = {
+    	stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+# Bengal #
+
+country = { 
+    tag = BGL 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = bengali }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        554 555 557 558 559 562 } 
+    controlledprovinces = { 
+        554 555 557 558 559 562 } 
+    nationalprovinces = { 
+        554 555 557 558 559 562 } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 559 
+        capital = yes 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 19000
+        location = 562 
+    } 
+	city = {         fortress = { level = 1 }  
+        population = 23000
+        location = 555 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 19000
+        location = 557 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 22000
+        location = 558 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 18000
+        location = 554 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 827 } 
+        name = "Bengal Army"
+        location = 559
+        infantry = 10000
+        cavalry = 5000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 50 }
+	  	trade = { level = 1 value = 50 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 1 value = 0 } 
+    } 
+} 
+
+
+
+
+
+
+# Cambodia #
+
+country = { 
+    tag = CAM 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { 
+    	type = khmer
+    }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 641 642 649 650 652 653 654 655 656 657 658 659 660 
+                               661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 
+                               677 678 679 680 685 686 687 688 940 941 942 944 1018 1019 1020 
+                               1021 1078 1079 1080 1081 1082 1083 1084 1085 1143 1144 1145 
+                               1146 1147 1149 1351 1356 1357 1358 1544 1545 1546 1547 1548 
+                               1549 1550 1551 1552 1553 1554 1555 1556 
+	}
+    ownedprovinces = { 
+        667 668 } 
+    controlledprovinces = { 
+        667 668 } 
+    nationalprovinces = { 
+        667 668 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 668 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 667 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 829 } 
+        name = "Cambodian Army"
+        location = 668
+        infantry = 20000
+        cavalry = 5000
+        artillery = 0 
+    } 
+    technology = {
+      	stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+
+
+# Champa #
+
+country = { 
+    tag = CHA
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = hinduism }
+    culture = { type = vietnamese }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 641 642 649 650 652 653 654 655 656 657 658 659 660 
+                               661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 
+                               677 678 679 680 685 686 687 688 940 941 942 944 1018 1019 1020 
+                               1021 1078 1079 1080 1081 1082 1083 1084 1085 1143 1144 1145 
+                               1146 1147 1149 1351 1356 1357 1358 1544 1545 1546 1547 1548 
+                               1549 1550 1551 1552 1553 1554 1555 1556
+	}
+    ownedprovinces = { 
+        664 665 666 } 
+    controlledprovinces = { 
+        664 665 666 } 
+    nationalprovinces = { 
+        664 665 666 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 666
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 4000
+        location = 665
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 4000
+        location = 664
+        } 
+    landunit = { 
+        id = { type = 9423 id = 841 } 
+        name = "Champa Army"
+        location = 666
+        infantry = 5000
+        cavalry = 1000
+        artillery = 0 
+    } 
+    technology = {
+      	stability = { level = -3 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Cherokee #
+
+country = { 
+    tag = CHE 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = cherokee }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+      	27 48 54 55 56 61 66 67 69 70 71 72 81 82 83 84 85 86 87 88 89 90 91 92 97 98 100 1369 1370 1371 1372 }
+    ownedprovinces = { 
+        55 56 61 } 
+    controlledprovinces = { 
+        55 56 61 } 
+    nationalprovinces = { 
+        55 56 61 } 
+    city = {
+        population = 1000
+        location = 56 
+        } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 2000
+        location = 55 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 61 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Chagatai Khanate #
+
+country = { 
+    tag = CHG
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 150 
+    inflation = 0.100000 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = mongol }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+    	272 296 446 447 448 449 451 452 453 454 455 456 457 458 459 460 461 462 463 466 467 468 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 533 649 653 1527 1528 1531 1532 1533 1534 1535 1536 1539 1540 1541 1542 1543 1544 1559 1591 1592 1593 1594 1598 1599 1600 1601 1602 1603 1604 1605 1606 1607 1608
+    } 
+    ownedprovinces = { 
+        1600 1601 1602 1603 1604 1605 1606 1607 1608 }
+    controlledprovinces = { 
+        1600 1601 1602 1603 1604 1605 1606 1607 1608 } 
+    nationalprovinces = { 
+        1598 1599 1600 1601 1602 1603 1604 1605 1606 1607 1608 } 
+    city = {
+        population = 4000
+        location = 1600
+    }
+    city = {
+    	fortress = { level = 1 }
+        population = 7000
+        location = 1601
+        capital = yes
+    }
+    city = {
+        population = 5000
+        location = 1602 
+    }
+    city = {
+        population = 5000
+        location = 1603
+    }
+    city = {         
+        population = 5000
+        location = 1604
+    } 
+    city = {
+        population = 4000
+        location = 1605
+    }
+    city = {
+        population = 4000
+        location = 1606
+    }
+    city = {
+        population = 4000
+        location = 1607
+    } 
+    city = {
+        population = 4000
+        location = 1608
+    } 
+	landunit = { 
+        id = { type = 6001 id = 230 }
+        name = "Chagatai Horde"
+        location = 1601
+        infantry = 0
+        cavalry = 20000
+        artillery = 0
+    }
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 0 }
+	  	trade = { level = 0 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 }
+        group = exotic
+    } 
+}
+
+# China (Chung Kuo) #
+
+country = { 
+    tag = CHI
+    ai = "china.ai"
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 500
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = confucianism }
+    culture = {  
+    	type = han 
+        type = cantonese
+    }   
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+        625 626 628 634 635 636 637 638 639 640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 662 663 664 665 666 677 683 684 685 686 687 688 689 705 940 941 942 943 944 1018 1019 1020 1021 1081 1082 1083 1084 1085 1086 1087 1088 1145 1146 1147 1149 1150 1151 1152 1205 1207 1208 1347 1349 1350 1351 1352 1353 1356 1544 1545 1546 1553 1554 1555 1556 1557 1558 1559 1560 1561 1562 1563 1564 1565 1566 1567 
+# Tibet
+		1539 1540 1541 1542 1543
+# Bit of Burma
+		1547 1548 1549 1550 
+# Laos
+		669 1551 1552
+# Ayutthaya
+		670 674 675
+# Cambodia
+		667 668
+# The Silk Road
+		1592 1598 1599 1600 1601 1602 1603 1604 1605 1606 1607 1608
+    }
+    ownedprovinces = { 
+        647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 1544 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1564 1565 1566 1567 } 
+    controlledprovinces = { 
+        647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 1544 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1564 1565 1566 1567 } 
+    nationalprovinces = { 
+        635 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 1544 1553 1555 1556 1557 1558 1559 1560 1561 1562 1563 1564 1565 1566 1567  } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 650 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 25000
+        location = 660 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 24000
+        location = 661 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 25000
+        location = 659 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 25000
+        location = 658 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 657 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 25000
+        location = 656 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 26000
+        location = 655 
+        } 
+    city = {
+        population = 50000
+        location = 654
+        capital = yes 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 653 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 25000
+        location = 652 
+        } 
+    city = {
+        population = 25000
+        location = 651 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 100000
+        location = 649
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 40000
+        location = 647 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 13000
+        location = 648 
+        } 
+    city = {
+        population = 3000
+        location = 1544 
+        } 
+   city = {
+        population = 6000
+        location = 1559 
+        } 
+    city = {
+        population = 6000
+        location = 1560 
+        } 
+    city = {
+        population = 6000
+        location = 1561 
+        } 
+    city = {
+        population = 10000
+        location = 1553 
+        } 
+    city = {
+        population = 8000
+        location = 1557 
+        } 
+    city = {
+        population = 8000
+        location = 1558 
+        } 
+    city = {
+        population = 10000
+        location = 1556 
+        } 
+    city = {
+        population = 25000
+        location = 1563 
+        } 
+    city = {
+        population = 25000
+        location = 1562 
+        } 
+    city = {
+        population = 25000
+        location = 1566 
+        } 
+    city = {
+        population = 25000
+        location = 1564 
+        } 
+    city = {
+        population = 25000
+        location = 1565 
+        } 
+    city = {
+        population = 25000
+        location = 1567 
+        } 
+    city = {
+        population = 25000
+        location = 1555 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 995 } 
+        name = "Imperial Army" 
+        location = 649 
+        infantry = 50000 
+        cavalry = 20000 
+        artillery = 0 
+    }
+    landunit = {
+        id = { type = 9423 id = 996 }
+        name = "Dai Viet Occupation"
+        location = 662
+        infantry = 8000
+        cavalry = 2000
+        artillery = 0
+    }
+    technology = {
+		stability = { level = 3 value = 0 }
+        infra = { level = 0 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# The Chimú Empire #
+
+country = { 
+    tag = CHM 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 140 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = andean }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+       160 162 163 164 165 166 167 168 169 170 171 172 173 174 187 192 193 194 219 1482 1483 1484 } 
+    ownedprovinces = { 
+        162 163 164 165 166 1482 1483 } 
+    controlledprovinces = { 
+        162 163 164 165 166 1482 1483 } 
+    nationalprovinces = { 
+        162 163 164 165 166 1482 1483 } 
+
+    city = {
+        fortress = { level = 1 }           
+        population = 14000
+        location = 165 
+        capital = yes 
+        } 
+    city = {         
+        population = 7000
+        location = 164 
+        } 
+    city = {         
+        population = 1000
+        location = 1482 
+        } 
+    city = {         
+        population = 2000
+        location = 166 
+        } 
+    city = {         
+        population = 7000
+        location = 162 
+        } 
+    city = {         
+        population = 7000
+        location = 163 
+        } 
+    city = {         
+        population = 1000
+        location = 1483 
+        } 
+    technology = {
+		stability = { level = 0 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+# Creek #
+
+country = { 
+    tag = CRE 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = creek }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+      	27 46 47 48 49 50 52 53 54 55 56 60 61 62 63 64 67 68 72 86 87 } 
+    ownedprovinces = { 
+        48 54 } 
+    controlledprovinces = { 
+        48 54 } 
+    nationalprovinces = { 
+        48 54 } 
+    city = {         fortress = { level = 1 }  
+        population = 1000
+        location = 48 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 54 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+#Dahomey#
+
+country = { 
+    tag = DAH 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = aka }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		791 792 793 794 795 1487 1488 1489 1490 1491 1492 1493 1494 1495 1496 1497 1498 1499 1500 1501 1502 } 
+    ownedprovinces = { 
+        794 1498 } 
+    controlledprovinces = { 
+        794 1498 } 
+    nationalprovinces = { 
+        794 1498 } 
+    city = {         fortress = { level = 1 }  
+        population = 28000
+        location = 1498 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 794
+        } 
+    technology = {
+	stability = { level = 2 value = 42 }
+      infra = { level = 0 value = 10 }
+	trade = { level = 0 value = 70 }
+      land = { level = 0 value = 50 } 
+      naval = { level = 0 value = 0 } 
+        } 
+    } 
+
+
+
+
+# Dakota #
+
+country = { 
+    tag = DAK 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = dakota }
+    diplomacy = { 
+    }
+    knownprovinces = { 
+      	27 56 58 60 71 72 73 74 75 76 77 78 79 80 81 82 83 87 90 91 93 94 95 96 98 } 
+    ownedprovinces = { 
+        75 76 77 78 } 
+    controlledprovinces = { 
+        75 76 77 78 } 
+    nationalprovinces = { 
+        75 76 77 78 79 } 
+    city = {         fortress = { level = 1 }  
+        population = 1000
+        location = 76 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 75 
+        } 
+    city = {
+        population = 1000
+        location = 77 
+        } 
+    city = {
+        population = 1000
+        location = 78
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Leni Lenape #
+
+country = { 
+    tag = DEL 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = delaware }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+      	27 64 66 67 68 69 70 71 72 81 82 83 84 85 87 87 88 89 90 91 92 97 98 100 102 103 1369 1370 1371 1372 } 
+    ownedprovinces = { 
+        85 86 87 } 
+    controlledprovinces = { 
+        85 86 87 } 
+    nationalprovinces = { 
+        85 86 87 } 
+    city = {         fortress = { level = 1 }  
+        population = 2000
+        location = 85
+        capital = yes 
+    }
+    city = {
+        population = 1000
+        location = 86
+    } 
+    city = {
+        population = 1000
+        location = 87 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 50 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Sultanate of Delhi #
+
+country = { 
+    tag = DLH
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = hindi }
+    diplomacy = { 
+    	relation = { tag = MLW value = -100 }
+    	relation = { tag = GUJ value = -100 }
+    	relation = { tag = JAI value = -100 }
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        543 544 545 552 553 1520 1521 1522 1523 } 
+    controlledprovinces = { 
+        543 544 545 552 553 1520 1521 1522 1523 } 
+    nationalprovinces = { 
+        539 540 541 543 544 545 546 547 552 553 1520 1521 1522 1523 } 
+    city = {         fortress = { level = 1 }  
+        population = 60000
+        location = 543 
+        capital = yes 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 29000
+        location = 545 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 544 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 15000
+        location = 553 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 15000
+        location = 552 
+        } 
+    city = {
+        population = 20000
+        location = 1520 
+        } 
+    city = {
+        population = 16000
+        location = 1521 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 16000
+        location = 1522 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 15000
+        location = 1523 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 1005 } 
+        name = "Delhi Army" 
+        location = 543 
+        infantry = 5000 
+        cavalry = 5000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = -3 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+}# Ethiopia #
+
+country = { 
+    tag = ETH 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = orthodox }
+    culture = { type = ethiopian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+    	743 744 745 746 747 748 749 750 751 752 753 754 755 757 758 759 760 761 1516 1517 1518 1519 1588 1589 1590
+	}
+    ownedprovinces = { 
+        1516 1517 1518 1519 1588 1589 1590 } 
+    controlledprovinces = { 
+        1516 1517 1518 1519 1588 1589 1590 } 
+    nationalprovinces = { 
+        1516 1517 1518 1519 1588 1589 1590 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1517 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1516
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1518
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1519
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1588
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1589
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1590
+        } 
+    technology = {
+      	stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Gujarat #
+
+country = { 
+    tag = GUJ
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = gujarati }
+    diplomacy = { 
+    	relation = { tag = DLH value = -100 }
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        539 540 541 547 } 
+    controlledprovinces = { 
+        539 540 541 547 } 
+    nationalprovinces = { 
+        539 540 541 547 } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 539 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 540 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 541 
+        capital = yes
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 547 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 824 } 
+        name = "Gujarat Army" 
+        location = 541
+        infantry = 10000
+        cavalry = 3000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Huron #
+
+country = { 
+    tag = HUR 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = huron }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+      	27 66 67 69 70 71 72 81 82 83 84 85 86 87 88 89 90 91 92 95 96 97 98 100 106 107 108 109 110 111 1369 1370 1371 1372} 
+    ownedprovinces = { 
+        97 98 106 107 } 
+    controlledprovinces = { 
+        97 98 106 107 } 
+    nationalprovinces = { 
+        97 98 106 107 } 
+    city = {         fortress = { level = 1 }  
+        population = 2000
+        location = 98 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 97 
+        } 
+    city = {
+        population = 1000
+        location = 106 
+        } 
+    city = {
+        population = 1000
+        location = 107 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Hyderabad #
+
+country = { 
+    tag = HYD 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = dravidian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        550 551 563 566 } 
+    controlledprovinces = { 
+        550 551 563 566 } 
+    nationalprovinces = { 
+        551 563 566 } 
+    city = {         fortress = { level = 1 }  
+        population = 19000
+        location = 550 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 30000
+        location = 566 
+        capital = yes 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 22000
+        location = 563 
+        } 
+    city = {         fortress = { level = 1 }   
+        population = 20000
+        location = 551 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 821 } 
+        name = "Hyderabad Army" 
+        location = 566 
+        infantry = 15000
+        cavalry = 6000
+        artillery = 0 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 50 }
+	  	trade = { level = 1 value = 50 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# The Inca Empire #
+
+country = { 
+    tag = INC 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 140 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = andean }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+     	160 162 163 164 165 166 167 168 169 170 171 172 173 174 187 192 193 194 219 1482 1483 1484 } 
+    ownedprovinces = { 
+        167 168 169 170 171 172 173 174 192 193 194 219 1484 } 
+    controlledprovinces = { 
+        167 168 169 170 171 172 173 174 192 193 194 219 1484 } 
+    nationalprovinces = { 
+        162 163 164 165 166 167 168 169 170 171 172 173 174 192 193 194 219 1482 1483 1484 } 
+    city = {
+    	fortress = { level = 1 }   
+        population = 30000
+        location = 169 
+        capital = yes 
+        } 
+    city = {         
+        population = 1000
+        location = 192 
+        } 
+    city = {         
+        population = 1000
+        location = 1484 
+        } 
+    city = {         
+        population = 3000
+        location = 167 
+        } 
+    city = {         
+        population = 1000
+        location = 168 
+        } 
+    city = {         
+        population = 1700
+        location = 170 
+        } 
+    city = {
+        population = 1600
+        location = 171 
+        } 
+    city = {          
+        population = 1500
+        location = 172 
+        } 
+    city = {          
+        population = 1400
+        location = 173
+        } 
+    city = {          
+        population = 1300
+        location = 174 
+        } 
+    city = {          
+        population = 2000
+        location = 193 
+        } 
+    city = {          
+        population = 2000
+        location = 194 
+        } 
+    city = {          
+        population = 1500
+        location = 219 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Jodhpur #
+
+country = { 
+    tag = JAI
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = hinduism }
+    culture = { type = hindi }
+    diplomacy = { 
+    	relation = { tag = DLH value = -100 }
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        542 } 
+    controlledprovinces = { 
+        542 } 
+    nationalprovinces = { 
+        542 1522 } 
+    city = {         fortress = { level = 1 }  
+        population = 40000
+        location = 542 
+        capital = yes
+    }
+    landunit = { 
+        id = { type = 9423 id = 903 } 
+        name = "Jodhpur Army" 
+        location = 542
+        infantry = 10000
+        cavalry = 3000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+
+
+# Kongo #
+
+country = { 
+    tag = KON 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = kongolese }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		787 788 789 793 1503 1504 1505 1506 } 
+    ownedprovinces = { 
+        1503 1504 1505 1506 } 
+    controlledprovinces = { 
+        1503 1504 1505 1506 } 
+    nationalprovinces = { 
+        787 788 789 1503 1504 1505 1506 } 
+    city = {         fortress = { level = 1 }  
+        population = 18000
+        location = 1506 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1503
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1504
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1505
+        } 
+    technology = {
+		stability = { level = 3 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+#Korea (Koryo)#
+
+country = { 
+    tag = KOR 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = confucianism }
+    culture = { type = korean }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+        625 626 638 639 640 641 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 683 684 685 686 687 688 689 886 940 941 942 943 944 945 946 947 948 949 1018 1019 1020 1021 1085 1087 1088 } 
+    ownedprovinces = { 
+        641 642 } 
+    controlledprovinces = { 
+        641 642 } 
+    nationalprovinces = { 
+        641 642 } 
+    city = {         fortress = { level = 1 }  
+        population = 50000
+        location = 642 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 40000
+        location = 641 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 843 } 
+        name = "Korea Army"
+        location = 642
+        infantry = 30000
+        cavalry = 10000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+
+
+
+
+
+#Mali#
+
+country = { 
+    tag = MAL 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = mali }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		791 792 793 794 795 1487 1488 1489 1490 1491 1492 1493 1494 1495 1496 1497 1498 1499 1500 1501 1502 } 
+    ownedprovinces = { 
+        1487 1488 1489 1491 1492 1495 } 
+    controlledprovinces = { 
+        1487 1488 1489 1491 1492 1495 }
+    nationalprovinces = { 
+        1487 1488 1489 1491 1492 1495 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1489 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1487
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1488
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1491
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1492
+    }
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1495
+    } 
+    technology = {
+		stability = { level = 0 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Maya Empire #
+
+country = { 
+    tag = MAA
+    ai = "peaceful.ai"
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 120 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = mayan }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+        14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 822 1477 1478 1479 } 
+    ownedprovinces = { 
+        32 33 34 35 } 
+    controlledprovinces = { 
+        32 33 34 35 } 
+    nationalprovinces = { 
+        32 33 34 35 } 
+    city = {         
+        population = 15000
+        location = 32 
+    } 
+    city = {         
+        population = 5000
+        location = 33 
+    } 
+    city = {
+        population = 10000
+        location = 34 
+    } 
+    city = {
+    	fortress = { level = 1 } 
+        population = 40000
+        location = 35 
+        capital = yes 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+}# Manchu Empire (Manchuria) #
+
+country = { 
+    tag = MCH 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 400 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = confucianism }
+    culture = {  
+    	type = manchu 
+        type = han 
+    }     
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+	624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639 640 641 642 643 644
+	645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 662 683 684 685
+	686 687 688 689 886 940 941 942 943 944 945 946 947 948 949 1018 1019 1020 1021 1085
+	1087 1088 1558 1559 1560 1561 1562 1563 1564 1565 1566 1567 1606 1608 }    ownedprovinces = { 
+        635 636 637 638 639 640 643 644 645 646 } 
+    controlledprovinces = { 
+        635 636 637 638 639 640 643 644 645 646 } 
+    nationalprovinces = { 
+        635 636 637 638 639 640 643 644 645 646 } 
+    city = {         fortress = { level = 1 }  
+        population = 30000
+        location = 643 
+        capital = yes 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 30000
+        location = 635 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 12600
+        location = 644 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 30000
+        location = 645 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 646 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 18300
+        location = 640 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 15700
+        location = 639 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 11500
+        location = 636 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10400
+        location = 638 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10600
+        location = 637 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 846 } 
+        name = "Manchurian Army" 
+        location = 643
+        infantry = 40000 
+        cavalry = 30000 
+        artillery = 0 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 1 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Makassar #
+
+country = { 
+    tag = MKS
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = indonesian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 653 654 655 656 657 658 659 660 661 662 663 664 665 
+                               666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 
+                               682 695 696 697 698 699 700 701 702 703 704 705 706 707 708 709 
+                               710 711 1018 1078 1079 1080 1081 1082 1083 1084 1085 1086 1087 
+                               1143 1144 1145 1146 1147 1148 1149 1150 1205 1206 1207 1208 
+                               1209 1210 1211 1213 1214 1215 1216 1221 1222 1345 1346 1347 
+                               1348 1349 1350 1351 1352 1353 1354 1355 1356 1357 1358 1544 
+                               1545 1546 1547 1548 1549 1550 1551 1552 1553 1554 1555 1556  
+	}
+    ownedprovinces = { 
+        708 }
+    controlledprovinces = { 
+        708 }
+    nationalprovinces = { 
+        706 707 708 709 }
+    city = {
+    	fortress = { level = 1 }
+        population = 11000
+        location = 708
+        capital = yes
+    }
+    landunit = { 
+        id = { type = 6001 id = 233 }
+        name = "Makassar Army"
+        location = 708
+        infantry = 5000
+        cavalry = 1000
+        artillery = 0 
+    }
+    navalunit = { 
+        id = { type = 6001 id = 234 }
+        name = "Makassar Fleet" 
+        location = 708
+        warships = 0
+        galleys = 5
+        transports = 5
+    } 
+    technology = {
+      	stability = { level = 2 value = 0 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 }
+      	naval = { level = 0 value = 100 }
+    } 
+}# Malacca #
+
+country = { 
+    tag = MLC
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = malay }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 641
+                               642 649 650 652 653 654 655 656 657 658 659 660 661 662 663 664 
+                               665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 
+                               681 682 685 686 687 688 695 696 697 698 699 700 701 702 703 704 
+                               705 706 707 708 709 710 711 940 941 942 944 1018 1019 1020 1021 
+                               1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 
+                               1084 1085 1086 1087 1141 1142 1143 1144 1145 1146 1147 1148 
+                               1149 1150 1205 1206 1207 1208 1209 1210 1211 1213 1214 1215 
+                               1216 1221 1222 1345 1346 1347 1348 1349 1350 1351 1352 1353 
+                               1354 1355 1356 1357 1358 1544 1545 1546 1547 1548 1549 1550 
+                               1551 1552 1553 1554 1555 1556 
+	}
+    ownedprovinces = { 
+        676 677 678 } 
+    controlledprovinces = { 
+        676 677 678 } 
+    nationalprovinces = { 
+        676 677 678 } 
+    city = {         fortress = { level = 1 }  
+        population = 7000
+        location = 676
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 15000
+        location = 677
+        capital = yes
+        }
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 678
+    }
+    landunit = { 
+        id = { type = 9483 id = 832 } 
+        name = "Malacca Army"
+        location = 677
+        infantry = 10000
+        cavalry = 2000
+        artillery = 0 
+    } 
+    technology = {
+      	stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 1 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Malwa #
+
+country = { 
+    tag = MLW
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { type = hindi }
+    diplomacy = { 
+    	relation = { tag = DLH value = -100 }
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        546 } 
+    controlledprovinces = { 
+        546 } 
+    nationalprovinces = { 
+        546 } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 546 
+        capital = yes
+    } 
+    landunit = { 
+        id = { type = 9423 id = 901 } 
+        name = "Malwa Army" 
+        location = 546
+        infantry = 10000
+        cavalry = 3000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Mataram #
+
+country = { 
+    tag = MTR
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = hinduism }
+    culture = { type = javan }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 653 654 655 656 657 658 659 660 661 662 663 664 665 
+                               666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 
+                               682 695 696 697 698 699 700 701 702 703 704 705 706 707 708 709 
+                               710 711 1018 1078 1079 1080 1081 1082 1083 1084 1085 1086 1087 
+                               1143 1144 1145 1146 1147 1148 1149 1150 1205 1206 1207 1208 
+                               1209 1210 1211 1213 1214 1215 1216 1221 1222 1345 1346 1347 
+                               1348 1349 1350 1351 1352 1353 1354 1355 1356 1357 1358 1544 
+                               1545 1546 1547 1548 1549 1550 1551 1552 1553 1554 1555 1556 
+	}
+    ownedprovinces = { 
+        704 705 }
+    controlledprovinces = { 
+        704 705 }
+    nationalprovinces = { 
+        703 704 705 710 }
+    city = {
+    	fortress = { level = 1 }
+        population = 10000
+        location = 705
+        capital = yes
+    }
+    city = {
+    	fortress = { level = 1 }
+        population = 8000
+        location = 704
+    }
+    landunit = { 
+        id = { type = 6001 id = 231 }
+        name = "Mataram Army"
+        location = 705
+        infantry = 5000
+        cavalry = 100
+        artillery = 0 
+    }
+    navalunit = { 
+        id = { type = 6001 id = 232 }
+        name = "Mataram Fleet" 
+        location = 705
+        warships = 0
+        galleys = 5
+        transports = 5
+    } 
+    technology = {
+      	stability = { level = 2 value = 0 }
+      	infra = { level = 0 value = 10 }
+      	trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 }
+      	naval = { level = 0 value = 100 }
+    } 
+}# Myanmar / Ava #
+
+country = { 
+    tag = MYA 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = burmanese }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                                556 557 558 653 654 655 656 657 658 659 660 661 662 663 664 665 
+                                666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 
+                                1018 1021 1078 1079 1080 1081 1082 1083 1084 1085 1143 1144 
+                                1145 1146 1147 1149 1351 1356 1357 1358 1543 1544 1544 1545 
+                                1546 1547 1548 1549 1550 1551 1551 1552 1552 1553 1553 1554 
+                                1554 1555 1555 1556 1556 1557 1557 1606 
+	}
+    ownedprovinces = { 
+        1547 1548 }
+    controlledprovinces = { 
+        1547 1548 } 
+    nationalprovinces = { 
+        672 673 1546 1547 1548 1549 1550 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1547 
+        capital = yes
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1548 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 837 } 
+        name = "Ava Army"
+        location = 1547
+        infantry = 12000
+        cavalry = 1000
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Mysore #
+
+country = { 
+    tag = MYS 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = hinduism }
+    culture = { type = dravidian }
+    diplomacy = { 
+    	relation = { tag = VIJ value = -200 }
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        569 570 573 } 
+    controlledprovinces = { 
+        569 570 573 } 
+    nationalprovinces = { 
+        569 570 573 } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 30000
+        location = 570
+        capital = yes 
+    }
+    city = {
+        population = 100
+        location = 569 
+        } 
+    city = {
+        population = 100
+        location = 573 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 823 } 
+        name = "Mysore Army" 
+        location = 570 
+        infantry = 10000
+        cavalry = 3000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 50 }
+	  	trade = { level = 1 value = 50 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Nippon (Japan) #
+
+country = { 
+    tag = NIP 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 300 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = confucianism }
+    culture = { type = japanese }
+    diplomacy = { 
+    }
+    knownprovinces = { 
+        625 626 638 639 640 641 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 683 684 685 686 687 688 689 886 940 941 942 943 944 945 946 947 948 949 1018 1019 1020 1021 1085 1087 1088 } 
+    ownedprovinces = { 
+        683 684 685 686 687 688 } 
+    controlledprovinces = { 
+        683 684 685 686 687 688 } 
+    nationalprovinces = { 
+        683 684 685 686 687 688 } 
+    city = {
+    	fortress = { level = 2 }  
+        population = 70000
+        location = 685 
+    } 
+    city = {
+        population = 1000
+        location = 683 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 35000
+        location = 684 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 60000
+        location = 686 
+        capital = yes 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 35000
+        location = 687 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 65000
+        location = 688 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 1000 } 
+        name = "Imperial Army" 
+        location = 685 
+        infantry = 30000
+        cavalry = 10000
+        artillery = 0 
+    } 
+    navalunit = { 
+        id = { type = 9423 id = 845 } 
+        name = "Imperial Fleet" 
+        location = 685
+        warships = 0
+        galleys = 15
+        transports = 16 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 1 value = 100 } 
+        naval = { level = 1 value = 0 } 
+    } 
+} 
+
+
+# Iroquis Confederation #
+
+country = { 
+    tag = OHI 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 99 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = iroquis }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+      	27 60 66 67 68 69 70 71 72 81 82 83 84 85 87 87 88 89 90 91 92 97 98 100 106 107 1369 1370 1371 1372 } 
+    ownedprovinces = { 
+        70 83 84 89 90 91 } 
+    controlledprovinces = { 
+        70 83 84 89 90 91 } 
+    nationalprovinces = { 
+        70 83 84 89 90 91 } 
+    city = {         fortress = { level = 1 }  
+        population = 2000
+        location = 90 
+        capital = yes 
+        } 
+    city = {
+        population = 1000
+        location = 89 
+        } 
+    city = {
+        population = 1000
+        location = 84 
+        } 
+    city = {
+        population = 1000
+        location = 91 
+        } 
+    city = {
+        population = 1000
+        location = 83 
+        } 
+    city = {
+        population = 1000
+        location = 70 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Oman #
+
+country = { 
+    tag = OMA 
+    ai = "Oman.ai"
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = shiite }
+    culture = { type = arabic }
+    diplomacy = { 
+    }
+    knownprovinces = { 
+                      357 358 359 360 441 470 471 472 473 474 475 476 477 478 479 480 
+                      481 482 483 484 485 486 487 488 489 490 491 492 493 494 495 496 
+                      497 498 499 500 501 502 503 504 505 506 507 508 509 525 526 527 
+                      528 529 530 531 532 533 534 535 536 537 538 539 540 541 547 568 
+                      741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 
+                      757 759 760 761 762 763 764 765 766 767 820 997 1002 1003 1004 
+                      1005 1006 1007 1008 1009 1010 1011 1012 1059 1060 1061 1062 1063 
+                      1064 1065 1066 1067 1068 1069 1070 1071 1133 1134 1135 1136 1186 
+                      1190 1331 1359 1363 1525 1526 1529 1530 1592 1609 1610 1611 1613 
+                     }
+    ownedprovinces = { 
+        502 503 504 505 506 765 } 
+    controlledprovinces = { 
+        502 503 504 505 506 765 } 
+    nationalprovinces = { 
+        502 503 504 505 765 } 
+    city = {
+    	fortress = { level = 1 }
+        population = 2000
+        location = 504 
+        capital = yes 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 1000
+        location = 503 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 1000
+        location = 502 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 1200
+        location = 505 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 1000
+        location = 765 
+    }
+    city = {
+        population = 150
+        location = 506 
+    } 
+    
+    landunit = { 
+        id = { type = 9423 id = 889 } 
+        name = "Oman Army" 
+        location = 504 
+        infantry = 5000 
+        cavalry = 5000 
+        artillery = 0 
+    } 
+    navalunit = { 
+        id = { type = 9423 id = 891 } 
+        name = "Oman Royal Fleet" 
+        location = 504 
+        warships = 5
+        galleys = 0 
+        transports = 10
+    } 
+    navalunit = { 
+        id = { type = 9423 id = 893 } 
+        name = "African Fleet" 
+        location = 765 
+        warships = 2 
+        galleys = 0 
+        transports = 4
+    } 
+    technology = {
+	stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 20 }
+  	trade = { level = 2 value = 200 }
+        land = { level = 1 value = 100 } 
+        naval = { level = 1 value = 50 } 
+    } 
+} 
+
+# Orissa #
+
+country = { 
+    tag = ORI
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = hinduism }
+    culture = { type = bengali }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        560 561 } 
+    controlledprovinces = { 
+        560 561 } 
+    nationalprovinces = { 
+        560 561 } 
+    city = {         fortress = { level = 1 }  
+        population = 22000
+        location = 560 
+        capital = yes
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 22000
+        location = 561 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 902 } 
+        name = "Orissan Army" 
+        location = 560
+        infantry = 10000
+        cavalry = 3000
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Pegu #
+
+country = { 
+    tag = PEG
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = burmanese }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               543 544 545 553 554 555 556 557 558 559 560 561 565 571 572 
+                               653 654 655 656 657 658 659 660 661 662 663 664 665 666 667 
+                               668 669 670 671 672 673 674 675 676 677 678 679 680 1018 
+                               1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 
+                               1084 1085 1141 1142 1143 1144 1145 1146 1147 1149 1351 1356 
+                               1357 1358 1544 1545 1546 1547 1548 1549 1550 1551 1552 1553 
+                               1554 1555 1556  
+	}
+    ownedprovinces = { 
+        673 } 
+    controlledprovinces = { 
+        673 } 
+    nationalprovinces = { 
+        672 673 1546 1547 1548 1549 1550 } 
+    city = {         fortress = { level = 1 }  
+    	name = "Pegu"
+        population = 10000
+        location = 673
+        capital = yes
+    } 
+    landunit = { 
+        id = { type = 9423 id = 838 } 
+        name = "Pegu Army"
+        location = 673
+        infantry = 12000
+        cavalry = 1000
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Shawnee #
+
+country = { 
+    tag = SHA 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = shawnee }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+      	27 52 55 56 59 60 61 66 67 69 70 71 72 73 81 82 83 84 85 87 88 89 90 91 92 97 98 100 1369 1370 1371 1372 } 
+    ownedprovinces = { 
+        60 67 71 72 } 
+    controlledprovinces = { 
+        60 67 71 72 } 
+    nationalprovinces = { 
+        60 67 71 72 } 
+    city = {         
+        population = 2000
+        location = 72 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 1000
+        location = 71 
+        capital = yes 
+    } 
+    city = {
+        population = 1000
+        location = 60 
+    } 
+    city = {
+        population = 1000
+        location = 67 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Sibir #
+
+country = { 
+    tag = SIB 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = sunni }
+    culture = { 
+    	type = altai 
+    	type = mongol 
+    }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+        272 296 446 447 448 449 451 452 453 454 455 456 457 458 459 460 461 462 463 466 467 468 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 533 1527 1528 1531 1532 1533 1534 1535 1536 1585 1591 1592 1593 1594 1598 1599
+    } 
+    ownedprovinces = { 
+        510 511 512 578 1570 1571 1573 } 
+    controlledprovinces = { 
+        510 511 512 578 1570 1571 1573 } 
+    nationalprovinces = { 
+        510 511 512 578 1570 1571 1573 } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 1500
+        location = 510 
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 1400
+        location = 511 
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 1200
+        location = 512 
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 1200
+        location = 578
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 1200
+        location = 1570
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 1200
+        location = 1571
+    }
+    city = {
+    	name = "Sibir"
+    	fortress = { level = 1 }  
+        population = 3000
+        location = 1573
+        capital = yes
+    }
+    landunit = { 
+        id = { type = 9423 id = 951 } 
+        name = "Western Horde" 
+        location = 510 
+        infantry = 0
+        cavalry = 10000
+        artillery = 0 
+    }
+    landunit = { 
+        id = { type = 9423 id = 954 } 
+        name = "Eastern Horde" 
+        location = 511 
+        infantry = 0
+        cavalry = 5000 
+        artillery = 0 
+    }
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 0 value = 20 }
+	  	trade = { level = 0 value = 20 }
+        land = { level = 0 value = 50 } 
+        naval = { level = 0 value = 0 }
+        group = exotic
+    } 
+} 
+
+# Songhai #
+
+country = { 
+    tag = SON 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = mali }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		791 792 793 794 795 805 806 1487 1488 1489 1490 1491 1492 1493 1494 1495 1496 1497 1498 1499 1500 1501 1502 1595 1596 1597 } 
+    ownedprovinces = { 
+        1490 1494 1496 1497 1499 } 
+    controlledprovinces = { 
+        1490 1494 1496 1497 1499 } 
+    nationalprovinces = { 
+        1490 1494 1495 1496 1497 1499 } 
+    city = {         fortress = { level = 1 }  
+        population = 18000
+        location = 1496 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1490
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1494
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1497
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1499
+        } 
+    technology = {
+		stability = { level = 3 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+#Nubia (Sudan)#
+
+country = { 
+    tag = SUD 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = orthodox }
+    culture = { type = nubian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+        357 743 744 745 746 747 748 749 750 751 } 
+    ownedprovinces = { 
+        750 751 } 
+    controlledprovinces = { 
+        750 751 } 
+    nationalprovinces = { 
+        750 751 } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 3500
+        location = 750 
+        capital = yes 
+    } 
+    city = {
+    	fortress = { level = 1 }  
+        population = 3000
+        location = 751
+    } 
+    landunit = { 
+        id = { type = 9423 id = 964 } 
+        name = "Nubian Army" 
+        location = 750 
+        infantry = 5000
+        cavalry = 5000 
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = -2 value = 42 }
+        infra = { level = 1 value = 20 }
+	  	trade = { level = 1 value = 20 }
+        land = { level = 1 value = 50 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Taungu #
+
+country = { 
+    tag = TAU 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = burmanese }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+                               556 557 558 653 654 655 656 657 658 659 660 661 662 663 664 665 
+                               666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 1018 
+                               1021 1078 1079 1080 1081 1082 1083 1084 1085 1143 1144 1145 
+                               1146 1147 1149 1351 1356 1357 1358 1543 1544 1544 1545 1546 
+                               1547 1548 1549 1550 1551 1551 1552 1552 1553 1553 1554 1554 
+                               1555 1555 1556 1556 1557 1557 1606 
+	}
+    ownedprovinces = { 
+        1549 1550 } 
+    controlledprovinces = { 
+        1549 1550 } 
+    nationalprovinces = { 
+        672 673 1546 1547 1548 1549 1550 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1549
+        capital = yes
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1550
+    } 
+    landunit = { 
+        id = { type = 9423 id = 840 } 
+        name = "Taungu Army"
+        location = 1549
+        infantry = 25000
+        cavalry = 4000
+        artillery = 0 
+    }  
+    technology = {
+		stability = { level = 3 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 1 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Tibet #
+
+country = { 
+    tag = TIB 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = tibetan }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+    	543 544 554 555 556 559 649 1539 1540 1541 1542 1543 1544 1545 1546 
+	} 
+    ownedprovinces = { 
+        1539 1540 1541 1542 1543 } 
+    controlledprovinces = { 
+        1539 1540 1541 1542 1543 } 
+    nationalprovinces = { 
+        1539 1540 1541 1542 1543 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1543 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 1000
+        location = 1539
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 4000
+        location = 1540
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1541
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1542
+        } 
+    landunit = { 
+        id = { type = 9423 id = 847 } 
+        name = "Tibetan Army" 
+        location = 1543
+        infantry = 10000 
+        cavalry = 200 
+        artillery = 0 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Timurid Empire #
+
+country = { 
+    tag = TIM 
+    ai = "Mughal.ai"
+    policy = { 
+        date = { year = 0 month = january day = 0 } 
+        aristocracy = 8
+        centralization = 1
+        innovative = 2
+        mercantilism = 4
+        offensive = 9
+        land = 8
+        quality = 2
+        serfdom = 7
+    } 
+    badboy = 30
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0.100000 
+    merchants = 0.083333 
+    religion = { type = sunni}
+    culture = {
+    	type = mongol
+    	}
+    diplomacy = { 
+    	relation = { tag = AKK value = -200 refusetrade = no } 
+    	relation = { tag = QAR value = -200 refusetrade = no } 
+    } 
+    knownprovinces = { 
+    	270 272 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 378 379 380 382 383 384 385 386 387 388 389 390 391 392 393 394 395 396 397 398 399 400 401 402 403 404 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 432 433 434 435 436 437 438 439 440 441 442 443 444 445 446 447 448 449 450 451 452 453 454 455 456 457 458 459 460 461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476 477 478 479 480 481 482 483 484 485 486 487 488 489 490 491 492 493 494 495 496 497 498 499 500 501 502 503 504 505 506 507 508 509 515 519 520 521 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 540 541 542 543 544 545 546 547 552 553 554 559 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747 748 749 750 819 820 821 982 983 984 985 986 987 988 989 990 991 992 993 994 995 996 997 998 999 1000 1001 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1059 1060 1061 1062 1063 1064 1065 1066 1067 1068 1069 1070 1071 1135 1138 1326 1327 1361 1363 
+    	1520 1521 1522 1523 1594 1609 1610 1611 1612 1613
+    } 
+    ownedprovinces = { 
+         536 537 538 1524 1525 1526 1527 1528 1529 1530 1531 1532 1591 1592 1598 1599 
+    } 
+    controlledprovinces = { 
+         536 537 538 1524 1525 1526 1527 1528 1529 1530 1531 1532 1591 1592 1598 1599 
+    } 
+    nationalprovinces = { 
+        1592 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 20000
+        location = 1592 
+        capital = yes 
+    } 
+    city = {
+        population = 5000
+        location = 536 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 1000
+        location = 1528 
+    } 
+    city = {
+        population = 1000
+        location = 1529 
+    } 
+    city = {
+        population = 1000
+        location = 1530 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 5000
+        location = 1531 
+    } 
+    city = {
+        population = 1000
+        location = 1532 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 7000
+        location = 1525 
+    } 
+    city = {
+        population = 6000
+        location = 1526 
+    } 
+    city = {
+        population = 8000
+        location = 537 
+    } 
+    city = {
+        population = 4000
+        location = 538
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 7000
+        location = 1524 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 6000
+        location = 1527 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 8000
+        location = 1591 
+    } 
+    city = {         
+        population = 3020
+        location = 1598
+    }
+    city = {         
+        population = 3201
+        location = 1599
+    }
+    landunit = { 
+        id = { type = 9423 id = 913 } 
+        name = "Ilkhan Army" 
+        location = 1592 
+        infantry = 10000 
+        cavalry = 15000 
+        artillery = 0 
+        } 
+    landunit = { 
+        id = { type = 9423 id = 916 } 
+        name = "Seldjuk Army" 
+        location = 537
+        infantry = 5000 
+        cavalry = 5000 
+        artillery = 0 
+        } 
+    technology = {
+		stability = { level = -3 value = 0 }
+        infra = { level = 0 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+}
+# Vientiane #
+
+country = { 
+    tag = VIE 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = buddhism }
+    culture = { type = laotian }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+# SE Asia Mainland
+		556 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 1546 1547 1548 1549 1550 1551 1552 1554 
+# SE Asia Sea Zones
+		940 941 1018 1078 1079 1080 1081 1082 1083 1085 1143 1145 1146 1351 1356
+# Little bit of China
+		649 650 652 653 655 656 657 658 659 660 661 1545 1553 1555 1556 1557
+# Korea
+		641 642
+# Nippon
+		683 684 685 686 687 688 944 1019
+# Little bit of India
+		555 557 558 559
+	}
+    ownedprovinces = { 
+        669 1551 1552 } 
+    controlledprovinces = { 
+        669 1551 1552 } 
+    nationalprovinces = { 
+        669 1551 1552 } 
+    city = {         fortress = { level = 1 }  
+        population = 15000
+        location = 669 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1551
+    }
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 1552 
+        capital = yes
+    } 
+    landunit = { 
+        id = { type = 9423 id = 830 } 
+        name = "Vientiane Army"
+        location = 1552
+        infantry = 5000
+        cavalry = 500
+        artillery = 0 
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Vijayanagar #
+
+country = { 
+    tag = VIJ 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = hinduism }
+    culture = { type = dravidian }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+# Indian Mainland    
+        539 540 541 542 543 544 545 546 547 548 549 550 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 671 672 1520 1521 1522 1523 1545 1546
+# Afghanistan
+		1524 1525 1526 1527 1528 1531 1591 1592
+# Tibet
+		1539 1540 1541 1542 1543
+# Indian Sea Zones
+		1138 1140 1066 1069 1070 1071 1072 1073 1074 1078
+# Persian Gulf
+		504 533 534 535 536 537 538 1063 1065 1363
+    }
+    ownedprovinces = { 
+        567 565 571 572 575 574 568 } 
+    controlledprovinces = { 
+        567 565 571 572 575 574 568 } 
+    nationalprovinces = { 
+        550 567 565 } 
+    city = {         fortress = { level = 1 }  
+        population = 26000
+        location = 567 
+        capital = yes 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 565 
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 20000
+        location = 571 
+    } 
+    city = {
+        population = 100
+        location = 572
+    } 
+    city = {
+        population = 100
+        location = 575 
+    } 
+    city = {
+        population = 100
+        location = 574 
+    } 
+    city = {         fortress = { level = 1 }  
+        population = 18000
+        location = 568 
+    } 
+    landunit = { 
+        id = { type = 9423 id = 822 } 
+        name = "Vijayanagar Army" 
+        location = 567
+        infantry = 15000
+        cavalry = 6000
+        artillery = 0 
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 50 }
+	  	trade = { level = 1 value = 50 }
+        land = { level = 1 value = 0 } 
+        naval = { level = 1 value = 0 } 
+    } 
+} 
+
+# Xhosa #
+
+country = { 
+    tag = XHO
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 50 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = shona }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+	    765 770 771 772 773 774 775 776 777 778 779 780 781 1507 1508 1509 1510 1511 } 
+    ownedprovinces = { 
+        774 } 
+    controlledprovinces = { 
+        774 } 
+    nationalprovinces = { 
+        773 774 } 
+    city = {         fortress = { level = 1 }  
+        population = 10000
+        location = 774
+        capital = yes
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 0 }
+		trade = { level = 0 value = 0 }
+      	land = { level = 0 value = 0 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Zanj #
+
+country = { 
+    tag = ZAN 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 100
+    inflation = 0 
+    merchants = 0 
+    religion = { type = sunni }
+    culture = { type = swahili }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+		762 763 764 765 766 767 1512 1513 1514 1515 }
+    ownedprovinces = { 
+        762 763 764 766 1512 1513 1514 1515 }
+    controlledprovinces = { 
+        762 763 764 766 1512 1513 1514 1515 } 
+    nationalprovinces = { 
+        762 763 764 766 1512 1513 1514 1515 }
+    city = {
+    	name = "Malindi"
+    	fortress = { level = 1 }  
+        population = 2000
+        location = 762
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 5000
+        location = 763
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 4000
+        location = 764
+    }
+    city = {
+    	fortress = { level = 1 }  
+        population = 7000
+        location = 766
+        capital = yes
+    }
+    tradingpost = {
+        level = 3
+        location = 1512
+    } 
+    tradingpost = {
+        level = 3
+        location = 1513
+    } 
+    tradingpost = {
+        level = 3
+        location = 1514
+    } 
+    tradingpost = {
+        level = 3
+        location = 1515
+    }
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+}# Zapotek Empire #
+
+country = { 
+    tag = ZAP 
+    ai = "peaceful.ai"
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 120 
+    inflation = 0 
+    merchants = 0.083333 
+    religion = { type = pagan }
+    culture = { type = zapotek }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+        14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 822 1477 1478 1479 } 
+    ownedprovinces = { 
+        29 30 31 } 
+    controlledprovinces = { 
+        29 30 31 } 
+    nationalprovinces = { 
+        29 30 31 } 
+    city = {
+        population = 7900
+        location = 29 
+    } 
+    city = {
+    	fortress = { level = 1 }
+        population = 5000
+        location = 30 
+        capital = yes 
+    } 
+    city = {
+        population = 5000
+        location = 31 
+    }
+    technology = {
+		stability = { level = 2 value = 42 }
+        infra = { level = 1 value = 0 }
+	  	trade = { level = 1 value = 0 }
+        land = { level = 0 value = 0 } 
+        naval = { level = 0 value = 0 } 
+    } 
+} 
+
+# Zimbabwe #
+
+country = { 
+    tag = ZIM 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 200 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = shona }
+    diplomacy = { 
+        } 
+    knownprovinces = { 
+		765 770 771 772 1507 1508 1509 1510 1511 } 
+    ownedprovinces = { 
+        1507 1508 1509 1510 1511 } 
+    controlledprovinces = { 
+        1507 1508 1509 1510 1511 } 
+    nationalprovinces = { 
+        770 771 772 1507 1508 1509 1510 1511 } 
+    city = {         fortress = { level = 1 }  
+        population = 8000
+        location = 1509 
+        capital = yes
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1507
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1508
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1510
+        } 
+    city = {         fortress = { level = 1 }  
+        population = 5000
+        location = 1511
+        } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 10 }
+		trade = { level = 0 value = 70 }
+      	land = { level = 0 value = 50 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+
+# Zulu #
+
+country = { 
+    tag = ZUL 
+    colonialattempts = 0 
+    colonialnation = no 
+    major = no 
+    colonists = 0 
+    cancelledloans = 0 
+    extendedloans = 0 
+    treasury = 50 
+    inflation = 0 
+    merchants = 0 
+    religion = { type = pagan }
+    culture = { type = shona }
+    diplomacy = { 
+    } 
+    knownprovinces = { 
+	    765 770 771 772 773 774 775 776 777 778 779 780 781 1507 1508 1509 1510 1511 } 
+    ownedprovinces = { 
+        773 } 
+    controlledprovinces = { 
+        773 } 
+    nationalprovinces = { 
+        773 774 } 
+    city = {         fortress = { level = 1 }  
+        population = 11000
+        location = 773
+        capital = yes
+    } 
+    technology = {
+		stability = { level = 2 value = 42 }
+      	infra = { level = 0 value = 0 }
+		trade = { level = 0 value = 0 }
+      	land = { level = 0 value = 0 } 
+      	naval = { level = 0 value = 0 } 
+    } 
+} 
+
+

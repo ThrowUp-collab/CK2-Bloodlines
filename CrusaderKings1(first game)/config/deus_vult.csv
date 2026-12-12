@@ -1,0 +1,1043 @@
+##;English;French;German;Spanish;Italiano;;;;;;x
+#;;;;;;;;;;;x
+EYRTOTAL;Total;;;;;;;;;;x
+DESC_LOY_FRIEND;%+3.1f %% from friendship.;;;;;;;;;;x
+DESC_LOY_RIVAL;%+3.1f %% from rivalry.;;;;;;;;;;x
+SEND_PEACE_BUTTON;Send Offer;;;;;;;;;;x
+SEND_GIFT_BUTTON;Send Gift;;;;;;;;;;x
+DECLARE_WAR_BUTTON;Declare War;;;;;;;;;;x
+IWC_TECH_IRO;Access Advances Screen;;;;;;;;;;x
+IWC_TECH_DRO;Here you can prioritise a advance in each of the categories..;;;;;;;;;;x
+ENACT_LAW;Enact;;;;;;;;;;x
+NONE_EMPLOYED;None Currently!;;;;;;;;;;x
+IWCOU_RELATION;Our Relation: §Y%+.f;;;;;;;;;;x
+EE_CHAR_RELATION;Change relations with %s by %+.f.\n;;;;;;;;;;x
+CHAR_ALLIES;Allies;;;;;;;;;;x
+CHAR_FRIENDS;Friends;;;;;;;;;;x
+CHAR_RIVALS;Rivals;;;;;;;;;;x
+EE_NO_EFFECT;No Effect.\n;;;;;;;;;;x
+EE_CHAR_MAKEFRIEND;%s has become a friend with %s from %s.\n;;;;;;;;;;x
+EE_CHAR_LOSEFRIEND;%s have lost the friendship with %s.\n;;;;;;;;;;x
+EE_CHAR_MAKERIVAL;%s has gotten a fierce rival in %s from %s.\n;;;;;;;;;;x
+EE_CHAR_LOSERIVAL;%s and %s will no longer consider each other as rivals.\n;;;;;;;;;;x
+EE_RANDOMLIST_HEADER_CHARACTER;One of %d options will happen.\n;;;;;;;;;;x
+EE_RANDOM_ENTRY; %d\%% chance for - ;;;;;;;;;;x
+EE_CHAR_LEAVE_COURT;%s leaves the court!\n;;;;;;;;;;x
+EE_CHAR_STABILITY;Change Stability in %s by %+.f.\n;;;;;;;;;;x
+IW_PEACE_SUBMIT_AS_VASSAL;We will submit to become their vassal.;;;;;;;;;;x
+IW_PEACE_MAYBE_VASSAL;...;;;;;;;;;;x
+IW_PEACE_ENFORCE_VASSAL;They will become our vassal.;;;;;;;;;;x
+POPUP_PEACE_VASSAL;%s will become a vassal of %s.;;;;;;;;;;x
+EE_CHAR_LOSE_CLAIM;%s will lose the claim to %s.\n;;;;;;;;;;x
+TECH_SPREAD;%s spreads to here.;;;;;;;;;;x
+TECH_DISCOVERY;%s discovered here.;;;;;;;;;;x
+TRAIT_NAME_FOSTERLING;Fosterling;;;;;;;;;;X
+TRAIT_DESC_FOSTERLING;This child has been sent to another court to be fostered, this was very common in the middle ages and was a way cement relation between two noble house. The forsterling is also more likely to find friends and rvials in new court, heavly influencing the childs future.;;;;;;;;;;X
+IW_SEND_FOSTERING;Send Fosterling;;;;;;;;;;x
+SEND_FOSTERLING_INFO;We have sent an offer of a fosterling to §Y%s§W. We would like to see them raise §Y%s§W as a part of their court. We expect an answer before §Y%s§W.;;;;;;;;;;x
+SENDFOSTERLING_EXPLAIN;Sending a child to be foster is both good and bad. On the down side you will not longer have any influence on the development of the child. On the other hand sending a child from your court to be fostered is a strong gesture of good faith and relations will be improved as a result of this.;;;;;;;;;;x
+IW_SEND_AS_FOS;Send %s as fosterling to %s.;;;;;;;;;;x
+RCLAIM_INFO_IRO;%s in %s has a claim on this title.;;;;;;;;;;x
+#;;;;;;;;;;;x
+ALERT_EXCOMMUNICATED;Our ruler is excommunicated, this means that we could face great upheavals.;;;;;;;;;;x
+ALERT_NO_CHAPLAIN;We have no Diocese Bishop appointed.\n;;;;;;;;;;x
+ALERT_NO_MARSHAL;We have no marshal for our forces.\n;;;;;;;;;;x
+ALERT_NO_STEWARD;We have no steward to handle the demesne.\n;;;;;;;;;;x
+ALERT_NO_CHANCHELLOR;We have no chanchellor that can deal with emissaries.\n;;;;;;;;;;x
+ALERT_NO_SPYMASTER;We have no spymaster to protect the demesne.\n;;;;;;;;;;x
+ALERT_SIEGED;%s is under siege.\n;;;;;;;;;;x
+ALERT_VASSAL;%s only have a loyalty of %.f percent.\n;;;;;;;;;;x
+ALERT_TITLES;We can create the following titles: ;;;;;;;;;;x
+ALERT_NO_HEIR;There is no heir in our dynasty to inherit.;;;;;;;;;;x
+ALERT_RULER_CAN_MARRY;Ruler can marry.\n;;;;;;;;;;x
+ALERT_CAN_MARRY;%s is an adult from our dynasty in our court that can marry.\n;;;;;;;;;;x
+#;;;;;;;;;;;x
+BUTTON_0042;Open Ledger;;;;;;;;;;x
+EYRSORTBY;Sort by;;;;;;;;;;x
+EYR_CHAPTER_HISTORY;History;;;;;;;;;;x
+EYR_ATWAR;At War;;;;;;;;;;x
+EYR_ALLIED;Allied;;;;;;;;;;x
+EYR_RULER;Current Ruler;;;;;;;;;;x
+EYR_OUR_CLAIMS;The Claims of our Court;;;;;;;;;;x
+EYR_RELATION;Relation;;;;;;;;;;x
+EYR_RELATIONS;Our Relations;;;;;;;;;;x
+EYR_CLAIMER;Our Claimant;;;;;;;;;;x
+EYR_STATUS;Status;;;;;;;;;;x
+EYRHISTORY;History;;;;;;;;;;x
+EYR_OUR_TITLES;Our Titles;;;;;;;;;;x
+EYR_TIER;Tier;;;;;;;;;;x
+EYR_TITLE;Title;;;;;;;;;;x
+EYR_CURHOLDER;Current Holder;;;;;;;;;;x
+EYR_ORDER;Order;;;;;;;;;;x
+EYR_WHO;Who;;;;;;;;;;x
+EYR_POSSIBLE_INHERITANCES;Possible Inheritances;;;;;;;;;;x
+EYR_CHAPTER_TITLES;Titles;;;;;;;;;;x
+EYR_CLAIMS;Other Claims;;;;;;;;;;x
+EYRARMIES;Army;;;;;;;;;;x
+EYRANAME;Regiment;;;;;;;;;;x
+EYRUNIT;Unit;;;;;;;;;;x
+EYRAPROV;Location;;;;;;;;;;x
+EYR_EXIT;Close;;;;;;;;;;x
+EYR_MANPOWER;Manpower;;;;;;;;;;x
+EYR_MOBILIZED;Mobilized;;;;;;;;;;x
+EYR_HEAVCAV;Knights;;;;;;;;;;x
+EYR_LIGHCAV;Light Cavalry;;;;;;;;;;x
+EYR_ARCHCAV;Horse Archers;;;;;;;;;;x
+EYR_ARCHERS;Archers;;;;;;;;;;x
+EYR_HEAVINF;Heavy Infantry;;;;;;;;;;x
+EYR_PIKEMEN;Pikemen;;;;;;;;;;x
+EYR_MILITIA;Light Infantry;;;;;;;;;;x
+EYR_T_PROVINCE;Province;;;;;;;;;;x
+EYR_CHAPTER_CHARACTER;Characters;;;;;;;;;;x
+EYR_CHAPTER_ECONOMY;Provinces;;;;;;;;;;x
+EYR_CHAPTER_MILITARY;Military;;;;;;;;;;x
+EYR_OUR_COURT;Your Court;;;;;;;;;;x
+EYR_OUR_DYNASTY;Your Dynasty;;;;;;;;;;x
+EYR_OURDEMESNE;Our Demesne;;;;;;;;;;x
+EYR_BUILDINGS;Buildings;;;;;;;;;;x
+EYR_TECH;Technology;;;;;;;;;;x
+EYR_INCOME;Income;;;;;;;;;;x
+EYR_EFFECTS;Effects;;;;;;;;;;x
+EYR_NOBLES;Noble P;;;;;;;;;;x
+EYR_CLERGY;Clergy P;;;;;;;;;;x
+EYR_BURGHERS;Burgher P;;;;;;;;;;x
+EYR_PEASANTS;Peasant P;;;;;;;;;;x
+EYR_NOBLES_L;Nobles L;;;;;;;;;;x
+EYR_CLERGY_L;Clergy L;;;;;;;;;;x
+EYR_BURGHERS_L;Burgher L;;;;;;;;;;x
+EYR_PEASANTS_L;Peasant L;;;;;;;;;;x
+EYR_FIRST_NAME;Name;;;;;;;;;;x
+EYR_LAST_NAME;Dynasty;;;;;;;;;;x
+EYR_CULTURE;Culture;;;;;;;;;;x
+EYR_RELIGION;Religion;;;;;;;;;;x
+EYR_MARTIAL;Ma;;;;;;;;;;x
+EYR_DIPLOMACY;Di;;;;;;;;;;x
+EYR_STEWARDSHIP;St;;;;;;;;;;x
+EYR_INTRIGUE;In;;;;;;;;;;x
+EYR_AGE;Age;;;;;;;;;;x
+EYR_SEX;Sex;;;;;;;;;;x
+EYR_MALE;M;;;;;;;;;;x
+EYR_FEMALE;F;;;;;;;;;;x
+EYR_GOLD;Gold;;;;;;;;;;x
+EYR_PRESTIGE;Prestige;;;;;;;;;;x
+EYR_PIETY;Piety;;;;;;;;;;x
+EYR_LOYALTY;Loyalty;;;;;;;;;;x
+EYR_LCHANGE;Change;;;;;;;;;;x
+EYR_TRAITS;Traits;;;;;;;;;;x
+EYR_COUNTRY;Demesne;;;;;;;;;;x
+EYR_REALM_RULERS;Rulers in Your Realm;;;;;;;;;;x
+EYR_OUR_VASSALS;Our Vassals;;;;;;;;;;x
+EYR_POTENTIAL_BRIDES;Potential Brides;;;;;;;;;;x
+##;;;;;;;;;;;x
+SENDFOSTERLING_SETUP;When we get a fosterling offer from someone;;;;;;;;;;X
+SENDFOSTERLING_HEADER;Diplomatic Offer%s;;;;;;;;;;X
+SENDFOSTERLING_1;%s;;;;;;;;;;X
+SENDFOSTERLING_2;proposes to send;;;;;;;;;;X
+SENDFOSTERLING_3;%s;;;;;;;;;;X
+SENDFOSTERLING_4;as a fosterling to us.;;;;;;;;;;X
+SENDFOSTERLING_5;;;;;;;;;;;X
+SENDFOSTERLING_6;(You must respond by %s or the offer will be automatically declined);;;;;;;;;;X
+SENDFOSTERLING_LOG;;;;;;;;;;;X
+SENDFOSTERLING_BTN1;Accept;;;;;;;;;;X
+SENDFOSTERLING_BTN2;No way!;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_SETUP;When a fosterling proposal regarding you or a courtmember of yours is declined;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_HEADER;Diplomatic Report%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_1;%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_2;has declined your fosterling proposal of;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_3;%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_4;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_5;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_6;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_LOG;%s has declined the fosterling proposal of %s.;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_BTN1;OK;;;;;;;;;;X
+PLAYERSENDFOSTERLINGDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_SETUP;When a fosterling proposal regarding a character in your realm is declined;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_HEADER;Diplomatic Report%s;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_1;%s;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_2;has declined a fosterling proposal of;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_3;%s;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_4;;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_5;;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_6;;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_LOG;%s has declined the fosterling proposal of %s.;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_BTN1;OK;;;;;;;;;;X
+REALMSENDFOSTERLINGDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_SETUP;When a fosterling proposal regarding a character outside your realm is declined;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_HEADER;Diplomatic Report%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_1;%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_2;has declined a fosterling proposal of;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_3;%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_4;;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_5;;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_6;;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_LOG;%s has declined the fosterling proposal of %s.;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_BTN1;OK;;;;;;;;;;X
+OTHERSENDFOSTERLINGDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_SETUP;When a fosterling proposal regarding you or a courtmember of yours is accepted;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_HEADER;Diplomatic Report%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_1;%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_2;has accepted your fosterling proposal of;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_3;%s;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_4;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_5;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_6;;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_LOG;%s has accepted a fosterling proposal of %s.;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_BTN1;OK;;;;;;;;;;X
+PLAYERSENDFOSTERLINGACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_SETUP;When a fosterling proposal regarding a character in your realm is accepted;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_HEADER;Diplomatic Report%s;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_1;%s;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_2;has accepted a fosterling proposal of;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_3;%s;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_4;;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_5;;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_6;;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_LOG;%s has accepted a fosterling proposal of %s.;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_BTN1;OK;;;;;;;;;;X
+REALMSENDFOSTERLINGACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_SETUP;When a fosterling proposal regarding a character outside your realm is accepted;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_HEADER;Diplomatic Report%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_1;%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_2;has accepted a fosterling proposal of;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_3;%s;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_4;;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_5;;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_6;;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_LOG;%s has accepted a fosterling proposal of %s.;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_BTN1;OK;;;;;;;;;;X
+OTHERSENDFOSTERLINGACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+FOSTERLINGRETTOUS_SETUP;When a fosterling returns from a foreign court.;;;;;;;;;;X
+FOSTERLINGRETTOUS_HEADER;Diplomatic Report%s;;;;;;;;;;X
+FOSTERLINGRETTOUS_1;%s;;;;;;;;;;X
+FOSTERLINGRETTOUS_2;has returned to our court from;;;;;;;;;;X
+FOSTERLINGRETTOUS_3;%s;;;;;;;;;;X
+FOSTERLINGRETTOUS_4;after being a fosterling there.;;;;;;;;;;X
+FOSTERLINGRETTOUS_5;;;;;;;;;;;X
+FOSTERLINGRETTOUS_6;;;;;;;;;;;X
+FOSTERLINGRETTOUS_LOG;%s has returned to our court after being a fosterling at %s.;;;;;;;;;;X
+FOSTERLINGRETTOUS_BTN1;OK;;;;;;;;;;X
+FOSTERLINGRETTOUS_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+FOSTERLINGRETFROMUS_SETUP;When a fosterling returns to their home from our court.;;;;;;;;;;X
+FOSTERLINGRETFROMUS_HEADER;Diplomatic Report%s;;;;;;;;;;X
+FOSTERLINGRETFROMUS_1;%s;;;;;;;;;;X
+FOSTERLINGRETFROMUS_2;has returned to their home at the court of;;;;;;;;;;X
+FOSTERLINGRETFROMUS_3;%s;;;;;;;;;;X
+FOSTERLINGRETFROMUS_4;after being our fosterling.;;;;;;;;;;X
+FOSTERLINGRETFROMUS_5;;;;;;;;;;;X
+FOSTERLINGRETFROMUS_6;;;;;;;;;;;X
+FOSTERLINGRETFROMUS_LOG;%s has returned to their home at %s after being a fosterling at our court.;;;;;;;;;;X
+FOSTERLINGRETFROMUS_BTN1;OK;;;;;;;;;;X
+FOSTERLINGRETFROMUS_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;x
+TRAIT_NAME_PARENTAL_UPBRINGING;Parental Upbringing;Éducation parentale;Elterliche Erziehung;Educación paterna;Educazione parentale;;;;;;X
+TRAIT_DESC_PARENTAL_UPBRINGING;This child is being raised in the court and is receiving some hands-on education directly from the ruler. (Effects: none);Cet enfant est élevé à la cour et reçoit son éducation directement du dirigeant. (Effets : aucun);Dieses Kind wird im Hofstaat aufgezogen und erhält praktische Ausbildung direkt vom Herrscher.  (Effekt: keiner);Este niño se está criando en la corte y recibe algo de educación directamente de las manos del gobernante. (Efectos: ninguno);Questo bambino è allevato a corte e sta ricevendo un'istruzione pratica direttamente dal regnante. (Effetti: nessuno);;;;;;X
+TRAIT_NAME_REBELLIOUS;Rebellious;Insubordination;Aufsässigkeit;Rebeldía;Insubordinato;;;;;;X
+TRAIT_DESC_REBELLIOUS;This character is discontent with the ruler of the realm and may may very well be considering outright rebellion. (Effects: +1 martial, +1 stewardship, +1 intrigue, -2 diplomacy, +5 monthly prestige);Ce personnage est mécontent du dirigeant du royaume et peut très bien envisager de se rebeller ouvertement. (Effets: +1 martial, +1 intendance, +1 intrigue, -2 diplomatie, +5 prestige mensuel);Dieser Charakter ist unzufrieden mit dem Herrscher des Reiches und mag sehr wohl offene Rebellion in Betracht ziehen. (Effects: +1 Militär, +1 Verwaltung, +1 Intrige, -2 Diplomatie, +5 monatliches Ansehen);Este personaje está descontento con el gobernante del reino, y es muy posible que se declare en franca rebelión. (Efectos: +1 marcialidad, +1 gestión, +1 intriga, -2 diplomacia, +5 prestigio mensual);Questo personaggio è scontento del regnante e del reame e può facilmente intraprendere la strada della completa ribellione. (Effetti: +1 marzialità, +1 amministrazione, +1 intrigo, -2 diplomazia +5 prestigio mensile);;;;;;X
+TRAIT_NAME_REALM_DURESS;Realm Duress;Contraintes sur le royaume;Herrschaft unter Druck;Presión sobre el reino;Pressato dal reame;;;;;;X
+TRAIT_DESC_REALM_DURESS;This trait is an indicator that the ruler is currently experiencing serious difficulties with potentially rebellious vassals. There is a considerable danger that the realm could dissolve into revolt, or even civil war! (Effects: -3 diplomacy, -2 intrigue, -1 stewardship, -5 monthly prestige);Ce trait est un indicateur que le dirigeant a pour le moment de sérieuses difficultés avec des vassaux potentiellement rebelles. Il y a un danger considérable que le royaume se dissolve en rébellion, ou même en guerre civile !( Effets: -3 diplomatie, -2 intrigue, -1 intendance, -5 prestige mensuel);Diese Eigenschaft ist ein Kennzeichen dass der Herrscher im Moment ernste Schwierigkeiten mit möglichen rebellischen Vassalen hat. Es gibt eine beträchtliche Gefahr dass das Reich in Revolte zerfällt oder es sogar einen Bürgerkrieg gibt!(Effekt: -3 Diplomatie, -2 Intrige, -1 Verwaltung, -5 monatliches Ansehen);Este rasgo indica que el gobernante está experimentando serias dificultades con vasallos potencialmente rebeldes. ¡Hay grave peligro de que el reino se disuelva en revueltas, e incluso una guerra civil! (Efectos: -3 diplomacia, -2 intriga, -1 gestión, -5 prestigio mensual);Questo tratto è un indicatore che il regnante sta sperimentando attualmente delle difficoltà serie con vassalli potenzialmente ribelli. C'è un pericolo considerevole che il reame potrebbe dissolversi in rivolta, o anche in guerra civile! (Effetti: -3 diplomazia, -2 intrigo, -1 amministrazione -5 prestigio mensile);;;;;;X
+TRAIT_NAME_CELIBATE;Celibate;;;;;;;;;;X
+TRAIT_DESC_CELIBATE;This character has chosen a celibate lifestyle due to either strong personal conviction or from a sense of duty arising from serving as a part of the Church. (Effects: +5 Yearly Piety, Infertile);;;;;;;;;;X
+TRAIT_NAME_EMPEROR;Emperor;;;;;;;;;;X
+TRAIT_DESC_EMPEROR;This character has been bestowed the status of an Emperor by the Pope due to his immense secular power over vast domains. Although historically the only Catholic emperor in the Middle Ages was the Holy Roman Emperor, there are other avenues to an imperial mantle in CK. (Effects: +5 Yearly Prestige);;;;;;;;;;X
+TRAIT_NAME_BLIND;Blind;;;;;;;;;;X
+TRAIT_DESC_BLIND;This character is blind. A blind ruler can still be an effective ruler in most matters, though battle should be avoided. Examples of famous blind rulers are Enrico Dandolo, Doge of Venice and mastermind of the 4th Crusade, and John I of Bohemia, who fought and died in the battle of Crécy. (Effects: -4 Martial, +1 Diplomacy, +1 Intrigue, -1 Stewardship, -1 Health);;;;;;;;;;X
+TRAIT_NAME_LOYALIST;Loyalist;;;;;;;;;;X
+TRAIT_DESC_LOYALIST;This character has committed himself to the cause of his liege in right or wrong and can be relied to be faithful in most circumstances. (Effects: -2 Yearly Prestige, +1 Yearly Piety):;;;;;;;;;;X
+TRAIT_NAME_PRODIGY;Prodigy;;;;;;;;;;X
+TRAIT_DESC_PRODIGY;This character is unusually gifted in all fields of statecraft and is likely to be destined for great things. (+3 Martial, +3 Diplomacy, +3 Intrigue, +3 Stewardship);;;;;;;;;;X
+TRAIT_NAME_STUBBORN;Stubborn;;;;;;;;;;X
+TRAIT_DESC_STUBBORN;This character shows an unusual strength of willpower, which is advantageous in a number of situations. Patient plans relying on convincing others can be a problem though. (Effects: +1 Martial, -1 Intrigue);;;;;;;;;;X
+TRAIT_NAME_WEAK_WILLED;Weak-Willed;;;;;;;;;;X
+TRAIT_DESC_WEAK_WILLED;This character is easily bossed around by advisors and family, and consequently has hard time leading others convincingly. The character has developed some ability in subterfuge to compensate however. (Effects: -1 Martial, +1 Intrigue);;;;;;;;;;X
+TRAIT_NAME_ROMANTIC;Romantic;;;;;;;;;;X
+TRAIT_DESC_ROMANTIC;This character is a model for the Chivalric Romances, living and fighting for the sake of honour and virtue. Due to this the character sports higher interest in martial pursuits and talent for eloquence, but is lacking in subterfuge and accounting. (+1 Martial, +1 Diplomacy, -1 Intrigue, -1 Stewardship, +1 Yearly Prestige);;;;;;;;;;X
+TRAIT_NAME_PRAGMATIC;Pragmatic;;;;;;;;;;X
+TRAIT_DESC_PRAGMATIC;This character is a predecessor of Machiavelli, cynically concentrating on practical matters and the politics of power above all. They obviously excel in the matters of finances and plotting, but they are not too keen on armed combat and their speeches lack eloquence by their matter-of-fact style. (Effects: -1 Martial, -1 Diplomacy, +1 Intrigue, +1 Stewardship, -1 Yearly Prestige);;;;;;;;;;X
+TRAIT_NAME_SUNNI;Sunni;;;;;;;;;;X
+TRAIT_DESC_SUNNI;This character belongs to the Sunni denomination of the Muslim faith. (Effects: None);;;;;;;;;;X
+TRAIT_NAME_SHIITE;Shi'ite;;;;;;;;;;X
+TRAIT_DESC_SHIITE;This character belongs to the Shi'ite denomination of the Muslim faith. (Effects: None);;;;;;;;;;X
+TRAIT_NAME_SHY;Shy;;;;;;;;;;X
+TRAIT_DESC_SHY;This character is unusually awkward in social situations and finds it difficult to convince others to change their opinions either by charm or wit. On the other hand by the lack of social situations, the character finds more time for matters of accounting. (-1 Diplomacy, -1 Intrigue, +1 Stewardship);;;;;;;;;;X
+TRAIT_NAME_GREGARIOUS;Gregarious;;;;;;;;;;X
+TRAIT_DESC_GREGARIOUS;This character is always naturally at ease around other people and finds it easier to influence others either simply by being so likeable or by being able to repeat his points so often that people will adopt them as their own. This tendency to focus on social situations can make the character to oversight some financial details however. (+1 Diplomacy, +1 Intrigue, -1 Stewardship);;;;;;;;;;X
+TRAIT_NAME_AMIABLE;Amiable;;;;;;;;;;X
+TRAIT_DESC_AMIABLE;This character is friendly towards almost everyone and prefers talking things through over violence. (-1 Martial, +1 Diplomacy);;;;;;;;;;X
+TRAIT_NAME_HOSTILE;Hostile;;;;;;;;;;X
+TRAIT_DESC_HOSTILE;This character seems always to be antagonistic towards the rest of the world and prefers to deal with it through force if possible. (+1 Martial, -1 Diplomacy);;;;;;;;;;X
+TRAIT_NAME_USER_DEFINED_A;User Defined;;;;;;;;;;X
+TRAIT_DESC_USER_DEFINED_A;This trait is free to use for user-modifications.;;;;;;;;;;X
+TRAIT_NAME_USER_DEFINED_B;User Defined;;;;;;;;;;X
+TRAIT_DESC_USER_DEFINED_B;This trait is free to use for user-modifications.;;;;;;;;;;X
+TRAIT_NAME_USER_DEFINED_C;User Defined;;;;;;;;;;X
+TRAIT_DESC_USER_DEFINED_C;This trait is free to use for user-modifications.;;;;;;;;;;X
+;;;;;;;;;;;X
+EVT_6301_NAME;The Pope has offered you an imperial crown;;;;;;;;;;X
+ACTIONNAME6301A;Accept the Crown and hold a grand ceremony;;;;;;;;;;X
+ACTIONNAME6301B;Accept the Crown, but hold just a small ceremony;;;;;;;;;;X
+ACTIONNAME6301C;Imperial crowns are not for me;;;;;;;;;;X
+EVT_6302_NAME;Your secular power has shrunk so badly that nobody recognises your imperial title anymore;;;;;;;;;;X
+ACTIONNAME6302A;This is really bad news;;;;;;;;;;X
+EVT_4902_NAME;Illness develops into Blindness;;;;;;;;;;X
+ACTIONNAME4902A;Oh no, I am blind!;;;;;;;;;;X
+EVT_6464_NAME;Who exactly am I being a Loyalist towards really?;;;;;;;;;;X
+ACTIONNAME6464A;I don't feel like a loyalist any longer.;;;;;;;;;;X
+EVT_9150_NAME;This character is a Sunni muslim;;;;;;;;;;X
+ACTIONNAME9150A;OK;;;;;;;;;;X
+EVT_9151_NAME;This character is a Shi'a muslim;;;;;;;;;;X
+ACTIONNAME9151A;OK;;;;;;;;;;X
+EVT_9152_NAME;This character gets to choose between Sunni and Shi'a. Players should never see this event without modding;;;;;;;;;;X
+ACTIONNAME9152A;I will be Sunni;;;;;;;;;;X
+ACTIONNAME9152B;I will be Shi'ite;;;;;;;;;;X
+EVT_9153_NAME;Having given up Muslim faith, your denomination within the faith is now meaningless;;;;;;;;;;X
+ACTIONNAME9153A;Away with such trappings of a former faith!;;;;;;;;;;X
+EVT_8920_NAME;A celibate lifestyle is appealing to you;;;;;;;;;;X
+ACTIONNAME8920A;I turn my back on original sin;;;;;;;;;;X
+ACTIONNAME8920B;Celibacy? No way!;;;;;;;;;;X
+EVT_8921_NAME;Maybe I should reconsider my conviction of celibacy?;;;;;;;;;;X
+ACTIONNAME8921A;Maybe I should reconsider indeed?;;;;;;;;;;X
+ACTIONNAME8921B;I'm set on my ways;;;;;;;;;;X
+EVT_6980_NAME;This child shows prodigal ability and is surely destined to become a great ruler or statesman one day;;;;;;;;;;X
+ACTIONNAME6980A;Great!;;;;;;;;;;X
+EVT_6981_NAME;This child turned out as an outrageous chauvinist.;;;;;;;;;;X
+ACTIONNAME6981A;Oh dear!;;;;;;;;;;X
+EVT_6982_NAME;This child has excelled in the art of decadence.;;;;;;;;;;X
+ACTIONNAME6982A;Oh dear!;;;;;;;;;;X
+EVT_6983_NAME;This child turned out as a model of chivalry.;;;;;;;;;;X
+ACTIONNAME6983A;Oh dear!;;;;;;;;;;X
+EVT_6984_NAME;Personality Matures - Architect;;;;;;;;;;X
+ACTIONNAME6984A;OK;;;;;;;;;;X
+EVT_6985_NAME;Personality Matures - Celebrant;;;;;;;;;;X
+ACTIONNAME6985A;OK;;;;;;;;;;X
+EVT_6986_NAME;Personality Matures - Compromiser;;;;;;;;;;X
+ACTIONNAME6986A;OK;;;;;;;;;;X
+EVT_6987_NAME;Personality Matures - Judge;;;;;;;;;;X
+ACTIONNAME6987A;OK;;;;;;;;;;X
+EVT_6988_NAME;Personality Matures - Leader;;;;;;;;;;X
+ACTIONNAME6988A;OK;;;;;;;;;;X
+EVT_6989_NAME;Personality Matures - Poet;;;;;;;;;;X
+ACTIONNAME6989A;OK;;;;;;;;;;X
+EVT_6990_NAME;Personality Matures - Saint;;;;;;;;;;X
+ACTIONNAME6990A;OK;;;;;;;;;;X
+EVT_6680_NAME;AI event - Bishop to realm religion. Note, if you see this, there is something seriously wrong. Please save and reload your game!;;;;;;;;;;X
+ACTIONNAME6680A;Convert;;;;;;;;;;X
+EVT_8000_NAME;You've made friends with another child in the court;@;@;@;@;;;;;;X
+ACTIONNAME8000A;Hopefully it is for life;@;@;@;@;;;;;;X
+ACTIONNAME8000B;Friends come and go, I'm self-reliant;@;@;@;@;;;;;;X
+EVT_8001_NAME;You've made a new friend during your education;@;@;@;@;;;;;;X
+ACTIONNAME8001A;Colleagues make good friends;@;@;@;@;;;;;;X
+ACTIONNAME8001B;There's no glory in teamwork;@;@;@;@;;;;;;X
+EVT_8002_NAME;A new friendship is being formed on the campaign;@;@;@;@;;;;;;X
+ACTIONNAME8002A;Nothing unites like war;@;@;@;@;;;;;;X
+ACTIONNAME8002B;I doubt I can rely on him;@;@;@;@;;;;;;X
+EVT_8003_NAME;Sharing the wonders of childbearing has made you a new friend;@;@;@;@;;;;;;X
+ACTIONNAME8003A;Us mothers should stick together;@;@;@;@;;;;;;X
+ACTIONNAME8003B;My spouse is all comfort I need;@;@;@;@;;;;;;X
+EVT_8004_NAME;Going about youthful activities together is forming an unusually strong friendship;@;@;@;@;;;;;;X
+ACTIONNAME8004A;Friends are what makes parties worthwhile;@;@;@;@;;;;;;X
+ACTIONNAME8004B;My beer is my own;@;@;@;@;;;;;;X
+EVT_8005_NAME;You have found an uncommonly strong level of understanding with a fellow vassal during this campaign;@;@;@;@;;;;;;X
+ACTIONNAME8005A;We fight together, for the glory;@;@;@;@;;;;;;X
+ACTIONNAME8005B;We stand together by our liege;@;@;@;@;;;;;;X
+ACTIONNAME8005C;We share a mutual enemy;@;@;@;@;;;;;;X
+ACTIONNAME8005D;It is just this campaign, nothing more;@;@;@;@;;;;;;X
+EVT_8006_NAME;You have formed a strong bond with a fellow Crusader during this Crusade;@;@;@;@;;;;;;X
+ACTIONNAME8006A;Deus Vult! For the Glory of God!;@;@;@;@;;;;;;X
+ACTIONNAME8006B;Deus Vult! For the prestige!;@;@;@;@;;;;;;X
+ACTIONNAME8006C;Deus Vult! For the lands and wealth!;@;@;@;@;;;;;;X
+ACTIONNAME8006D;I'm here because I have to;@;@;@;@;;;;;;X
+EVT_8007_NAME;You have been united with a fellow vassal by your hatred towards your liege;@;@;@;@;;;;;;X
+ACTIONNAME8007A;Let us bring about his downfall together;@;@;@;@;;;;;;X
+ACTIONNAME8007B;Together, we shall bide our time;@;@;@;@;;;;;;X
+ACTIONNAME8007C;Maybe I don't hate my liege as much as I thought;@;@;@;@;;;;;;X
+EVT_8008_NAME;You have been united with a fellow vassal by your devotion towards your liege;@;@;@;@;;;;;;X
+ACTIONNAME8008A;With us together, our realm stands fast;@;@;@;@;;;;;;X
+ACTIONNAME8008B;We should keep watch over the realm;@;@;@;@;;;;;;X
+ACTIONNAME8008C;Maybe I should reconsider this after all;@;@;@;@;;;;;;X
+EVT_8009_NAME;Your ruler's differing culture has caused you to find companionship with another ruler sharing your culture and circumstance;@;@;@;@;;;;;;X
+ACTIONNAME8009A;Our culture is the superior one;@;@;@;@;;;;;;X
+ACTIONNAME8009B;We will subvert this realm together;@;@;@;@;;;;;;X
+ACTIONNAME8009C;Sadly, my liege's culture is the future;@;@;@;@;;;;;;X
+EVT_8010_NAME;Having been separated by your circumstances for some time, you've re-discovered your close kinship with your brother;@;@;@;@;;;;;;X
+ACTIONNAME8010A;Blood is thicker than water;@;@;@;@;;;;;;X
+ACTIONNAME8010B;We shall support our liege together as brothers;@;@;@;@;;;;;;X
+ACTIONNAME8010C;We shall overthrow our liege together as brothers;@;@;@;@;;;;;;X
+ACTIONNAME8010D;I do not care for my siblings;@;@;@;@;;;;;;X
+EVT_8011_NAME;Frequent hunting trips with a neighbour are building up a strong level of trust;@;@;@;@;;;;;;X
+ACTIONNAME8011A;With a worthy friend by my side, all boars will fall;@;@;@;@;;;;;;X
+ACTIONNAME8011B;Falconry is nicer with company;@;@;@;@;;;;;;X
+ACTIONNAME8011C;The glory is mine!;@;@;@;@;;;;;;X
+ACTIONNAME8011D;It is dangerous business this hunting;@;@;@;@;;;;;;X
+EVT_8012_NAME;You have found brotherhood with another heretic vassal in your realm;@;@;@;@;;;;;;X
+ACTIONNAME8012A;United in Heresy, we stand fast!;@;@;@;@;;;;;;X
+ACTIONNAME8012B;Common enemy drives us together;@;@;@;@;;;;;;X
+ACTIONNAME8012C;I pursue my heresy alone;@;@;@;@;;;;;;X
+EVT_8013_NAME;You have found brotherhood with a co-religionist vassal in this different religion realm;@;@;@;@;;;;;;X
+ACTIONNAME8013A;United in Faith, we stand fast!;@;@;@;@;;;;;;X
+ACTIONNAME8013B;Common enemy drives us together;@;@;@;@;;;;;;X
+ACTIONNAME8013C;I don't think my faith is that important really;@;@;@;@;;;;;;X
+EVT_8014_NAME;You have formed an unusually strong mentor-relationship with your educator;@;@;@;@;;;;;;X
+ACTIONNAME8014A;This will be good to me;@;@;@;@;;;;;;X
+ACTIONNAME8014B;I can handle things on my own;@;@;@;@;;;;;;X
+EVT_8015_NAME;You have formed a strong friendship with a child of the local ruler;@;@;@;@;;;;;;X
+ACTIONNAME8015A;Hopefully it is for life;@;@;@;@;;;;;;X
+ACTIONNAME8015B;Friends come and go, I'm self-reliant;@;@;@;@;;;;;;X
+ACTIONNAME8015C;The local ruler disapproves!;@;@;@;@;;;;;;X
+EVT_8016_NAME;You have formed a strong friendship with a fellow fosterling child;@;@;@;@;;;;;;X
+ACTIONNAME8016A;Hopefully it is for life;@;@;@;@;;;;;;X
+ACTIONNAME8016B;Friends come and go, I'm self-reliant;@;@;@;@;;;;;;X
+EVT_8100_NAME;There is a child in the court who always gives you trouble;@;@;@;@;;;;;;X
+ACTIONNAME8100A;That is unforgivable;@;@;@;@;;;;;;X
+ACTIONNAME8100B;I'll just have to bear with it;@;@;@;@;;;;;;X
+EVT_8101_NAME;There is someone in your classes who is always competing with you in everything;@;@;@;@;;;;;;X
+ACTIONNAME8101A;This is serious, we will compete for the same spots;@;@;@;@;;;;;;X
+ACTIONNAME8101B;I'll just work harder to prove myself;@;@;@;@;;;;;;X
+EVT_8102_NAME;Competition on the same market is building up severe tensions with another young adult;@;@;@;@;;;;;;X
+ACTIONNAME8102A;They are all mine!;@;@;@;@;;;;;;X
+ACTIONNAME8102B;If my territory stays clear, it's alright;@;@;@;@;;;;;;X
+ACTIONNAME8102C;Shared good is better good;@;@;@;@;;;;;;X
+EVT_8103_NAME;A fellow vassal is an open enemy of the correct way of God. Surely this demands some action?;@;@;@;@;;;;;;X
+ACTIONNAME8103A;Enemies of God need to be kept under watchful eye;@;@;@;@;;;;;;X
+ACTIONNAME8103B;How can my liege tolerate this?;@;@;@;@;;;;;;X
+ACTIONNAME8103C;Surely my liege will take care of the transgressor;@;@;@;@;;;;;;X
+EVT_8104_NAME;You have been made aware that a fellow vassal harbours tendencies of disloyalty. This clearly demands some course of action to be taken?;@;@;@;@;;;;;;X
+ACTIONNAME8104A;I will keep an eye on him for any sign of treachery;@;@;@;@;;;;;;X
+ACTIONNAME8104B;I will provoke him to revealing his disloyalty;@;@;@;@;;;;;;X
+ACTIONNAME8104C;I doubt I should bother with this;@;@;@;@;;;;;;X
+EVT_8105_NAME;A fellow vassal is a die-hard enemy of your ambitiou to raise your station. This demands some action, surely?;@;@;@;@;;;;;;X
+ACTIONNAME8105A;Keeping an eye on him should do for now;@;@;@;@;;;;;;X
+ACTIONNAME8105B;That kind of scum is why the fool still reigns;@;@;@;@;;;;;;X
+ACTIONNAME8105C;Maybe he knows something that I don't?;@;@;@;@;;;;;;X
+EVT_8106_NAME;A fellow vassal has insulted you in front of your liege!;@;@;@;@;;;;;;X
+ACTIONNAME8106A;Swallow it, but bear a grudge;@;@;@;@;;;;;;X
+ACTIONNAME8106B;Demand immediate compensation;@;@;@;@;;;;;;X
+ACTIONNAME8106C;Forgive and forget;@;@;@;@;;;;;;X
+EVT_8107_NAME;A neighbouring ruler has insulted you in a tourney!;@;@;@;@;;;;;;X
+ACTIONNAME8107A;Swallow it, but bear a grudge;@;@;@;@;;;;;;X
+ACTIONNAME8107B;Demand immediate compensation;@;@;@;@;;;;;;X
+ACTIONNAME8107C;Forgive and forget;@;@;@;@;;;;;;X
+EVT_8108_NAME;You have developed a serious rivalry with a child of the ruler;@;@;@;@;;;;;;X
+ACTIONNAME8108A;These differences cannot be mended;@;@;@;@;;;;;;X
+ACTIONNAME8108B;I'll try to get along;@;@;@;@;;;;;;X
+EVT_8109_NAME;You have developed a serious rivalry with a fellow fosterling;@;@;@;@;;;;;;X
+ACTIONNAME8109A;These differences cannot be mended;@;@;@;@;;;;;;X
+ACTIONNAME8109B;I'll try to get along;@;@;@;@;;;;;;X
+EVT_8200_NAME;Your wife has grown old and less-than-attractive. Maybe a young mistress will bring some excitement to your life?;@;@;@;@;;;;;;X
+ACTIONNAME8200A;I'm sure my wife will allow me to indulge myself;@;@;@;@;;;;;;X
+ACTIONNAME8200B;I'm sure my wife won't find out;@;@;@;@;;;;;;X
+ACTIONNAME8200C;No, it's a sin;@;@;@;@;;;;;;X
+EVT_8201_NAME;You have become infatuated to a girl in the same court;@;@;@;@;;;;;;X
+ACTIONNAME8201A;I can feel the love overtake me!;@;@;@;@;;;;;;X
+ACTIONNAME8201B;It will be fun for a while;@;@;@;@;;;;;;X
+ACTIONNAME8201C;She's not that pretty really;@;@;@;@;;;;;;X
+EVT_8202_NAME;A fosterling child has become infatuated with your daughter;@;@;@;@;;;;;;X
+ACTIONNAME8202A;Aww, how sweet;@;@;@;@;;;;;;X
+ACTIONNAME8202B;Maybe it will pass;@;@;@;@;;;;;;X
+ACTIONNAME8202C;Separate them;@;@;@;@;;;;;;X
+EVT_8203_NAME;Your son has become infatuated with a fosterling girl;@;@;@;@;;;;;;X
+ACTIONNAME8203A;Aww, how sweet;@;@;@;@;;;;;;X
+ACTIONNAME8203B;Maybe it will pass;@;@;@;@;;;;;;X
+ACTIONNAME8203C;Separate them;@;@;@;@;;;;;;X
+EVT_8204_NAME;You have become infatuated with a fellow fosterling;@;@;@;@;;;;;;X;;;
+ACTIONNAME8204A;I can feel the love overtake me!;@;@;@;@;;;;;;X;;;
+ACTIONNAME8204B;It will be fun for a while;@;@;@;@;;;;;;X;;;
+ACTIONNAME8204C;She's not that pretty really;@;@;@;@;;;;;;X;;;
+EVT_7413_NAME;The defector took our troops with him!;@;@;@;@;;;;;;;;;X
+ACTIONNAME7413A;Curses;@;@;@;@;;;;;;;;;X
+EVT_7414_NAME;Enemy defector commander brought his troops with him;@;@;@;@;;;;;;;;;X
+ACTIONNAME7414A;Great;@;@;@;@;;;;;;;;;X
+EVT_8017_NAME;You have grown close to your father-in-law;@;@;@;@;;;;;;;;;X
+ACTIONNAME8017A;I am honoured to call him father;@;@;@;@;;;;;;;;;X
+ACTIONNAME8017B;He is of no consequence;@;@;@;@;;;;;;;;;X
+EVT_8018_NAME;You have befriended the heir of a friendly ruler;@;@;@;@;;;;;;;;;X
+ACTIONNAME8018A;I can see his father in him;@;@;@;@;;;;;;;;;X
+ACTIONNAME8018B;He is of no consequence;@;@;@;@;;;;;;;;;X
+EVT_8050_NAME;Your friend is harbouring rebellious tendencies and wishes for you to join his cause;@;@;@;@;;;;;;;;;X
+ACTIONNAME8050A;Anything for a friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8050B;We are friends, but that's going a bit too far;@;@;@;@;;;;;;;;;X
+ACTIONNAME8050C;How dare you ask something like that from me?;@;@;@;@;;;;;;;;;X
+EVT_8051_NAME;Your friend is a steadfast supporter of his liege and urges you to become one as well;@;@;@;@;;;;;;;;;X
+ACTIONNAME8051A;Anything for a friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8051B;We are friends, but that's going a bit too far;@;@;@;@;;;;;;;;;X
+ACTIONNAME8051C;How dare you ask something like that from me?;@;@;@;@;;;;;;;;;X
+EVT_8052_NAME;Your friend harbours rebellious tendencies that conflict with your steadfast loyalty;@;@;@;@;;;;;;;;;X
+ACTIONNAME8052A;Surely he will see the error in his ways eventually;@;@;@;@;;;;;;;;;X
+ACTIONNAME8052B;People like him cannot be my friends;@;@;@;@;;;;;;;;;X
+ACTIONNAME8052C;Maybe there is some truth to his actions;@;@;@;@;;;;;;;;;X
+EVT_8053_NAME;Your friend's groveling loyalty to his liege is really beginning to become irksome to you;@;@;@;@;;;;;;;;;X
+ACTIONNAME8053A;Surely he will see the error in his ways eventually;@;@;@;@;;;;;;;;;X
+ACTIONNAME8053B;People like him cannot be my friends;@;@;@;@;;;;;;;;;X
+ACTIONNAME8053C;Maybe there is some truth to his actions;@;@;@;@;;;;;;;;;X
+EVT_8054_NAME;Your friendship to your liege is making your loyalty to him unusually strong;@;@;@;@;;;;;;;;;X
+ACTIONNAME8054A;My liege above all for he is my friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8054B;I am not entirely sure yet;@;@;@;@;;;;;;;;;X
+ACTIONNAME8054C;He is too much of a pushy git;@;@;@;@;;;;;;;;;X
+EVT_8055_NAME;Your friendship to your liege is conflicting with your rebelliousness;@;@;@;@;;;;;;;;;X
+ACTIONNAME8055A;My friendship trumps my rebelliousness;@;@;@;@;;;;;;;;;X
+ACTIONNAME8055B;I will think about it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8055C;Friendships be damned, there is oppression here!;@;@;@;@;;;;;;;;;X
+EVT_8056_NAME;Your friend is participating on the current crusade and urges you to join him in the Holy War;@;@;@;@;;;;;;;;;X
+ACTIONNAME8056A;Deus Vult!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8056B;Make excuses about domestic affairs;@;@;@;@;;;;;;;;;X
+ACTIONNAME8056C;Tell your friend to stuff his crusades;@;@;@;@;;;;;;;;;X
+EVT_8057_NAME;Your heretic friend urges you to consider his views of the divinity;@;@;@;@;;;;;;;;;X
+ACTIONNAME8057A;Surely I can trust my friend's judgment;@;@;@;@;;;;;;;;;X
+ACTIONNAME8057B;My relationship with God is not his business;@;@;@;@;;;;;;;;;X
+ACTIONNAME8057C;How dare you ask something like that from me?;@;@;@;@;;;;;;;;;X
+EVT_8058_NAME;Your friend has embraced heretical ways and urges you to adopt them as well!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8058A;Enemies of God are not my friends!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8058B;Maybe it is just a phase;@;@;@;@;;;;;;;;;X
+ACTIONNAME8058C;I shall consider it;@;@;@;@;;;;;;;;;X
+EVT_8098_NAME;You have gained a new friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8098A;What a pleasant surprise!;@;@;@;@;;;;;;;;;X
+EVT_8099_NAME;You have lost a friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8099A;That is sad news;@;@;@;@;;;;;;;;;X
+EVT_8110_NAME;You have grown to hate your father-in-law;@;@;@;@;;;;;;;;;X
+ACTIONNAME8110A;Yup, I hate the old man;@;@;@;@;;;;;;;;;X
+ACTIONNAME8110B;Maybe we'll still get along;@;@;@;@;;;;;;;;;X
+EVT_8111_NAME;You have grown to dislike the heir of a rival;@;@;@;@;;;;;;;;;X
+ACTIONNAME8111A;Son alike his father, and I hate them both;@;@;@;@;;;;;;;;;X
+ACTIONNAME8111B;He is not quite as irksome;@;@;@;@;;;;;;;;;X
+EVT_8150_NAME;Your fierce rival is harbouring rebellious tendencies, while you have not made your mind up about your liege;@;@;@;@;;;;;;;;;X
+ACTIONNAME8150A;I will support my liege just to spite my rival;@;@;@;@;;;;;;;;;X
+ACTIONNAME8150B;I don't like my liege enough;@;@;@;@;;;;;;;;;X
+ACTIONNAME8150C;Maybe united hatred allows us to make up?;@;@;@;@;;;;;;;;;X
+EVT_8151_NAME;Your fierce rival is known to be steadfastly loyal, while you have not made your mind up about your liege;@;@;@;@;;;;;;;;;X
+ACTIONNAME8151A;I will seek to ruin my liege just to spite my rival;@;@;@;@;;;;;;;;;X
+ACTIONNAME8151B;This is a personal feud;@;@;@;@;;;;;;;;;X
+ACTIONNAME8151C;We should make up for our liege's sake;@;@;@;@;;;;;;;;;X
+EVT_8152_NAME;You have been made aware that your fierce rival is also planning rebellious acts;@;@;@;@;;;;;;;;;X
+ACTIONNAME8152A;I will not let my rivalry interfere with my cause;@;@;@;@;;;;;;;;;X
+ACTIONNAME8152B;An opportunity to fight my rival!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8152C;Maybe united hatred allows us to make up?;@;@;@;@;;;;;;;;;X
+EVT_8153_NAME;You have been made aware that your fierce rival is also a steadfast supporter of the existing order;@;@;@;@;;;;;;;;;X
+ACTIONNAME8153A;I will not let my rivalry interfere with my cause;@;@;@;@;;;;;;;;;X
+ACTIONNAME8153B;An opportunity to fight my rival!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8153C;We should make up for our liege's sake;@;@;@;@;;;;;;;;;X
+EVT_8154_NAME;Your rivalry to your liege is straining your commitment to your feudal duties;@;@;@;@;;;;;;;;;X
+ACTIONNAME8154A;He is my enemy until death do us part!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8154B;I should try to live with this;@;@;@;@;;;;;;;;;X
+ACTIONNAME8154C;I should try to make up for the sake of order;@;@;@;@;;;;;;;;;X
+EVT_8155_NAME;Your rivalry with your liege is seriously interfering with your unusually strong sense of duty;@;@;@;@;;;;;;;;;X
+ACTIONNAME8155A;I cannot stay loyal to my enemy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8155B;I have to consider this;@;@;@;@;;;;;;;;;X
+ACTIONNAME8155C;My feudal ties trump this petty rivalry;@;@;@;@;;;;;;;;;X
+EVT_8156_NAME;You have gained an opportunity of claiming your fierce rival's title!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8156A;Claim his title!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8156B;It is not worth it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8156C;Try to reconcile your differences instead;@;@;@;@;;;;;;;;;X
+EVT_8157_NAME;You have gained an opportunity of claiming your fierce rival's title!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8157A;Claim his title!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8157B;It is not worth it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8157C;Try to reconcile your differences instead;@;@;@;@;;;;;;;;;X
+EVT_8158_NAME;You have gained an opportunity of claiming your liege's title, who is also your fierce rival!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8158A;Claim his title!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8158B;It is not worth it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8158C;Try to reconcile your differences instead;@;@;@;@;;;;;;;;;X
+EVT_8159_NAME;Your fierce rival has embraced heretical ways;@;@;@;@;;;;;;;;;X
+ACTIONNAME8159A;Surely God needs defenders against men like him!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8159B;My enmity to him is quite secular, thanks;@;@;@;@;;;;;;;;;X
+ACTIONNAME8159C;There might be something truthful in his views;@;@;@;@;;;;;;;;;X
+EVT_8160_NAME;Your fierce rival has also become a follower of the new way of Christ;@;@;@;@;;;;;;;;;X
+ACTIONNAME8160A;Maybe I need to re-evaluate our relations;@;@;@;@;;;;;;;;;X
+ACTIONNAME8160B;I hate him nonetheless;@;@;@;@;;;;;;;;;X
+ACTIONNAME8160C;I do not want to be associated with him in any way!;@;@;@;@;;;;;;;;;X
+EVT_8198_NAME;You have lost a rival;@;@;@;@;;;;;;;;;X
+ACTIONNAME8198A;Good;@;@;@;@;;;;;;;;;X
+EVT_8199_NAME;You have gained a new rival;@;@;@;@;;;;;;;;;X
+ACTIONNAME8199A;Damn;@;@;@;@;;;;;;;;;X
+EVT_8205_NAME;You have fallen in love with your wife;@;@;@;@;;;;;;;;;X
+ACTIONNAME8205A;This is a marriage of love;@;@;@;@;;;;;;;;;X
+ACTIONNAME8205B;But all the other girls!;@;@;@;@;;;;;;;;;X
+EVT_8206_NAME;You have had a definite falling out with your wife;@;@;@;@;;;;;;;;;X
+ACTIONNAME8206A;I hate you too honey;@;@;@;@;;;;;;;;;X
+ACTIONNAME8206B;Make amendments;@;@;@;@;;;;;;;;;X
+EVT_8250_NAME;You want to give a special surprise to your loved one, what shall it be?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8250A;I shall craft a love poem;@;@;@;@;;;;;;;;;X
+ACTIONNAME8250B;I shall find the most beautiful flower in the forest;@;@;@;@;;;;;;;;;X
+ACTIONNAME8250C;I shall buy something nice in the market;@;@;@;@;;;;;;;;;X
+ACTIONNAME8250D;I should be sufficient in myself;@;@;@;@;;;;;;;;;X
+EVT_8251_NAME;Being separated from your love by the needs of war is heart-aching;@;@;@;@;;;;;;;;;X
+ACTIONNAME8251A;This will merely deepen my love;@;@;@;@;;;;;;;;;X
+ACTIONNAME8251B;I will resist Satan's temptations;@;@;@;@;;;;;;;;;X
+ACTIONNAME8251C;Visiting some camp-followers should ease my pain;@;@;@;@;;;;;;;;;X
+EVT_8252_NAME;You have secured a week just for yourself and your lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8252A;I shall take her to my isolated country cottage;@;@;@;@;;;;;;;;;X
+ACTIONNAME8252B;I shall take her to visit a glamorous foreign court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8252C;I'll sponsor entertainment at the local court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8252D;Bah, I'll spend the time with my mates instead;@;@;@;@;;;;;;;;;X
+EVT_9141_NAME;This one seems good Pope material;@;@;@;@;;;;;;;;;X
+ACTIONNAME9141A;Indeed;@;@;@;@;;;;;;;;;X
+EVT_8040_NAME;Unequal circumstances are breaking one of your friendships down;@;@;@;@;;;;;;;;;X
+ACTIONNAME8040A;These things happen;@;@;@;@;;;;;;;;;X
+ACTIONNAME8040B;This friend is still worth my time;@;@;@;@;;;;;;;;;X
+EVT_8041_NAME;One of your friendships is being ruined by distance;@;@;@;@;;;;;;;;;X
+ACTIONNAME8041A;These things happen;@;@;@;@;;;;;;;;;X
+ACTIONNAME8041B;I'll strive to hold on to this despite the distance;@;@;@;@;;;;;;;;;X
+EVT_8140_NAME;A rival of yours is so much beneath you that it seems a bit silly of you to hold him as an enemy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8140A;Indeed, there is little point in this rivalry;@;@;@;@;;;;;;;;;X
+ACTIONNAME8140B;I never forget my enemies;@;@;@;@;;;;;;;;;X
+EVT_8141_NAME;A rival of yours lives so distant that it seems a bit pointless to hold up the rivalry;@;@;@;@;;;;;;;;;X
+ACTIONNAME8141A;Indeed, there is little point in this rivalry;@;@;@;@;;;;;;;;;X
+ACTIONNAME8141B;I never forget my enemies;@;@;@;@;;;;;;;;;X
+EVT_8161_NAME;A courtier has asked your permission to challenge his fierce rival into a duel;@;@;@;@;;;;;;;;;X
+ACTIONNAME8161A;Allow the duel;@;@;@;@;;;;;;;;;X
+ACTIONNAME8161B;Disallow it, but take no further action;@;@;@;@;;;;;;;;;X
+ACTIONNAME8161C;Disallow it and banish the instigator;@;@;@;@;;;;;;;;;X
+EVT_8162_NAME;There has been a murder in the court! One of your courtiers is suspected of this act, but there is no conclusive evidence;@;@;@;@;;;;;;;;;X
+ACTIONNAME8162A;Without evidence, there is nothing that can be done;@;@;@;@;;;;;;;;;X
+ACTIONNAME8162B;Banish the suspect;@;@;@;@;;;;;;;;;X
+ACTIONNAME8162C;Behead the suspect;@;@;@;@;;;;;;;;;X
+EVT_8163_NAME;Your chancellor is plotting your demise with your vassals!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8163A;Maybe I should review who is my chancellor...;@;@;@;@;;;;;;;;;X
+EVT_8164_NAME;A large sum of money has vanished from the treasury!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8164A;Maybe I should review who is my steward...;@;@;@;@;;;;;;;;;X
+EVT_8165_NAME;Your standing in the church has plummeted severely recently!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8165A;Maybe I should review who is my diocese bishop...;@;@;@;@;;;;;;;;;X
+EVT_8166_NAME;A regiment of yours has deserted unexpectedly!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8166A;Maybe I should review who is my marshal...;@;@;@;@;;;;;;;;;X
+EVT_8167_NAME;A mysterious assassin has attacked you!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8167A;I should review who is my spymaster, if I live...;@;@;@;@;;;;;;;;;X
+EVT_8207_NAME;You have noticed that your wife has been spending quite some time with a young bachelor in your court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8207A;It's probably nothing;@;@;@;@;;;;;;;;;X
+ACTIONNAME8207B;Keep her under a watchful eye;@;@;@;@;;;;;;;;;X
+ACTIONNAME8207C;Confront her about it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8207D;Exile him;@;@;@;@;;;;;;;;;X
+EVT_8208_NAME;Your wife has blatantly got herself a lover from a young bachelor in your court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8208A;What can I do about it?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8208B;I'll exile him, that'll teach her;@;@;@;@;;;;;;;;;X
+EVT_8209_NAME;You have been strongly taken by a young woman in your court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8209A;Such irresitible girl, I shall court her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8209B;She seems fun enough to play around with;@;@;@;@;;;;;;;;;X
+ACTIONNAME8209C;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8210_NAME;You have been strongly taken by a daughter of your neighbouring ruler;@;@;@;@;;;;;;;;;X
+ACTIONNAME8210A;Such irresitible girl, I shall court her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8210B;She seems fun enough to play around with;@;@;@;@;;;;;;;;;X
+ACTIONNAME8210C;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8211_NAME;You have been strongly taken by a daughter of a vassal ruler;@;@;@;@;;;;;;;;;X
+ACTIONNAME8211A;Such irresitible girl, I shall court her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8211B;She seems fun enough to play around with;@;@;@;@;;;;;;;;;X
+ACTIONNAME8211C;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8212_NAME;You have been strongly taken by a daughter of your liege;@;@;@;@;;;;;;;;;X
+ACTIONNAME8212A;Such irresitible girl, I shall court her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8212B;She seems fun enough to play around with;@;@;@;@;;;;;;;;;X
+ACTIONNAME8212C;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8213_NAME;You have been strongly taken by a daughter of a friendly ruler;@;@;@;@;;;;;;;;;X
+ACTIONNAME8213A;Such irresitible girl, I shall court her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8213B;She seems fun enough to play around with;@;@;@;@;;;;;;;;;X
+ACTIONNAME8213C;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8230_NAME;Your feelings towards your loved one have cooled down significantly;@;@;@;@;;;;;;;;;X
+ACTIONNAME8230A;Evidently it is time to move on;@;@;@;@;;;;;;;;;X
+ACTIONNAME8230B;Try to make it work regardless;@;@;@;@;;;;;;;;;X
+EVT_8253_NAME;Your lover complains to you that you two never do anything exciting;@;@;@;@;;;;;;;;;X
+ACTIONNAME8253A;Throw a big party for her entertainment;@;@;@;@;;;;;;;;;X
+ACTIONNAME8253B;Take her to do something dangerous, like hunting;@;@;@;@;;;;;;;;;X
+ACTIONNAME8253C;She gets what she deserves;@;@;@;@;;;;;;;;;X
+EVT_8254_NAME;You always argue with your lover about everything;@;@;@;@;;;;;;;;;X
+ACTIONNAME8254A;And have fiery make-ups;@;@;@;@;;;;;;;;;X
+ACTIONNAME8254B;It's all her fault;@;@;@;@;;;;;;;;;X
+ACTIONNAME8254C;I am probably to blame;@;@;@;@;;;;;;;;;X
+ACTIONNAME8254D;Dump her;@;@;@;@;;;;;;;;;X
+EVT_8255_NAME;Loving a married woman is being quite a pain to your soul;@;@;@;@;;;;;;;;;X
+ACTIONNAME8255A;I will write a poem of my pain;@;@;@;@;;;;;;;;;X
+ACTIONNAME8255B;King alcohol solves all problems;@;@;@;@;;;;;;;;;X
+ACTIONNAME8255C;I shall seek help from prayer;@;@;@;@;;;;;;;;;X
+ACTIONNAME8255D;She's married, I should forget her;@;@;@;@;;;;;;;;;X
+EVT_8256_NAME;You have managed to arrange for a time to meet with your married lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8256A;Sneak into her chamber for a night of passion;@;@;@;@;;;;;;;;;X
+ACTIONNAME8256B;Arrange a ball and invite her to it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8256C;Just meet her at the court;@;@;@;@;;;;;;;;;X
+EVT_8257_NAME;Your lover has brought you news that she has borne a child of yours;@;@;@;@;;;;;;;;;X
+ACTIONNAME8257A;I'll take care of it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8257B;Send some money for support;@;@;@;@;;;;;;;;;X
+ACTIONNAME8257C;Disown your responsibility on this matter;@;@;@;@;;;;;;;;;X
+EVT_8258_NAME;You have begun hatching plans of eliminating your lover's spouse;@;@;@;@;;;;;;;;;X
+ACTIONNAME8258A;They are just plans so far;@;@;@;@;;;;;;;;;X
+ACTIONNAME8258B;I'd pay a fair bit of money to get rid of him;@;@;@;@;;;;;;;;;X
+ACTIONNAME8258C;I'd pay a lot of money to get rid of him;@;@;@;@;;;;;;;;;X
+ACTIONNAME8258D;She's not worth it;@;@;@;@;;;;;;;;;X
+EVT_8259_NAME;This kind of unsatisfying relationship to a married woman is really becoming irksome to you;@;@;@;@;;;;;;;;;X
+ACTIONNAME8259A;And so it should end;@;@;@;@;;;;;;;;;X
+ACTIONNAME8259B;Maybe it can still work;@;@;@;@;;;;;;;;;X
+ACTIONNAME8259C;No, I will make it work!;@;@;@;@;;;;;;;;;X
+EVT_8260_NAME;You are having a special occasion with your lover in the near future, but your wife is insistent on alternate plans;@;@;@;@;;;;;;;;;X
+ACTIONNAME8260A;Make an excuse about a business trip;@;@;@;@;;;;;;;;;X
+ACTIONNAME8260B;Arrange a ball and invite your lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8260C;Send your wife to visit her family;@;@;@;@;;;;;;;;;X
+ACTIONNAME8260D;Spend the time with your wife instead;@;@;@;@;;;;;;;;;X
+EVT_8261_NAME;Your wife has retired to the convent for a short while;@;@;@;@;;;;;;;;;X
+ACTIONNAME8261A;Perfect occasion to spend time with your lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8261B;Be discreet about it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8261C;Only see your lover on friendship terms;@;@;@;@;;;;;;;;;X
+ACTIONNAME8261D;Spend the time working instead;@;@;@;@;;;;;;;;;X
+EVT_8262_NAME;Your wife has grown suspicious of your regular business trips;@;@;@;@;;;;;;;;;X
+ACTIONNAME8262A;Tell her it's none of her business;@;@;@;@;;;;;;;;;X
+ACTIONNAME8262B;Tell her how important these trips are;@;@;@;@;;;;;;;;;X
+ACTIONNAME8262C;Make empty promises to her about it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8262D;Spend more time at home as she wishes;@;@;@;@;;;;;;;;;X
+EVT_8263_NAME;Your lover has accused you of preferring your wife over her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8263A;Buy her an expensive gift to prove your love;@;@;@;@;;;;;;;;;X
+ACTIONNAME8263B;Take her to your country manor for some quality time;@;@;@;@;;;;;;;;;X
+ACTIONNAME8263C;Assure her of her importance by words only;@;@;@;@;;;;;;;;;X
+ACTIONNAME8263D;Tell her that she is absolutely correct;@;@;@;@;;;;;;;;;X
+EVT_8264_NAME;Seeing another woman behind your wife's back is becoming quite troublesome for you;@;@;@;@;;;;;;;;;X
+ACTIONNAME8264A;It's time to end such affairs and settle down;@;@;@;@;;;;;;;;;X
+ACTIONNAME8264B;It will work out if I give it a bit more effort;@;@;@;@;;;;;;;;;X
+ACTIONNAME8264C;I don't care for my wife;@;@;@;@;;;;;;;;;X
+EVT_8265_NAME;Being married to a woman you love is a blissful state;@;@;@;@;;;;;;;;;X
+ACTIONNAME8265A;It's such a stress-relief;@;@;@;@;;;;;;;;;X
+ACTIONNAME8265B;It makes me feel so healthy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8265C;It makes me feel so virile;@;@;@;@;;;;;;;;;X
+EVT_8266_NAME;Your wife is spreading nasty rumours about you in the court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8266A;Damn her!;@;@;@;@;;;;;;;;;X
+EVT_8267_NAME;Your wife is turning your advisors against you!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8267A;Damn her!;@;@;@;@;;;;;;;;;X
+EVT_8268_NAME;Your wife has made your adulterous affair public!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8268A;Disown the affair;@;@;@;@;;;;;;;;;X
+ACTIONNAME8268B;Disregard her talks;@;@;@;@;;;;;;;;;X
+EVT_8269_NAME;Your wife has humiliated you publicly by too open association with her lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8269A;Bear it stoically;@;@;@;@;;;;;;;;;X
+ACTIONNAME8269B;Promise good money for his removal;@;@;@;@;;;;;;;;;X
+EVT_8270_NAME;Your wife enjoys herself while you are away at war;@;@;@;@;;;;;;;;;X
+ACTIONNAME8270A;Surely they were discreet about it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8270B;What, even in our bedroom?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8270C;She should know better what awaits her;@;@;@;@;;;;;;;;;X
+EVT_8271_NAME;Your wife seems to be up to something behind your back;@;@;@;@;;;;;;;;;X
+ACTIONNAME8271A;I'm sure it's nothing;@;@;@;@;;;;;;;;;X
+ACTIONNAME8271B;What can I do about it?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8271C;Pick her up on it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8271D;Make arrangements to have him removed;@;@;@;@;;;;;;;;;X
+EVT_8272_NAME;You have caught your wife of having committed adultery;@;@;@;@;;;;;;;;;X
+ACTIONNAME8272A;Behead her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8272B;Send her to a convent;@;@;@;@;;;;;;;;;X
+ACTIONNAME8272C;Forgive her;@;@;@;@;;;;;;;;;X
+EVT_8273_NAME;Your lover is eager to comfort you after you have had a particularly fiery row with your wife;@;@;@;@;;;;;;;;;X
+ACTIONNAME8273A;Retire to the country manor with her for a while;@;@;@;@;;;;;;;;;X
+ACTIONNAME8273B;I can have her in my castle;@;@;@;@;;;;;;;;;X
+ACTIONNAME8273C;I don't need comfort;@;@;@;@;;;;;;;;;X
+EVT_8274_NAME;Your lover wonders why don't you get rid of your troublesome wife;@;@;@;@;;;;;;;;;X
+ACTIONNAME8274A;She's right, I'll send my wife to the convent;@;@;@;@;;;;;;;;;X
+ACTIONNAME8274B;Promise good money to a specialist remover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8274C;It is too risky;@;@;@;@;;;;;;;;;X
+EVT_8295_NAME;Your lover has left you!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8295A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_8296_NAME;Your unmarried daughter has got herself a powerful lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8296A;That's quite some news;@;@;@;@;;;;;;;;;X
+EVT_8297_NAME;Ack, an assassin!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8297A;Help, help!;@;@;@;@;;;;;;;;;X
+EVT_8298_NAME;An unexpected bundle of joy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8298A;Congratulations, I guess;@;@;@;@;;;;;;;;;X
+EVT_8299_NAME;You have been exiled for getting too close to the ruler's wife;@;@;@;@;;;;;;;;;X
+ACTIONNAME8299A;Should have been more careful;@;@;@;@;;;;;;;;;X
+EVT_5100_NAME;The state of your realm has seen significant improvements lately and in general things are much more stable, orderly and productive;@;@;@;@;;;;;;;;;X
+ACTIONNAME5100A;Good;@;@;@;@;;;;;;;;;X
+EVT_5101_NAME;This current state of war is deteoriating the productive state of your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME5101A;That's too bad;@;@;@;@;;;;;;;;;X
+ACTIONNAME5101B;Try to maintain the current level;@;@;@;@;;;;;;;;;X
+EVT_5102_NAME;Your incapacity to rule properly is deteoriating the state of law and order in your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME5102A;That's too bad;@;@;@;@;;;;;;;;;X
+ACTIONNAME5102B;Try to maintain the current level;@;@;@;@;;;;;;;;;X
+EVT_5103_NAME;Your public separation from the grace of God is causing severe problems with law and order in your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME5103A;That's too bad;@;@;@;@;;;;;;;;;X
+ACTIONNAME5103B;Try to maintain the current level;@;@;@;@;;;;;;;;;X
+EVT_5104_NAME;The poor efficiency of your demesne is causing severe problems with law and order in your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME5104A;That's too bad;@;@;@;@;;;;;;;;;X
+ACTIONNAME5104B;Try to maintain the current level;@;@;@;@;;;;;;;;;X
+EVT_5105_NAME;Your empty coffers are causing severe deteoriation in the state of law and order in your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME5105A;That's too bad;@;@;@;@;;;;;;;;;X
+ACTIONNAME5105B;Try to maintain the current level;@;@;@;@;;;;;;;;;X
+EVT_5700_NAME;The miserable status of your prestige has a caused a claim of yours not to be taken seriously anymore;@;@;@;@;;;;;;;;;X
+ACTIONNAME5700A;See if I care!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5700B;No, it's mine!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5700C;Try greasing some palms;@;@;@;@;;;;;;;;;X
+EVT_5701_NAME;Since you have been excommunicated, your claims on the lands of others are falling out of recognition;@;@;@;@;;;;;;;;;X
+ACTIONNAME5701A;See if I care!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5701B;No, it's mine!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5701C;Try expending some influence to maintain them;@;@;@;@;;;;;;;;;X
+EVT_5702_NAME;In your infirmity, your claims on the lands of others are becoming less and less credible;@;@;@;@;;;;;;;;;X
+ACTIONNAME5702A;See if I care!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5702B;No, it's mine!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5702C;Try expending some influence to maintain them;@;@;@;@;;;;;;;;;X
+EVT_5703_NAME;Your non-confrontational personality has made your peers question your claims;@;@;@;@;;;;;;;;;X
+ACTIONNAME5703A;See if I care!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5703B;No, it's mine!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5703C;Try expending some influence to maintain them;@;@;@;@;;;;;;;;;X
+EVT_5704_NAME;With your horrible reputation, would it not be for the better to relinquish some of your claims?;@;@;@;@;;;;;;;;;X
+ACTIONNAME5704A;Good idea!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5704B;Maybe in a bit;@;@;@;@;;;;;;;;;X
+ACTIONNAME5704C;Never!;@;@;@;@;;;;;;;;;X
+EVT_5705_NAME;With your status as an almost non-entity in the world of power politics, your claims have been laughed away;@;@;@;@;;;;;;;;;X
+ACTIONNAME5705A;Bugger!;@;@;@;@;;;;;;;;;X
+EVT_5706_NAME;A claim of yours has passed the date of expiration;@;@;@;@;;;;;;;;;X
+ACTIONNAME5706A;Damn!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5706B;Maintain it;@;@;@;@;;;;;;;;;X
+EVT_8019_NAME;You have grown close to the father of one your fosterling children;@;@;@;@;;;;;;;;;X
+ACTIONNAME8019A;I'd be proud to call him a friend;@;@;@;@;;;;;;;;;X
+ACTIONNAME8019B;Ah, skip it;@;@;@;@;;;;;;;;;X
+EVT_8112_NAME;One of your fosterlings father is seriously getting on your nerves;@;@;@;@;;;;;;;;;X
+ACTIONNAME8112A;How dare he interfere with my court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8112B;Maybe he has a point;@;@;@;@;;;;;;;;;X
+EVT_8300_NAME;A fosterling child in your court is calling your court inferior to the child's father's court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8300A;Try to improve your court to impress the child;@;@;@;@;;;;;;;;;X
+ACTIONNAME8300B;It's my court and I'm quite happy with it;@;@;@;@;;;;;;;;;X
+ACTIONNAME8300C;Have the child sweep the stables;@;@;@;@;;;;;;;;;X
+ACTIONNAME8300D;Send the ungrateful brat home;@;@;@;@;;;;;;;;;X
+EVT_8301_NAME;Some money spent to improve the status of the court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8301A;Make it a lot;@;@;@;@;;;;;;;;;X
+ACTIONNAME8301B;A decent sum should do;@;@;@;@;;;;;;;;;X
+ACTIONNAME8301C;Just a token amount;@;@;@;@;;;;;;;;;X
+ACTIONNAME8301D;Emm, rather not;@;@;@;@;;;;;;;;;X
+EVT_8302_NAME;Being a fosterling in a court superior to your father's is improving your stature;@;@;@;@;;;;;;;;;X
+ACTIONNAME8302A;That's nice;@;@;@;@;;;;;;;;;X
+EVT_8303_NAME;A fosterling child in your court has led one of your own children into unacceptable behaviour;@;@;@;@;;;;;;;;;X
+ACTIONNAME8303A;Punish the fosterling, forgive your own child;@;@;@;@;;;;;;;;;X
+ACTIONNAME8303B;Punish them both;@;@;@;@;;;;;;;;;X
+ACTIONNAME8303C;Forgive them both;@;@;@;@;;;;;;;;;X
+ACTIONNAME8303D;Banish the troublemaker;@;@;@;@;;;;;;;;;X
+EVT_8304_NAME;Your daddy has punished you!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8304A;No daddy, no!;@;@;@;@;;;;;;;;;X
+EVT_8305_NAME;Having a fosterling child in your court has made your wife more eager to have more children of her own;@;@;@;@;;;;;;;;;X
+ACTIONNAME8305A;What a great idea, darling;@;@;@;@;;;;;;;;;X
+EVT_8306_NAME;A fosterling child claims to always being bullied by other children at the court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8306A;Why should I care?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8306B;The child will grow strong from that;@;@;@;@;;;;;;;;;X
+ACTIONNAME8306C;Punish the main bully;@;@;@;@;;;;;;;;;X
+ACTIONNAME8306D;Send the whining wretch home;@;@;@;@;;;;;;;;;X
+EVT_8307_NAME;This fosterling child has learned important lessons of life from the experience of living in a foreign court;@;@;@;@;;;;;;;;;X
+ACTIONNAME8307A;That's completely awesome!;@;@;@;@;;;;;;;;;X
+EVT_8308_NAME;A child of yours has learned foreign etiquette from a fosterling child;@;@;@;@;;;;;;;;;X
+ACTIONNAME8308A;I'm impressed;@;@;@;@;;;;;;;;;X
+EVT_6303_NAME;The Papal blessing on your imperial rule is allowing the Papal State to intervene in church matters within your realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME6303A;Let the Pope have his way;@;@;@;@;;;;;;;;;X
+ACTIONNAME6303B;Try to reach a compromise solution;@;@;@;@;;;;;;;;;X
+ACTIONNAME6303C;Tell the Pope that he has no authority in your realm;@;@;@;@;;;;;;;;;X
+EVT_6304_NAME;Your status as an emperor surely grants you a status equal to the Pope within your own realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME6304A;Within my realm, I am the ultimate authority;@;@;@;@;;;;;;;;;X
+ACTIONNAME6304B;Try to make a compromise solution with the Pope;@;@;@;@;;;;;;;;;X
+ACTIONNAME6304C;Acknowledge Papal superiority;@;@;@;@;;;;;;;;;X
+EVT_6320_NAME;Your younger sons demand that you will share the realm between all of them, not just the firstborn;@;@;@;@;;;;;;;;;X
+ACTIONNAME6320A;Well, why not, but none to my daughters' children;@;@;@;@;;;;;;;;;X
+ACTIONNAME6320B;Take everything and for daughters' children too!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6320C;I won't divide up my realm, not now, not ever!;@;@;@;@;;;;;;;;;X
+EVT_6321_NAME;Your less worthy sons are disputing your inheritance laws of giving all to the most deserving one;@;@;@;@;;;;;;;;;X
+ACTIONNAME6321A;I suppose I should share the inheritance then;@;@;@;@;;;;;;;;;X
+ACTIONNAME6321B;I shall give all to my eldest instead;@;@;@;@;;;;;;;;;X
+ACTIONNAME6321C;My laws are my laws!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6321D;My realm goes to the strongest, family or not;@;@;@;@;;;;;;;;;X
+EVT_6322_NAME;Am I not worthy of a piece of land of my own?;@;@;@;@;;;;;;;;;X
+ACTIONNAME6322A;Why sure you are, I'll assign you one soon;@;@;@;@;;;;;;;;;X
+ACTIONNAME6322B;Stop whining you brat;@;@;@;@;;;;;;;;;X
+ACTIONNAME6322C;You're no son of mine, you shall never have anything;@;@;@;@;;;;;;;;;X
+EVT_6323_NAME;If you do not give me land, I shall go to forge my own destiny!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6323A;Make sure you come back when I die;@;@;@;@;;;;;;;;;X
+ACTIONNAME6323B;Fine, you won't have anything!;@;@;@;@;;;;;;;;;X
+EVT_6324_NAME;Your numerous vassals suggest that you establish Elective Law to ensure the stability of the realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME6324A;Never!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6324B;My vassals are right, let's open the succession;@;@;@;@;;;;;;;;;X
+EVT_6325_NAME;AI event - Surely I am the most deserving ruler of this realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME6325A;I am somewhat deserving;@;@;@;@;;;;;;;;;X
+ACTIONNAME6325B;I am rather deserving;@;@;@;@;;;;;;;;;X
+ACTIONNAME6325C;I am really deserving;@;@;@;@;;;;;;;;;X
+EVT_6640_NAME;AI event - Switching away from Gavelkind;@;@;@;@;;;;;;;;;X
+ACTIONNAME6640A;Choose Primogeniture!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6640B;Choose Consanguinity!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6640C;Choose Elective!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6640D;Keep Gavelkind!;@;@;@;@;;;;;;;;;X
+EVT_6641_NAME;AI event - Switching away from Primogeniture;@;@;@;@;;;;;;;;;X
+ACTIONNAME6641A;Retain Primogeniture!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6641B;Choose Consanguinity!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6641C;Choose Elective!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6641D;Choose Gavelkind!;@;@;@;@;;;;;;;;;X
+EVT_6642_NAME;AI event - Switching away from Elective;@;@;@;@;;;;;;;;;X
+ACTIONNAME6642A;Retain Primogeniture!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6642B;Choose Consanguinity!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6642C;Choose Gavelkind!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6642D;Keep Elective!;@;@;@;@;;;;;;;;;X
+EVT_8309_NAME;Your good treatment of your fosterlings has improved your stature with the church;@;@;@;@;;;;;;;;;X
+ACTIONNAME8309A;Good work;@;@;@;@;;;;;;;;;X
+EVT_8310_NAME;Your ill treatment of your fosterlings has diminished your stature with the church;@;@;@;@;;;;;;;;;X
+ACTIONNAME8310A;Damn!;@;@;@;@;;;;;;;;;X
+EVT_9154_NAME;The ruler of this court is Sunni, maybe you should switch denomination?;@;@;@;@;;;;;;;;;X
+ACTIONNAME9154A;Yes;@;@;@;@;;;;;;;;;X
+ACTIONNAME9154B;Run away!;@;@;@;@;;;;;;;;;X
+EVT_9155_NAME;The ruler of this court is Shi'ite, maybe you should switch denomination?;@;@;@;@;;;;;;;;;X
+ACTIONNAME9155A;Yes;@;@;@;@;;;;;;;;;X
+ACTIONNAME9155B;Run away!;@;@;@;@;;;;;;;;;X
+EVT_9156_NAME;Your liege is Shi'ite and therefore of a different denomination than you, maybe it would be practical to switch?;@;@;@;@;;;;;;;;;X
+ACTIONNAME9156A;Yes;@;@;@;@;;;;;;;;;X
+ACTIONNAME9156B;Never!;@;@;@;@;;;;;;;;;X
+EVT_9157_NAME;Your liege is Sunni and therefore of a different denomination than you, maybe it would be practical to switch?;@;@;@;@;;;;;;;;;X
+ACTIONNAME9157A;Yes;@;@;@;@;;;;;;;;;X
+ACTIONNAME9157B;Never!;@;@;@;@;;;;;;;;;X
+EVT_8059_NAME;Your friend is embroiled in a war, should you join him in this deadly struggle?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8059A;Of course I'll join my friend!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8059B;I cannot spare my forces this time;@;@;@;@;;;;;;;;;X
+EVT_8060_NAME;Your friend is involved in a war, should you send him some form of assistance?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8060A;Send him some money for waging the war;@;@;@;@;;;;;;;;;X
+ACTIONNAME8060B;Buy a regiment of mercenaries for him;@;@;@;@;;;;;;;;;X
+ACTIONNAME8060C;Don't bother;@;@;@;@;;;;;;;;;X
+EVT_8061_NAME;Your friend has sent you gold to help you support your armies;@;@;@;@;;;;;;;;;X
+ACTIONNAME8061A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8062_NAME;Your friend has bought you a regiment of mercenaries to help you wage this war;@;@;@;@;;;;;;;;;X
+ACTIONNAME8062A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8063_NAME;Your marshal friend has gone to extra lengths to round up volunteers for this war;@;@;@;@;;;;;;;;;X
+ACTIONNAME8063A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8064_NAME;Your chancellor friend has greatly improved your stature;@;@;@;@;;;;;;;;;X
+ACTIONNAME8064A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8065_NAME;Your spymaster friend has engineered a claim for you;@;@;@;@;;;;;;;;;X
+ACTIONNAME8065A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8066_NAME;Your steward friend has made extraordinary profits;@;@;@;@;;;;;;;;;X
+ACTIONNAME8066A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8067_NAME;Your chaplain friend has greatly improved your standing with the church;@;@;@;@;;;;;;;;;X
+ACTIONNAME8067A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8168_NAME;A claim of yours has become illegitimate!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8168A;Maybe I should review who is my spymaster...;@;@;@;@;;;;;;;;;X
+EVT_8169_NAME;Your rival is embroiled in a war, now could be a perfect moment to bring him down for good!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8169A;This time, it's war!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8169B;Bad timing;@;@;@;@;;;;;;;;;X
+EVT_6305_NAME;The Emperor has forfeit his divine right to rule and the Pope has advised you to take his place as the ruler of the realm;@;@;@;@;;;;;;;;;X
+ACTIONNAME6305A;I will replace this false emperor!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6305B;I will bide my time first;@;@;@;@;;;;;;;;;X
+ACTIONNAME6305C;I will side with my liege on this;@;@;@;@;;;;;;;;;X
+EVT_6306_NAME;The Pope has thrown in his support behind a vassal's attempt to usurp your position!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6306A;I shall replace this false Pope with my chaplain!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6306B;I shall make my chaplain friend a new Pope;@;@;@;@;;;;;;;;;X
+ACTIONNAME6306C;More rebels to crush...;@;@;@;@;;;;;;;;;X
+EVT_6307_NAME;If the Emperor has his way, you shall become the Pope!;@;@;@;@;;;;;;;;;X
+ACTIONNAME6307A;Right on!;@;@;@;@;;;;;;;;;X
+EVT_6308_NAME;AI event - Nudge to put anti-pope into position, part 1;@;@;@;@;;;;;;;;;X
+ACTIONNAME6308A;Make me Pope!;@;@;@;@;;;;;;;;;X
+EVT_6309_NAME;AI event - Nudge to put anti-pope into position, part 2;@;@;@;@;;;;;;;;;X
+ACTIONNAME6309A;Oh, yeah;@;@;@;@;;;;;;;;;X
+EVT_8020_NAME;The enemy of my enemy is my friend, is that right?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8020A;Indeed it is;@;@;@;@;;;;;;;;;X
+ACTIONNAME8020B;I'll manage on my own;@;@;@;@;;;;;;;;;X
+EVT_8021_NAME;The friend of my friend is my friend, is that right?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8021A;Indeed it is;@;@;@;@;;;;;;;;;X
+ACTIONNAME8021B;This friendship is a personal one;@;@;@;@;;;;;;;;;X
+EVT_8068_NAME;Your bishop friend has told you of his ambitions towards the Papal throne and asks for your support;@;@;@;@;;;;;;;;;X
+ACTIONNAME8068A;I will see what I can spare;@;@;@;@;;;;;;;;;X
+ACTIONNAME8068B;I will give all I can muster;@;@;@;@;;;;;;;;;X
+ACTIONNAME8068C;He's not pope material really;@;@;@;@;;;;;;;;;X
+EVT_8069_NAME;Your friend has given a small contribution towards your papacy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8069A;Cool!;@;@;@;@;;;;;;;;;X
+EVT_8070_NAME;Your friend has given a big contribution towards your papacy;@;@;@;@;;;;;;;;;X
+ACTIONNAME8070A;Supercool!;@;@;@;@;;;;;;;;;X
+EVT_8113_NAME;This war has turned into a personal grudge;@;@;@;@;;;;;;;;;X
+ACTIONNAME8113A;Indeed, this war is to death!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8113B;This is just a war, nothing personal;@;@;@;@;;;;;;;;;X
+EVT_8114_NAME;The enemy of my friend is my enemy, is that right?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8114A;Indeed it is;@;@;@;@;;;;;;;;;X
+ACTIONNAME8114B;My friend will manage;@;@;@;@;;;;;;;;;X
+EVT_8115_NAME;The friend of my enemy is my enemy, is that right?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8115A;Indeed it is;@;@;@;@;;;;;;;;;X
+ACTIONNAME8115B;My rivalry is personal;@;@;@;@;;;;;;;;;X
+EVT_8170_NAME;Your spymaster has suggested that we will attempt to assassinate your fierce rival ruler. The chances are not too good however;@;@;@;@;;;;;;;;;X
+ACTIONNAME8170A;Damn the chances, send the assassins!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8170B;Find the best assassins possible!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8170C;This is too dishonest for me;@;@;@;@;;;;;;;;;X
+EVT_8171_NAME;Your spymaster has suggested that we will attempt to assassinate your fierce rival ruler. The chances are decent as well;@;@;@;@;;;;;;;;;X
+ACTIONNAME8171A;Sounds fair, send the assassins!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8171B;Find the best assassins possible!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8171C;This is too dishonest for me;@;@;@;@;;;;;;;;;X
+EVT_8172_NAME;Your spymaster has suggested that we will attempt to assassinate your fierce rival ruler. The chances are distinctly favourable with this;@;@;@;@;;;;;;;;;X
+ACTIONNAME8172A;Excellent, send the assassins!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8172B;Find the best assassins possible!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8172C;This is too dishonest for me;@;@;@;@;;;;;;;;;X
+EVT_8173_NAME;Assassins sent by a rival are threatening your life!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8173A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_8764_NAME;Surely my power is enough of a proof to clear up my father's name?;@;@;@;@;;;;;;;;;X
+ACTIONNAME8764A;My father was worthy of the family name;@;@;@;@;;;;;;;;;X
+ACTIONNAME8764B;I am crafting my own dynasty;@;@;@;@;;;;;;;;;X
+EVT_8765_NAME;A son of your deceased bastard son has cleared up the stigma from his branch of the family;@;@;@;@;;;;;;;;;X
+ACTIONNAME8765A;How interesting;@;@;@;@;;;;;;;;;X
+EVT_9142_NAME;Your friend the Pope has reinstated you in the Catholic Church;@;@;@;@;;;;;;;;;X
+ACTIONNAME9142A;Thanks!;@;@;@;@;;;;;;;;;X
+EVT_9143_NAME;Your fierce rival the Pope has decided to excommunicate you!;@;@;@;@;;;;;;;;;X
+ACTIONNAME9143A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_5106_NAME;Your lands are so prosperous that you could round up some extra taxes, if you wanted to;@;@;@;@;;;;;;;;;X
+ACTIONNAME5106A;Surely there could be no harm in that;@;@;@;@;;;;;;;;;X
+ACTIONNAME5106B;Make them harsh extra taxes!;@;@;@;@;;;;;;;;;X
+ACTIONNAME5106C;Let the peasants keep their spare cattle;@;@;@;@;;;;;;;;;X
+EVT_5107_NAME;Your realm is so prosperous that you could spread out some of the wealth of the land to the local barons for prestige;@;@;@;@;;;;;;;;;X
+ACTIONNAME5107A;Surely there is some to share;@;@;@;@;;;;;;;;;X
+ACTIONNAME5107B;My barons deserve better than just some;@;@;@;@;;;;;;;;;X
+ACTIONNAME5107C;It is not my place to take the peasants wealth;@;@;@;@;;;;;;;;;X
+EVT_5108_NAME;When your lands are so abundant with wealth, maybe some of it could be given to the Church?;@;@;@;@;;;;;;;;;X
+ACTIONNAME5108A;Of course I can spare some for the Church;@;@;@;@;;;;;;;;;X
+ACTIONNAME5108B;I always have plenty for the Church;@;@;@;@;;;;;;;;;X
+ACTIONNAME5108C;The Church is already rich enough;@;@;@;@;;;;;;;;;X
+EVT_5109_NAME;The miserable state of stability in your realm could probably be improved with some monetary investments;@;@;@;@;;;;;;;;;X
+ACTIONNAME5109A;Put in a moderate investment;@;@;@;@;;;;;;;;;X
+ACTIONNAME5109B;Put in a significant investment;@;@;@;@;;;;;;;;;X
+ACTIONNAME5109C;My gold belongs to my treasury;@;@;@;@;;;;;;;;;X
+EVT_5110_NAME;The local barons could help to improve the miserable state of stability in the realm, but it will mean a loss of face for you;@;@;@;@;;;;;;;;;X
+ACTIONNAME5110A;Take in some help;@;@;@;@;;;;;;;;;X
+ACTIONNAME5110B;The realm's stability is paramount;@;@;@;@;;;;;;;;;X
+ACTIONNAME5110C;I cannot accept their help;@;@;@;@;;;;;;;;;X
+EVT_5111_NAME;The miserable state of your realm could be improved with the Church's help, but it pressuring them might damage your standing with the Church;@;@;@;@;;;;;;;;;X
+ACTIONNAME5111A;Push them a little;@;@;@;@;;;;;;;;;X
+ACTIONNAME5111B;Push them a lot;@;@;@;@;;;;;;;;;X
+ACTIONNAME5111C;The Church is sacrosanct;@;@;@;@;;;;;;;;;X
+EVT_8294_NAME;Assassins are expensive;@;@;@;@;;;;;;;;;X
+ACTIONNAME8294A;Darn;@;@;@;@;;;;;;;;;X
+EVT_9144_NAME;The Pope has excommunicated you for waging war against him;@;@;@;@;;;;;;;;;X
+ACTIONNAME9144A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_7344_NAME;If my abilities are not valued in this court, I may begin to look for another;@;@;@;@;;;;;;;;;X
+ACTIONNAME7344A;Maybe this token of goodwill will help you stay;@;@;@;@;;;;;;;;;X
+ACTIONNAME7344B;This bag of gold proves you as very valuable to me;@;@;@;@;;;;;;;;;X
+ACTIONNAME7344C;I don't have anything to spare for you;@;@;@;@;;;;;;;;;X
+ACTIONNAME7344D;Good riddance then;@;@;@;@;;;;;;;;;X
+EVT_7345_NAME;Token of goodwill to a courtier;@;@;@;@;;;;;;;;;X
+ACTIONNAME7345A;Ouch;@;@;@;@;;;;;;;;;X
+EVT_7346_NAME;A bag of gold to a courtier;@;@;@;@;;;;;;;;;X
+ACTIONNAME7346A;Ouch;@;@;@;@;;;;;;;;;X
+EVT_8174_NAME;Assassins sent by a rival are threatening your life!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8174A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_8175_NAME;Assassins sent by a rival are threatening your life!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8175A;Oh no!;@;@;@;@;;;;;;;;;X
+EVT_7347_NAME;Your son wishes to join the Knights Hospitaller;@;@;@;@;;;;;;;;;X
+ACTIONNAME7347A;Let him go;@;@;@;@;;;;;;;;;X
+ACTIONNAME7347B;I need his services here;@;@;@;@;;;;;;;;;X
+EVT_7348_NAME;Your son wishes to join the Knights Templar;@;@;@;@;;;;;;;;;X
+ACTIONNAME7348A;Let him go;@;@;@;@;;;;;;;;;X
+ACTIONNAME7348B;I need his services here;@;@;@;@;;;;;;;;;X
+EVT_7349_NAME;Your son wishes to join the Teutonic Knights;@;@;@;@;;;;;;;;;X
+ACTIONNAME7349A;Let him go;@;@;@;@;;;;;;;;;X
+ACTIONNAME7349B;I need his services here;@;@;@;@;;;;;;;;;X
+EVT_7350_NAME;Allowing your son to join a Knight Order has improved your standing with the Church;@;@;@;@;;;;;;;;;X
+ACTIONNAME7350A;Great!;@;@;@;@;;;;;;;;;X
+EVT_8214_NAME;Your son has fallen in love with your fierce rival's daughter!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8214A;Maybe there is no harm in that;@;@;@;@;;;;;;;;;X
+ACTIONNAME8214B;Forbid him to have anything to do with her;@;@;@;@;;;;;;;;;X
+ACTIONNAME8214C;Disinherit and banish him!;@;@;@;@;;;;;;;;;X
+EVT_8215_NAME;Your daughter has got involved with your fierce rival's son!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8215A;That is unfortunate;@;@;@;@;;;;;;;;;X
+ACTIONNAME8215B;Send her to a convent!;@;@;@;@;;;;;;;;;X
+EVT_8216_NAME;Your fierce rival has banished and disinherited his son for getting involved with your daughter. He has come to your court to seek for asylum;@;@;@;@;;;;;;;;;X
+ACTIONNAME8216A;This presents intriguing opportunities;@;@;@;@;;;;;;;;;X
+EVT_8275_NAME;Your son appeals to you that you cease your rivalry with his lover's father;@;@;@;@;;;;;;;;;X
+ACTIONNAME8275A;Peace this morning with it brings;@;@;@;@;;;;;;;;;X
+ACTIONNAME8275B;This is a feud that won't be set aside!;@;@;@;@;;;;;;;;;X
+EVT_8276_NAME;Your daughter's love to your rival's son has mended the rift between your two families;@;@;@;@;;;;;;;;;X
+ACTIONNAME8276A;This is my daughter's jointure, for no more I demand;@;@;@;@;;;;;;;;;X
+ACTIONNAME8276B;Pfft!;@;@;@;@;;;;;;;;;X
+EVT_8277_NAME;Your son wants to challenge your fierce rival's son into a duel for tainting the honour of his sister;@;@;@;@;;;;;;;;;X
+ACTIONNAME8277A;The injuries done shall not be excused!;@;@;@;@;;;;;;;;;X
+ACTIONNAME8277B;Villain is he none;@;@;@;@;;;;;;;;;X
+EVT_8278_NAME;You have been involved in a duel with your lover's brother;@;@;@;@;;;;;;;;;X
+ACTIONNAME8278A;O, I am fortune's fool!;@;@;@;@;;;;;;;;;X
+EVT_8279_NAME;Your son has committed suicide because your rivalry prevented him from being united with his lover;@;@;@;@;;;;;;;;;X
+ACTIONNAME8279A;Never was a story of more woe than this!;@;@;@;@;;;;;;;;;X
+EVT_8280_NAME;Your lover has committed suicide because your families rivalry prevented you two being united;@;@;@;@;;;;;;;;;X
+ACTIONNAME8280A;O happy dagger! This is thy sheath, let me die;@;@;@;@;;;;;;;;;X
+#EOF;;;;;;;;;;;X;;;
+#EOF;;;;;;;;;;;X;;;

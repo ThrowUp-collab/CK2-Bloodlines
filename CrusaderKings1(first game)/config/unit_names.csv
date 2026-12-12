@@ -1,0 +1,25 @@
+##;;;;;;;;;;;X
+TTYPE_HEAVCAV;Knights;;;;;;;;;;X
+TTYPE_LIGHCAV;Light Cavalry;;;;;;;;;;X
+TTYPE_ARCHCAV;Horse Archers;;;;;;;;;;X
+TTYPE_ARCHERS;Archers;;;;;;;;;;X
+TTYPE_HEAVINF;Heavy Infantry;;;;;;;;;;X
+TTYPE_PIKEMEN;Pikemen;;;;;;;;;;X
+TTYPE_MILITIA;Light Infantry;;;;;;;;;;X
+TTYPE_HEAVCAV_DESC;This unit type is sometimes called Heavy Cavalry, but is actually something more. Recruited from the highest social class, its warriors are superior in training and morale and typically very well equipped. They are Very good against unmounted units, though Pike Men can be deadly opponents.;;;;;;;;;;X
+TTYPE_LIGHCAV_DESC;This unit type is cavalry that has traded some of its armour for speed. It is a standard troop type and is good against most other types.;;;;;;;;;;X
+TTYPE_ARCHCAV_DESC;A Mongol specialty, this type of unit can only be built by the Hordes and the Arabs. The unit fires during every phase of combat. They are deadly against all heavy armored units.;;;;;;;;;;X
+TTYPE_ARCHERS_DESC;They are lightly armoured footmen. They can use either Bows or Crossbows and are very good against heavy armoured units.;;;;;;;;;;X
+TTYPE_HEAVINF_DESC;This is Heavy Infantry that can go toe-to-toe with any other type of infantry. It is especially effective against Archers, Pike Men, and Light Infantry.;;;;;;;;;;X
+TTYPE_PIKEMEN_DESC;This is an anti-cavalry type of unit that is especially effective against Knights, but can perform well against other unit types as well.;;;;;;;;;;X
+TTYPE_MILITIA_DESC;This unit type consists of lightly armoured footmen. They are not very good against anything but Archers, but they are cost efficient if used in great numbers.;;;;;;;;;;X
+ARMYNAME;%s's army;;;;;;;;;;X
+REGNAME;%s Regiment;;;;;;;;;;X
+ATTACK_VALUE;Attack Value;;;;;;;;;;X
+ATTACK_VALUE_DRO;This is how good this troop type is at attacking. In other words, how much damage each soldier can deal in combat.;;;;;;;;;;X
+DEFENCE_VALUE;Defence Value;;;;;;;;;;x
+DEFENCE_VALUE_DRO;This is how good this troop type is at defending.In other words, how much damage each soldier can withstand before dying.;;;;;;;;;;x
+STRENGTH_VALUE;Strength;;;;;;;;;;x
+STRENGTH_VALUE_DRO;This is how many men this regiment has of the specified troop type. This only includes healthy able-bodied men who can fight in the next battle.;;;;;;;;;;x
+#EOF;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X

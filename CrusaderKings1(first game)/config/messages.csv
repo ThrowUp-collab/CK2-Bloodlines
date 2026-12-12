@@ -1,0 +1,1216 @@
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+#  NOTE: The messages work this way:;*_SETUP = the string displayed in the in-game message display options listing;;;;;;;;;;X
+##;*_HEADER = small orange header in message box;;;;;;;;;;X
+##;*_1 = large white header in message box (limited space!);;;;;;;;;;X
+##;*_2 = small orange text in message box;;;;;;;;;;X
+##;*_3 = all caps white text in message box;;;;;;;;;;X
+##;*_4 = small orange text in message box;;;;;;;;;;X
+##;*_5 = all caps white text in message box;;;;;;;;;;X
+##;*_6 = small orange text in message box;;;;;;;;;;X
+##;*_LOG = the text that is displayed in the game log (in the bottom of the screen) ? most often this is just a shorter recap of all the other text strings.;;;;;;;;;;X
+##;*_BTN1 = left button;;;;;;;;;;X
+##;*_BTN2 = right button;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;If any field is left blank it will not be displayed at all in the message box. If a button is left blank the button will not be displayed. Functionality of buttons cannot be changed.;;;;;;;;;;X
+##;All texts EXCEPT the '*_HEADER' can be of virtually any length ? the box and button size will change accordingly.;;;;;;;;;;X
+##;VERY VERY VERY IMPORTANT!!! YOU MUST NOT CHANGE THE ORDER OF ANY VARIABLES ('%s' and '%d') OR ADD OR REMOVE ANY VARIABLES!!!;;;;;;;;;;X
+#  STRING NAME (do not change!);English;;Deutsch;Spanish;;;;;;Extra2;X
+##;;;;;;;;;;;X
+#;;;;;;;;;;;x
+RANEVENT_BTN2;History;Histoire;Geschichte;Historia;Storia;;;;;;X
+##;;;;;;;;;;;X
+RANEVENTHIST_SETUP;When a random event occurs;Quand un événement aléatoire se produit;Wenn ein zufälliges Ereignis eintritt;Cuando ocurra un suceso aleatorio;Quando si verifica un evento casuale;;;;;;X
+RANEVENTHIST_HEADER;Historical Background;Contexte historique;Geschichtlicher Hintergrund;Trasfondo histórico;Precedenti storici;;;;;;X
+RANEVENTHIST_1;%s;%s;%s;%s;%s;;;;;;X
+RANEVENTHIST_2;%s;%s;%s;%s;%s;;;;;;X
+RANEVENTHIST_3;;;;;;;;;;;X
+RANEVENTHIST_4;;;;;;;;;;;X
+RANEVENTHIST_5;;;;;;;;;;;X
+RANEVENTHIST_6;;;;;;;;;;;X
+RANEVENTHIST_LOG;%s;%s;%s;%s;%s;;;;;;X
+RANEVENTHIST_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+RANEVENTHIST_BTN2;Details;Détails;Details;Detalles;Dettagli;;;;;;X
+##;;;;;;;;;;;X
+HISTEVENT_SETUP;When an event occurs;Quand un événement se produit;Wenn ein Ereignis eintritt;Cuando ocurra un suceso;Quando si verifica un evento;;;;;;X
+HISTEVENT_HEADER;Historical Event;Evénement Historique;Geschichtlicher Hintergrund;Suceso histórico;Evento storico;;;;;;X
+HISTEVENT_1;%s;%s;%s;%s;%s;;;;;;X
+HISTEVENT_2;%s;%s;%s;%s;%s;;;;;;X
+HISTEVENT_3;;;;;;;;;;;X
+HISTEVENT_4;;;;;;;;;;;X
+HISTEVENT_5;;;;;;;;;;;X
+HISTEVENT_6;;;;;;;;;;;X
+HISTEVENT_LOG;%s;%s;%s;%s;%s;;;;;;X
+HISTEVENT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+HISTEVENT_BTN2;History;Histoire;Geschichte;Historia;Storia;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+DECLWAR_SETUP;When a ruler declares war upon you;Quand un souverain vous déclare la guerre;Wenn Ihnen ein Herrscher den Krieg erklärt;Cuando un gobernante te declare la guerra;Quando un governante ti dichiara guerra;;;;;;X
+DECLWAR_HEADER;WAR COUNCIL;CONSEIL DE GUERRE;KRIEGSRAT;CONSEJO DE GUERRA;CONSIGLIO DI GUERRA;;;;;;X
+DECLWAR_1;WAR!;LA GUERRE !;KRIEG!;¡GUERRA!;GUERRA!;;;;;;X
+DECLWAR_2;%t, %s in;%t, %s en;%t %s in;¡%t, %s en;%t, %s del;;;;;;X
+DECLWAR_3;%s declared war;%s ont déclaré la guerre ;%s hat uns;%s ha declarado la guerra;%s hanno dichiarato guerra;;;;;;X
+DECLWAR_4;upon us! Enemy troops are preparing to invade our realm. We must plan our defence immediately!;contre nous ! Les troupes ennemies se préparent à envahir notre Royaume. Nous devons organiser immédiatement notre défense !;den Krieg erklärt! Feindliche Truppen bereiten sich auf den Einmarsch in unser Reich vor! Wir müssen unsere Verteidigung sofort planen!;contra nosotros! Las tropas enemigas se preparan para invadir nuestro reino. ¡Debemos planear nuestra defensa de inmediato!;a noi! Le truppe nemiche si stanno preparando a invadere il nostro reame. Dobbiamo studiare immediatamente la nostra difesa!;;;;;;X
+DECLWAR_5;;;;;;;;;;;X
+DECLWAR_6;;;;;;;;;;;X
+DECLWAR_LOG;%s declared war upon us!;%s nous ont déclaré la guerre !;%s hat den uns Krieg erklärt;¡%s nos ha declarado la guerra!;%s ci ha dichiarato guerra!;;;;;;X
+DECLWAR_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+DECLWAR_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_HEADER;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_1;Connection Lost;Connexion perdue;Verbindung verloren;Conexión perdida;Persa connessione;;;;;;X
+HOST_DROP_MSG_CLIENT_2;You have lost connection with the Game Host either because he quit the game or because he lost his network connection. If the Host saved the game you will be able to reconnect and continue that saved game. This game will however quit now (if you click RESUME you can inspect the realm).;Vous avez perdu la connexion avec l'hôte, soit parce qu'il a quitté le jeu, soit parce qu'il a perdu sa propre connexion réseau. Si l'Hôte a sauvegardé, vous pourrez vous reconnecter et continuer cette partie. La partie va cependant se terminer maintenant (si vous cliquez sur REPRENDRE, vous inspecterez le royaume).;Sie haben die Verbindung mit dem Host verloren, entweder, weil dieser das Spiel beendet hat oder weil seine Netzwerkverbindung zusammengebrochen ist. Wenn der Host den Spielstand gespeichert hat, können Sie die Verbindung wieder aufnehmen und mit dem gespeicherten Spielstand fortfahren. Dieses Spiel jedoch wird jetzt beendet (wenn Sie auf WIEDERAUFNEHMEN klicken, können Sie Ihr Reich inspizieren).;Has perdido la conexión con el anfitrión de la partida, bien porque la haya abandonado o porque haya perdido la conexión. Si el anfitrión ha guardado, podrás volver a conectar y seguir con la partida guardada. Pero ésta termina ahora (haz clic en REANUDAR para inspeccionar el terreno).;"Hai perso la connessione con l'host della partita perché lui ha abbandonato la partita o perché ha perso la connessione di rete. se l'host ha salvato la partita, potrai riconnetterti e continuare la partita salvata; ora, però, questa partita si chiuderà. Cliccando su RIPRENDI potrai esplorare il reame.";;;;;;X
+HOST_DROP_MSG_CLIENT_3;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_4;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_5;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_6;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_LOG;;;;;;;;;;;X
+HOST_DROP_MSG_CLIENT_BTN1;Quit;Quitter;Beenden;Salir;Esci;;;;;;X
+HOST_DROP_MSG_CLIENT_BTN2;Resume;Reprendre;Wiederaufnehmen;Reanudar;Riprendi;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PEACEPROP_SETUP;When a ruler sends you a peace proposal;Quand un souverain vous envoie une proposition de paix;Wenn Ihnen ein Herrscher ein Friedensangebot schickt;Cuando un gobernante te envíe una propuesta de paz;Quando un governante ti invia una proposta di pace;;;;;;X
+PEACEPROP_HEADER;PEACE NEGOTIATION\nFrom;NEGOCIATIONS DE PAIX\nDe;FRIEDENSVERHANDLUNG\nVon;NEGOCIACIÓN DE PAZ\nDe;NEGOZIATO DI PACE\nDa;;;;;;X
+PEACEPROP_1;%s;%s;%s;%s;%s;;;;;;X
+PEACEPROP_2;%t, %s offers us;%t, %s nous propose;%t %s bietet uns ;%t, %s nos concede la;%t, %s ci offre;;;;;;X
+PEACEPROP_3;peace, %s;la paix, %s;Frieden an %s;paz, %s;pace, %s;;;;;;X
+PEACEPROP_4;the following in return:;avec, en retour :;folgendes als Gegenleistung:;lo siguiente a cambio:;in cambio:;;;;;;X
+PEACEPROP_5;%s;%s;%s;%s;%s;;;;;;X
+PEACEPROP_6;What is your response?;Quelle est votre réponse?;Wie lautet Ihre Antwort?;¿Cuál es tu respuesta?;Qual è la tua risposta?;;;;;;X
+PEACEPROP_LOG;;;;;;;;;;;X
+PEACEPROP_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+PEACEPROP_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+ANSWERPEACEOFF;offering;offrant;anbieten;ofreciendo;offrendo;;;;;;X
+ANSWERPEACEDEM;demanding;exigeant;fordern;exigiendo;chiedendo;;;;;;X
+ANSWERPEACEWHI;a white peace;une paix blanche;einen weißen Frieden;un cese en las hostilidades;una pace senza rinunce;;;;;;X
+##;;;;;;;;;;;X
+PEACEACCEPT_SETUP;When a ruler accepts your peace offer;Quand un souverain accepte votre proposition de paix;Wenn ein Herrscher Ihr Friedensangebot annimmt;Cuando un gobernante acepte tu oferta de paz;Quando un governante accetta la tua offerta di pace;;;;;;X
+PEACEACCEPT_HEADER;PEACE NEGOTIATION\nFrom;NEGOCIATION DES PAIX\nDe;FRIEDENSVERHANDLUNG\nVon;NEGOCIACIÓN DE PAZ\nDe;NEGOZIATO DI PACE\nDa;;;;;;X
+PEACEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+PEACEACCEPT_2;%t, %s;%t, %s;%t %s;%t, %s;%t, %s;;;;;;X
+PEACEACCEPT_3;accepted;a accepté;angenommen;ha aceptado;ha accettato;;;;;;X
+PEACEACCEPT_4;our generous;notre généreuse;unser großzügiges;nuestra generosa;la nostra generosa;;;;;;X
+PEACEACCEPT_5;peace offer;proposition de paix;Friedensangebot;oferta de paz;offerta di pace;;;;;;X
+PEACEACCEPT_6;;;;;;;;;;;X
+PEACEACCEPT_LOG;%s accepted our generous peace offer.;%s a accepté notre généreuse proposition de paix.;%s hat unser großzügiges Friedensangebot angenommen;%s ha aceptado nuestra generosa oferta de paz.;%s ha accettato la nostra generosa offerta di pace.;;;;;;X
+PEACEACCEPT_BTN1;Fine!;Parfait !;Fein!;¡Bien!;Bene!;;;;;;X
+PEACEACCEPT_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+PEACEACCEPTOTHER_SETUP;When a ruler accepts a peace offer from another ruler;Quand un souverain accepte une proposition de paix de la part d'un autre souverain;Wenn ein Herrscher das Friedensangebot eines anderen Herrschers annimmt;Cuando un gobernante acepte la oferta de paz de otro gobernante;Quando un governante accetta un'offerta di pace da parte di un altro governante;;;;;;X
+PEACEACCEPTOTHER_HEADER;We have learned that%s;Nous avons appris que %s;Wir haben erfahren, dass %s;Hemos sabido que %s;Abbiamo saputo che%s;;;;;;X
+PEACEACCEPTOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+PEACEACCEPTOTHER_2;accepted peace with;a accepté de faire la paix avec;Frieden mit;ha acordado la paz con;ha accettato l'offerta di pace di;;;;;;X
+PEACEACCEPTOTHER_3;%s;%s;%s;%s;%s;;;;;;X
+PEACEACCEPTOTHER_4;;;geschlossen hat;;;;;;;;X
+PEACEACCEPTOTHER_5;;;;;;;;;;;X
+PEACEACCEPTOTHER_6;on the following terms: %s;selon les conditions suivantes : %s;zu den folgenden Bedingungen:  %s;en los siguientes términos: %s;alle seguenti condizioni: %s;;;;;;X
+PEACEACCEPTOTHER_LOG;%s accepted peace with %s on the following terms : %s;%s a accepté de faire la paix avec %s selon les conditions suivantes : %s;%s hat  mit %s zu den folgenden Bedingungen Frieden geschlossen: %s;%s ha aceptado la paz con %s en los términos siguientes: %s;%s ha accettato l'offerta di pace di %s alle seguenti condizioni : %s;;;;;;X
+PEACEACCEPTOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PEACEACCEPTOTHER_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+PEACEREJECT_SETUP;When a ruler rejects your peace offer;Quand un souverain rejette votre proposition de paix;Wenn ein Herrscher Ihr Friedensangebot ablehnt;Cuando un gobernante rechace tu oferta de paz;Quando un governante rifiuta la tua offerta di pace;;;;;;X
+PEACEREJECT_HEADER;PEACE NEGOTIATION\nConcerning;NÉGOCIATIONS DE PAIX\nConcernant;FRIEDENSVERHANDLUNG\nBetreffend;NEGOCIACIÓN DE PAZ\nConcerniente a;NEGOZIATO DI PACE\nRiguardante;;;;;;X
+PEACEREJECT_1;%s;%s;%s;%s;%s;;;;;;X
+PEACEREJECT_2;%t, %s;%t, %s;%t %s;%t, %s;%t, %s;;;;;;X
+PEACEREJECT_3;rejected;a rejeté;abgelehnt;ha rechazado;ha rifiutato;;;;;;X
+PEACEREJECT_4;our generous;notre généreuse;unser großzügiges;nuestra generosa;la nostra generosa;;;;;;X
+PEACEREJECT_5;peace offer;proposition de paix;Friedensangebot;oferta de paz;offerta di pace;;;;;;X
+PEACEREJECT_6;;;;;;;;;;;X
+PEACEREJECT_LOG;%s rejected our generous peace offer!;%s a rejeté notre généreuse proposition de paix !;%s hat unser großzügiges Friedensangebot abgelehnt!;¡%s ha rechazado nuestra generosa oferta de paz!;%s ha rifiutato la nostra generosa offerta di pace!;;;;;;X
+PEACEREJECT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PEACEREJECT_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ANNEXACCEPTOTHER_SETUP;When a nation annexes another nation;Quand une nation annexe une autre nation;Wenn eine Nation eine andere Nation annektiert;Cuando una nación se anexione otra;Quando una nazione si annette un'altra nazione;#Annexation?;;;;;X
+ANNEXACCEPTOTHER_HEADER;RUMOURS SPREAD;SELON LES RUMEURS;GERÜCHTE VERBREITEN SICH;CORREN RUMORES;VOCI CHE CORRONO;;;;;;X
+ANNEXACCEPTOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+ANNEXACCEPTOTHER_2;%t ;%t;%t ;%t;%t ;;;;;;X
+ANNEXACCEPTOTHER_3;%s annexed %s;%s a annexé %s;%s annektierte %s;%s se ha anexionado %s;%s ha annesso %s;;;;;;X
+ANNEXACCEPTOTHER_4;which now is part of their nation.;qui fait maintenant parti de leur nation.;ist nun Teil ihrer Nation.;que ahora forma parte de su nación.;che ora fa parte della sua nazione.;;;;;;X
+ANNEXACCEPTOTHER_5;Will the international community tolerate this?;La communauté internationale le tolèrera-t-elle ?;Die internationale Gemeinschaft wird das nicht tolerieren!;¿Va a tolerarlo la comunidad internacional?;La comunità internazionale lo tollererà?;;;;;;X
+ANNEXACCEPTOTHER_6;;;;;;;;;;;X
+ANNEXACCEPTOTHER_LOG;%s annexed %s.;%s a annexé %s.;%s annektierte %s;%s se ha anexionado %s.;%s ha annesso %s;;;;;;X
+ANNEXACCEPTOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ANNEXACCEPTOTHER_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ANNEXACCEPT_SETUP;When a nation accepts your annexation proposal;Quand une nation accepte votre proposition d'annexion;Wenn eine Nation Ihr Friedensangebot annimmt;Cuando una nación acepte tu propuesta de anexión;Quando una nazione accetta la tua proposta di annessione;;;;;;X
+ANNEXACCEPT_HEADER;FOREIGN POLICY BRIEFING\nConcerning;RAPPORT DE POLITIQUE ETRANGERE\nConcernant;(No Suggestions);INFORME DE ASUNTOS EXTERIORES\nConcerniente a;ISTRUZIONI SULLA POLITICA ESTERA\nRiguardanti;#Annexation?;;;;;X
+ANNEXACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+ANNEXACCEPT_2;%t, %s;%t, %s;%t %s;%t, %s;%t, %s;;;;;;X
+ANNEXACCEPT_3;accepted;a accepté;angenommen;ha aceptado;hanno accettato;;;;;;X
+ANNEXACCEPT_4;our irresistible proposal of;notre irrésistible proposition ;unser unwiderstehliches Angebot von;nuestra irresistible propuesta de;la nostra irresistibile proposta di;;;;;;X
+ANNEXACCEPT_5;annexation;d'annexion;Annexion;anexión;annessione;;;;;;X
+ANNEXACCEPT_6;and they are now part of our glorious nation!;et fait maintenant partie de notre glorieuse nation !;und nun sind sie Teil unserer glorreichen Nation!;¡Ahora forma parte de nuestro glorioso país!;e ora fanno parte della nostra gloriosa nazione!;;;;;;X
+ANNEXACCEPT_LOG;%s are now part of our nation!;%s fait maintenant partie de notre nation !;%s ist nun Teil unserer Nation!;¡%s ahora forma parte de nuestra nación!;%s ora fanno parte della nostra nazione!;;;;;;X
+ANNEXACCEPT_BTN1;Perfect!;Parfait !;Perfekt!;¡Perfecto!;Perfetto!;;;;;;X
+ANNEXACCEPT_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ANNEXREJECT_SETUP;When a nation rejects your annexation proposal;Quand une nation rejette votre proposition d'annexion;Wenn eine Nation unser Angebot zur Annexion ablehnt;Cuando una nación rechace tu propuesta de anexión;Quando una nazione rifiuta la tua proposta di annessione;;;;;;X
+ANNEXREJECT_HEADER;FOREIGN POLICY BRIEFING\nConcerning;RAPPORT DE POLITIQUE ETRANGERE\nConcernant;BESPRECHUNG ZUR AUSSENPOLITIK\nBetreffend;INFORME DE ASUNTOS EXTERIORES\nConcerniente a;ISTRUZIONI SULLA POLITICA ESTERA\nRiguardanti;#Annexation?;;;;;X
+ANNEXREJECT_1;%s;%s;%s;%s;%s;;;;;;X
+ANNEXREJECT_2;%t, %s;%t, %s;%t %s;%t, %s;%t, %s;;;;;;X
+ANNEXREJECT_3;rejected;a rejeté;abgelehnt;ha rechazado;hanno rifiutato;;;;;;X
+ANNEXREJECT_4;our kind proposal of;notre bienveillante proposition ;unser nettes Angebot von;nuestra generosa propuesta de;la nostra cortese proposta di;;;;;;X
+ANNEXREJECT_5;annexation;d'annexion;Annexion;anexión;annessione;;;;;;X
+ANNEXREJECT_6;They didn't see the advantages of being part of our glorious nation.;Ils n'ont pas vu les avantages de faire parti de notre glorieuse nation.;Sie haben nicht den Vorteil erkannt, Teil unserer glorreichen Nation zu sein.;No ha visto las ventajas de formar parte de una nación tan gloriosa.;Non hanno capito i vantaggi derivanti dal far parte della nostra gloriosa nazione.;;;;;;X
+ANNEXREJECT_LOG;%s declined to be annexed by us.;%s a décliné notre offre d'annexion.;%s hat es abgelehnt, von uns annektiert zu werden.;%s ha rehusado nuestra propuesta de anexión.;%s hanno declinato la nostra proposta di annessione.;;;;;;X
+ANNEXREJECT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ANNEXREJECT_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+DECLWAROTHER_SETUP;When a ruler declares war upon a third ruler;Quand un souverain déclare la guerre à un souverain tiers;Wenn ein Herrscher einem dritten Herrscher den Krieg erklärt;Cuando un gobernante declare la guerra a un tercero;Quando un governante dichiara guerra a un terzo governante;;;;;;X
+DECLWAROTHER_HEADER;RUMOURS SPREAD;SELON LES RUMEURS;GERÜCHTE VERBREITEN SICH;CORREN RUMORES;VOCI CHE CORRONO;;;;;;X
+DECLWAROTHER_1;%s;%s;%s;%s;%s;;;;;;X
+DECLWAROTHER_2;%t, %s;%t, %s;%t %s;%t, %s;%t, %s;;;;;;X
+DECLWAROTHER_3;declared war;a déclaré la guerre;hat seinen Feinden;ha declarado la guerra;ha dichiarato guerra;;;;;;X
+DECLWAROTHER_4;upon his enemies;à ses ennemis;den Krieg erklärt;a sus enemigos;ai suoi nemici;;;;;;X
+DECLWAROTHER_5;%s;%s;%s;%s;%s;;;;;;X
+DECLWAROTHER_6;;;;;;;;;;;X
+DECLWAROTHER_LOG;%s declared war upon %s.;%s a déclaré la guerre à %s.;%s hat %s den Krieg erklärt.;%s ha declarado la guerra a %s.;%s ha dichiarato guerra a %s.;;;;;;X
+DECLWAROTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+DECLWAROTHER_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LEADERDIES_SETUP;When one of your leaders dies;Quand l'un de vos chefs meurt;Wenn einer unserer Führer stirbt;Cuando uno de nuestros líderes muera;Quando uno dei tuoi comandanti muore;;;;;;X
+LEADERDIES_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+LEADERDIES_1;A leader has died!;Un chef est mort !;Ein Führer ist gestorben!;¡Ha muerto un líder!;È morto un comandante!;;;;;;X
+LEADERDIES_2;%t ;%t;%t ;%t;%t ;;;;;;X
+LEADERDIES_3;%s;%s;%s;%s;%s;;;;;;X
+LEADERDIES_4;has died on the battlefield.;est mort au champ d'honneur.;ist auf dem Schlachtfeld gefallen.;ha muerto en el campo de batalla.;è morto sul campo di battaglia.;;;;;;X
+LEADERDIES_5;;;;;;;;;;;X
+LEADERDIES_6;;;;;;;;;;;X
+LEADERDIES_LOG;%s has died.;%s est mort.;%s ist gestorben.;%s ha muerto.;%s è morto.;;;;;;X
+LEADERDIES_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LEADERDIES_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PROVOWNOCC_SETUP;When someone has occupied one of your provinces;Quand quelqu'un a occupé une de vos provinces;Wenn jemand eine Ihrer Provinzen besetzt hat;Cuando alguien haya ocupado una de tus provincias;Quando qualcuno ha occupato una delle tue province;;;;;;X
+PROVOWNOCC_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+PROVOWNOCC_1;Enemy in Sight!;Ennemi en vue !;Feind in Sicht!;¡Enemigo a la vista!;Nemico in vista!;;;;;;X
+PROVOWNOCC_2;%t, the province of;%t, la province de;%t die Provinz;%t, la provincia de;%t, la provincia di;;;;;;X
+PROVOWNOCC_3;%s;%s;%s;%s;%s;;;;;;X
+PROVOWNOCC_4;has been lost to the despicable troops of;a été foulée par les troupes méprisables de;wurde an die verachtenswerten Truppen von verloren.;ha caído en manos de las despreciables tropas de;è stata conquistata dalle spregevoli truppe di;;;;;;X
+PROVOWNOCC_5;%s;%s;%s;%s;%s;;;;;;X
+PROVOWNOCC_6;;;;;;;;;;;X
+PROVOWNOCC_LOG;We have lost control over %s to %s.;Nous avons perdu le contrôle de %s en faveur de %s.;Wir haben die Kontrolle über %s an %s verloren.;Hemos perdido el control de %s a favor de %s.;Abbiamo perso il controllo di %s, conquistata da %s.;;;;;;X
+PROVOWNOCC_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PROVOWNOCC_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ARMYDESTROY_SETUP;When one of your regiments is destroyed in combat;Quand l'un de vos régiments est anéanti au combat;Wenn eines Ihrer Regimenter im Kampf vernichtet wurde;Cuando uno de tus regimientos sea destruido en combate;Quando uno dei tuoi reggimenti viene distrutto in combattimento;;;;;;X
+ARMYDESTROY_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+ARMYDESTROY_1;Disaster!;Catastrophe !;Katastrophe!;¡Qué desastre!;Disastro!;;;;;;X
+ARMYDESTROY_2;%t, our regiment in;%t, notre régiment de;%t unser Regiment in;¡%t, nuestro regimiento de;%t, il nostro reggimento a;;;;;;X
+ARMYDESTROY_3;%s;%s;%s;%s;%s;;;;;;X
+ARMYDESTROY_4;has been completely annihilated by the enemy! The front line has been broken!;a été annihilé par l'ennemi ! La ligne de front a été percée !;wurde vom Feind komplett vernichtet! Die Frontlinie ist durchbrochen!;ha sido completamente aniquilado por el enemigo! ¡La línea del frente ha caído!;è stato completamente annientato dal nemico! Hanno spezzato la prima linea!;;;;;;X
+ARMYDESTROY_5;;;;;;;;;;;X
+ARMYDESTROY_6;;;;;;;;;;;X
+ARMYDESTROY_LOG;Our regiment in %s has been completely annihilated!;Notre régiment de %s a été annihilé !;Unser Regiment in %s wurde komplett vernichtet!;¡Nuestro regimiento de %s ha sido completamente aniquilado!;Il nostro reggimento a %s è stato completamente annientato!;;;;;;X
+ARMYDESTROY_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ARMYDESTROY_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ARMYWASTE_SETUP;When one of your regiments is destroyed by lack of supplies;Quand un de vos régiments est détruit par manque d'approvisionnement;Wenn eines unserer Regimenter aufgrund von ausbleibenden Nachschub aufgelöst wurde;Cuando uno de tus regimientos sea destruido por falta de suministros;Quando uno dei tuoi reggimenti è distrutto per mancanza di rifornimenti;;;;;;X
+ARMYWASTE_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+ARMYWASTE_1;Disaster!;Catastrophe !;Katastrophe!;¡Qué desastre!;Disastro!;;;;;;X
+ARMYWASTE_2;%t, our regiment in;%t, notre régiment de;%t unser Regiment in;¡%t, nuestro regimiento de;%t, il nostro reggimento a;;;;;;X
+ARMYWASTE_3;%s;%s;%s;%s;%s;;;;;;X
+ARMYWASTE_4;has been dissolved due to lack of supplies!;a été dissolu par manque d'approvisionnement !;wurde aufgrund von ausbleibenden Nachschub aufgelöst!;ha sido aniquilado debido a la falta de suministros!;è stato sciolto per mancanza di rifornimenti!;;;;;;X
+ARMYWASTE_5;;;;;;;;;;;X
+ARMYWASTE_6;;;;;;;;;;;X
+ARMYWASTE_LOG;Our regiment in %s has been dissolved due to lack of supplies!;Notre régiment de %s a été dissolu par manque d'approvisionnement !;Unser Regiment in %s wurde aufgrund von ausbleibenden Nachschub aufgelöst!;¡Nuestro regimiento de %s ha sido aniquilado debido a la falta de suministros!;Il nostro reggimento a %s è stato sciolto per mancanza di rifornimenti!;;;;;;X
+ARMYWASTE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ARMYWASTE_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LBWIN_SETUP;When you win a land battle;Quand vous remportez une bataille;Wenn Sie eine Schlacht gewinnen;Cuando ganes una batalla terrestre;Quando vinci una battaglia terrestre;;;;;;X
+LBWIN_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+LBWIN_1;Victory!;Victoire !;Sieg!;¡Victoria!;Vittoria!;;;;;;X
+LBWIN_2;%t, our victorious armies have defeated the divisions from;%t, nos armées courageuses ont vaincu les forces de;%t unsere siegreichen Armeen haben die Divisionen aus;%t, nuestros ejércitos victoriosos han derrotado a las divisiones de;%t, i nostri vittoriosi eserciti hanno sconfitto le divisioni di;;;;;;X
+LBWIN_3;%s;%s;%s;%s;%s;;;;;;X
+LBWIN_4;in the province of;dans la province de ;in der Provinz;en la provincia de;nella provincia di;;;;;;X
+LBWIN_5;%s;%s;%s besiegt!;%s;%s;;;;;;X
+LBWIN_6;%s;%s;%s;%s;%s;;;;;;X
+LBWIN_LOG;We won a battle against %s in %s.;Nous avons remporté une bataille contre %s (lieu : %s).;Wir haben eine Schlacht gegen %s in %s gewonnen.;Hemos ganado una batalla contra %s en %s.;Abbiamo vinto una battaglia contro %s a %s.;;;;;;X
+LBWIN_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LBWIN_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LBLOSS_SETUP;When you lose a land battle;Quand vous perdez une bataille de terrain;Wenn Sie eine Schlacht verlieren;Cuando pierdas una batalla terrestre;Quando perdi una battaglia terrestre;;;;;;X
+LBLOSS_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+LBLOSS_1;Defeat!;Défaite !;Niederlage!;¡Derrota!;Sconfitta!;;;;;;X
+LBLOSS_2;%t, our brave armies lost a battle against superior forces of;%t, nos armées courageuses ont perdu une bataille contre des forces supérieures de;%t unsere tapferen Armeen haben eine Schlacht gegen die übermächtigen Truppen aus;%t, nuestros bravos ejércitos han perdido una batalla ante la superioridad numérica de;%t, i nostri coraggiosi eserciti hanno perso una battaglia contro le forze superiori di;;;;;;X
+LBLOSS_3;%s;%s;%s;%s;%s;;;;;;X
+LBLOSS_4;in the province of;dans la province de ;in der Provinz;en la provincia de;nella provincia di;;;;;;X
+LBLOSS_5;%s.;%s.;%s.;%s.;%s.;;;;;;X
+LBLOSS_6;%s;%s;%s;%s;%s;;;;;;X
+LBLOSS_LOG;We lost a battle against %s in %s.;Nous avons perdu une bataille contre %s (lieu : %s).;Wir haben eine Schlacht gegen %s in %s verloren.;Hemos perdido una batalla contra %s en %s.;Abbiamo perso una battaglia contro %s a %s.;;;;;;X
+LBLOSS_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LBLOSS_BTN2;Go to;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LIBPROV_SETUP;When you liberate a province;Quand vous libérez une province;Wenn Sie eine Provinz befreien;Cuando liberes una provincia;Quando liberi una provincia;;;;;;X
+LIBPROV_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+LIBPROV_1;Province Liberated!;Province libérée !;Provinz befreit!;¡Provincia liberada!;Provincia liberata!;;;;;;X
+LIBPROV_2;%t, we liberated the province of;%t, nous avons libéré la province de;%t wir befreiten die Provinz;%t, hemos liberado la provincia de;%t, abbiamo liberato la provincia di;;;;;;X
+LIBPROV_3;%s;%s;%s;%s;%s;;;;;;X
+LIBPROV_4;from the unlawful occupants of;du joug des occupants illégitimes de;von den gesetzlosen Besatzern aus;de la ocupación ilegal de;dagli illegittimi occupanti di;;;;;;X
+LIBPROV_5;%s;%s;%s;%s;%s;;;;;;X
+LIBPROV_6;;;;;;;;;;;X
+LIBPROV_LOG;We liberated the province of %s from %s;Nous avons libéré la province de %s de %s;Wir haben die Provinz %s von den Truppen %ss befreit;Hemos liberado la provincia de %s de las manos de %s;Abbiamo liberato la provincia di %s da %s;;;;;;X
+LIBPROV_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LIBPROV_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+ARMYARRIVE_SETUP;When one of your armies reach its destination.;Quand une de vos armées atteint sa destination.;Wenn eine unserer Armeen ihr Ziel erreicht.;Cuando uno de tus ejércitos llegue a su destino.;Quando uno dei tuoi eserciti raggiunge la sua destinazione.;;;;;;X
+ARMYARRIVE_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+ARMYARRIVE_1;%s;%s;%s;%s;%s;;;;;;X
+ARMYARRIVE_2;has reached its final destination;a atteint sa destination finale;hat seinen Bestimmungsort erreicht;ha llegado a su destino final en;ha raggiunto la sua destinazione finale;;;;;;X
+ARMYARRIVE_3;%s;%s;%s;%s;%s;;;;;;X
+ARMYARRIVE_4;;;;;;;;;;;X
+ARMYARRIVE_5;;;;;;;;;;;X
+ARMYARRIVE_6;;;;;;;;;;;X
+ARMYARRIVE_LOG;%s has arrived in %s.;%s est arrivé à destination (%s).;%s ist in %s angekommen..;%s ha llegado a %s.;%s è arrivato a %s.;;;;;;X
+ARMYARRIVE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ARMYARRIVE_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+WESLCOM_SETUP;When our armies attack another army.;Quand nos armées attaquent une autre armée.;Wenn unsere Armeen eine andere Armee angreifen.;Cuando nuestros ejércitos ataquen a otro.;Quando i nostri eserciti attaccano un altro esercito.;;;;;;X
+WESLCOM_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+WESLCOM_1;;;;;;;;;;;X
+WESLCOM_2;Our army in;Notre armée de;Unsere Armee in;¡Nuestro ejército de;Il nostro esercito a;;;;;;X
+WESLCOM_3;%s;%s;%s;%s;%s;;;;;;X
+WESLCOM_4;has reached the enemy lines and has now engaged in combat!;a atteint les lignes ennemies et a engagé le combat !;hat die feindlichen Linien erreicht und geht nun zum Nahkampf über!;ha llegado hasta las líneas enemigas y ha entrado en combate!;ha raggiunto le linee nemiche ed è ora impegnato in combattimento!;;;;;;X
+WESLCOM_5;;;;;;;;;;;X
+WESLCOM_6;;;;;;;;;;;X
+WESLCOM_LOG;We have engaged hostile armies in %s.;Nous avons engagé le combat contre les armées ennemies (%s).;Wir haben feindliche Truppen in %s angegriffen.;Nos hemos enfrentado a ejércitos hostiles en %s.;Abbiamo attaccato gli eserciti ostili a %s.;;;;;;X
+WESLCOM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+WESLCOM_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+THEYSLCOM_SETUP;When our armies have been attacked;Quand nos armées ont été attaquées;Wenn unsere Armeen angegriffen worden sind;Cuando nuestros ejércitos hayan sido atacados;Quando i nostri eserciti sono stati attaccati;;;;;;X
+THEYSLCOM_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+THEYSLCOM_1;;;;;;;;;;;X
+THEYSLCOM_2;Our army in;Notre armée de;Unsere Armee in;¡Nuestro ejército de;Il nostro esercito a;;;;;;X
+THEYSLCOM_3;%s;%s;%s;%s;%s;;;;;;X
+THEYSLCOM_4;is under attack from;se fait attaquer par;wird von;esta siendo atacado por;è stato attaccato da;;;;;;X
+THEYSLCOM_5;%s! They will try to hold their position as long as possible.;%s ! Elle tente de tenir aussi longtemps que possible.;%s angegriffen! Sie versuchen, ihre Stellung so lang wie möglich zu halten.;%s! Intentará mantener la posición todo el tiempo que le sea posible.;%s! Tenteranno di mantenere la posizione il più a lungo possibile.;;;;;;X
+THEYSLCOM_6;;;;;;;;;;;X
+THEYSLCOM_LOG;We are attacked by hostile armies of %s in %s.;Nous sommes attaqués par les armées hostiles de %s (%s).;Wir werden von feindlichen Armeen aus %s in %s angegriffen.;Ejércitos hostiles de %s nos han atacado en %s.;Siamo attaccati da eserciti ostili di %s a %s.;;;;;;X
+THEYSLCOM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+THEYSLCOM_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REVOLT_SETUP;When there is a revolt in one of your provinces;Quand l'une de vos provinces se révolte;Wenn es in einer Ihrer Provinzen eine Revolte gibt;Cuando haya una revuelta en una de tus provincias;Quando c'è una rivolta in una delle tue province;;;;;;X
+REVOLT_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+REVOLT_1;A Revolt!;Une révolte !;Eine Revolte!;¡Una revuelta!;Una rivolta!;;;;;;X
+REVOLT_2;%t, the peasants in;%t, les paysans de;%t die Bauern in;¡%t, los campesinos de;%t, i contadini a;;;;;;X
+REVOLT_3;%s are revolting!;%s se révoltent !;%s revoltieren!;%s se han rebelado!;%s sono in rivolta!;;;;;;X
+REVOLT_4;If you do not suppress the revolt, there is a risk they will occupy the province long enough to declare independence.;Si vous ne matez pas la révolte, ils risquent d'occuper la province assez longtemps pour déclarer l'indépendance.;Wenn Sie die Revolte nicht unterdrücken, besteht die Gefahr, dass die Rebellen die Provinz lange genug besetzt halten, um die Unabhängigkeit zu erklären.;Si no sofocas la revuelta, existe el riesgo de que ocupen la provincia el tiempo suficiente como para declararse independientes.;Se non soffochi la rivolta, c'è il rischio che occupino la provincia abbastanza a lungo da dichiarare l'indipendenza.;;;;;;X
+REVOLT_5;;;;;;;;;;;X
+REVOLT_6;;;;;;;;;;;X
+REVOLT_LOG;The peasants in %s are revolting!;Les paysans de %s se révoltent !;Die Bauern in %s revoltieren!;¡Los campesinos de %s se han rebelado!;I contadini a %s sono in rivolta!;;;;;;X
+REVOLT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REVOLT_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LIBPROVOTHERALLY_SETUP;When another nation liberates a province for one of their allies;Quand une autre nation libère une province pour l'un de ses alliés;Wenn eine andere Nation eine Provinz für einen ihrer Verbündeten befreit;Cuando otra nación libere una provincia para uno de sus aliados;Quando un'altra nazione libera una provincia per uno dei suoi alleati;;;;;;X
+LIBPROVOTHERALLY_HEADER;Rumours spreads from;Selon les rumeurs provenant de;Gerüchte verbreiten sich aus;Corren rumores desde;Le voci si diffondono da;;;;;;X
+LIBPROVOTHERALLY_1;%s;%s;%s;%s;%s;;;;;;X
+LIBPROVOTHERALLY_2;%t, the forces of %s have;%t, les forces de %s ont;%t die Truppen von %s haben;%t, las fuerzas de %s han;%t, le forze di %s hanno;;;;;;X
+LIBPROVOTHERALLY_3;seized;s'est emparé de;die feindlich besetzte;ocupado;conquistato;;;;;;X
+LIBPROVOTHERALLY_4;the province of;la province de;Provinz;la provincia de;la provincia di;;;;;;X
+LIBPROVOTHERALLY_5;%s;%s;%s;%s;%s;;;;;;X
+LIBPROVOTHERALLY_6;for their allies %s.;pour ses alliés %s.;für ihren Verbündeten %s befreit.;para sus aliados de %s.;per i loro alleati %s.;;;;;;X
+LIBPROVOTHERALLY_LOG;%s has seized the province of %s for their allies %s.;%s s'est emparé de la province de %s pour ses alliés (%s).;%s hat die Provinz %s für seinen Verbündeten %s befreit.;%s ha ocupado la provincia de %s para sus aliados de %s.;%s ha conquistato la provincia di %s per i suoi alleati %s.;;;;;;X
+LIBPROVOTHERALLY_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LIBPROVOTHERALLY_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+LBWINOTHER_SETUP;When another nation wins a land battle;Quand une autre nation remporte une bataille ;Wenn eine andere Nation eine Schlacht gewinnt;Cuando otra nación gane una batalla terrestre;Quando un'altra nazione vince una battaglia terrestre;;;;;;X
+LBWINOTHER_HEADER;MARSHAL REPORTS;LE COMMANDANT SIGNALE;UNSER MARSCHALL BERICHTET;INFORME DEL MARISCAL;RAPPORTO DEL MARESCIALLO;;;;;;X
+LBWINOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+LBWINOTHER_2;%t, the forces of %s have;%t, les forces de %s ont;%t die Truppen aus %s haben;%t, las fuerzas de %s han;%t, le forze di %s hanno;;;;;;X
+LBWINOTHER_3;won a battle against %s;a remporté une bataille contre %s;eine Schlacht gegen %s in der;ganado una batalla contra %s;vinto una battaglia contro %s;;;;;;X
+LBWINOTHER_4;in the province of;dans la province de ;Provinz;en la provincia de;nella provincia di;;;;;;X
+LBWINOTHER_5;%s;%s;%s gewonnen!;%s;%s;;;;;;X
+LBWINOTHER_6;%s;%s;%s;%s;%s;;;;;;X
+LBWINOTHER_LOG;%s won a battle against %s in %s;%s a remporté la bataille contre %s (lieu : %s).;%s hat eine Schlacht gegen %s in %s gewonnen;%s ha ganado una batalla contra %s en %s;%s ha vinto una battaglia contro %s a %s;;;;;;X
+LBWINOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+LBWINOTHER_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+NEWNATION_SETUP;When a new realm is created;Quand un nouveau royaume est créé;Wenn ein neues Reich geschaffen wird;Cuando se cree un nuevo reino;Quando viene creato un nuovo reame;;;;;;X
+NEWNATION_HEADER;RUMOURS SPREAD%s;SELON LES RUMEURS%s;GERÜCHTE VERBREITEN SICH%s;CORREN RUMORES%s;VOCI CHE CORRONO%s;;;;;;X
+NEWNATION_1;New Realm;Nouveau royaume;Neues Reich;Nuevo reino;Nuovo reame;;;;;;X
+NEWNATION_2;%t, the;%t, le;%t die;%t, los;%t, il;;;;;;X
+NEWNATION_3;%s;%s;%s;%s;%s;;;;;;X
+NEWNATION_4;has proclaimed their reign in lands formerly part of;a proclamé son règne dans les terres faisant auparavant partie de;haben ihre Herrschaft in Ländereien ausgerufen, die früher Teil von;han proclamado su reino sobre tierras antes pertenecientes a;ha  proclamato il suo regno nelle terre che facevano parte di;;;;;;X
+NEWNATION_5;%s;%s;%s;%s;%s;;;;;;X
+NEWNATION_6;;;waren!;;;;;;;;X
+NEWNATION_LOG;The %s have declared independence from %s.;Le %s a déclaré l'indépendance de %s.;Die %s haben ihre Unabhängigkeit von %s erklärt.;Los %s se han declarado independientes de %s.;Il %s ha dichiarato l'indipendenza da %s.;;;;;;X
+NEWNATION_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+NEWNATION_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+QUIT_HEADER;;;;;;;;;;;X
+QUIT_1;Surrender?;Se rendre ?;Aufgeben?;¿Te rindes?;Vuoi arrenderti?;;;;;;X
+QUIT_2;This will exit the current scenario without saving. To save, press F10 then select 'Save'.;Quitter le scénario sans sauvegarder. Pour sauvegarder, appuyez sur F10 et choisissez 'Sauvegarder'.;Dies beendet das momentan laufende Szenario, ohne abzuspeichern. Um zu speichern, drücken Sie F10 und wählen Sie `Speichern´.  ;Con eso saldrás del escenario actual sin guardarlo. Para hacerlo, pulsa F10 y elige 'Guardar'.;Così facendo uscirai dall'attuale scenario senza salvare. Per salvare, premi F10 e poi seleziona Salva.;;;;;;X
+QUIT_3;;;;;;;;;;;X
+QUIT_4;;;;;;;;;;;X
+QUIT_5;;;;;;;;;;;X
+QUIT_6;;;;;;;;;;;X
+QUIT_BTN1;QUIT;QUITTER;BEENDEN;SALIR;ESCI;;;;;;X
+QUIT_BTN2;Cancel;Annuler;Abbrechen;Cancelar;Annulla;;;;;;X
+##;;;;;;;;;;;X
+QUITHOST_HEADER;;;;;;;;;;;X
+QUITHOST_1;Surrender?;Se rendre ?;Aufgeben?;¿Te rindes?;Vuoi arrenderti?;;;;;;X
+QUITHOST_2;This will exit the current scenario without saving. PLEASE NOTE this will also end the game for all other players as well!;Quitter le scénario sans sauvegarder. NOTEZ que cela mettre aussi fon à la partie des autres joueurs !;Dies beendet das momentan laufende Szenario, ohne abzuspeichern. ACHTUNG: Dies wird das Spiel für alle anderen Spieler ebenfalls beenden!;Con eso saldrás del escenario actual sin guardarlo. TEN EN CUENTA que eso finalizará también la partida para los demás jugadores.;Così facendo uscirai dall'attuale scenario senza salvare. NOTA: terminerà la partita anche per tutti gli altri giocatori!;;;;;;X
+QUITHOST_3;Saving;Sauvegarde en cours;Speichere Daten;Guardando;Salvataggio in corso;;;;;;X
+QUITHOST_4;To save press F10 then select 'Save'. You can resume the game later with the same or other players.;Pour sauvegarder, appuyez sur F10 et choisissez 'Sauvegarder. Vous pourrez reprendre la partie plus tard avec les même ou d'autres joueurs.;Um zu speichern, drücken Sie F10 und anschließend `Speichern´. Sie können das Spiel zu einem späteren Zeitpunkt mit denselben oder anderen Spielern wieder aufnehmen.;Para guardar, pulsa F10 y elige 'Guardar'. Luego podrás reanudar la partida, con los mismos jugadores u otros.;Per salvare premi F10, poi seleziona Salva. Successivamente potrai riprendere la partita con gli stessi o con altri giocatori.;;;;;;X
+QUITHOST_5;;;;;;;;;;;X
+QUITHOST_6;;;;;;;;;;;X
+QUITHOST_BTN1;QUIT;QUITTER;BEENDEN;SALIR;ESCI;;;;;;X
+QUITHOST_BTN2;Cancel;Annuler;Abbrechen;Cancelar;Annulla;;;;;;X
+##;;;;;;;;;;;X
+QUITCLIENT_HEADER;;;;;;;;;;;X
+QUITCLIENT_1;Surrender?;Se rendre ?;Aufgeben?;¿Te rindes?;Vuoi arrenderti?;;;;;;X
+QUITCLIENT_2;This will exit the current scenario without saving. Only the Host of the game can save. The other players will be able to continue playing.;Quitter le scénario actuel sans sauvegarder. Seul l'hôte peut sauvegarder. Les autres joueurs pourront continuer à jouer.;Dies beendet das momentan laufende Szenario, ohne abzuspeichern. Nur der Host kann abspeichern. Die anderen Spieler können weiterspielen.;Con eso saldrás del escenario actual sin guardarlo. Sólo el anfitrión puede guardar. Los demás jugadores podrán seguir jugando.;Così facendo uscirai dall'attuale scenario senza salvare. Solo l'host della partita può effettuare il salvataggio. Gli altri giocatori potranno continuare a giocare.;;;;;;X
+QUITCLIENT_3;;;;;;;;;;;X
+QUITCLIENT_4;;;;;;;;;;;X
+QUITCLIENT_5;;;;;;;;;;;X
+QUITCLIENT_6;;;;;;;;;;;X
+QUITCLIENT_BTN1;QUIT;QUITTER;BEENDEN;SALIR;ESCI;;;;;;X
+QUITCLIENT_BTN2;Cancel;Annuler;Abbrechen;Cancelar;Annulla;;;;;;X
+#;;;;;;;;;;;x
+CHARDIEDOFAGEOTHER_SETUP;When a character from another realm dies of old age;Quand un personnage d'un autre royaume meurt de vieillesse;Wenn ein Charakter aus einem anderen Reich an Altersschwäche stirbt.;Cuando un personaje de otro reino muera por su avanzada edad;Quando un personaggio di un altro reame muore di vecchiaia;;;;;;X
+CHARDIEDOFAGEOTHER_HEADER;News have reached us that%s;Nous venons d'apprendre que %s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que %s;Ci è giunta la notizia che %s;;;;;;X
+CHARDIEDOFAGEOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARDIEDOFAGEOTHER_2;has died of old age.;était mort(e) de vieillesse.;an Altersschwäche gestorben ist.;ha muerto por su avanzada edad.;è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEOTHER_3;;;;;;;;;;;X
+CHARDIEDOFAGEOTHER_4;;;;;;;;;;;X
+CHARDIEDOFAGEOTHER_5;;;;;;;;;;;X
+CHARDIEDOFAGEOTHER_6;;;;;;;;;;;X
+CHARDIEDOFAGEOTHER_LOG;%s has died of old age.;%s est mort(e) de vieillesse.;%s ist an Altersschwäche gestorben.;%s ha muerto por su avanzada edad.;%s è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARDIEDOFAGEOTHER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARDIEDOFAGEREALM_SETUP;When a character from your realm dies of old age;Quand un personnage de votre royaume meurt de vieillesse;Wenn ein Charakter Ihres Reiches an Altersschwäche stirbt.;Cuando un personaje de tu reino muera por su avanzada edad;Quando un personaggio del tuo reame muore di vecchiaia;;;;;;X
+CHARDIEDOFAGEREALM_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARDIEDOFAGEREALM_1;%s;%s;%s;%s;%s;;;;;;X
+CHARDIEDOFAGEREALM_2;has died of old age.;était mort(e) de vieillesse.;an Altersschwäche gestorben ist.;ha muerto por su avanzada edad.;è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEREALM_3;;;;;;;;;;;X
+CHARDIEDOFAGEREALM_4;;;;;;;;;;;X
+CHARDIEDOFAGEREALM_5;;;;;;;;;;;X
+CHARDIEDOFAGEREALM_6;;;;;;;;;;;X
+CHARDIEDOFAGEREALM_LOG;%s has died of old age.;%s est mort(e) de vieillesse.;%s ist an Altersschwäche gestorben.;%s ha muerto por su avanzada edad.;%s è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEREALM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARDIEDOFAGEREALM_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARDIEDOFAGEPLAYER_SETUP;When the ruler of your country dies of old age;Quand le souverain de votre pays meurt de vieillesse;Wenn der Herrscher Ihres Landes an Altersschwäche stirbt.;Cuando el gobernante de tu país muera por su avanzada edad;Quando il governante della tua nazione muore di vecchiaia;;;;;;X
+CHARDIEDOFAGEPLAYER_HEADER;News has reached us that%s;Nous venons d'apprendre que %s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARDIEDOFAGEPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARDIEDOFAGEPLAYER_2;has died of old age.;est mort de vieillesse.;an Altersschwäche gestorben ist.;ha muerto por su avanzada edad.;è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEPLAYER_3;;;;;;;;;;;X
+CHARDIEDOFAGEPLAYER_4;;;;;;;;;;;X
+CHARDIEDOFAGEPLAYER_5;;;;;;;;;;;X
+CHARDIEDOFAGEPLAYER_6;;;;;;;;;;;X
+CHARDIEDOFAGEPLAYER_LOG;%s has died of old age.;%s est mort de vieillesse.;%s ist an Altersschwäche gestorben.;%s ha muerto por su avanzada edad.;%s è morto di vecchiaia.;;;;;;X
+CHARDIEDOFAGEPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARDIEDOFAGEPLAYER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARINHERITOTHER_SETUP;When an inheritance takes place in another realm;Quand une succession a lieu dans un autre royaume;Wenn eine Erbschaft in einem anderen Reich stattfindet;Cuando se dé una sucesión en otro reino;Quando si verifica un'eredità in un altro reame;;;;;;X
+CHARINHERITOTHER_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARINHERITOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITOTHER_2;has inherited all titles from;a hérité de tous les titres de;alle Titel von;ha heredado todos los títulos de;ha ereditato tutti i titoli da;;;;;;X
+CHARINHERITOTHER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITOTHER_4;;;geerbt hat!;;;;;;;;X
+CHARINHERITOTHER_5;;;;;;;;;;;X
+CHARINHERITOTHER_6;;;;;;;;;;;X
+CHARINHERITOTHER_LOG;%s has inherited all titles from %s.;%s a hérité de tous les titres de %s.;%s hat alle Titel von %s geerbt.;%s ha heredado todos los títulos de %s.;%s ha ereditato tutti i titoli da %s.;;;;;;X
+CHARINHERITOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARINHERITOTHER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARINHERITREALM_SETUP;When an inheritance takes place in your realm;Quand une succession a lieu dans votre royaume;Wenn eine Erbschaft in Ihrem Reich stattfindet;Cuando se dé una sucesión en tu reino;Quando si verifica un'eredità in un altro reame;;;;;;X
+CHARINHERITREALM_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARINHERITREALM_1;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITREALM_2;has inherited all titles from;a hérité de tous les titres de;alle Titel von;ha heredado todos los títulos de;ha ereditato tutti i titoli da;;;;;;X
+CHARINHERITREALM_3;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITREALM_4;;;geerbt hat!;;;;;;;;X
+CHARINHERITREALM_5;;;;;;;;;;;X
+CHARINHERITREALM_6;;;;;;;;;;;X
+CHARINHERITREALM_LOG;%s has inherited all titles from %s.;%s a hérité de tous les titres de %s.;%s hat alle Titel von %s geerbt.;%s ha heredado todos los títulos de %s.;%s ha ereditato tutti i titoli da %s.;;;;;;X
+CHARINHERITREALM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARINHERITREALM_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARINHERITPLAYER_SETUP;When a character inherit;Quand un personnage hérite;Wenn ein Charakter erbt;Cuando un personaje herede;Quando un personaggio eredita;;;;;;X
+CHARINHERITPLAYER_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARINHERITPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITPLAYER_2;has inherited;a hérité de;von;ha heredado de;ha ereditato;;;;;;X
+CHARINHERITPLAYER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITPLAYER_4;The inheritance consisted of:;L'héritage consiste en :;geerbt hat. Die Erbschaft besteht aus:;La herencia consiste en:;L'eredità consiste in:;;;;;;X
+CHARINHERITPLAYER_5;%s;%s;%s;%s;%s;;;;;;X
+CHARINHERITPLAYER_6;;;;;;;;;;;X
+CHARINHERITPLAYER_LOG;%s has inherited %s, the inheritance consisted of: %s;%s a hérité %s, l'héritage consiste en : %s;%s hat %s beerbt. Die Erbschaft besteht aus: %s;%s ha heredado de %s, la herencia consiste en: %s;%s ha ereditato %s, l'eredità consiste in: %s;;;;;;X
+CHARINHERITPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARINHERITPLAYER_BTN2;;;;;;;;;;;X
+MSG_TITLES;the titles;les titres;Die Titel;los títulos;i titoli;;;;;;X
+MSG_CLAIMS;claims on the titles;revendications sur les titres;Ansprüche auf die Titel;reivindicaciones sobre los títulos;rivendicazioni sui titoli;;;;;;X
+MSG_WARS;wars with;guerres contre;Krieg gegen;guerras con;guerre con;;;;;;X
+MSG_AND;and;et;und;y;e;;;;;;X
+##;;;;;;;;;;;X
+CHARPREGNANTOTHER_SETUP;When a character in another realm or his spouse learns they will have a child;Quand un personnage dans un autre royaume ou son épouse apprend qu'ils auront un enfant;Wenn ein Charakter oder dessen Gattin aus einem anderen Reich erfahren, dass sie ein Kind bekommen;Cuando un personaje de otro reino o su cónyuge sepa que va a tener un hijo;Quando un personaggio in un altro reame o il suo coniuge apprende che avrà un figlio;;;;;;X
+CHARPREGNANTOTHER_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARPREGNANTOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTOTHER_2;and;et;und;y;e;;;;;;X
+CHARPREGNANTOTHER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTOTHER_4;are expecting a child;attendent un enfant;ein Kind erwarten.;esperan un hijo;sono in attesa di un figlio;;;;;;X
+CHARPREGNANTOTHER_5;;;;;;;;;;;X
+CHARPREGNANTOTHER_6;;;;;;;;;;;X
+CHARPREGNANTOTHER_LOG;%s and %s are expecting a child;%s et %s attendent un enfant;%s und %s erwarten ein Kind.;%s y %s esperan un hijo;%s e %s sono in attesa di un figlio;;;;;;X
+CHARPREGNANTOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARPREGNANTOTHER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARPREGNANTREALM_SETUP;When a character in your realm or his spouse learns they will have a child;Quand un personnage dans votre royaume ou son épouse apprend qu'ils auront un enfant;Wenn ein Charakter oder dessen Gattin aus Ihrem Reich erfahren, dass sie ein Kind bekommen;Cuando un personaje de tu reino o su cónyuge sepa que va a tener un hijo;Quando un personaggio del tuo reame o il suo coniuge apprende che avrà un figlio;;;;;;X
+CHARPREGNANTREALM_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARPREGNANTREALM_1;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTREALM_2;and;et;und;y;e;;;;;;X
+CHARPREGNANTREALM_3;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTREALM_4;are expecting a child;attendent un enfant;ein Kind erwarten.;esperan un hijo;sono in attesa di un figlio;;;;;;X
+CHARPREGNANTREALM_5;;;;;;;;;;;X
+CHARPREGNANTREALM_6;;;;;;;;;;;X
+CHARPREGNANTREALM_LOG;%s and %s are expecting a child;%s et %s attendent un enfant;%s und %s erwarten ein Kind.;%s y %s esperan un hijo;%s e %s sono in attesa di un figlio;;;;;;X
+CHARPREGNANTREALM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARPREGNANTREALM_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARPREGNANTPLAYER_SETUP;When the ruler of your country or his spouse learns they will have a child;Quand le souverain de votre pays, ou son épouse, apprend qu'ils auront un enfant;Wenn der Herrscher Ihres Landes oder dessen Gattin erfahren, dass sie ein Kind bekommen;Cuando el gobernante de tu país o su cónyuge sepa que va a tener un hijo;Quando il governante della tua nazione o il suo coniuge apprende che avrà un figlio;;;;;;X
+CHARPREGNANTPLAYER_HEADER;You have been blessed%s;Vous avez été béni%s;Ihr wurdet gesegnet,%s;Has recibido una bendición%s;Sei stato benedetto%s;;;;;;X
+CHARPREGNANTPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTPLAYER_2;and;et;und ;y;e;;;;;;X
+CHARPREGNANTPLAYER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARPREGNANTPLAYER_4;are expecting a child;attendent un enfant;erwarten ein Kind.;esperan un hijo;sono in attesa di un figlio;;;;;;X
+CHARPREGNANTPLAYER_5;;;;;;;;;;;X
+CHARPREGNANTPLAYER_6;;;;;;;;;;;X
+CHARPREGNANTPLAYER_LOG;%s and %s are expecting a child;%s et %s attendent un enfant;%s und %s erwarten ein Kind.;%s y %s esperan un hijo;%s e %s sono in attesa di un figlio;;;;;;X
+CHARPREGNANTPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARPREGNANTPLAYER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARBIRTHOTHER_SETUP;When a character is born in another realm;Quand un personnage est né dans un autre royaume;Wenn ein Charakter in einem anderen Reich geboren wird;Cuando nazca un personaje en otro reino;Quando nasce un personaggio in un altro reame;;;;;;X
+CHARBIRTHOTHER_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARBIRTHOTHER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHOTHER_2;and;et;und;y;e;;;;;;X
+CHARBIRTHOTHER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHOTHER_4;had a %s;ont eu leur %s;ein %s bekommen haben;han tenido a su %s;hanno avuto un %s;;;;;;X
+CHARBIRTHOTHER_5;%s will be named %s;%s s'appellera %s;%s wird den Namen %s tragen. ;%s se llamará %s;%s si chiamerà %s;;;;;;X
+CHARBIRTHOTHER_6;;;;;;;;;;;X
+CHARBIRTHOTHER_LOG;%s and %s had a %s, %s will be named %s;%s et %s ont donné naissance à leur %s. %s s'appellera %s;%s und %s haben ein %s bekommen. %s wird %s genannt werden.;%s y %s han tenido a su %s. %s se llamará %s;%s e %s hanno avuto un %s, %s si chiamerà %s;;;;;;X
+CHARBIRTHOTHER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARBIRTHOTHER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARBIRTHREALM_SETUP;When a character is born in your realm;Quand un personnage est né dans votre royaume;Wenn ein Charakter in Ihrem Reich geboren wird;Cuando nazca un personaje en tu reino;Quando nasce un personaggio nel tuo reame;;;;;;X
+CHARBIRTHREALM_HEADER;News has reached us that%s;Nous venons d'apprendre que%s;Wir haben Kunde erhalten, dass%s;Nos ha llegado la noticia de que%s;Ci è giunta la notizia che %s;;;;;;X
+CHARBIRTHREALM_1;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHREALM_2;and;et;und;y;e;;;;;;X
+CHARBIRTHREALM_3;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHREALM_4;had a %s;ont eu leur %s;ein %s bekommen haben;han tenido a su %s;ha avuto un %s;;;;;;X
+CHARBIRTHREALM_5;%s will be named %s;%s s'appellera %s;%s wird den Namen %s tragen.;%s se llamará %s;%s si chiamerà %s;;;;;;X
+CHARBIRTHREALM_6;;;;;;;;;;;X
+CHARBIRTHREALM_LOG;%s and %s had a %s, %s will be named %s;%s et %s ont donné naissance à leur %s. %s s'appellera %s;%s und %s haben ein %s bekommen. %s wird %s genannt werden.;%s y %s han tenido a su %s. %s se llamará %s;%s e %s hanno avuto un %s, %s si chiamerà %s;;;;;;X
+CHARBIRTHREALM_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARBIRTHREALM_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+CHARBIRTHPLAYER_SETUP;When the ruler of your country or his spouse have a child;Quand le souverain de votre pays ou son épouse ont eu un enfant;Wenn der Herrscher Ihres Landes oder seine Gattin ein Kind bekommen haben;Cuando el gobernante de tu país o su cónyuge tenga un hijo;Quando il governante della tua nazione o il coniuge ha un figlio;;;;;;X
+CHARBIRTHPLAYER_HEADER;Congratulations!%s;Félicitations !%s;Gratulation!%s;¡Felicidades!%s;Congratulazioni!%s;;;;;;X
+CHARBIRTHPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHPLAYER_2;and;et;und;y;e;;;;;;X
+CHARBIRTHPLAYER_3;%s;%s;%s;%s;%s;;;;;;X
+CHARBIRTHPLAYER_4;had a %s;ont eu un %s;haben ein %s bekommen;han tenido a su %s;hanno avuto un %s;;;;;;X
+CHARBIRTHPLAYER_5;%s will be named %s;%s s'appellera %s;%s wird den Namen %s tragen.;%s se llamará %s;%s si chiamerà %s;;;;;;X
+CHARBIRTHPLAYER_6;;;;;;;;;;;X
+CHARBIRTHPLAYER_LOG;%s and %s had a %s, %s will be named %s;%s et %s ont donné naissance à leur %s. %s s'appellera %s;%s und %s haben ein %s bekommen. %s wird %s genannt werden.;%s y %s han tenido a su %s. %s se llamará %s;%s e %s hanno avuto un %s, %s si chiamerà %s;;;;;;X
+CHARBIRTHPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHARBIRTHPLAYER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_SETUP;When you complete a provincial improvement;Quand vous réalisez une amélioration provinciale;Wenn Sie eine Provinzverbesserung fertiggestellt haben;Cuando termines una mejora provincial;Quando completi una miglioria provinciale;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_HEADER;Good news!%s;Bonnes nouvelles !%s;Gute Neuigkeiten!%s;¡Buenas noticias!%s;Buone notizie!%s;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_1;%s;%s;%s;%s;%s;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_2;was completed in;a été réalisé(e). Lieux :;wurde in;se ha terminado en;è stato completato a;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_3;%s;%s;%s;%s;%s;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_4;;;fertiggestellt!;;;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_5;;;;;;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_6;;;;;;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_LOG;%s was completed in %s;%s a été réalisé(e). Lieux : %s;%s wurde in %s fertiggestellt.;%s se ha terminado en %s;%s è stato completato a %s;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ECOPROVINCEIMPROVEMENTFINISHED_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+REQUESTSENT_SETUP;When you send a request to another ruler;Quand vous envoyez une requête à un autre souverain;Wenn Sie eine Anfrage an einen anderen Herrscher richten;Cuando envíes una petición a otro gobernante;Quando invii una richiesta a un altro governante;;;;;;X
+REQUESTSENT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REQUESTSENT_1;You have sent a request to;Vous avez envoyé une requête à;Sie haben eine Anfrage an;Has enviado una petición a;Hai inviato una richiesta a;;;;;;X
+REQUESTSENT_2;%s;%s;%s;%s;%s;;;;;;X
+REQUESTSENT_3;You will have an answer before;Vous aurez une réponse avant;gerichtet. Sie werden noch vor dem;Tendrás una respuesta antes de;Riceverai una risposta entro;;;;;;X
+REQUESTSENT_4;%s.;%s.;%s.;%s.;%s.;;;;;;X
+REQUESTSENT_5; ; ;eine Antwort erhalten!; ; ;;;;;;X
+REQUESTSENT_6;;;;;;;;;;;X
+REQUESTSENT_LOG;%s will answer your request before %s.;%s répondra à votre requête avant %s.;%s wird Ihre Anfrage noch vor dem %s beantworten.;%s responderá a tu petición antes de %s.;%s risponderà alla tua richiesta entro %s.;;;;;;X
+REQUESTSENT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REQUESTSENT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_SETUP;When a vassalization offer regarding you is accepted;Quand une offre de vassalisation vous concernant est acceptée;Wenn Ihr Angebot zur Vasallisierung angenommen wurde;Cuando se acepte una oferta de pacto de vasallaje que te afecte;Quando viene accettata un'offerta di vassallaggio che ti riguarda;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_2;has accepted a vassalization offer from;a accepté une offre de vassalisation de;hat ein Angebot zur Vasallisierung von;ha aceptado una oferta de pacto de vasallaje de;ha accettato un'offerta di vassallaggio da;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_4;;;angenommen!;;;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_5;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_6;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_LOG;%s has accepted the vassalization offer from %s;%s a accepté l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s angenommen.;%s ha aceptado la oferta de pacto de vasallaje de %s;%s ha accettato l'offerta di vassallaggio da %s;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYEROFFERVASSALIZATIONACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_SETUP;When a vassalization offer inside your realm is accepted;Quand une offre de vassalisation est acceptée dans votre royaume;Wenn ein Angebot zur Vasallisierung innerhalb Ihres Reiches angenommen wurde;Cuando se acepte una oferta de pacto de vasallaje dentro de tu reino;Quando viene accettata un'offerta di vassallaggio nel tuo reame;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_2;has accepted a vassalization offer from;a accepté une offre de vassalisation de;hat das Angebot zur Vasallisierung von;ha aceptado una oferta de pacto de vasallaje de;ha accettato un'offerta di vassallaggio da;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_4;;;angenommen!;;;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_5;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_6;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_LOG;%s has accepted the vassalization offer from %s;%s a accepté l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s angenommen.;%s ha aceptado la oferta de pacto de vasallaje de %s;%s ha accettato l'offerta di vassallaggio da %s;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMOFFERVASSALIZATIONACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_SETUP;When a vassalization offer outside your realm is accepted;Quand une offre de vassalisation est acceptée hors de votre royaume;Wenn ein Angebot zur Vasallisierung außerhalb Ihres Reiches angenommen wurde;Cuando se acepte una oferta de pacto de vasallaje fuera de tu reino;Quando viene accettata un'offerta di vassallaggio fuori del tuo reame;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_2;has accepted a vassalization offer from;a accepté une offre de vassalisation de;hat das Angebot zur Vasallisierung von;ha aceptado una oferta de pacto de vasallaje de;ha accettato un'offerta di vassallaggio da;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_4;;;angenommen!;;;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_5;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_6;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_LOG;%s has accepted the vassalization offer from %s;%s a accepté l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s angenommen.;%s ha aceptado la oferta de pacto de vasallaje de %s;%s ha accettato l'offerta di vassallaggio da %s;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHEROFFERVASSALIZATIONACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_SETUP;When a vassalization offer regarding you is declined;Quand une offre de vassalisation vous concernant est refusée;Wenn Ihr Angebot zur Vasallisierung abgelehnt wurde;Cuando se rechace una oferta de pacto de vasallaje que te afecte;Quando viene rifiutata un'offerta di vassallaggio che ti riguarda;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_2;has declined a vassalization offer from;a refusé une offre de vassalisation de;hat das Angebot zur Vasallisierung von;ha rechazado una oferta de pacto de vasallaje de;ha rifiutato un'offerta di vassallaggio da;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_4;;;abgelehnt!;;;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_5;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_6;;;;;;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_LOG;%s has declined the vassalization offer from %s;%s a refusé l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s abgelehnt.;%s ha rechazado la oferta de pacto de vasallaje de %s;%s ha rifiutato l'offerta di vassallaggio da %s;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYEROFFERVASSALIZATIONDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_SETUP;When a vassalization offer inside your realm is declined;Quand une offre de vassalisation est refusée dans votre royaume;Wenn ein Angebot zur Vasallisierung innerhalb Ihres Reiches abgelehnt wurde;Cuando se rechace una oferta de pacto de vasallaje dentro de tu reino;Quando viene rifiutata un'offerta di vassallaggio nel tuo reame;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_2;has declined a vassalization offer from;a refusé une offre de vassalisation de;hat das Angebot zur Vasallisierung von;ha rechazado una oferta de pacto de vasallaje de;ha rifiutato un'offerta di vassallaggio da;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_4;;;abgelehnt!;;;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_5;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_6;;;;;;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_LOG;%s has declined the vassalization offer from %s;%s a refusé l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s abgelehnt.;%s ha rechazado la oferta de pacto de vasallaje de %s;%s ha rifiutato l'offerta di vassallaggio da %s;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMOFFERVASSALIZATIONDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_SETUP;When a vassalization offer outside your realm is declined;Quand une offre de vassalisation est refusée hors de votre royaume;Wenn ein Angebot zur Vasallisierung außerhalb Ihres Reiches abgelehnt wurde;Cuando se rechace una oferta de pacto de vasallaje fuera de tu reino;Quando viene rifiutata un'offerta di vassallaggio fuori del tuo reame;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_2;has declined a vassalization offer from;a refusé une offre de vassalisation de;hat das Angebot zur Vasallisierung von;ha rechazado una oferta de pacto de vasallaje de;ha rifiutato un'offerta di vassallaggio da;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_4;;;abgelehnt!;;;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_5;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_6;;;;;;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_LOG;%s has declined the vassalization offer from %s;%s a refusé l'offre de vassalisation de %s;%s hat das Angebot zur Vasallisierung von %s abgelehnt.;%s ha rechazado la oferta de pacto de vasallaje de %s;%s ha rifiutato l'offerta di vassallaggio da %s;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHEROFFERVASSALIZATIONDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OFFERVASSALIZATION_SETUP;When someone asks us to become their vassals.;Quand quelqu'un nous demande de devenir son vassal.;Wenn uns jemand anbietet, unser Lehnsherr zu werden;Cuando alguien nos pida que nos convirtamos en sus vasallos.;Quando qualcuno ci chiede di diventare suoi vassalli.;;;;;;X
+OFFERVASSALIZATION_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X
+OFFERVASSALIZATION_1;%s;%s;%s;%s;%s;;;;;;X
+OFFERVASSALIZATION_2;asks us to become %s vassal.;nous demande de devenir vassal de %s.;bietet uns an, das wir Vasall von %s werden.;nos pide que nos convirtamos en vasallo de %s.;ci chiede di diventare %s vassallo.;;;;;;X
+OFFERVASSALIZATION_3;What is your response?;Quelle est votre réponse ?;Wie lautet Ihre Antwort?;¿Cuál es tu respuesta?;Qual è la tua risposta?;;;;;;X
+OFFERVASSALIZATION_4;(You must respond by %s or the offer will be automatically declined);(Vous devez répondre avant le %s ou l'offre sera automatiquement refusée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se rechazará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente declinata);;;;;;X
+OFFERVASSALIZATION_5;;;;;;;;;;;X
+OFFERVASSALIZATION_6;;;;;;;;;;;X
+OFFERVASSALIZATION_LOG;;;;;;;;;;;X
+OFFERVASSALIZATION_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+OFFERVASSALIZATION_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+PLEDGEALLEGIENCE_SETUP;When someone is attempting to become our vassal.;Quand quelqu'un tente de devenir notre vassal.;Wenn jemand den Versuch unternimmt, unser Vasall zu werden;Cuando alguien intente convertirse en nuestro vasallo.;Quando qualcuno sta tentando di diventare nostro vassallo.;;;;;;X
+PLEDGEALLEGIENCE_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X
+PLEDGEALLEGIENCE_1;%s;%s;%s;%s;%s;;;;;;X
+PLEDGEALLEGIENCE_2;expresses his desire to become our vassal.;exprime son désire de devenir notre vassal.;verleiht seinem Wunsch Ausdruck, unser Vasall zu werden.;manifiesta su deseo de convertirse en nuestro vasallo.;esprime il desiderio di diventare nostro vassallo.;;;;;;X
+PLEDGEALLEGIENCE_3;What is your response?;Quelle est votre réponse ?;Wie lautet ihre Antwort?;¿Cuál es tu respuesta?;Qual è la tua risposta?;;;;;;X
+PLEDGEALLEGIENCE_4;(You must respond by %s or the offer will be automatically declined);(Vous devez répondre avant le %s ou l'offre sera automatiquement refusée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se rechazará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente declinata);;;;;;X
+PLEDGEALLEGIENCE_5;;;;;;;;;;;X
+PLEDGEALLEGIENCE_6;;;;;;;;;;;X
+PLEDGEALLEGIENCE_LOG;;;;;;;;;;;X
+PLEDGEALLEGIENCE_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+PLEDGEALLEGIENCE_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_SETUP;When an offer to become a vassal regarding you is accepted;Quand une offre de devenir vassal vous concernant est acceptée;Wenn Sie zustimmen Vasall zu werden;Cuando una oferta para convertirse en vasallo que te afecte sea aceptada;Quando viene accettata un offerta di vassallaggio che ti riguarda;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_2;has agreed to become the liege for;a accepté de devenir le suzerain de;hat akzeptiert, Lehnsherr von;ha aceptado convertirse en el señor feudal de;ha accettato di diventare il signore di;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_4;;;zu werden!;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_5;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_6;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_LOG;%s has agreed to become liege for %s;%s a accepté de devenir le suzerain de %s;%s hat akzeptiert,  Lehnsherr von %s zu werden.;%s ha aceptado convertirse en el señor feudal de %s;%s ha accettato di diventare il signore di %s;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYERPLEDGEALLEGIENCEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_SETUP;When an offer to become a vassal inside your realm is accepted;Quand une offre de devenir vassal est acceptée dans votre royaume;Wenn einer Ihrer Vasallen einen anderen Herrscher zum Vasallen wählt;Cuando una oferta para convertirse en vasallo dentro de tu reino sea aceptada;Quando viene accettata un'offerta di diventare un vassallo nel tuo reame;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_2;has agreed to become the liege for;a accepté de devenir le suzerain de;hat akzeptiert, Lehnsherr von;ha aceptado convertirse en el señor feudal de;ha accettato di diventare il signore di;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_4;;;zu werden!;;;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_5;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_6;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_LOG;%s has agreed to become liege for %s;%s a accepté de devenir le suzerain de %s;%s hat akzeptiert,  Lehnsherr von %s zu werden.;%s ha aceptado convertirse en el señor feudal de %s;%s ha accettato di diventare il signore di %s;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMPLEDGEALLEGIENCEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_SETUP;When an offer to become a vassal outside your realm is accepted;Quand une offre de devenir vassal est acceptée hors de votre royaume;Wenn ein Angebot zur Vasallisierung außerhalb Ihres Reiches angenommen wurde;Cuando una oferta para convertirse en vasallo fuera de tu reino sea aceptada;Quando viene accettata un'offerta di diventare un vassallo fuori del tuo reame;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_2;has agreed to become the liege for;a accepté de devenir le suzerain de;hat akzeptiert, Lehnsherr von;ha aceptado convertirse en el señor feudal de;ha accettato di diventare il signore di;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_4;;;zu werden!;;;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_5;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_6;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_LOG;%s has agreed to become liege for %s;%s a accepté de devenir le suzerain de %s;%s hat akzeptiert,  Lehnsherr von %s zu werden.;%s ha aceptado convertirse en el señor feudal de %s;%s ha accettato di diventare il signore di %s;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHERPLEDGEALLEGIENCEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_SETUP;When an offer to become a vassal regarding you is declined;Quand une offre de devenir vassal vous concernant est refusée;Wenn ein Sie betreffendes Angebot, Vasall zu werden, abgelehnt wurde;Cuando una oferta para convertirse en vasallo que te afecte sea rechazada;Quando viene rifiutata un offerta di vassallaggio che ti riguarda;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_2;has declined to become the liege for;a refusé de devenir le suzerain de;hat abgelehnt, Lehnsherr von;ha rechazado convertirse en el señor feudal de;ha rifiutato di diventare il signore di;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_4;;;zu werden!;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_5;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_6;;;;;;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_LOG;%s has declined to become liege for %s;%s a refusé de devenir le suzerain de %s;%s hat abgelehnt,  Lehnsherr von %s zu werden.;%s ha rechazado convertirse en el señor feudal de %s;%s ha rifiutato di diventare il signore di %s;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYERPLEDGEALLEGIENCEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_SETUP;When an offer to become a vassal inside your realm is declined;Quand une offre de devenir vassal est refusée dans votre royaume;Wenn ein Angebot zur Vasallisierung innerhalb Ihres Reiches abgelehnt wurde;Cuando una oferta para convertirse en vasallo dentro de tu reino sea rechazada;Quando viene declinata un'offerta di diventare un vassallo nel tuo reame;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_2;has declined to become the liege for;a refusé de devenir le suzerain de;hat abgelehnt, Lehnsherr von;ha rechazado convertirse en el señor feudal de;ha rifiutato di diventare il signore di;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_4;;;zu werden!;;;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_5;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_6;;;;;;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_LOG;%s has declined to become liege for %s;%s a refusé de devenir le suzerain de %s;%s hat abgelehnt,  Lehnsherr von %s zu werden.;%s ha rechazado convertirse en el señor feudal de %s;%s ha rifiutato di diventare il signore di %s;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMPLEDGEALLEGIENCEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_SETUP;When an offer to become a vassal outside your realm is declined;Quand une offre de devenir un vassal est refusée hors de votre royaume;Wenn ein Angebot zur Vasallisierung außerhalb Ihres Reiches abgelehnt wurde;Cuando una oferta para convertirse en vasallo fuera de tu reino sea rechazada;Quando viene declinata un'offerta di diventare un vassallo fuori del tuo reame;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_2;has declined to become the liege for;a refusé de devenir le suzerain de;hat abgelehnt, Lehnsherr von;ha rechazado convertirse en el señor feudal de;ha rifiutato di diventare il signore di;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_4;;;zu werden!;;;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_5;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_6;;;;;;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_LOG;%s has declined to become liege for %s;%s a refusé de devenir le suzerain de %s;%s hat abgelehnt,  Lehnsherr von %s zu werden.;%s ha rechazado convertirse en el señor feudal de %s;%s ha rifiutato di diventare il signore di %s;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHERPLEDGEALLEGIENCEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OFFERMARRIGE_SETUP;When we get a marriage offer from someone;Quand nous recevons une proposition de mariage;Wenn wir von jemandem ein Heiratsangebot erhalten;Cuando alguien nos haga una oferta de matrimonio;Quando riceviamo un'offerta di matrimonio da qualcuno;;;;;;X
+OFFERMARRIGE_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X
+OFFERMARRIGE_1;%s;%s;%s;%s;%s;;;;;;X
+OFFERMARRIGE_2;proposes a marriage between;propose un mariage entre;bietet uns eine Heirat an und zwar zwischen;propone un matrimonio entre;propone un matrimonio tra;;;;;;X
+OFFERMARRIGE_3;%s;%s;%s;%s;%s;;;;;;X
+OFFERMARRIGE_4;and;et;und;y;e;;;;;;X
+OFFERMARRIGE_5;%s;%s;%s;%s;%s;;;;;;X
+OFFERMARRIGE_6;(You must respond by %s or the offer will be automatically declined);(Vous devez répondre avant le %s ou l'offre sera automatiquement refusée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se rechazará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente declinata);;;;;;X
+OFFERMARRIGE_LOG;;;;;;;;;;;X
+OFFERMARRIGE_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+OFFERMARRIGE_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_SETUP;When a marriage proposal regarding you or a courtmember of yours is declined;Quand une proposition de mariage vous concernant ou concernant un membre de votre cour est refusée;Wenn ein Angebot zur Heirat, das Sie oder ein Mitglied Ihres Hofes betrifft, abgelehnt wurde;Cuando una propuesta de matrimonio que te afecte a ti o a uno de tus cortesanos sea rechazada;Quando viene declinata una proposta di matrimonio che riguarda te o un membro della tua corte;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_2;has declined your marriage proposal between;a refusé la proposition de mariage entre;hat Ihr Angebot einer Heirat zwischen;ha rechazado tu propuesta de matrimonio entre;ha rifiutato la tua proposta di matrimonio tra;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_4;and;et;und;y;e;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_5;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_6;;;abgelehnt!;;;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_LOG;%s has declined a marriage proposal between %s and %s;%s a refusé une proposition de mariage entre %s et %s;%s hat ein Angebot einer Heirat zwischen %s und %s abgelehnt.;%s ha rechazado una propuesta de matrimonio entre %s y %s;%s ha rifiutato una proposta di matrimonio tra %s e %s;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYEROFFERMARRIGEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMOFFERMARRIGEDECLINE_SETUP;When a marriage proposal regarding a character in your realm is declined;Quand une proposition de mariage concernant un personnage de votre royaume est refusée;Wenn ein Heiratsangebot, das einen Charakter innerhalb Ihres Reich betrifft, abgelehnt wurde;Cuando una propuesta de matrimonio que afecte a un personaje de tu reino sea rechazada;Quando viene declinata una proposta di matrimonio che riguarda un personaggio del tuo reame;;;;;;X
+REALMOFFERMARRIGEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMOFFERMARRIGEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEDECLINE_2;has declined a marriage proposal between;a refusé la proposition de mariage entre;hat das Angebot zur Heirat zwischen;ha rechazado una propuesta de matrimonio entre;ha rifiutato una proposta di matrimonio tra;;;;;;X
+REALMOFFERMARRIGEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEDECLINE_4;and;et;und;y;e;;;;;;X
+REALMOFFERMARRIGEDECLINE_5;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEDECLINE_6;;;abgelehnt!;;;;;;;;X
+REALMOFFERMARRIGEDECLINE_LOG;%s has declined a marriage proposal between %s and %s;%s a refusé une proposition de mariage entre %s et %s;%s hat ein Angebot zur Heirat zwischen %s und %s abgelehnt.;%s ha rechazado una propuesta de matrimonio entre %s y %s;%s ha rifiutato una proposta di matrimonio tra %s e %s;;;;;;X
+REALMOFFERMARRIGEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMOFFERMARRIGEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHEROFFERMARRIGEDECLINE_SETUP;When a marriage proposal regarding a character outside your realm is declined;Quand une proposition de mariage concernant un personnage en dehors de votre royaume est refusée;Wenn ein Heiratsangebot, das einen Charakter außerhalb Ihres Reich betrifft, abgelehnt wurde;Cuando una propuesta de matrimonio que afecte a un personaje externo a tu reino sea rechazada;Quando viene declinata una proposta di matrimonio che riguarda un personaggio fuori del tuo reame;;;;;;X
+OTHEROFFERMARRIGEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHEROFFERMARRIGEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEDECLINE_2;has declined a marriage proposal between;a refusé une proposition de mariage entre;hat das Angebot zur Heirat zwischen;ha rechazado una propuesta de matrimonio entre;ha rifiutato una proposta di matrimonio tra;;;;;;X
+OTHEROFFERMARRIGEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEDECLINE_4;and;et;und;y;e;;;;;;X
+OTHEROFFERMARRIGEDECLINE_5;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEDECLINE_6;;;abgelehnt!;;;;;;;;X
+OTHEROFFERMARRIGEDECLINE_LOG;%s has declined a marriage proposal between %s and %s;%s a refusé une proposition de mariage entre %s et %s;%s hat ein Angebot zur Heirat zwischen %s und %s abgelehnt.;%s ha rechazado una propuesta de matrimonio entre %s y %s;%s ha rifiutato una proposta di matrimonio tra %s e %s;;;;;;X
+OTHEROFFERMARRIGEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHEROFFERMARRIGEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_SETUP;When a marriage proposal regarding you or a courtmember of yours is accepted;Quand une proposition de mariage vous concernant ou concernant un membre de votre cour est acceptée;Wenn ein Angebot zur Heirat, das Sie oder ein Mitglied Ihres Hofes betrifft, angenommen wurde;Cuando una propuesta de matrimonio que te afecte a ti o a uno de tus cortesanos sea aceptada;Quando viene accettata una proposta di matrimonio che riguarda te o un membro della tua corte;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_2;has accepted your marriage proposal between;a accepté votre proposition de mariage entre;hat Ihr Angebot einer Heirat zwischen;ha aceptado tu propuesta de matrimonio entre;ha accettato la tua proposta di matrimonio tra;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_4;and;et;und;y;e;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_5;%s;%s;%s;%s;%s;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_6;;;angenommen!;;;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_LOG;%s has accepted a marriage proposal between %s and %s;%s a accepté une proposition de mariage entre %s et %s;%s hat ein Angebot zur Heirat zwischen %s und %s angenommen.;%s ha aceptado una propuesta de matrimonio entre %s y %s;%s ha accettato una proposta di matrimonio tra %s e %s;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+PLAYEROFFERMARRIGEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REALMOFFERMARRIGEACCEPT_SETUP;When a marriage proposal regarding a character in your realm is accepted;Quand une proposition de mariage concernant un personnage de votre royaume est acceptée;Wenn ein Angebot zur Heirat, das einen Charakter in Ihrem Reich betrifft, angenommen wurde;Cuando una propuesta de matrimonio que afecte a un personaje de tu reino sea aceptada;Quando viene accettata una proposta di matrimonio che riguarda un personaggio del tuo reame;;;;;;X
+REALMOFFERMARRIGEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REALMOFFERMARRIGEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEACCEPT_2;has accepted a marriage proposal between;a accepté une proposition de mariage entre;hat das Angebot zur Heirat zwischen;ha aceptado una propuesta de matrimonio entre;ha accettato una proposta di matrimonio tra;;;;;;X
+REALMOFFERMARRIGEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEACCEPT_4;and;et;und;y;e;;;;;;X
+REALMOFFERMARRIGEACCEPT_5;%s;%s;%s;%s;%s;;;;;;X
+REALMOFFERMARRIGEACCEPT_6;;;angenommen!;;;;;;;;X
+REALMOFFERMARRIGEACCEPT_LOG;%s has accepted a marriage proposal between %s and %s;%s a accepté une proposition de mariage entre %s et %s;%s hat ein Angebot zur Heirat zwischen %s und %s angenommen.;%s ha aceptado una propuesta de matrimonio entre %s y %s;%s ha accettato una proposta di matrimonio tra %s e %s;;;;;;X
+REALMOFFERMARRIGEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REALMOFFERMARRIGEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+OTHEROFFERMARRIGEACCEPT_SETUP;When a marriage proposal regarding a character outside your realm is accepted;Quand une proposition de mariage concernant un personnage en dehors de votre royaume est acceptée;Wenn ein Angebot zur Heirat, das einen Charakter außerhalb Ihres Reich betrifft, angenommen wurde;Cuando una propuesta de matrimonio que afecte a un personaje externo a tu reino sea aceptada;Quando viene accettata una proposta di matrimonio che riguarda un personaggio fuori del tuo reame;;;;;;X
+OTHEROFFERMARRIGEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+OTHEROFFERMARRIGEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEACCEPT_2;has accepted a marriage proposal between;a accepté une proposition de mariage entre;hat das Angebot zur Heirat zwischen;ha aceptado una propuesta de matrimonio entre;ha accettato una proposta di matrimonio tra;;;;;;X
+OTHEROFFERMARRIGEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEACCEPT_4;and;et;und;y;e;;;;;;X
+OTHEROFFERMARRIGEACCEPT_5;%s;%s;%s;%s;%s;;;;;;X
+OTHEROFFERMARRIGEACCEPT_6;;;angenommen!;;;;;;;;X
+OTHEROFFERMARRIGEACCEPT_LOG;%s has accepted a marriage proposal between %s and %s;%s a accepté une proposition de mariage entre %s et %s;%s hat ein Angebot zur Heirat zwischen %s und %s angenommen.;%s ha aceptado una propuesta de matrimonio entre %s y %s;%s ha accettato una proposta di matrimonio tra %s e %s;;;;;;X
+OTHEROFFERMARRIGEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OTHEROFFERMARRIGEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;x
+SUE_FOR_PEACE_SETUP;When someone offers you peace.;Quand quelqu'un vous propose la paix.;Wenn Ihnen jemand ein Friedensangebot macht;Cuando alguien te ofrezca la paz.;Quando qualcuno ti fa un'offerta di pace.;;;;;;X
+SUE_FOR_PEACE_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X
+SUE_FOR_PEACE_1;%s;%s;%s;%s;%s;;;;;;X
+SUE_FOR_PEACE_2;offers peace;propose la paix;macht ein Friedensangebot;ofrece la paz;offre la pace;;;;;;X
+SUE_FOR_PEACE_3; ; ; ; ; ;;;;;;X
+SUE_FOR_PEACE_4;;;;;;;;;;;X
+SUE_FOR_PEACE_5;;;;;;;;;;;X
+SUE_FOR_PEACE_6;(You must respond by %s or the offer will be automatically declined);(Vous devez répondre avant le %s ou l'offre sera automatiquement refusée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se rechazará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente declinata);;;;;;X
+SUE_FOR_PEACE_LOG;;;;;;;;;;;X
+SUE_FOR_PEACE_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+SUE_FOR_PEACE_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+SUEFORPEACEDECLINE_SETUP;When a peace proposal is declined;Quand une proposition de paix est refusée;Wenn ein Friedensangebot abgelehnt wurde;Cuando una propuesta de paz sea rechazada;Quando viene rifiutata un'offerta di pace;;;;;;X
+SUEFORPEACEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+SUEFORPEACEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+SUEFORPEACEDECLINE_2;has declined your peace proposal;a refusé votre proposition de paix;hat Ihr Friedensangebot abgelehnt;ha rechazado tu propuesta de paz;ha rifiutato la tua proposta di pace;;;;;;X
+SUEFORPEACEDECLINE_3;;;;;;;;;;;X
+SUEFORPEACEDECLINE_4;;;;;;;;;;;X
+SUEFORPEACEDECLINE_5;;;;;;;;;;;X
+SUEFORPEACEDECLINE_6;;;;;;;;;;;X
+SUEFORPEACEDECLINE_LOG;%s has declined your peace proposal.;%s a refusé votre proposition de paix.;%s hat Ihr Friedensangebot abgelehnt.;%s ha rechazado tu propuesta de paz.;%s ha rifiutato la tua proposta di pace.;;;;;;X
+SUEFORPEACEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+SUEFORPEACEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+SUEFORPEACEACCEPT_SETUP;When a peace proposal is accepted;Quand une proposition de paix est acceptée;Wenn ein Friedensangebot angenommen wurde;Cuando una propuesta de paz sea aceptada;Quando viene accettata un'offerta di pace;;;;;;X
+SUEFORPEACEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+SUEFORPEACEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+SUEFORPEACEACCEPT_2;has accepted your peace proposal;a accepté votre proposition de paix;hat Ihr Friedensangebot angenommen;ha aceptado tu propuesta de paz;ha accettato la tua proposta di pace;;;;;;X
+SUEFORPEACEACCEPT_3;;;;;;;;;;;X
+SUEFORPEACEACCEPT_4;;;;;;;;;;;X
+SUEFORPEACEACCEPT_5;IMPORTANT WARNING!;;;;;;;;;;X
+SUEFORPEACEACCEPT_6;You MUST save and reload if you now hold a title that is higher than you previously held!;;;;;;;;;;X
+SUEFORPEACEACCEPT_LOG;%s has accepted your peace proposal.;%s a accepté votre proposition de paix.;%s hat Ihr Friedensangebot angenommen.;%s ha aceptado tu propuesta de paz.;%s ha accettato la tua proposta di pace.;;;;;;X
+SUEFORPEACEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+SUEFORPEACEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+DECLAREWAR_SETUP;When you declare war;Quand vous déclarez la guerre;Wenn Sie jemanden den Krieg erklären;Cuando declares la guerra;Quando dichiari guerra;;;;;;X
+DECLAREWAR_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+DECLAREWAR_1;We have let;Nous avons fait savoir à;Wir haben;¡Hemos comunicado a;Abbiamo fatto sapere a;;;;;;X
+DECLAREWAR_2;%s;%s;%s;%s;%s;;;;;;X
+DECLAREWAR_3;know that we are now at war!;que nous sommes maintenant en guerre !;wissen lassen, dass wir uns nun mit ihnen im Krieg befinden!;que ahora estamos en guerra!;che ora siamo in guerra!;;;;;;X
+DECLAREWAR_4;;;;;;;;;;;X
+DECLAREWAR_5; ; ; ; ; ;;;;;;X
+DECLAREWAR_6;;;;;;;;;;;X
+DECLAREWAR_LOG;We are now at war with %s.;Nous sommes maintenant en guerre contre %s.;Wir befinden uns nun im Krieg mit %s.;Ahora estamos en guerra con %s.;Ora siamo in guerra contro %s.;;;;;;X
+DECLAREWAR_BTN1;Excellent;Excellent;Ausgezeichnet;Espléndido;Eccellente;;;;;;X
+DECLAREWAR_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REVOKE_TITLE_SETUP;When your liege wants to revoke one of your titles.;Quand votre suzerain veut révoquer un de vos titres.;Wenn Ihr Lehnsherr einen Ihrer Titel zurückhaben will;Cuando tu señor feudal quiera revocar uno de tus títulos.;Quando il tuo signore vuole revocare uno dei tuoi titoli.;;;;;;X
+REVOKE_TITLE_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X
+REVOKE_TITLE_1;Our liege  ;Notre suzerain;Unser Lehnsherr;Nuestro señor feudal;Il nostro signore;;;;;;X
+REVOKE_TITLE_2;%s;%s;%s;%s;%s;;;;;;X
+REVOKE_TITLE_3;demands that you give up your title as;exige que vous abandonniez votre titre de;verlangt, dass wir unseren Titel;exige que renuncies a tu título de;chiede che tu rinunci al tuo titolo di;;;;;;X
+REVOKE_TITLE_4;%s;%s;%s;%s;%s;;;;;;X
+REVOKE_TITLE_5;;;aufgeben!;;;;;;;;X
+REVOKE_TITLE_6;(You must respond by %s or the offer will be automatically accepted);(Vous devez répondre avant le %s ou l'offre sera automatiquement acceptée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se aceptará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente accettata);;;;;;X
+REVOKE_TITLE_LOG;;;;;;;;;;;X
+REVOKE_TITLE_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+REVOKE_TITLE_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+REVOKETITLEDECLINE_SETUP;When a title revocation is declined;Quand une révocation de titre est refusée;Wenn eine Titelaufgabe abgelehnt wurde;Cuando se rechace una revocación de título;Quando viene rifiutata la rinuncia a un titolo;;;;;;X
+REVOKETITLEDECLINE_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REVOKETITLEDECLINE_1;%s;%s;%s;%s;%s;;;;;;X
+REVOKETITLEDECLINE_2;refused to give up the title of;a refusé d'abandonner le titre de;hat es abgelehnt, seinen Titel;se ha negado a renunciar al título de;ha rifiutato di rinunciare al titolo di;;;;;;X
+REVOKETITLEDECLINE_3;%s;%s;%s;%s;%s;;;;;;X
+REVOKETITLEDECLINE_4;;;aufzugeben!;;;;;;;;X
+REVOKETITLEDECLINE_5;;;;;;;;;;;X
+REVOKETITLEDECLINE_6;;;;;;;;;;;X
+REVOKETITLEDECLINE_LOG;%s refused to give up the title of %s;%s a refusé d'abandonner le titre de %s;%s hat abgelehnt, seinen Titel als %s aufzugeben.;%s se ha negado a renunciar al título de %s;%s ha rifiutato di rinunciare al titolo di %s;;;;;;X
+REVOKETITLEDECLINE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REVOKETITLEDECLINE_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REVOKETITLEACCEPT_SETUP;When a title revocation is accepted;Quand une révocation de titre est acceptée;Wenn eine Titelaufgabe akzeptiert wurde;Cuando se acepte una revocación de título;Quando viene accettata la rinuncia a un titolo;;;;;;X
+REVOKETITLEACCEPT_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+REVOKETITLEACCEPT_1;%s;%s;%s;%s;%s;;;;;;X
+REVOKETITLEACCEPT_2;accepted to give up the title of;a accepté d'abandonner le titre de;hat akzeptiert, seinen Titel;ha aceptado renunciar al título de;ha accettato di rinunciare al titolo di;;;;;;X
+REVOKETITLEACCEPT_3;%s;%s;%s;%s;%s;;;;;;X
+REVOKETITLEACCEPT_4;;;aufzugeben!;;;;;;;;X
+REVOKETITLEACCEPT_5;;;;;;;;;;;X
+REVOKETITLEACCEPT_6;;;;;;;;;;;X
+REVOKETITLEACCEPT_LOG;%s accepted to give up the title of %s;%s a accepté d'abandonner le titre de %s;%s hat akzeptiert, seinen Titel %s aufzugeben.;%s ha aceptado renunciar al título de %s;%s ha accettato di rinunciare al titolo di %s;;;;;;X
+REVOKETITLEACCEPT_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REVOKETITLEACCEPT_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLEGRANTED_SETUP;When we have granted someone a title;Quand nous avons accordé un titre à quelqu'un;Wenn wir jemandem einen Titel gewährt haben;Cuando le hayamos concedido un título a alguien;Quando abbiamo assegnato un titolo a qualcuno;;;;;;X
+TITLEGRANTED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLEGRANTED_1;We have granted;Nous avons accordé à;Wir haben unserem treuen Diener;Le hemos concedido a;Abbiamo assegnato a;;;;;;X
+TITLEGRANTED_2;%s;%s;%s;%s;%s;;;;;;X
+TITLEGRANTED_3;the title;le titre de;den Titel;el título de;il titolo;;;;;;X
+TITLEGRANTED_4;%s;%s;%s ;%s;%s;;;;;;X
+TITLEGRANTED_5; ; ;gewährt!; ; ;;;;;;X
+TITLEGRANTED_6;;;;;;;;;;;X
+TITLEGRANTED_LOG;We have granted %s the title %s.;Nous avons accordé à %s le titre de %s.;Wir haben %s den Titel %s gewährt.;Le hemos concedido a %s el título de %s.;Abbiamo assegnato a %s il titolo %s.;;;;;;X
+TITLEGRANTED_BTN1;Excellent;Excellent;Ausgezeichnet;Espléndido;Eccellente;;;;;;X
+TITLEGRANTED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLEGRABBED_SETUP;When someone is attempting to grab a title we have claims upon!;Quand quelqu'un tente de s'accaparer un titre que nous revendiquons !;Wenn jemand den Versuch unternimmt, einen Titel an sich zu reißen, auf den wir einen Anspruch haben!;¡Cuando alguien intente arrebatar un título que hayamos reivindicado!;Quando qualcuno sta tentando di impadronirsi di un titolo che noi rivendichiamo!;;;;;;X
+TITLEGRABBED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLEGRABBED_1;%s;%s;%s;%s;%s;;;;;;X
+TITLEGRABBED_2;has laid claim to the title;a revendiqué le titre de ;hat Anspruch auf den Titel;ha reivindicado el título de;ha rivendicato il titolo;;;;;;X
+TITLEGRABBED_3;%s;%s;%s;%s;%s;;;;;;X
+TITLEGRABBED_4;in addition to the previous titles;en plus des titres précédents;erhoben. Er erhebt bereits Anspruch auf die Titel;además de los títulos anteriores de;in aggiunta ai precedenti titoli;;;;;;X
+TITLEGRABBED_5;%s.;%s.;%s;%s.;%s.;;;;;;X
+TITLEGRABBED_6;;;;;;;;;;;X
+TITLEGRABBED_LOG;%s has laid claim to the title %s.;%s a revendiqué le titre de %s.;%s hat Anspruch auf den Titel %s erhoben.;%s ha reivindicado el título de %s.;%s ha rivendicato il titolo %s.;;;;;;X
+TITLEGRABBED_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLEGRABBED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLEGRABBEDBO_SETUP;When someone is attempting to grab another rulers titles!;Quand quelqu'un tente de s'accaparer les titres d'autres souverains !;Wenn jemand den Versuch unternimmt, die Titel eines anderen Herrschers an sich zu reißen!;¡Cuando alguien intente arrebatar un título de otro gobernante!;Quando qualcuno sta tentando di impadronirsi dei titoli di un altro governante!;;;;;;X
+TITLEGRABBEDBO_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLEGRABBEDBO_1;%s;%s;%s;%s;%s;;;;;;X
+TITLEGRABBEDBO_2;has laid claim to the title;a revendiqué le titre de ;hat Anspruch auf den Titel ;ha reivindicado el título de;ha rivendicato il titolo;;;;;;X
+TITLEGRABBEDBO_3;%s;%s;%s;%s;%s;;;;;;X
+TITLEGRABBEDBO_4;in addition to the previous titles;en plus des titres précédents;erhoben. Er erhebt bereits Anspruch auf die Titel;además de los títulos anteriores de;oltre ai titoli precedenti;;;;;;X
+TITLEGRABBEDBO_5;%s.;%s.;%s;%s.;%s.;;;;;;X
+TITLEGRABBEDBO_6;;;;;;;;;;;X
+TITLEGRABBEDBO_LOG;%s has laid claim to the title %s.;%s a revendiqué le titre de %s.;%s hat Anspruch auf den Titel %s erhoben.;%s ha reivindicado el título de %s.;%s ha rivendicato il titolo %s.;;;;;;X
+TITLEGRABBEDBO_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLEGRABBEDBO_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+WETITLEGRABBED_SETUP;When we attempt to grab a claim on a title!;Quand nous tentons d'accaparer une revendication d'un titre !;Wenn wir den Versuch unternehmen, einen Titelanspruch an uns zu reißen!;¡Cuando intentemos reivindicar y arrebatar un título!;Quando noi tentiamo di impadronirci di un titolo!;;;;;;X
+WETITLEGRABBED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+WETITLEGRABBED_1;;;;;;;;;;;X
+WETITLEGRABBED_2;We have attempted to grab the title of;Nous avons tenté d'accaparer le titre de ;Wir haben;Hemos intentado arrebatar el título de;Abbiamo tentato di impadronirci del titolo di ;;;;;;X
+WETITLEGRABBED_3;%s;%s;%s;%s;%s;;;;;;X
+WETITLEGRABBED_4;for;pour;mitgeteilt, dass wir nun Anspruch auf den Titel;para;per;;;;;;X
+WETITLEGRABBED_5;%s;%s;%s;%s;%s;;;;;;X
+WETITLEGRABBED_6;;;erheben!;;;;;;;;X
+WETITLEGRABBED_LOG;We grabbed the claim of %s for %s.;Nous avons accaparé la revendication de %s pour %s.;Wir haben %s mitgeteilt, dass wir Anspruch auf den Titel %s erheben.;Hemos reivindicado y arrebatado el título de %s para %s.;Ci siamo impadroniti della rivendicazione di %s per %s.;;;;;;X
+WETITLEGRABBED_BTN1;Excellent;Excellent;Ausgezeichnet;Espléndido;Eccellente;;;;;;X
+WETITLEGRABBED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLEUSURPED_SETUP;When someone is attempting to usurp one of our titles!;Quand quelqu'un essaie d'usurper un de nos titres !;Wenn jemand den Versuch unternimmt, einen unserer Titel zu ursupieren!;¡Cuando alguien intente usurpar uno de nuestros títulos!;Quando qualcuno sta tentando di usurpare uno dei nostri titoli!;;;;;;X
+TITLEUSURPED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLEUSURPED_1;%s;%s;%s;%s;%s;;;;;;X
+TITLEUSURPED_2;has significant holdings to usurp the title of;est assez puissant pour usurper le titre de;hat nun genug Besitzungen, um uns den Titel;tiene posesiones suficientes para usurpar el título de;ha terre sufficienti per poter usurpare il titolo di;;;;;;X
+TITLEUSURPED_3;%s;%s;%s;%s;%s;;;;;;X
+TITLEUSURPED_4;in addition to the previous titles;en plus des titres précédents;streitig zu machen. Er erhebt bereits Anspruch auf die Titel;además de los títulos anteriores de;oltre ai titoli precedenti;;;;;;X
+TITLEUSURPED_5;%s.;%s.;%s.;%s.;%s.;;;;;;X
+TITLEUSURPED_6;;;;;;;;;;;X
+TITLEUSURPED_LOG;%s is attempting to usurp the %s and has laid claim to it.;%s tente d'usurper le titre de %s et l'a revendiqué.;%s unternimmt den Versuch, unseren Titel %s zu ursupieren und erhebt Anspruch darauf.;%s está intentando usurpar el título de %s y lo ha reivindicado.;%s sta tentando di usurpare il %s e l'ha rivendicato.;;;;;;X
+TITLEUSURPED_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLEUSURPED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLEUSURPEDBO_SETUP;When someone is attempting to usurp a title!;Quand quelqu'un essaie d'usurper un titre !;Wenn jemand den Versuch unternimmt, einen Titel zu ursupieren!;¡Cuando alguien intente usurpar un título!;Quando qualcuno sta tentando di usurpare un titolo!;;;;;;X
+TITLEUSURPEDBO_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLEUSURPEDBO_1;%s;%s;%s;%s;%s;;;;;;X
+TITLEUSURPEDBO_2;has significant holdings to usurp the title of;est assez puissant pour usurper le titre de;hat nun genug Besitzungen, um den Titel;tiene posesiones suficientes para usurpar el título de;ha terre sufficienti per poter usurpare il titolo di;;;;;;X
+TITLEUSURPEDBO_3;%s;%s;%s;%s;%s;;;;;;X
+TITLEUSURPEDBO_4;in addition to the previous titles;en plus des titres précédents;zu ursupieren. Er erhebt bereits Anspruch auf die Titel;además de los títulos anteriores de;oltre ai titoli precedenti;;;;;;X
+TITLEUSURPEDBO_5;%s.;%s.;%s.;%s.;%s.;;;;;;X
+TITLEUSURPEDBO_6;;;;;;;;;;;X
+TITLEUSURPEDBO_LOG;%s is attempting to usurp the %s and has laid claim to it.;%s tente d'usurper le %s et l'a revendiqué.;%s unternimmt den Versuch, den Titel %s an sich zu reißen und erhebt Anspruch darauf.;%s está intentando usurpar el título de %s y lo ha reivindicado.;%s sta tentando di usurpare il %s e l'ha rivendicato.;;;;;;X
+TITLEUSURPEDBO_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLEUSURPEDBO_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+WETITLEUSURPED_SETUP;When we attempt to usurp a title!;Quand nous tentons d'usurper un titre !;Wenn wir den Versuch unternehmen, einen Titel zu ursupieren!;¡Cuando nosotros intentemos usurpar un título!;Quando noi tentiamo di usurpare un titolo!;;;;;;X
+WETITLEUSURPED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+WETITLEUSURPED_1;;;;;;;;;;;X
+WETITLEUSURPED_2;We have attempted to usurp the title of;Nous avons tenté d'usurper le titre de ;Wir haben;Hemos intentado usurpar el título de;Abbiamo tentato di usurpare il titolo di;;;;;;X
+WETITLEUSURPED_3;%s;%s;%s;%s;%s;;;;;;X
+WETITLEUSURPED_4;for;pour;mitgeteilt, dass wir folgenden Titel beanspruchen:;para;per;;;;;;X
+WETITLEUSURPED_5;%s;%s;%s;%s;%s;;;;;;X
+WETITLEUSURPED_6;We now have a claim to the title, and may enforce it on the field.;Nous avons maintenant une revendication sur le titre et nous pouvons la faire valoir sur le champ.;Wir besitzen nun einen Anspruch auf den Titel und können die Sache auf dem Schlachtfeld austragen.;Ahora que hemos reivindicado el título, podemos hacer uso de la fuerza.;Ora abbiamo una rivendicazione sul titolo, e possiamo imporla sul campo di battaglia.;;;;;;X
+WETITLEUSURPED_LOG;We now have claim on %s for %s.;Nous revendiquons %s pour %s.;Wir haben %s mitgeteilt, dass wir auf den Titel %s Anspruch erheben.;Ahora tenemos una reivindicación sobre el título de %s para %s.;Ora abbiamo una rivendicazione su %s per %s.;;;;;;X
+WETITLEUSURPED_BTN1;Excellent;Excellent;Ausgezeichnet;Espléndido;Eccellente;;;;;;X
+WETITLEUSURPED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+ADDTRAITPLAYER_SETUP;When a character gets a new trait.;Quand un personnage reçoit une nouvelle caractéristique.;Wenn ein Charakter eine neue Eigenschaft erhält;Cuando un personaje obtenga un nuevo rasgo.;Quando un personaggio riceve una nuova caratteristica.;;;;;;X
+ADDTRAITPLAYER_HEADER;Character Gets a new Trait%s;Le personnage reçoit une nouvelle caractéristique%s;Ein Charakter erhält eine neue Eigenschaft%s;El personaje obtiene un nuevo rasgo%s;Il personaggio riceve una nuova caratteristica%s;;;;;;X
+ADDTRAITPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+ADDTRAITPLAYER_2;has received a new trait:;a reçu une nouvelle caractéristique :;hat folgende neue Eigenschaft erhalten;ha recibido un nuevo rasgo:;ha ricevuto una nuova caratteristica:;;;;;;X
+ADDTRAITPLAYER_3;%s.;%s.;%s.;%s.;%s.;;;;;;X
+ADDTRAITPLAYER_4;;;;;;;;;;;X
+ADDTRAITPLAYER_5;;;;;;;;;;;X
+ADDTRAITPLAYER_6;;;;;;;;;;;X
+ADDTRAITPLAYER_LOG;%s has received a new trait: %s.;%s a reçu une nouvelle caractéristique : %s.;%s hat folgende neue Eigenschaft erhalten: %s.;%s ha recibido un nuevo rasgo: %s.;%s ha ricevuto una nuova caratteristica: %s.;;;;;;X
+ADDTRAITPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+ADDTRAITPLAYER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REMOVETRAITPLAYER_SETUP;When a character loses a trait.;Quand un personnage perd une caractéristique.;Wenn ein Charakter eine Eigenschaft verliert;Cuando un personaje pierda un rasgo.;Quando un personaggio perde una caratteristica.;;;;;;X
+REMOVETRAITPLAYER_HEADER;Character Loses a Trait%s;Le personnage perd une caractéristique%s;Ein Charakter verliert eine Eigenschaft%s;El personaje pierde un rasgo%s;Il personaggio perde una caratteristica%s;;;;;;X
+REMOVETRAITPLAYER_1;%s;%s;%s;%s;%s;;;;;;X
+REMOVETRAITPLAYER_2;has lost a trait:;a perdu une caractéristique :;hat folgende Eigenschaft verloren:;ha perdido un rasgo:;ha perso una caratteristica:;;;;;;X
+REMOVETRAITPLAYER_3;%s.;%s.;%s.;%s.;%s.;;;;;;X
+REMOVETRAITPLAYER_4;;;;;;;;;;;X
+REMOVETRAITPLAYER_5;;;;;;;;;;;X
+REMOVETRAITPLAYER_6;;;;;;;;;;;X
+REMOVETRAITPLAYER_LOG;%s has lost a trait: %s.;%s a perdu une caractéristique : %s.;%s hat folgende Eigenschaft verloren: %s.;%s ha perdido un rasgo: %s.;%s ha perso una caratteristica: %s.;;;;;;X
+REMOVETRAITPLAYER_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REMOVETRAITPLAYER_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLECLAIMED_SETUP;When someone is creating a title we have interest in!;Quand quelqu'un crée un titre qui nous intéresse ! ;Wenn jemand einen Titel erschafft, an dem wir interessiert sind!;¡Cuando alguien cree un título en el que estemos interesados!;Quando qualcuno sta creando un titolo a cui siamo interessati!;;;;;;X
+TITLECLAIMED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLECLAIMED_1;%s;%s;%s;%s;%s;;;;;;X
+TITLECLAIMED_2;has significant holdings to add the title of;est assez puissant pour ajouter le titre de;hat nun genug Besitzungen, um den Titel;tiene posesiones suficientes para añadir el título de;ha terre sufficienti per poter aggiungere il titolo di;;;;;;X
+TITLECLAIMED_3;%s;%s;%s;%s;%s;;;;;;X
+TITLECLAIMED_4;in addition to the previous titles;en plus des titres précédents;zu seinen derzeitigen Titeln;además de los títulos anteriores de;oltre ai titoli precedenti;;;;;;X
+TITLECLAIMED_5;%s.;%s.;%s;%s.;%s.;;;;;;X
+TITLECLAIMED_6;;;hinzuzufügen!;;;;;;;;X
+TITLECLAIMED_LOG;%s is now also %s.;%s est maintenant aussi %s.;%s ist nun auch %s.;Ahora, %s también es %s.;%s è ora anche %s.;;;;;;X
+TITLECLAIMED_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLECLAIMED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLECLAIMEDBO_SETUP;When someone is creating a title!;Quand quelqu'un crée un titre !;Wenn jemand einen Titel erschafft!;¡Cuando alguien cree un título!;Quando qualcuno sta creando un titolo!;;;;;;X
+TITLECLAIMEDBO_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+TITLECLAIMEDBO_1;%s;%s;%s;%s;%s;;;;;;X
+TITLECLAIMEDBO_2;has significant holdings to add the title of;est assez puissant pour ajouter le titre de;hat nun genug Besitzungen, um den Titel;tiene posesiones suficientes para añadir el título de;ha terre sufficienti per poter aggiungere il titolo di;;;;;;X
+TITLECLAIMEDBO_3;%s;%s;%s;%s;%s;;;;;;X
+TITLECLAIMEDBO_4;in addition to the previous titles;en plus des titres précédents;zu seinen derzeitigen Titeln;además de los títulos anteriores de;oltre ai titoli precedenti;;;;;;X
+TITLECLAIMEDBO_5;%s.;%s.;%s;%s.;%s.;;;;;;X
+TITLECLAIMEDBO_6;;;hinzuzufügen!;;;;;;;;X
+TITLECLAIMEDBO_LOG;%s is now also %s.;%s est maintenant aussi %s.;%s ist nun auch %s.;Ahora, %s también es %s.;%s è ora anche %s.;;;;;;X
+TITLECLAIMEDBO_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLECLAIMEDBO_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+WETITLECLAIMED_SETUP;When we add a new title to our list of titles.;Quand nous ajoutons un nouveau titre à notre liste de titres.;Wenn wir einen neuen Titel zu unseren bisherigen hinzufügen;Cuando añadamos un nuevo título a nuestra lista de títulos.;Quando aggiungiamo un altro titolo al nostro elenco di titoli.;;;;;;X
+WETITLECLAIMED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+WETITLECLAIMED_1;%s;%s;%s;%s;%s;;;;;;X
+WETITLECLAIMED_2;has been added to our list of titles. WARNING! You MUST save and reload if this is a higher title than your highest previous title as;a été ajouté à la liste de nos titres. ATTENTION ! Vous DEVEZ sauvegarder et recharger si ce titre est plus élevé que votre précédent titre de;ist nur ein weiterer Titel, den wir zu unseren Titeln hinzugefügt haben. ACHTUNG: Unbedingt speichern und das Spiel neu laden, wenn der neue Titel ein höherwertiger ist als der bisherige.;es otro glorioso título que hemos añadido a nuestra lista. ¡ATENCION! DEBES guardar y reiniciar la partida si es un título más alto que los que tenías antes;è stato aggiunto alla nostra lista di titoli. ATTENZIONE! DEVI salvare e ricaricare se questo è un titolo più alto del tuo precedente titolo di;;;;;;X
+WETITLECLAIMED_3;%s;%s;%s;%s;%s;;;;;;X
+WETITLECLAIMED_4;;;;;;;;;;;X
+WETITLECLAIMED_5;;;;;;;;;;;X
+WETITLECLAIMED_6;;;;;;;;;;;X
+WETITLECLAIMED_LOG;The %s is now %s.;Le %s est maintenant %s.;%s ist nun %s.;Ahora, el %s es %s.;Il %s è ora %s.;;;;;;X
+WETITLECLAIMED_BTN1;Excellent;Excellent;Ausgezeich  net;Espléndido;Eccellente;;;;;;X
+WETITLECLAIMED_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+REGLEAVES_SETUP;When one of your regiments disbands because you have given away the province.;Quand un de vos régiments se dissout parce que vous avez cédé la province.;Wenn eines Ihrer Regimenter sich auflöst, weil Sie die Provinz aufgegeben haben;Cuando uno de tus regimientos se disuelva porque has entregado la provincia.;Quando uno dei tuoi reggimenti si scioglie perché hai ceduto la provincia.;;;;;;X
+REGLEAVES_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+REGLEAVES_1;Disaster!;Désastre !;Katastrophe!;¡Qué desastre!;Disastro!;;;;;;X
+REGLEAVES_2;%t, our regiment;%t, notre régiment;%t unser Regiment;%t, nuestro regimiento;%t, il nostro reggimento;;;;;;X
+REGLEAVES_3;%s;%s;%s;%s;%s;;;;;;X
+REGLEAVES_4;in %s has been disbanded, and they now serve their new lord, %s.;(%s) a été dissolu et les hommes servent maintenant leur nouveau seigneur, %s.;in %s ist aufgelöst worden. Sie dienen nun einem neuen Herrn %s.;de %s ha quedado disuelto y sirve ahora a su nuevo señor, %s.;a %s è stato sciolto e ora serve il suo nuovo lord, %s.;;;;;;X
+REGLEAVES_5;;;;;;;;;;;X
+REGLEAVES_6;;;;;;;;;;;X
+REGLEAVES_LOG;%s in %s has disbanded, and they now serve %s.;%s (%s) a été dissolu et les hommes servent maintenant %s.;%s in %s wurde aufgelöst. Sie dienen nun %s.;%s en %s ha quedado disuelto y sirve ahora a %s.;%s a %s si è sciolto e ora serve %s.;;;;;;X
+REGLEAVES_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REGLEAVES_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+REGREC_SETUP;When one of your regiments are recruited by your liege-lord.;Quand un de vos régiments est recruté par votre seigneur suzerain.;Wenn eines Ihrer Regimenter von Ihrem Lehnsherrn rekrutiert wurde;Cuando uno de tus regimientos sea reclutado por tu señor feudal.;Quando uno dei tuoi reggimenti viene reclutato dal tuo signore.;;;;;;X
+REGREC_HEADER;MARSHAL REPORTS%s;LE COMMANDANT SIGNALE%s;UNSER MARSCHALL BERICHTET%s;INFORME DEL MARISCAL%s;RAPPORTO DEL MARESCIALLO%s;;;;;;X
+REGREC_1;Our Lord calls for troops.;Notre Seigneur demande des troupes.;Unser Herr ruft nach Truppen.;Nuestro señor solicita tropas.;Il nostro Lord chiede truppe.;;;;;;X
+REGREC_2;%t, our regiment in;%t, notre régiment de;%t, unser Regiment in;%t, nuestro regimiento de;%t, il nostro reggimento a;;;;;;X
+REGREC_3;%s;%s;%s;%s;%s;;;;;;X
+REGREC_4;has been raised to serve our liege, %s.;a été levé pour servir notre suzerain, %s.;wurden ausgehoben, um unserem Herrn %s zu dienen.;ha sido destacado para servir a nuestro señor feudal, %s.;è stato reclutato per servire il nostro signore, %s.;;;;;;X
+REGREC_5;;;;;;;;;;;X
+REGREC_6;;;;;;;;;;;X
+REGREC_LOG;Our regiment in %s has been recruited to serve our liege, %s.;Notre régiment dans %s a été recruté pour servir notre suzerain %s;Unser Regiment in %s wurde rekrutiert, um unserem Lehnsherrn %s zu dienen.;Nuestro regimiento de %s ha sido reclutado para servir a nuestro señor feudal, %s.;Il nostro reggimento a %s è stato reclutato per servire il nostro signore, %s.;;;;;;X
+REGREC_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+REGREC_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+##;;;;;;;;;;;X
+BISHOPRYCREATED_SETUP;When we create a bishopric.;Quand nous créons un évêché.;Wenn wir ein Bistum erschaffen;Cuando creemos un obispado.;Quando creiamo un vescovato.;;;;;;X
+BISHOPRYCREATED_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+BISHOPRYCREATED_1;We have made;Nous avons fait;Wir ernannten;Hemos nombrado a;Abbiamo nominato;;;;;;X
+BISHOPRYCREATED_2;%s;%s;%s;%s;%s;;;;;;X
+BISHOPRYCREATED_3;Bishop of;évêque de;zum Bischof von;obispo de;vescovo di;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_4;%s;%s;%s;%s;%s;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_5; ; ;; ; ;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_6;;;;;;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_LOG;We have made %s Bishop of %s.;Nous avons fait %s évêque de %s.;Wir haben %s zum Bischof von %s ernannt.;Hemos nombrado a %s obispo de %s.;Abbiamo nominato %s vescovo di %s.;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_BTN1;Excellent;Excellent;Ausgezeichnet;Espléndido;Eccellente;;;;;;X;;;;;;;;;;;
+BISHOPRYCREATED_BTN2;;;;;;;;;;;X;;;;;;;;;;;
+##;;;;;;;;;;;X;;;;;;;;;;;
+MOBHOST_SETUP;When your liege asks you to mobilize your host.;Quand votre suzerain vous demande de mobiliser votre armée.;Wenn Ihr Lehnsherr sie auffordert, Ihr Heer zu mobilisieren.;Cuando tu señor feudal te pida que movilices tus huestes.;Quando il tuo signore ti chiede di mobilitare il tuo esercito.;;;;;;X;;;;;;;;;;;
+MOBHOST_HEADER;Diplomatic Offer%s;Offre diplomatique%s;Diplomatisches Angebot%s;Oferta diplomática%s;Offerta diplomatica%s;;;;;;X;;;;;;;;;;;
+MOBHOST_1;%s;%s;%s;%s;%s;;;;;;X;;;;;;;;;;;
+MOBHOST_2;requests that we mobilize our host in %s service.;nous demande de mobiliser notre armée pour servir %s.;fordert uns auf, unser Heer für den Dienst an %s zu mobilisieren.;solicita que movilicemos nuestras huestes para servir a %s.;chiede che mobilitiamo il nostro esercito al servizio di %s.;;;;;;X;;;;;;;;;;;
+MOBHOST_3;What is your response?;Quelle est votre réponse ?;Wie lautet Ihre Antwort?;¿Cuál es tu respuesta?;Qual è la tua risposta?;;;;;;X;;;;;;;;;;;
+MOBHOST_4;(You must respond by %s or the offer will be automatically declined);(Vous devez répondre avant le %s ou l'offre sera automatiquement refusée);(Sie müssen bis zum %s antworten, sonst wird das Angebot automatisch abgelehnt);(Debes responder antes de %s o la oferta se rechazará automáticamente);(Devi rispondere entro %s o l'offerta verrà automaticamente declinata);;;;;;X;;;;;;;;;;;
+MOBHOST_5;;;;;;;;;;;X;;;;;;;;;;;
+MOBHOST_6;;;;;;;;;;;X;;;;;;;;;;;X
+MOBHOST_LOG;%s requests we mobilize our host in %s service.;%s exige que nous mobilisions notre armée pour %s.;%s requests we mobilize our host in %s service.;%s requests we mobilize our host in %s service.;%s requests we mobilize our host in %s service.;;;;;;x
+MOBHOST_BTN1;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;X
+MOBHOST_BTN2;No way!;Pas question !;Auf keinen Fall!;¡Ni hablar!;Assolutamente no!;;;;;;X
+##;;;;;;;;;;;X
+MOBHOSTACC_SETUP;When a host mobilization regarding you is accepted;Quand une mobilisation vous concernant est acceptée;Wenn eine Sie betreffende Mobilisierung akzeptiert wurde;Cuando se acepte una movilización de huestes que te afecte;Quando viene accettata una mobilitazione di esercito che ti riguarda;;;;;;X
+MOBHOSTACC_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+MOBHOSTACC_1;%s;%s;%s;%s;%s;;;;;;X
+MOBHOSTACC_2;has agreed to mobilize their host at the request of;a accepté de mobiliser son armée à la demande de;ist bereit, der Anfrage von;ha aceptado movilizar sus huestes a petición de;ha accettato di mobilitare il suo esercito su richiesta di;;;;;;X
+MOBHOSTACC_3;%s;%s;%s;%s;%s;;;;;;X
+MOBHOSTACC_4;;;zu entsprechen und;;;;;;;;X
+MOBHOSTACC_5;;;sein Heer zu mobilisieren!;;;;;;;;X
+MOBHOSTACC_6;;;;;;;;;;;X
+MOBHOSTACC_LOG;%s has agreed to mobilize the host at the request of %s;%s a accepté de mobiliser l'armée à la demande de %s;%s hat sich bereit erklärt, der Anfrage von %s zu entsprechen und sein Heer zu mobilisieren.;%s ha aceptado movilizar sus huestes a petición de %s;%s ha accettato di mobilitare l'esercito su richiesta di %s;;;;;;X
+MOBHOSTACC_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+MOBHOSTACC_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+MOBHOSTDEC_SETUP;When a host mobilization regarding you is declined;Quand une mobilisation vous concernant est refusée;Wenn eine Sie betreffende Mobilisierung abgelehnt wurde;Cuando se rechace una movilización de huestes que te afecte;Quando viene rifiutata una mobilitazione di esercito che ti riguarda;;;;;;X
+MOBHOSTDEC_HEADER;Diplomatic Report%s;Rapport diplomatique%s;Diplomatischer Bericht%s;Informe diplomático%s;Rapporto diplomatico%s;;;;;;X
+MOBHOSTDEC_1;%s;%s;%s;%s;%s;;;;;;X
+MOBHOSTDEC_2;has declined to mobilize their host at the request of;a refusé de mobiliser son armée à la demande de;hat es abgelehnt, der Anfrage von;se ha negado a movilizar sus huestes a petición de;ha rifiutato di mobilitare il suo esercito su richiesta di;;;;;;X
+MOBHOSTDEC_3;%s;%s;%s;%s;%s;;;;;;X
+MOBHOSTDEC_4;;;zu entsprechen,;;;;;;;;X
+MOBHOSTDEC_5;;;und sein Heer zu mobilisieren!;;;;;;;;X
+MOBHOSTDEC_6;;;;;;;;;;;X
+MOBHOSTDEC_LOG;%s has declined to mobilize the host at the request of %s;%s a refusé de mobiliser l'armée à la demande de %s;%s hat es abgelehnt, der Anfrage von %s zu entsprechen und sein Heer zu mobilisieren.;%s se ha negado a movilizar sus huestes a petición de %s;%s ha rifiutato di mobilitare il suo esercito su richiesta di %s;;;;;;X
+MOBHOSTDEC_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+MOBHOSTDEC_BTN2;;;;;;;;;;;X
+##;;;;;;;;;;;X
+TITLESTOLEN_SETUP;When a heathen steals one of our titles with force.;Quand un païen vole un de nos titres par la force.;Wenn ein Heide einen unserer Titel mit Gewalt an sich reißt;Cuando un pagano roba uno de nuestros títulos por la fuerza.;Quando un pagano si impadronisce con la forza di uno dei nostri titoli.;;;;;;X
+TITLESTOLEN_HEADER;DISASTER!%s;DESASTRE !%s;KATASTROPHE!%s;¡QUÉ DESASTRE!%s;DISASTRO!%s;;;;;;X
+TITLESTOLEN_1;The infidel heathen dog, known as;Le chien de païen infidèle,;Der heidnische Hund;Ese infiel perro pagano conocido como;L'infedele cane pagano;;;;;;X
+TITLESTOLEN_2;%s;%s;%s;%s;%s;;;;;;X
+TITLESTOLEN_3;has seized all our territory in the area and taken the title of;s'est emparé de tous nos territoires dans la région et a pris le titre de;hat unser gesamtes Territorium in der Gegend besetzt und den Titel;ha ocupado todo nuestro territorio de la zona y se ha apropiado del título de;ha conquistato tutto il nostro territorio nell'area e ha assunto il titolo di;;;;;;X
+TITLESTOLEN_4;%s.;%s.;%s.;%s.;%s.;;;;;;X
+TITLESTOLEN_5; ; ;an sich gerissen!; ; ;;;;;;X
+TITLESTOLEN_6;;;;;;;;;;;X
+TITLESTOLEN_LOG;The heathen %s has taken the title %s from us by force.;Le Païen %s s'est emparé de notre titre de %s par la force.;Der Heide %s hat unseren Titel %s mit Gewalt an sich gerissen.;El pagano %s nos ha quitado el título de %s por la fuerza.;Il pagano %s si è impadronito con la forza del nostro titolo di %s.;;;;;;X
+TITLESTOLEN_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+TITLESTOLEN_BTN2;Goto;Aller à;Zeigen;Ir allí;Vai a;;;;;;X
+#;;;;;;;;;;;X
+#;;;;;;;;;;;X
+ASS_1;SUCCEEDED!;VICTOIRE !;WAR ERFOLGREICH!;¡ÉXITO!;HA AVUTO SUCCESSO!;;;;;;X
+ASS_2;failed, but were not discovered!;ont échoué. Mais ils n'ont pas été découverts !;ist fehlgeschlagen. Niemand wurde entlarvt!;han fracasado, pero no los han descubierto.;ha fallito, ma non siamo stati scoperti!;;;;;;X
+ASS_3;succeeded, but were discovered!;ont réussi. Mais ils ont été découverts !;war erfolgreich. Wir wurden aber entlarvt!;han tenido éxito, pero los han descubiertos.;ha avuto successo, ma siamo stati scoperti!;;;;;;X
+ASS_4;failed and were discovered!;ont échoué. Ils ont été découverts !;ist fehlgeschlagen. Wir wurden entlarvt!;han fracasado y los han descubiertos.;ha fallito e siamo stati scoperti!;;;;;;X
+ASS_5;unknown origins;origines inconnues;unbekannte Ursprünge;orígenes desconocidos;origini sconosciute;;;;;;X
+##;;;;;;;;;;;X
+WEASS_SETUP;When we attempt to assassinate another character.;Quand nous essayons d'assassiner un autre personnage.;Wenn wir den Versuch unternehmen, einen Anschlag auf einen anderen Charakter zu verüben.;Cuando intentemos asesinar a otro personaje.;Quando tentiamo di assassinare un altro personaggio.;;;;;;X
+WEASS_HEADER;Assassination Attempt!%sOur secret agent has attempted to assassinate;Tentative d’assassinat !%s Nos agents secrets ont tenté d’assassiner;Anschlagsversuch!%sUnser Geheimagent hat den Versuch unternommen, einen Anschlag auf;¡Intento de asesinato!%sNuestro agente secreto ha intentado asesinar a;Tentato assassinio!%sIl nostro agente segreto ha tentato di assassinare;;;;;;X
+WEASS_1;%s;%s;%s;%s;%s;;;;;;X
+WEASS_2;and;et;zu verüben. Er;y;e;;;;;;X
+WEASS_3;%s.;%s.;%s.;%s.;%s.;;;;;;X
+WEASS_4;;;;;;;;;;;X
+WEASS_5; ; ;; ; ;;;;;;X
+WEASS_6;;;;;;;;;;;X
+WEASS_LOG;We attempted to assassinate %s and %s.;Nous avons tenté d'assassiner %s et %s.;Wir haben den Versuch unternommen, einen Anschlag auf %s zu verüben. Er %s.;Hemos intentado asesinar a %s y %s.;Abbiamo tentato di assassinare %s e %s.;;;;;;X
+WEASS_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+WEASS_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+OASSU_SETUP;When someone attempts to assassinate someone in our realm!;Quand on tente d'assassiner quelqu'un dans notre royaume !;Wenn jemand versucht, einen Anschlag auf jemanden in unserem Reich zu verüben!;¡Cuando alguien intente cometer un asesinato en nuestro reino!;Quando qualcuno tenta un assassinio nel nostro reame!;;;;;;X
+OASSU_HEADER;Assassination Attempt!%sAn evil servant of %s has attempted to assassinate;Tentative d'assassinat !%sUn serviteur malfaisant de %s a tenté d'assassiner;Anschlagsversuch!%sEin Attentäter im Dienste von %s hat den Versuch unternommen, einen Anschlag auf;¡Intento de asesinato!%sUn malvado siervo de %s ha intentado asesinar a;Tentato assassinio!%sUn servo malvagio di %s ha tentato di assassinare;;;;;;X
+OASSU_1;%s;%s;%s;%s;%s;;;;;;X
+OASSU_2;and;et;zu verüben. Er;y;e;;;;;;X
+OASSU_3;%s.;%s.;%s.;%s.;%s.;;;;;;X
+OASSU_4;;;;;;;;;;;X
+OASSU_5; ; ;; ; ;;;;;;X
+OASSU_6;;;;;;;;;;;X
+OASSU_LOG;Someone from %s attempted to assassinate %s and %s.;Un homme de %s a tenté d'assassiner %s et %s.;Jemand aus %s hat den Versuch unternommen, einen Anschlag auf %s zu verüben. Er %s.;Alguien de %s ha intentado asesinar a %s y %s.;Qualcuno di %s ha tentato di assassinare %s e %s.;;;;;;X
+OASSU_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OASSU_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+OASSO_SETUP;When someone else attempts to assassinate another character not in our realm!;Quand quelqu'un d'autre essaie d'assassiner un autre personnage de notre royaume !;Wenn jemand versucht, einen Anschlag auf jemanden außerhalb unseres Reiches zu verüben!;¡Cuando alguien más intente asesinar a otro personaje que no esté en nuestro reino!;Quando qualcuno tenta di assassinare un altro personaggio che non appartiene al nostro reame!;;;;;;X
+OASSO_HEADER;Rumours about an Assassination Attempt!%sA servant of %s has attempted to assassinate;Rumeurs sur une tentative d'assassinat !%sUn serviteur malfaisant de %s a tenté d'assassiner;Gerüchte bezüglich eines Attentatversuchs!%sEin Diener von %s hat den Versuch unternommen, einen Anschlag auf;¡Hay rumores sobre un intento de asesinato!%sUn siervo de %s ha intentado asesinar a;Voci su un tentato assassinio!%sUn servo di %s ha tentato di assassinare;;;;;;X
+OASSO_1;%s;%s;%s;%s;%s;;;;;;X
+OASSO_2;and;et;zu verüben. Er;y;e;;;;;;X
+OASSO_3;%s.;%s.;%s.;%s.;%s.;;;;;;X
+OASSO_4;;;;;;;;;;;X
+OASSO_5; ; ;; ; ;;;;;;X
+OASSO_6;;;;;;;;;;;X
+OASSO_LOG;Rumours talk about someone from %s who attempted to assassinate %s and %s.;Rumeurs à propos d'un homme de %s qui a tenté d'assassiner %s et %s.;Gerüchten zufolge hat jemand aus %s den Versuch unternommen, einen Anschlag auf %s zu verüben. Er %s.;Los rumores dicen que alguien de %s ha intentado asesinar a %s y %s.;Circolano voci su qualcuno di %s che ha tentato di assassinare %s e %s.;;;;;;X
+OASSO_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+OASSO_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+MISSCARRIGE_SETUP;When a woman in your court has a miscarriage;Quand une femme de votre cour fait une fausse couche;Wenn eine Frau von Ihrem Hof eine Fehlgeburt hatte;Cuando una mujer de tu corte tenga un aborto;Quando una donna della nostra corte perde un figlio;;;;;;X
+MISSCARRIGE_HEADER;Tragedy!%s;Quelle tragédie !%s;Tragödie!%s;¡Qué tragedia!%s;Tragedia!%s;;;;;;X
+MISSCARRIGE_1;%s;%s;%s ;%s;%s;;;;;;X
+MISSCARRIGE_2;gave birth to a stillborn child.;a donné naissance à un enfant mort-né.;hatte eine Fehlgeburt.;ha dado a luz un bebé muerto.;ha partorito un neonato morto.;;;;;;X
+MISSCARRIGE_3;;;;;;;;;;;X
+MISSCARRIGE_4;;;;;;;;;;;X
+MISSCARRIGE_5;;;;;;;;;;;X
+MISSCARRIGE_6;;;;;;;;;;;X
+MISSCARRIGE_LOG;%s gave birth to a stillborn child.;%s a donné naissance à un enfant mort-né.;%s hatte eine Fehlgeburt.;%s ha dado a luz un bebé muerto.;%s ha partorito un neonato morto.;;;;;;X
+MISSCARRIGE_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+MISSCARRIGE_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+CHILDBIRTHDEATH_SETUP;When a woman in your court dies of childbirth;Quand une femme de votre cour meurt à l'accouchement;Wenn eine Frau von Ihrem Hof bei der Geburt stirbt;Cuando una mujer de tu corte muera dando a luz;Quando una donna della nostra corte muore di parto;;;;;;X
+CHILDBIRTHDEATH_HEADER;Tragedy!%s;Quelle tragédie !%s;Tragödie!%s;¡Qué tragedia!%s;Tragedia!%s;;;;;;X
+CHILDBIRTHDEATH_1;%s died in labour. The child was also lost.;%s est morte en couche. L'enfant était perdu.;%s ist während der Geburt gestorben. Das Kind ebenfalls.;%s ha muerto en el parto. El bebé también ha fallecido.;%s è morta di parto. È morto anche il bambino.;;;;;;X
+CHILDBIRTHDEATH_2;;;;;;;;;;;X
+CHILDBIRTHDEATH_3;;;;;;;;;;;X
+CHILDBIRTHDEATH_4;;;;;;;;;;;X
+CHILDBIRTHDEATH_5;;;;;;;;;;;X
+CHILDBIRTHDEATH_6;;;;;;;;;;;X
+CHILDBIRTHDEATH_LOG;%s died in labour. The child was also lost.;%s est morte en couche. L'enfant était perdu.;%s ist während der Geburt gestorben. Das Kind ebenfalls.;%s ha muerto en el parto. El bebé también ha fallecido.;%s è morta di parto. È morto anche il bambino.;;;;;;X
+CHILDBIRTHDEATH_BTN1;OK;OK;Okay;Aceptar;OK;;;;;;X
+CHILDBIRTHDEATH_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+CRUSADESSTARTED_SETUP;When we enter the Crusades era;Quand nous entrons dans l'ère des Croisades;Wenn wir in die Ära der Kreuzzüge eintreten;Cuando entremos en época de cruzadas;Quando inizia l'epoca delle crociate;;;;;;X
+CRUSADESSTARTED_HEADER;The Pope calls to arms!%s;Le Pape appelle aux armes !%s;Der Papst ruft zu den Waffen!%s;¡El Papa llama a las armas!%s;Il papa chiama alle armi!%s;;;;;;X
+CRUSADESSTARTED_1;;;;;;;;;;;X
+CRUSADESSTARTED_2;;;;;;;;;;;X
+CRUSADESSTARTED_3;;;;;;;;;;;X
+CRUSADESSTARTED_4;;;;;;;;;;;X
+CRUSADESSTARTED_5;;;;;;;;;;;X
+CRUSADESSTARTED_6;;;;;;;;;;;X
+CRUSADESSTARTED_LOG;We have entered the Crusades era;Quand nous entrons dans l'ère des Croisades;Wir sind in die Ära der Kreuzzüge eingetreten.;Hemos entrado en época de Cruzadas;È iniziata l'epoca delle crociate;;;;;;X
+CRUSADESSTARTED_BTN1;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;X
+CRUSADESSTARTED_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+CRUSADESLOST_SETUP;When the Crusades era is ended (loss);Quand l'ère des Croisades est terminée (défaite);Wenn die Ära der Kreuzzüge vorüber ist (Niederlage);Cuando termina la época de Cruzadas (derrota);Quando termina l'epoca delle crociate (sconfitta);;;;;;X
+CRUSADESLOST_HEADER;Crusades ebb out%s;Les Croisades diminuent%s;Kreuzzüge sind beendet%s;Las Cruzadas decaen%s;Le crociate declinano%s;;;;;;X
+CRUSADESLOST_1;;;;;;;;;;;X
+CRUSADESLOST_2;;;;;;;;;;;X
+CRUSADESLOST_3;;;;;;;;;;;X
+CRUSADESLOST_4;;;;;;;;;;;X
+CRUSADESLOST_5;;;;;;;;;;;X
+CRUSADESLOST_6;;;;;;;;;;;X
+CRUSADESLOST_LOG;The Crusades era has ended;L'ère des croisades est terminée;Die Ära der Kreuzzüge ist beendet.;La época de las Cruzadas ha terminado;L'epoca delle crociate è terminata;;;;;;X
+CRUSADESLOST_BTN1;Finally...;Enfin…;Endlich...;Por fin...;Finalmente...;;;;;;X
+CRUSADESLOST_BTN2;;;;;;;;;;;X
+#;;;;;;;;;;;X
+CRUSADESWON_SETUP;When the Crusades era is ended (victory);Quand l'ère des Croisades est terminée (victoire);Wenn die Ära der Kreuzzüge vorüber ist (Sieg);Cuando termina la época de Cruzadas (victoria);Quando termina l'epoca delle crociate (vittoria);;;;;;X
+CRUSADESWON_HEADER;We have fulfilled God’s will%s;Nous avons accompli la volonté de Dieu%s;Wir haben Gottes Willen erfüllt%s;Hemos cumplido con la voluntad de Dios%s;Abbiamo fatto la volontà di Dio%s;;;;;;X
+CRUSADESWON_1;;;;;;;;;;;X
+CRUSADESWON_2;;;;;;;;;;;X
+CRUSADESWON_3;;;;;;;;;;;X
+CRUSADESWON_4;;;;;;;;;;;X
+CRUSADESWON_5;;;;;;;;;;;X
+CRUSADESWON_6;;;;;;;;;;;X
+CRUSADESWON_LOG;The Crusades era has ended;L'ère des croisades est terminée;Die Ära der Kreuzzüge ist vorüber.;La época de las Cruzadas ha terminado;L'epoca delle crociate è terminata;;;;;;X
+CRUSADESWON_BTN1;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;X
+CRUSADESWON_BTN2;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X
+#EOF;;;;;;;;;;;X

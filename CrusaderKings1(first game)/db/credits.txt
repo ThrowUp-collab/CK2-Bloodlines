@@ -1,0 +1,216 @@
+#4§WDeus Vult
+
+
+#3§WLead Developer
+ 
+#2§YJohan Andersson
+
+
+#3§WArtists
+ 
+#2§YJonas Persson
+
+
+#3§Database Development
+
+#2§YTapani Ronkainen
+
+
+#3§Game Design
+
+#2§YJohan Andersson
+#2§YChris Stone
+
+
+
+
+
+#4§WOriginal Crusader Kings
+ 
+ 
+#3§WCEO
+ 
+#2§YTheodore Bergquist
+ 
+ 
+#3§WProducer / Lead Programmer
+ 
+#2§YJohan Andersson
+ 
+
+#3§WProgrammers
+ 
+#2§YJonas Bjering
+#2§YJohan Andersson
+#2§YHenrik Fåhraeus
+ 
+ 
+#3§WLead Artist
+ 
+#2§YMarcus Edström
+ 
+ 
+#3§WArtists
+ 
+#2§YDick Sjöström
+#2§Stefan Thulin
+
+#3§WGame Designer
+ 
+#2§YJoakim Bergqwist
+
+ 
+#3§WScenario Development
+ 
+#2§YHenrik Rothen
+ 
+ 
+#3§WManual
+ 
+#2§YJoakim Bergqwist
+#2§YMark H.Walker
+#2§YFredrik Lindgren
+ 
+ 
+#3§WLayout
+ 
+#2§YStefan Thulin
+ 
+
+#3§WMarketing & Sales
+ 
+#2§YFredrik Lindgren
+
+ 
+#3§WMusic
+ 
+#2§YInon Zur
+ 
+
+#3§WSFX
+ 
+#2§YWave Generation / Michael Elman
+
+
+
+
+#3§WAdditional Scenario Scripting
+
+#2§YChris King
+#2§YMalte Kjellander
+#2§YMichael Kohler
+#2§YHåvard Moe
+
+
+
+#3§WAdditional Event Scripting
+
+#2§YThomas Corriol
+#2§YChris Stone
+
+
+
+#3§WHistorical Research
+
+#2§YSimon Aistleitner
+#2§YTuna Artun
+#2§YMarcin Bartnicki
+#2§YDimitar Boykov
+#2§YLoïc Brient
+#2§YThomas Corriol
+#2§YLuís Miguel Corujo
+#2§YCelso Fernandes Araujo Filho
+#2§YXavier Follebouckt
+#2§YKevin “What's your name son?” Forcet
+#2§YDániel Fodor
+#2§YJosé María Aguirre García de la Noceda
+#2§YJuan Camilo Gómez
+#2§YChris King
+#2§YMalte Kjellander
+#2§YHans Jørgen Kofoed
+#2§YErik Lett
+#2§YHåvard Moe
+#2§YPedro Pinto
+#2§YTom Rinschler
+#2§YChris Stone
+#2§YNikolai Tuuri
+#2§YKacper van den Heuvel
+
+
+#3§WBeta Team
+ 
+#2§YSimon Aistleitner
+#2§YTommy Andersson
+#2§YTuna Artun
+#2§YGary Baines
+#2§YMarcin Bartnicki
+#2§YDimitar Boykov
+#2§YLoïc Brient
+#2§YJoe Chandler
+#2§YThomas Corriol
+#2§YLuís Miguel Corujo
+#2§YJean-Philippe Duflot
+#2§YPeter Ebbesen
+#2§YCelso Fernandes Araujo Filho
+#2§YDániel Fodor
+#2§YXavier Follebouckt
+#2§YKevin “Murphy” Forcet
+#2§YDennis Gajdamaschko
+#2§YJosé María Aguirre García de la Noceda
+#2§YJuan Camilo Gómez
+#2§YKristof Haekens
+#2§YKalle Isotalo
+#2§YChris King
+#2§YTamás Kiss
+#2§YMalte Kjellander
+#2§YHans Jørgen Kofoed
+#2§YMichael Kohler
+#2§YErik Lett
+#2§YTimothy Linden
+#2§YNicholas Malouin
+#2§YAndrew Marrington
+#2§YHåvard Moe
+#2§YThomas Morrison
+#2§YMaxime Penen
+#2§YPedro Pinto
+#2§YTom Rinschler
+#2§YVincent Soulas
+#2§YChris Stone
+#2§YWilliam Thomas
+#2§YNikolai Tuuri
+#2§YKacper van den Heuvel
+#2§Yand assorted trout, badgers, wolverines...
+
+
+#3§WHe made a fine a cup of coffee
+
+#2§YBiB Hartmann
+
+
+#3§WSpecial Thanks
+ 
+#2§YAll the people at our forum.
+#2§YFORZA DJURGÅR'N!
+ 
+ 
+#2§YUses Bink Video Technology. Copyright (C) 1997-2003 by RAD Game Tools Inc.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+-END 

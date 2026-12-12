@@ -1,0 +1,669 @@
+#########################################;;;;;;;;;;;;;;X
+####### EVENT EFFECT DESCRIPTIONS #######;;;;;;;;;;;;;;X
+#########################################;;;;;;;;;;;;;;X
+#;;;;;;;;;;;;;;X
+EE_CHAR_DEATH;%s dies!\n;%s meurt !\n;%s stirbt!\n;¡%s muere!\n;%s muore!\n;;;;;;;;;X
+EE_CHAR_HEALTH;%s: Health changed by %.2f.\n;%s : Santé modifiée (%.2f.)\n;%s: Gesundheit verändert sich um: %.2f\n;%s: Salud modificada (%.2f).\n;%s: Salute modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_DIPLOMACY;%s: Diplomacy skill changed by %.2f.\n;%s : Talent Diplomatie modifié (%.2f).\n;%s: Diplomatische Fähigkeiten ändern sich um: %.2f\n;%s: Habilidad diplomacia modificada (%.2f).\n;%s: Abilità Diplomazia modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_INTRIGUE;%s: Intrigue skill changed by %.2f.\n;%s : Talent Intrigue modifié (%.2f).\n;%s: Intrigenspiel-Fähigkeit ändert sich um: %.2f\n;%s: Habilidad intriga modificada (%.2f).\n;%s: Abilità Intrigo modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_STEWARDSHIP;%s: Stewardship skill changed by %.2f.\n;%s : Talent Intendance modifié (%.2f).\n;%s: Verwaltungsfähigkeit ändert sich um: %.2f\n;%s: Habilidad administración modificada (%.2f).\n;%s: Abilità Amministrazione modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_FERTILITY;%s: Fertility changed by %.2f.\n;%s : Fertilité modifiée (%.2f).\n;%s: Fruchtbarkeit ändert sich um: %.2f\n;%s: Fertilidad modificada (%.2f).\n;%s: Fertilità modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_MARTIAL;%s: Martial skill changed by %.2f.\n;%s : Talent Martial modifié (%.2f).\n;%s: Militärische Fähigkeiten verändert um: %.2f\n;%s: Habilidad marcialidad modificada (%.2f).\n;%s: Abilità Marzialità modificata di %.2f.\n;;;;;;;;;X
+EE_CHAR_LOYALTY;%s: Loyalty to liege changed by %.2f.\n;%s : Loyauté au suzerain modifiée (%.2f).\n;%s: Loyalität ändern sich um %.2f\n;%s: Lealtad al señor feudal modificada (%.2f).\n;%s: Lealtà al signore modificata di%.2f.\n;;;;;;;;;X
+EE_CHAR_PIETY;The piety of %s increased by %.0f\n;La piété de %s augmente de +%.0f\n;Die Frömmigkeit von %s erhöht sich um: +%.0f\n;La piedad de %s ha aumentado (+%.0f)\n;La pietà di %s è aumentata di +%.0f\n;;;;;;;;;X
+EE_CHAR_PIETY_LOSE;The piety of %s decreased by %.0f\n;La piété de %s diminue de +%.0f\n;Die Frömmigkeit von %s vermindert sich um: -%.0f\n;La piedad de %s ha disminuido (-%.0f)\n;La pietà di %s è diminuita di %.0f\n;;;;;;;;;X
+EE_CHAR_PRESTIGE;%s: Prestige changed by %.2f.\n;%s : Prestige modifié (%.2f).\n;%s: Ansehen ändert sich um: %.2f\n;%s: Prestigio modificado (%.2f).\n;%s: Prestigio modificato di %.2f.\n;;;;;;;;;X
+EE_CHAR_GOLD;%s: Gold changed by %.2f.\n;%s : Trésor modifié (%.2f).\n;%s: Gold ändert sich um: %.2f\n;%s: Oro modificado (%.2f).\n;%s: Oro modificato di %.2f.\n;;;;;;;;;X
+EE_CHAR_GAIN_TRAIT;%s gained the trait '%s'.\n;%s a acquis le trait '%s'.\n;%s erhält die Eigenschaft:\n%s\n;%s ha ganado el rasgo '%s'.\n;%s ha ottenuto la caratteristica '%s'.\n;;;;;;;;;X
+EE_CHAR_LOSE_TRAIT;%s: lost the trait '%s'.\n;%s a perdu le trait '%s'.\n;%s verliert die Eigenschaft:\n%s\n;%s: perdido el rasgo '%s'.\n;%s: ha perso la caratteristica '%s'.\n;;;;;;;;;X
+EE_CHAR_INDEPENDENCE;%s declares independence.\n;%s déclare son indépendance.\n;%s erklärt die Unabhängigkeit\n;%s declara la independencia.\n;%s si dichiara indipendente.\n;;;;;;;;;X
+EE_CHAR_PEACE;Peace concluded with %s.\n;Paix conclue avec %s.\n;Frieden mit %s geschlossen.\n;Dispuesta la paz con %s.\n;Pace conclusa con %s.\n;;;;;;;;;X
+EE_CHAR_CREATE_COURTIER;A noble by the name of %s arrives at the court of %s.\n;Un noble du nom de %s arrive à la cour de %s.\n;Ein Adliger namens %s erscheint am Hof von %s.\n;Un noble llamado %s llega a la corte de %s.\n;Un nobile di nome %s giunge alla corte di %s.\n;;;;;;;;;X
+EE_CHAR_CREATE_BASTARD;A bastard named %s is born to %s.\n;Un bâtard du nom de %s est né à %s.\n;Ein Bastard namens %s wird %s geboren.\n;Nace un bastardo llamado %s (%s).\n;Un bastardo di nome %s è nato a %s.\n;;;;;;;;;X
+EE_RANDOM_PROVINCE;%d\%% Chance: ;%d\%% Chance : ;%d\%% Möglichkeit: ;%d\%% probabilidad: ;%d\%% Probabilità: ;;;;;;;;;X
+EE_RANDOM_CHARACTER;%d\%% Chance: ;%d\%% Chance : ;%d\%% Möglichkeit: ;%d\%% probabilidad: ;%d\%% Probabilità: ;;;;;;;;;X
+EE_PROV_ADD_IMPROVEMENT;Improvement gained in %s: %s.\n;Amélioration construite dans %s : %s.\n;Verbesserung in %s erhalten: %s\n;Mejora obtenida en %s: %s.\n;Ottenuta miglioria a %s: %s.\n;;;;;;;;;X
+EE_PROV_ADD_BAD_IMPROVEMENT;Villains terrorise %s: %s.\n;Des vilains terrorisent %s : %s.\n;Verbrecher terrorisieren %s: %s\n;Villanos aterrorizan %s: %s.\n;Malviventi terrorizzano %s: %s.\n;;;;;;;;;X
+EE_PROV_REMOVE_IMPROVEMENT;Improvement lost in %s: %s.\n;Amélioration perdue dans %s : %s.\n;Verbesserung in %s verloren: %s\n;Mejora perdida en %s: %s.\n;Persa miglioria a %s: %s.\n;;;;;;;;;X
+EE_PROV_REMOVE_BAD_IMPROVEMENT;Villains hanged in %s: %s.\n;Vilains pendus dans %s : %s.\n;Verbrecher in %s aufgehängt: %s.\n;Villanos colgados en %s: %s.\n;Malviventi impiccati a %s: %s.\n;;;;;;;;;X
+EE_PROV_ADD_ADVANCE;Advance gained in %s: %s.\n;Progrès gagné dans %s : %s.\n;Fortschritt in %s erhalten:\n%s\n;Avance obtenido en %s: %s.\n;Ottenuto avanzamento a %s: %s.\n;;;;;;;;;X
+EE_PROV_REMOVE_ADVANCE;Advance lost in %s: %s.\n;Progrès perdu dans %s: %s.\n;Fortschritt in %s verloren:\n%s\n;Avance perdido en %s: %s.\n;Perso avanzamento a %s: %s.\n;;;;;;;;;X
+EE_PROV_SET_CULTURE;The culture in %s changes to %s.\n;La culture de %s change en %s.\n;Die Kultur in %s ändert sich zu %s.\n;La cultura de %s cambia a %s.\n;La cultura a %s cambia e diventa %s.\n;;;;;;;;;X
+EE_PROV_SET_RELIGION;The religion in %s changes to %s.\n;La religion de %s change en %s.\n;Die Religion in %s ändert sich zu %s.\n;La religión de %s cambia a %s.\n;La religione a %s cambia e diventa %s.\n;;;;;;;;;X
+EE_PROV_ADD_EFFECT;Effect occurs in %s: %s.\n;Effet se produit dans %s: %s.\n;In %s tritt der Effekt %s auf.\n;Tiene lugar un efecto en %s: %s.\n;Si verifica un effetto a %s: %s.\n;;;;;;;;;X
+EE_PROV_REMOVE_EFFECT;Effect ceases in %s: %s.\n;Effet cesse dans %s: %s.\n;In %s wurde der Effekt %s beendet.\n;Deja de actuar un efecto en %s: %s.\n;Cessa un effetto a %s: %s.\n;;;;;;;;;X
+EE_PROV_PROSPERITY_EFFECT;Prosperity in %s set to %s.\n;Prospérité dans %s fixée à %s.\n;Der Wohlstand in %s ändert sich auf %s.\n;La prosperidad de %s queda fijada en %s.\n;Prosperità a %s impostata a %s.\n;;;;;;;;;X
+EE_PROV_NOBLE_LOYALTY;Noble Loyalty in %s changed by %.2f.\n;Loyauté des Nobles de %s modifiée (%.2f).\n;Die Loyalität des Adels in %s ändert sich um %.2f.\n;Lealtad de la nobleza en %s modificada (%.2f).\n;Lealtà dei nobili a %s cambiata di %.2f.\n;;;;;;;;;X
+EE_PROV_NOBLE_POWER;Noble Power in %s changed by %.2f.\n;Puissance des Nobles de %s modifiée (%.2f).\n;Die Macht des Adels in %s ändert sich um %.2f.\n;Poder de la nobleza en %s modificado (%.2f).\n;Potere dei nobili a %s cambiato di %.2f.\n;;;;;;;;;X
+EE_PROV_CLERGY_LOYALTY;Clergy Loyalty in %s changed by %.2f.\n;Loyauté des Ecclésiastiques de %s modifiée (%.2f).\n;Die Loyalität des Klerus in %s ändert sich um %.2f.\n;Lealtad del clero en %s modificada (%.2f).\n;Lealtà del clero a %s cambiata di %.2f.\n;;;;;;;;;X
+EE_PROV_CLERGY_POWER;Clergy Power in %s changed by %.2f.\n;Puissance des Ecclésiastiques de %s modifiée (%.2f).\n;Die Macht des Klerus in %s ändert sich um %.2f.\n;Poder del clero en %s modificado (%.2f).\n;Potere del clero a %s cambiato di %.2f.\n;;;;;;;;;X
+EE_PROV_BURGHER_LOYALTY;Burgher Loyalty in %s changed by %.2f.\n;Loyauté des Bourgeois de %s modifiée (%.2f).\n;Die Loyalität der Bürger in %s ändert sich um %.2f.\n;Lealtad de la burguesía en %s modificada (%.2f).\n;Lealtà dei cittadini a %s cambiata di %.2f.\n;;;;;;;;;X
+EE_PROV_BURGHER_POWER;Burgher Power in %s changed by %.2f.\n;Puissance des Bourgeois de %s modifiée (%.2f).\n;Die Macht der Bürger in %s verändert um %.2f.\n;Poder de la burguesía en %s modificado (%.2f).\n;Potere dei cittadini a %s cambiato di %.2f.\n;;;;;;;;;X
+EE_PROV_PEASANT_LOYALTY;Peasant Loyalty in %s changed by %.2f.\n;Loyauté des Paysans de %s modifiée (%.2f).\n;Die Loyalität der Bauern in %s verändert um %.2f.\n;Lealtad del campesinado en %s modificada (%.2f).\n;Lealtà dei contadini a %s cambiata di %.2f.\n;;;;;;;;;X
+EE_PROV_PEASANT_POWER;Peasant Power in %s changed by %.2f.\n;Puissance des Paysans de %s modifiée (%.2f).\n;Die Macht der Bauern in %s ändert sich um %.2f.\n;Poder del campesinado en %s modificado (%.2f).\n;Potere dei contadini a %s cambiato di %.2f.\n;;;;;;;;;X
+EE_TRIGGER_EVENT;Event %s triggered for %s.\n;Evénement %s déclenché pour %s.\n;Das Ereignis '%s' wurde für %s ausgelöst.\n;Suceso %s desencadenado para %s.\n;Evento %s provocato per %s.\n;;;;;;;;;X
+EE_PROV_ADD_REGIMENT;New regiment raised in %s.\n;Nouveau régiment levé dans %s.\n;In %s wurde ein neues Regiment ausgehoben.\n;Nuevo regimiento destacado en %s.\n;Arruolato nuovo esercito a %s.\n;;;;;;;;;X
+EE_PROV_CREATE_COUNTRY;%s created.\n;Création de %s.\n;%s geschaffen.\n;%s creado.\n;%s creato.\n;;;;;;;;;X
+EE_CHAR_ADD_CLAIM_TITLE;Lay claim to the title of %s.\n;Revendiquer le titre de %s.\n;Beanspruchen Sie den Titel von %s.\n;Reivindicar el título de %s.\n;Avanza rivendicazione sul titolo di %s.\n;;;;;;;;;X
+EE_CHAR_REM_CLAIM_TITLE;Lose claim to the title of %s.\n;Abandonner la revendication au titre de %s.\n;Sie verlieren Ihren Anspruch auf den Titel %s.\n;Perder la reivindicación del título de %s.\n;Perdi rivendicazione sul titolo di %s.\n;;;;;;;;;X
+EE_WIN_SIEGE;Siege successful in %s.\n;Siège remporté dans %s.\n;Belagerung in %s erfolgreich.\n;Asedio con éxito en %s.\n;Assedio riuscito a %s.\n;;;;;;;;;X
+EE_CHAR_REMOVE_REGIMENT;Regiment lost in %s.\n;Régiment perdu dans %s.\n;Regiment in %s verloren.\n;Regimiento perdido en %s.\n;Reggimento perso a %s.\n;;;;;;;;;X
+EE_CHAR_MERCENARIES_DEFECT;Mercenaries in %s defect to %s!\n;Les mercenaires de %s passent à l'ennemi (%s) !\n;Söldner in %s laufen zu %s über!\n;¡Los mercenarios de %s se pasan a %s!\n;I mercenari a %s disertano e passano a %s!\n;;;;;;;;;X
+EE_INSTITUTE_LAW;Institute %s\n;Instituer %s\n;Verabschiede %s\n;Instaurar %s\n;Istituisci %s\n;;;;;;;;;X
+EE_CHAR_ADD_REGIMENT;Gain the service of a regiment of %d %s.\n;Gagne le service d'un régiment de %d %s.\n;Ein Regiment von %d %sen Rittern bietet seinen Dienst an.\n;Obtener el servicio de un regimiento de %d %s.\n;Ottieni i servigi di un reggimento di %d %s.\n;;;;;;;;;X
+#;;;;;;;;;;;;;;X
+EVT_990_NAME;Deal with Popular Revolt;S'occuper de la Révolte Populaire;Kümmern Sie sich um den Volksaufstand;Ocuparse de una rebelión popular;Occupati della rivolta popolare;;;;;;;;;X
+ACTIONNAME990A;Give in to demands;Accepter les demandes.;Forderungen nachgeben;Acceder a exigencias;Soddisfa le richieste.;;;;;;;;;X
+ACTIONNAME990B;Hang some more traitors;Pendre quelques traîtres de plus.;Verräter hängen;Colgar algunos traidores más.;Impicca qualche altro traditore.;;;;;;;;;X
+EVT_998_NAME;Death by Old Age;Mort par vieillesse.;Tod durch Altersschwäche.;Muerte por edad avanzada.;Morte per vecchiaia.;;;;;;;;;X
+ACTIONNAME998A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_999_NAME;Infant Dies due to Poor Health;Un nourrisson meurt de maladie.;Ein Kind stirbt aufgrund schlechter Gesundheit.;El infante muere a causa de su mala salud.;Neonato muore per scarsa salute.;;;;;;;;;X
+ACTIONNAME999A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1000_NAME;Death by Old Age;Mort par vieillesse.;Tod durch Altersschwäche;Muerte por edad avanzada;Morte per vecchiaia.;;;;;;;;;X
+ACTIONNAME1000A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1001_NAME;Death by Illness;Mort par maladie;Tod durch Krankheit;Muerte por enfermedad;Morte per malattia;;;;;;;;;X
+ACTIONNAME1001A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1002_NAME;Death by Suicide;Mort par suicide;Tod durch Selbstmord;Muerte por suicidio;Morte per suicidio;;;;;;;;;X
+ACTIONNAME1002A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1003_NAME;Death by Assassination;Mort par assassinat;Tod durch Anschlag;Muerte por asesinato;Morte per assassinio;;;;;;;;;X
+ACTIONNAME1003A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1004_NAME;Recovery from Illness;Guérison d'une maladie;Genesung von Krankheit;Recuperación de la enfermedad;Guarigione da malattia;;;;;;;;;X
+ACTIONNAME1004A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1005_NAME;Recovery from Plague;Guérison de la peste ;Genesung von der Pest;Recuperación de la peste;Guarigione da peste;;;;;;;;;X
+ACTIONNAME1005A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1006_NAME;Recovery from Leprosy;Guérison de la lèpre;Genesung von Lepra;Recuperación de la lepra;Guarigione da lebbra;;;;;;;;;X
+ACTIONNAME1006A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1007_NAME;Recovery from Pneumonia;Guérison de la pneumonie;Genesung von Lungenentzündung;Recuperación de la neumonía;Guarigione da polmonite;;;;;;;;;X
+ACTIONNAME1007A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1008_NAME;Recovery from Stress Symptom;Guérison du symptôme de stress;Genesung vom Stressymptom;Recuperación de los síntomas de estrés;Guarigione da sintomi di stress;;;;;;;;;X
+ACTIONNAME1008A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1009_NAME;Recovery from Depression;Guérison de la dépression;Genesung von Depression;Recuperación de la depresión;Guarigione da depressione;;;;;;;;;X
+ACTIONNAME1009A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1010_NAME;Recovery from Schizophrenia;Guérison de la schizophrénie;Genesung von Schizophrenie;Recuperación de la esquizofrenia;Guarigione da schizofrenia;;;;;;;;;X
+ACTIONNAME1010A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1011_NAME;Recovery from Lunacy;Guérison de la folie;Wahnsinn vorüber;Recuperación de la locura;Guarigione da pazzia;;;;;;;;;X
+ACTIONNAME1011A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1012_NAME;A Formal Education for a Child;Une éducation formelle pour un enfant;Formelle Ausbildung eines Nachkommens;Educación formal para un vástago;Un'istruzione formale per un/una figlio/a;;;;;;;;;X
+ACTIONNAME1012A;At the court;A la cour;Am Hof;En la corte;A corte;;;;;;;;;X
+ACTIONNAME1012B;At a monastery;Dans un monastère;Im Kloster;En un monasterio;In un monastero;;;;;;;;;X
+ACTIONNAME1012C;In the army;A l'armée;Im Heer;En el ejército;Nell'esercito;;;;;;;;;X
+EVT_1015_NAME;A Formal Education for a Child;Une éducation formelle pour un enfant;Formelle Ausbildung einer Nachkommin;Educación formal para un vástago;Un'istruzione formale per un/una figlio/a;;;;;;;;;X
+ACTIONNAME1015A;At the court;A la cour;Am Hof;En la corte;A corte;;;;;;;;;X
+ACTIONNAME1015B;At a monastery;Dans un monastère;Im Kloster;En un monasterio;In un monastero;;;;;;;;;X
+EVT_1017_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1017A;He became a detached priest;Il devient un prêtre détaché;Sehr schön!;Se ha convertido en sacerdote destacado;È diventato un prete isolato;;;;;;;;;X
+EVT_1018_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1018A;He became a martial cleric;Il devient un ecclésiastique martial;Sehr schön!;Se ha convertido en un clérigo marcial;È diventato un sacerdote marziale;;;;;;;;;X
+EVT_1019_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1019A;He became a scholarly theologian;Il devient un théologien érudit;Sehr schön!;Se ha convertido en un teólogo intelectual;È diventato un teologo accademico;;;;;;;;;X
+EVT_1020_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1020A;He became a mastermind theologian;Il devient un théologien supérieur;Sehr schön!;Se ha convertido en un teólogo pensador;È diventato un brillante teologo;;;;;;;;;X
+EVT_1021_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1021A;He became a misguided warrior;Il devient un guerrier malavisé;Sehr schön!;Se ha convertido en un guerrero descarriado;È diventato un guerriero incauto;;;;;;;;;X
+EVT_1022_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1022A;He became a tough soldier;Il devient un rude soldat;Sehr schön!;Se ha convertido en un soldado duro;È diventato un rude soldato;;;;;;;;;X
+EVT_1023_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1023A;He became a knowledgeable tactician;Il devient un tacticien savant;Sehr schön!;Se ha convertido en un táctico erudito;È diventato un tattico istruito;;;;;;;;;X
+EVT_1024_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1024A;He became a brilliant strategist;Il devient un brillant stratège;Sehr schön!;Se ha convertido en un estratega brillante;È diventato un brillante stratega;;;;;;;;;X
+EVT_1025_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1025A;He became a naive wirepuller;Il devient un pistonné naïf;Sehr schön!;Se ha convertido en un manipulador ingenuo;È diventato un ingenuo burattinaio;;;;;;;;;X
+EVT_1026_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1026A;He became a flamboyant schemer;Il devient un intrigant extravagant;Sehr schön!;Se ha convertido en un intrigante extravagante;È diventato un vistoso macchinatore;;;;;;;;;X
+EVT_1027_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1027A;He became an intricate webweaver;Il devient un intrigant sournois;Sehr schön!;Se ha convertido en un liante enrevesado;È diventato un tessitore di reti intricate;;;;;;;;;X
+EVT_1028_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1028A;He became an illusive shadow;Il devient une ombre illusoire;Sehr schön!;Se ha convertido en una sombra ilusoria;È diventato un'ombra ingannevole;;;;;;;;;X
+EVT_1029_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1029A;He became an amateurish pettifogger;Il devient un amateur insignifiant;Sehr schön!;Se ha convertido en un leguleyo aficionado;È diventato un avvocatuccio dilettante;;;;;;;;;X
+EVT_1030_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1030A;He became a proven deal-broker;Il devient un fauteur de trouble confirmé;Sehr schön!;Se ha convertido en un rompetratos acreditado;È diventato un negoziatore inaffidabile;;;;;;;;;X
+EVT_1031_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1031A;He became a charismatic negotiator;Il devient un négociateur charismatique;Sehr schön!;Se ha convertido en un negociador carismático;È diventato un negoziatore carismatico;;;;;;;;;X
+EVT_1032_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1032A;He became a grey eminence;Il devient une éminence grise;Sehr schön!;Se ha convertido en una eminencia en la sombra;È diventato un'eminenza grigia;;;;;;;;;X
+EVT_1033_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1033A;He became a hole in the pocket;Il devient une poche percée;Sehr schön!;Se ha convertido en un manirroto;È diventato uno spendaccione;;;;;;;;;X
+EVT_1034_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1034A;He became a proven accountant;Il devient un comptable confirmé;Sehr schön!;Se ha convertido en un contable acreditado;È diventato un comprovato contabile;;;;;;;;;X
+EVT_1035_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1035A;He became a fortune builder;Il devient un bâtisseur de fortune;Sehr schön!;Se ha convertido en un amasador de fortuna;È diventato un costruttore di fortune;;;;;;;;;X
+EVT_1036_NAME;A Child Finishes his Education;Un enfant termine son éducation;Ein Nachkomme beendet seine Ausbildung;Un vástago termina los estudios;Un figlio completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1036A;He became Midas touched;Il transforme tout ce qu'il touche en or;Sehr schön!;Se ha convertido en un tocado por Midas;Ha il tocco di re Mida;;;;;;;;;X
+EVT_1037_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1037A;She became a detached nun;Elle devient une nonne détachée;Sehr schön!;Se ha convertido en una monja destacada;È diventata una suora isolata;;;;;;;;;X
+EVT_1038_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1038A;She became a martial nun;Elle devient une nonne martiale;Sehr schön!;Se ha convertido en una monja marcial;È diventata una suora marziale;;;;;;;;;X
+EVT_1039_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1039A;She became a scholarly theologian;Elle devient un théologien érudit;Sehr schön!;Se ha convertido en una teóloga intelectual;È diventata una teologa accademica;;;;;;;;;X
+EVT_1040_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1040A;She became a mastermind theologian;Elle devient un théologien supérieur;Sehr schön!;Se ha convertido en una teóloga pensadora;È diventata una brillante teologa;;;;;;;;;X
+EVT_1041_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1041A;She became a naive wirepuller;Elle devient une pistonnée naïve;Sehr schön!;Se ha convertido en una manipuladora ingenua;È diventata un'ingenua burattinaia;;;;;;;;;X
+EVT_1042_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1042A;She became a flamboyant schemer;Elle devient une intrigante extravagante;Sehr schön!;Se ha convertido en una intrigante extravagante;È diventata una vistosa macchinatrice;;;;;;;;;X
+EVT_1043_NAME;A Child Finishes her Education;Un enfant termine son éducation;Ein Nachkomme beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1043A;She became a intricate webweaver;Elle devient une intrigante sournoise;Sehr schön!;Se ha convertido en una lianta enrevesada;È diventata una tessitrice di reti intricate;;;;;;;;;X
+EVT_1044_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1044A;She became a illusive shadow;Elle devient une ombre illusoire;Sehr schön!;Se ha convertido en una sombra ilusoria;È diventata un'ombra ingannevole;;;;;;;;;X
+EVT_1045_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1045A;She became an amateurish pettifogger;Elle devient une amatrice insignifiante;Sehr schön!;Se ha convertido en una leguleya aficionada;È diventata un'avvocatuccia dilettante;;;;;;;;;X
+EVT_1046_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1046A;She became a proven deal-broker;Elle devient une fauteuse de trouble confirmée;Sehr schön!;Se ha convertido en una rompetratos acreditada;È diventata una negoziatrice inaffidabile;;;;;;;;;X
+EVT_1047_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1047A;She became a charismatic negotiator;Elle devient une négociatrice charismatique;Sehr schön!;Se ha convertido en una negociadora carismática;È diventata una negoziatrice carismatica;;;;;;;;;X
+EVT_1048_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1048A;She became a grey eminence;Elle devient une éminence grise;Sehr schön!;Se ha convertido en una eminencia en la sombra;È diventata un'eminenza grigia;;;;;;;;;X
+EVT_1049_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1049A;She became a hole in the pocket;Elle devient une poche percée;Sehr schön!;Se ha convertido en una manirrota;È diventata una spendacciona;;;;;;;;;X
+EVT_1050_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1050A;She became a proven accountant;Elle devient un comptable confirmé;Sehr schön!;Se ha convertido en una contable acreditada;È diventata una comprovata contabile;;;;;;;;;X
+EVT_1051_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1051A;She became a fortune builder;Elle devient une bâtisseuse de fortune;Sehr schön!;Se ha convertido en una amasadora de fortuna;È diventata una costruttrice di fortune;;;;;;;;;X
+EVT_1052_NAME;A Child Finishes her Education;Un enfant termine son éducation;Eine Nachkommin beendet ihre Ausbildung;Un vástago termina los estudios;Una figlia completa la sua istruzione;;;;;;;;;X
+ACTIONNAME1052A;She became Midas touched;Elle transforme tout ce qu'elle touche en or;Sehr schön!;Se ha convertido en una tocada por Midas;Ha il tocco di re Mida;;;;;;;;;X
+EVT_1053_NAME;Thieves Guild Formed;Association de Voleur Formée;Diebesgilde gegründet;Creado gremio de ladrones;Formata corporazione dei ladri;;;;;;;;;X
+ACTIONNAME1053A;Rats!;Rats !;Diese Ratten!;¡Ratas!;Dannazione!;;;;;;;;;X
+EVT_1054_NAME;Smugglers Ring Formed;Cercle de contrebandiers formé;Schmugglerring gegründet;Creada unión de contrabandistas;Formata una banda di contrabbandieri;;;;;;;;;X
+ACTIONNAME1054A;Drat!;Sacristi !;Oh Gott!;¡Maldición!;Maledizione!;;;;;;;;;X
+EVT_1055_NAME;Highway Robber Band Formed;Formation d'une bande de voleurs de grand chemin !;Straßenräuberbande gegründet;Creada banda de salteadores de caminos;Formata banda di predoni;;;;;;;;;X
+ACTIONNAME1055A;Oh-oh!;Oh-oh !;Oh-oh!;¡Oh-oh!;Oh-oh!;;;;;;;;;X
+EVT_1056_NAME;Thieves Guild Disbanded;Dissolution d'une guilde de voleurs.;Diebesgilde aufgelöst;Gremio de ladrones desarticulado;Disciolta corporazione dei ladri;;;;;;;;;X
+ACTIONNAME1056A;Finally!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1057_NAME;Smugglers Ring Broken Up;Dissolution d'un cercle de contrebandiers.;Schmugglerring zerschlagen;Unión de contrabandistas desarticulada;Disciolta una banda di contrabbandieri;;;;;;;;;X
+ACTIONNAME1057A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1058_NAME;Highway Robber Band Caught;Une bande de voleurs de grand chemin est capturée.;Straßenräuberbande gefangengenommen;Banda de salteadores de caminos atrapada;Catturata banda di predoni;;;;;;;;;X
+ACTIONNAME1058A;Hang them!;Pendez-les !;Hängt sie!;¡Que los cuelguen!;Impiccateli!;;;;;;;;;X
+EVT_1059_NAME;Inadequate Soil Preparation;Préparation de la terre inadéquate;Unzureichende Vorbereitung der Felder;Preparación de la tierra inadecuada;Inadeguata preparazione del terreno;;;;;;;;;X
+ACTIONNAME1059A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1060_NAME;Poor Seed Selection Hurts Farming;Une mauvaise sélection de graines nuit aux récoltes.;Schlechte Samenauswahlwahl schadet der Landwirtschaft;La mala selección de semillas perjudica a la agricultura;La scarsa selezione dei semi danneggia le coltivazioni;;;;;;;;;X
+ACTIONNAME1060A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1061_NAME;Lack of Manure Hurts Farming;Un manque d'engrais nuit à l'agriculture.;Fehlender Dünger schadet der Landwirtschaft;La falta de abono perjudica a la agricultura;La mancanza di concime danneggia le coltivazioni;;;;;;;;;X
+ACTIONNAME1061A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1062_NAME;Lower Mean Temperature Hurts Farming;De basses températures nuisent aux récoltes;Niedrige Durchschnittstemperatur schadet der Landwirtschaft;Las bajas temperaturas perjudican a la agricultura;La temperatura media si è abbassata e danneggia le coltivazioni;;;;;;;;;X
+ACTIONNAME1062A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1063_NAME;Arable Land Deserted;Des terres arables sont négligées.;Ackerland verlassen;Se abandonan las tierras cultivables;Terra arabile abbandonata;;;;;;;;;X
+ACTIONNAME1063A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1064_NAME;Draining of Marshes and Fens;Drainage de marécages et de marais.;Trockenlegung von Sümpfen und Mooren;Se drenan las ciénagas y pantanos;Bonifica di paludi e acquitrini;;;;;;;;;X
+ACTIONNAME1064A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1065_NAME;Resettlement on Newly-Claimed Land;Peuplement des nouvelles terres arables.;Besiedelung von neu beanspruchtem Land;Asentamiento en tierra reivindicada recientemente;Rinsediamento su terra appena rivendicata;;;;;;;;;X
+ACTIONNAME1065A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1066_NAME;Increased Land Productivity;Augmentation de la productivité de la terre.;Gesteigerte Landesproduktivität;Aumento en la productividad de la tierra;Produttività del terreno aumentata;;;;;;;;;X
+ACTIONNAME1066A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1067_NAME;Reclaimed Wasteland and Forests;Zones inexploitées et forêts défrichées.;Wiederbeanspruchtes Ödland und Wälder;Páramos y bosques reivindicados;Terreno incolto e foreste rivendicati;;;;;;;;;X
+ACTIONNAME1067A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1068_NAME;Towns and Hamlets Grow Considerably;Forte croissance des villes et hameaux.;Städte und Dörfer wachsen beträchtlich;Crecimiento considerable de ciudades y aldeas;Città e borghi crescono notevolmente;;;;;;;;;X
+ACTIONNAME1068A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1069_NAME;The Bubonic Plague Arrives;Epidémie de peste bubonique !;Die Beulenpest kommt;Llega la peste bubónica;Arriva la peste bubbonica;;;;;;;;;X
+ACTIONNAME1069A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1070_NAME;The Pneumonic Plague Arrives;Epidémie de peste pneumonique !;Die Lungenpest kommt;Llega la epidemia de neumonía;Arriva la peste polmonare;;;;;;;;;X
+ACTIONNAME1070A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1071_NAME;The Bubonic Plague in Retreat;Fin de l'épidémie de peste bubonique.;Die Beulenpest wurde eingedämmt;La peste bubónica remite;La peste bubbonica è in diminuzione;;;;;;;;;X
+ACTIONNAME1071A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1072_NAME;The Pneumonic Plague in Retreat;Fin de l'épidémie de peste pneumonique.;Die Lungenpest wurde eingedämmt;La epidemia de neumonía remite;La peste polmonare è in diminuzione;;;;;;;;;X
+ACTIONNAME1072A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1073_NAME;The Bubonic Plague Spreads;L'épidémie de peste bubonique s'étend.;Die Beulenpest breitet sich aus;La peste bubónica se extiende;La peste bubbonica si è diffusa;;;;;;;;;X
+ACTIONNAME1073A;Death marches on!;Que faire ?;Der Tod schreitet voran!;¡La muerte sigue avanzando!;La morte avanza!;;;;;;;;;X
+EVT_1074_NAME;The Pneumonic Plague Spreads;L'épidémie de peste pneumonique s'étend.;Die Beulenpest breitet sich aus;La epidemia de neumonía se extiende;La peste polmonare si è diffusa;;;;;;;;;X
+ACTIONNAME1074A;Death marches on!;Que faire ?;Der Tod schreitet voran!;¡La muerte sigue avanzando!;La morte avanza!;;;;;;;;;X
+EVT_1075_NAME;The Great Cattle Disease;Pandémie bovine.;Die Große Rinderseuche;La gran epidemia del ganado;La grande malattia del bestiame;;;;;;;;;X
+ACTIONNAME1075A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1076_NAME;Malaria Arrives;Epidémie de malaria.;Die Malaria kommt;Llega la malaria;Arriva la malaria;;;;;;;;;X
+ACTIONNAME1076A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1077_NAME;Malaria in Retreat;Fin de l'épidémie de malaria.;Die Malaria wurde eingedämmt;La malaria remite;La malaria è in diminuzione;;;;;;;;;X
+ACTIONNAME1077A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1078_NAME;Dysentery Arrives;Epidémie de dysenterie.;Die Ruhr kommt;Llega la disentería;Arriva la dissenteria;;;;;;;;;X
+ACTIONNAME1078A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1079_NAME;Dysentery in Retreat;Fin de l'épidémie de Dysenterie.;Die Ruhr wurde eingedämmt;La disentería remite;La dissenteria è in diminuzione;;;;;;;;;X
+ACTIONNAME1079A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1080_NAME;Small Pox Arrives;Epidémie de petite vérole !;Die Kleinen Pocken kommen;Llega la viruela;Arriva il vaiolo;;;;;;;;;X
+ACTIONNAME1080A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1081_NAME;Small Pox in Retreat;Fin de l'épidémie de petite vérole.;Die Kleinen Pocken wurden eingedämmt;La viruela remite;Il vaiolo è in diminuzione;;;;;;;;;X
+ACTIONNAME1081A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1082_NAME;The Typhoid Fever Arrives;Epidémie de fièvre typhoïde !;Das Typhusfieber kommt;Llega la fiebre tifoidea;Arriva il tifo;;;;;;;;;X
+ACTIONNAME1082A;Oh no!;Oh Non !;Oh nein!;¡Oh, no!;Oh, no!;;;;;;;;;X
+EVT_1083_NAME;The Typhoid Fever in Retreat;Fin de l'épidémie de fièvre typhoïde.;Das Typhusfieber wurde eingedämmt;La fiebre tifoidea remite;Il tifo è in diminuzione;;;;;;;;;X
+ACTIONNAME1083A;At last!;Enfin !;Endlich!;¡Por fin!;Finalmente!;;;;;;;;;X
+EVT_1084_NAME;Mass-Scale Conversions;Conversions à grande échelle.;Massenkonvertierungen;Conversiones a gran escala;Conversioni di massa;;;;;;;;;X
+ACTIONNAME1084A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1085_NAME;Vassal Considers Conversion;Un vassal considère la conversion.;Ein Vasall zieht Konvertierung in Betracht;El vasallo considera la conversión;Un vassallo pensa alla conversione;;;;;;;;;X
+ACTIONNAME1085A;Yes!;Oui !;Ja!;¡Sí!;Sì!;;;;;;;;;X
+ACTIONNAME1085B;No never!;Non jamais !;Nein, niemals!;¡No, nunca!;No, mai!;;;;;;;;;X
+ACTIONNAME1085C;Acknowledge the wisdom of both;Etre tolérant envers les deux religions.;Erkennen Sie die Weisheiten von beidem an;Reconocer la validez de ambos;Riconosci la saggezza di ambedue;;;;;;;;;X
+EVT_1086_NAME;Heresy Spreads Rampantly!;L'hérésie s'étend !;Ketzerei breitet sich unkontrolliert aus!;¡La herejía se extiende sin control!;L'eresia dilaga!;;;;;;;;;X
+ACTIONNAME1086A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1087_NAME;The Flock Returns to the Fold!;C'est l'époque de la transhumance !;Die Herde kehrt in den Stall zurück!;¡El rebaño vuelve al redil!;Il gregge torna all'ovile!;;;;;;;;;X
+ACTIONNAME1087A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1088_NAME;A New Religion!;Une nouvelle religion apparaît !;Eine neue Religion!;¡Una nueva religión!;Una nuova religione!;;;;;;;;;X
+ACTIONNAME1088A;Yes!;Oui !;Ja!;¡Sí!;Sì!;;;;;;;;;X
+ACTIONNAME1088B;No never!;Jamais de mon vivant !;Nein, niemals!;¡No, nunca!;No, mai!;;;;;;;;;X
+EVT_1089_NAME;Back into the Light!;Retour à la Lumière !;Zurück ins Licht!;¡De vuelta a la luz!;Di ritorno alla luce!;;;;;;;;;X
+ACTIONNAME1089A;Yes!;Oui !;Ja!;¡Sí!;Sì!;;;;;;;;;X
+ACTIONNAME1089B;No never!;Non jamais !;Nein, niemals!;¡No, nunca!;No, mai!;;;;;;;;;X
+EVT_1091_NAME;The English Melting Pot;Mélange des cultures.;Der englische Schmelztiegel;El crisol inglés;Il crogiolo di razze inglese;;;;;;;;;X
+ACTIONNAME1091A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1092_NAME;Crusade Aid Tax;La croisade contribue aux impôts.;Unterstützungssteuer für den Kreuzzug;Impuesto colaboración en cruzada;Tassa per sostenere le crociate;;;;;;;;;X
+ACTIONNAME1092A;Take tax;Collecter l'impôt;Treiben Sie Steuern ein;Usar impuesto;Prendi tassa;;;;;;;;;X
+ACTIONNAME1092B;No tax;Pas d'impôt;Keine Steuern;Sin impuesto;Nessuna tassa;;;;;;;;;X
+EVT_1093_NAME;Royal Marriage Aid Duty;Devoir de contribution au mariage royal.;Die königliche Mitgift;Derecho de aportación al matrimonio real;Imposta per sostenere il matrimonio reale;;;;;;;;;X
+ACTIONNAME1093A;Take duty;Remplir son devoir.;Mitgift annehmen;Usar derecho;Prendi imposta;;;;;;;;;X
+ACTIONNAME1093B;No duty;Refuser;Mitgift nicht annehmen;Sin derecho;Nessuna imposta;;;;;;;;;X
+EVT_1094_NAME;Marriage of Eldest Daughter Duty;Devoir de mariage de la sœur la plus âgée.;Die Heirat der ältesten Tochter;Derecho a matrimonio de hija mayor;Imposta per sostenere il matrimonio della figlia maggiore;;;;;;;;;X
+ACTIONNAME1094A;Take duty;Remplir son devoir.;Mitgift annehmen;Usar derecho;Prendi imposta;;;;;;;;;X
+ACTIONNAME1094B;No duty;Refuser;Mitgift nicht annehmen;Sin derecho;Nessuna imposta;;;;;;;;;X
+EVT_1095_NAME;Knighting of Eldest Son Duty;Devoir d'adoubement du fils le plus âgé;Pflicht, den ältesten Sohn zum Ritter zu schlagen;Derecho a nombramiento caballero de hijo mayor;Imposta per sostenere la nomina a cavaliere del figlio maggiore;;;;;;;;;X
+ACTIONNAME1095A;Take duty;Remplir son devoir.;Pflicht nachkommen;Usar derecho;Prendi imposta;;;;;;;;;X
+ACTIONNAME1095B;No duty;Refuser;Pflicht nicht nachkommen;Sin derecho;Nessuna imposta;;;;;;;;;X
+EVT_1096_NAME;Pay Homage;Hommage;Tribut zollen;Rendir pleitesía;Rendi omaggio;;;;;;;;;X
+ACTIONNAME1096A;Acknowledge new liege;Reconnaître le nouveau suzerain.;Neuen Lehnsherrn anerkennen;Reconocer nuevo señor feudal;Riconosci il nuovo signore;;;;;;;;;X
+ACTIONNAME1096B;Refuse to acknowledge;Refuser.;Neuen Lehnsherren nicht anerkennen;Negarse a reconocerlo;Rifiuta di riconoscerlo;;;;;;;;;X
+EVT_1098_NAME;Fake Complot Makes Vassals Join your Cause;Un faux complot rallie les vassaux à votre cause.;Vorgetäuschtes Komplott veranlasst Vasallen, Ihrer Sache beizutreten;Un complot engañoso hace que los vasallos se unan a tu causa;Un falso complotto fa unire i vassalli alla tua causa;;;;;;;;;X
+ACTIONNAME1098A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1099_NAME;Disloyal Vassal Outmanoeuvred;Vassal déloyal exposé !;Illoyaler Vasall ausmanövriert;Vasallo desleal contrarrestado;Vassallo sleale superato in astuzia;;;;;;;;;X
+ACTIONNAME1099A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1100_NAME;Plot against Liege;Complot contre le suzerain.;Komplott gegen Lehnsherrn;Complot contra señor feudal;Complotta contro il signore;;;;;;;;;X
+ACTIONNAME1100A;Break with liege;Rupture avec le suzerain.;Bruch mit dem Lehnsherren;Romper con señor feudal;Rompi i rapporti con il signore;;;;;;;;;X
+ACTIONNAME1100B;Stay loyal;Rester loyal.;Bleiben Sie loyal;Mantenerse leal;Resta leale;;;;;;;;;X
+EVT_1101_NAME;Slander of Enemy Is Believed - Successful Plot;Succès d'un complot : l'ennemi est calomnié !;Verleumdung des Feindes wird Glauben geschenkt - erfolgreicher Komplott;Creída la calumnia sobre el enemigo - éxito en el complot;La calunnia del nemico viene creduta - complotto riuscito;;;;;;;;;X
+ACTIONNAME1101A;Plant rumour on enemy;Répandre des rumeurs sur l'ennemi.;Gerüchte beim Feind streuen;Difundir rumor sobre el enemigo;Diffondi una voce sul nemico;;;;;;;;;X
+EVT_1960_NAME;Vicious Slander!;Vicieuse calomnie !;Üble Verleumdung!;¡Vil calumnia!;Calunnia malvagia!;;;;;;;;;X
+ACTIONNAME1960A;Argh!;Argh !;Argh!;¡Argh!;Argh!;;;;;;;;;X
+EVT_1102_NAME;A Son of the Enemy is a Bastard - Successful Plot;Réussite d'un complot : un fils de l'ennemi est un bâtard !;Ein Sohn des Feindes ist ein Bastard - erfolgreicher Komplott;Un hijo del enemigo es bastardo - éxito en el complot;Un figlio del nemico è un bastardo - complotto riuscito;;;;;;;;;X
+ACTIONNAME1102A;He is now known as a bastard;Il est maintenant reconnu comme un bâtard.;Bekanntmachen das er ein Bastard ist;Ahora se le considera un bastardo;Ora si sa che è un bastardo;;;;;;;;;X
+EVT_1961_NAME;Legitimate Son Revealed as a Bastard!;Le fils légitime se révèle être un bâtard !;Legitimer Sohn als Bastard entlarvt!;¡Un hijo legítimo resulta ser un bastardo!;Figlio legittimo si rivela un bastardo!;;;;;;;;;X
+ACTIONNAME1961A;Nothing a little gold won't help;Rien qui ne peut être arrangé par un peu d'or.;Nichts, was etwas Gold nicht lösen könnte;Nada que no se arregle con un poco de oro.;Niente che un po' d'oro non possa rimediare.;;;;;;;;;X
+ACTIONNAME1961B;The Church will clear his name!;L'Eglise va arranger ça !;Die Kirche wird seinen Namen reinwaschen!;¡La Iglesia limpiará su nombre!;La chiesa ridarà onore al suo nome!;;;;;;;;;X
+ACTIONNAME1961C;Well, he's no true son of mine;Enfin, ce n'est pas vraiment mon fils.;Nun, er ist nicht mein richtiger Sohn;Bueno, no es un auténtico hijo mío.;Bene;;;;;;;;;X
+EVT_1103_NAME;A Claim-Holder of the Enemy Wishes to Join your Court;Un envoyé de l'ennemi rejoint votre cour;Jemand, der den Titel Ihres Feindes für sich beansprucht, erreicht Ihre Hof.;Un reivindicador del enemigo se une a tu corte;Un inviato del nemico, che avanza una rivendicazione, si unisce alla tua corte;;;;;;;;;X
+ACTIONNAME1103A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+ACTIONNAME1103B;No thanks;Non merci.;Nein danke;No, gracias;No, grazie;;;;;;;;;X
+EVT_1104_NAME;Enemy Mercenaries Defect;Les mercenaires de l'ennemi changent de camp;Feindliche Söldner laufen über;Mercenarios enemigos desertan;Mercenari nemici disertano;;;;;;;;;X
+ACTIONNAME1104A;Great!;Merveilleux !;Großartig!;¡Magnífico!;Ottimo!;;;;;;;;;X
+EVT_1962_NAME;Mercenaries Defect!;Les mercenaires changent de camp !;Söldner laufen über!;¡Los mercenarios desertan!;Mercenari disertano!;;;;;;;;;X
+ACTIONNAME1962A;Argh!;Argh !;Argh!;¡Argh!;Argh!;;;;;;;;;X
+EVT_1105_NAME;The Heathens are Splintered - a White Peace Is Possible;Les païens sont vaincus. Une paix blanche est possible.;Die Heiden sind zerstritten - Ein Weißer Friede ist möglich;Los paganos están fragmentados - posible un cese de hostilidades;I pagani si sono scissi, è possibile una pace senza rinunce;;;;;;;;;X
+ACTIONNAME1105A;No thanks;Non merci.;Nein danke;No, gracias;No, grazie;;;;;;;;;X
+ACTIONNAME1105B;Yes please;Oui, merci !;Ja bitte;Sí, por favor;Sì, grazie;;;;;;;;;X
+EVT_1106_NAME;Successful Propaganda Changes your Status;Une propagande réussie change votre statut.;Erfolgreiche Propaganda ändert Ihren Status;La propaganda tiene éxito y modifica tu estatus;Una propaganda riuscita modifica il tuo status;;;;;;;;;X
+ACTIONNAME1106A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1107_NAME;Sabotage Enemy Enterprise ;Sabotage des infrastructures ennemies.;Sabotieren Sie ein Unternehmen des Feindes;Sabotear la actividad enemiga;Sabota l'impresa nemica;;;;;;;;;X
+ACTIONNAME1107A;Execute operation;Exécuter l'opération.;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1107B;Return operative;Rappeler notre agent.;Stoppen Sie Ihre Agenten;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1963_NAME;Sabotage!;Sabotage !;Sabotage!;¡Sabotaje!;Sabotaggio!;;;;;;;;;X
+ACTIONNAME1963A;Argh!;Argh !;Argh!;¡Argh!;Argh!;;;;;;;;;X
+EVT_1108_NAME;Fund Criminal Enterprises Abroad;Financement d'entreprises criminelles à l'étranger.;Finanzieren Sie kriminelle Unternehmungen im Ausland;Financiar actividades criminales en el extranjero;Finanzia le imprese criminali all'estero;;;;;;;;;X
+ACTIONNAME1108A;Execute operation;Exécuter l'opération.;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1108B;Return operative;Rappeler notre agent.;Stoppt die Operation;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1964_NAME;Our Enemies Fund Criminals in our Realm!;Nos ennemis financent des criminels dans notre royaume !;Unsere Feinde finanzieren Kriminelle in unserem Reich!;¡Nuestros enemigos financian a criminales de nuestro reino!;I nostri nemici finanziano i criminali nel nostro reame!;;;;;;;;;X
+ACTIONNAME1964A;Argh!;Argh !;Argh!;¡Argh!;Argh!;;;;;;;;;X
+EVT_1109_NAME;Infiltrate and Destroy Enemy Regiment;Infiltration et destruction du régiment ennemi.;Infiltrieren und zerstören Sie ein feindliche Regiment;Infiltrarse y destruir el regimiento enemigo;Infiltrati e distruggi il reggimento nemico;;;;;;;;;X
+ACTIONNAME1109A;Execute operation;Exécuter l'opération.;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1109B;Return operative;Rappeler notre agent.;Stoppen Sie die Operation;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1965_NAME;Enemy Operatives Destroy One of our Regiments!;Des agents de l'ennemi ont détruit un de nos régiments !;Feindliche Agenten vernichteten eines unserer Regimenter!;¡Agentes enemigos han destruido uno de nuestros regimientos!;Agenti nemici distruggono uno dei nostri reggimenti!;;;;;;;;;X
+ACTIONNAME1965A;Argh!;Argh !;Argh!;¡Argh!;Argh!;;;;;;;;;X
+EVT_1110_NAME;Fund Traitors in Enemy Castle;Financement de traîtres dans le château ennemi.;Unterstützen Sie Verräter beim Feind;Financiar traidores en castillo enemigo;Finanzia i traditori nel castello nemico;;;;;;;;;X
+ACTIONNAME1110A;Execute operation;Exécuter l'opération.;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1110B;Return operative;Rappeler notre agent.;Stoppen Sie die Operation;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1111_NAME;Fund Revolt in Enemy Province;Financement d'une révolte dans une province ennemie.;Unterstützen Sie eine Revolte in einer feindlichen Provinz;Financiar revuelta en provincia enemiga;Finanzia la rivolta nella provincia nemica;;;;;;;;;X
+ACTIONNAME1111A;Execute operation;Exécuter l'opération;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1111B;Return operative;Rappeler notre agent.;Stoppen Sie die Operation;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1112_NAME;Steal Enemy Holy Relics;Vol des reliques sacrées de l'ennemi.;Stehlen Sie dem Feind heilige Relikte;Robar reliquias sagradas al enemigo;Ruba le sacre reliquie del nemico;;;;;;;;;X
+ACTIONNAME1112A;Execute operation;Exécuter l'opération;Führen Sie die Operation aus;Ejecutar operación;Esegui operazione;;;;;;;;;X
+ACTIONNAME1112B;Return operative;Rappeler notre agent.;Stoppen Sie die Operation;Regreso del agente;Torna operativo;;;;;;;;;X
+EVT_1113_NAME;Monarch Holds Great Tournament;Le monarque organise un grand tournoi.;Monarch hält ein Großes Turnier ab;El monarca celebra un gran torneo;Monarca indice grande torneo;;;;;;;;;X
+ACTIONNAME1113A;Our champion wins;Notre champion gagne !;Unser Champion gewinnt;Nuestro campeón vence;Vince il nostro campione;;;;;;;;;X
+EVT_1114_NAME;Monarch Holds Great Tournament;Le monarque organise un grand tournoi.;Monarch hält ein Großes Turnier ab;El monarca celebra un gran torneo;Monarca indice grande torneo;;;;;;;;;X
+ACTIONNAME1114A;Friendly champion wins;Un champion ami gagne.;Befreundeter Champion gewinnt;Un campeón aliado vence;Vince un campione amico;;;;;;;;;X
+EVT_1115_NAME;Monarch Holds Great Tournament ;Le monarque organise un grand tournoi.;Monarch hält ein Großes Turnier ab;El monarca celebra un gran torneo;Monarca indice grande torneo;;;;;;;;;X
+ACTIONNAME1115A;Neutral champion wins;Un champion neutre gagne.;Neutraler Champion gewinnt;Un campeón neutral vence;Vince un campione neutrale;;;;;;;;;X
+EVT_1116_NAME;Monarch Holds Great Tournament;Le monarque organise un grand tournoi.;Monarch hält ein Großes Turnier ab;El monarca celebra un gran torneo;Monarca indice grande torneo;;;;;;;;;X
+ACTIONNAME1116A;Enemy champion wins;Le champion ennemi gagne.;Feindlicher Champion gewinnt;Un campeón enemigo vence;Vince il campione nemico;;;;;;;;;X
+EVT_1117_NAME;The Golden Horde Arrives;La Horde Dorée arrive !;Die Goldene Horde kommt ;Llega la Horda Dorada;Arriva l'orda d'oro;;;;;;;;;X
+ACTIONNAME1117A;Surrender or die!;La reddition ou la mort !;Geben Sie auf oder sterben Sie!;¡Rendíos o morid!;Arrenditi o muori!;;;;;;;;;X
+EVT_1118_NAME;The Ilkhanate Arrives;L'Ilkhanate arrive !;Das Il-khanat kommt;Llega la Ilkhanate;Arrivano gli Ilkhanati;;;;;;;;;X
+ACTIONNAME1118A;Surrender or die!;La reddition ou la mort !;Geben Sie auf oder sterben Sie!;¡Rendíos o morid!;Arrenditi o muori!;;;;;;;;;X
+EVT_1119_NAME;The Return of the Scourge;Le retour du Fléau !;Die Rückkehr der Geißel;El regreso del azote;Il ritorno del flagello;;;;;;;;;X
+ACTIONNAME1119A;We are back!;Nous sommes de retour !;Wir sind zurück!;¡Hemos vuelto!;Siamo tornati!;;;;;;;;;X
+EVT_1120_NAME;Reinforcements from Bolgar;Renforts de Bolgar !;Verstärkung aus Bolgar;Refuerzos de Bolgar;Rinforzi da Bolgar;;;;;;;;;X
+ACTIONNAME1120A;Good!;Bon !;Gut!;¡Bien!;Bene!;;;;;;;;;X
+EVT_1121_NAME;Reinforcements from Samarkhand;Renforts de Samarkand !;Verstärkung aus Samarkand;Refuerzos de Samarcanda;Rinforzi da Samarcanda;;;;;;;;;X
+ACTIONNAME1121A;Good!;Bon !;Gut!;¡Bien!;Bene!;;;;;;;;;X
+EVT_1122_NAME;Schizophrenia - Enemies are Everywhere!;Schizophrénie : l'ennemi est partout !;Schizophrenie - Feinde überall!;(Esquizofrenia) ¡Enemigos por todas partes!;Schizofrenia - I nemici sono ovunque!;;;;;;;;;X
+ACTIONNAME1122A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1123_NAME;Schizophrenia - Everybody is After Me!;Schizophrénie : tout le monde m'en veut !;Schizophrenie - Jeder ist hinter mir her!;(Esquizofrenia) ¡Todo el mundo va por mí!;Schizofrenia - Tutti mi danno la caccia!;;;;;;;;;X
+ACTIONNAME1123A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1124_NAME;Periods of Catatonic Schizophrenia!;Périodes de schizophrénie catatonique !;Perioden katatonischer Schizophrenie!;¡Períodos de esquizofrenia catatónica!;Periodi di schizofrenia catatonica!;;;;;;;;;X
+ACTIONNAME1124A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1125_NAME;Schizophrenia - Angels Speak to Me!;Schizophrénie : les anges me parlent !;Schizophrenie - die Engel sprechen zu mir!;(Esquizofrenia) ¡Los ángeles me hablan!;Schizofrenia - Gli angeli mi parlano!;;;;;;;;;X
+ACTIONNAME1125A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1126_NAME;Schizophrenia - Locked Up for Good!;Schizophrénie : internement définitif !;Schizophrenie - für immer hinter Schloss und Riegel!;(Esquizofrenia) ¡Encerrado para siempre!;Schizofrenia - Definitivamente sotto chiave!;;;;;;;;;X
+ACTIONNAME1126A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1127_NAME;Death by Old Age;Mort par vieillesse;Tod durch Altersschwäche;Muerte por edad avanzada;Morte per vecchiaia;;;;;;;;;X
+ACTIONNAME1127A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1128_NAME;Death by Illness;Mort par maladie;Tod durch Krankheit;Muerte por enfermedad;Morte per malattia;;;;;;;;;X
+ACTIONNAME1128A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1129_NAME;Maniac - Let Us Rebuild the Tower of Babylon!;Maniaque : reconstruisons la Tour de Babel !;Manie - Bauen wir den Turm zu Babel wieder auf!;(Maníaco) ¡Reconstruyamos la torre de Babilonia!;Maniaco - Ricostruiamo la torre di Babilonia!;;;;;;;;;X
+ACTIONNAME1129A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1130_NAME;Maniac - I Have Been Called! I Am the Messiah!;Maniaque : je suis le Messie !;Manie - Ich wurde gerufen! Ich bin der Messias!;(Maníaco) ¡He sido elegido! ¡Soy el Mesías!;Maniaco - Sono stato chiamato! Sono il Messia!;;;;;;;;;X
+ACTIONNAME1130A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1131_NAME;Maniac - Deep Depression;Maniaque : profonde dépression !;Manie - Tiefe Depression;(Maníaco) Depresión profunda;Maniaco - Profonda depressione;;;;;;;;;X
+ACTIONNAME1131A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1132_NAME;Maniac - Sociopath Behaviour;Maniaque : comportement inadapté !;Manie - Soziopathisches Verhalten;(Maníaco) Conducta asocial;Maniaco - Comportamento sociopatico;;;;;;;;;X
+ACTIONNAME1132A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1133_NAME;Maniac - Investment Obsession;Maniaque : obsession de l'investissement !;Manie - Investierungswahn;(Maníaco) Obsesión por la inversión;Maniaco - Ossessione sugli investimenti;;;;;;;;;X
+ACTIONNAME1133A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1134_NAME;Maniac - Military Obsession;Maniaque : obsession militaire !;Manie - Militärwahn;(Maníaco) Obsesión militar;Maniaco - Ossessione militare;;;;;;;;;X
+ACTIONNAME1134A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1135_NAME;Harassed by Playfellows;Harcelé par ses petits camarades.;Von Spielkameraden drangsaliert;Hostigado por los compañeros de juego;Tormentato dai compagni di giochi;;;;;;;;;X
+ACTIONNAME1135A;The child becomes cruel and vengeful;L'enfant devient cruel et vindicatif.;Schwächling!;El niño se vuelve cruel y vengativo;Il bambino è diventato crudele e vendicativo;;;;;;;;;X
+EVT_1136_NAME;Harassed by Playfellows;Harcelé par ses petits camarades.;Von Spielkameraden drangsaliert;Hostigado por los compañeros de juego;Tormentato dai compagni di giochi;;;;;;;;;X
+ACTIONNAME1136A;The child becomes just but vengeful;L'enfant devient juste mais revanchard.;Schwächling!;El niño se vuelve justo pero vengativo;Il bambino è diventato giusto ma vendicativo;;;;;;;;;X
+EVT_1137_NAME;Isolated by Parents;Eloignement des parents.;Von den Eltern isoliert;Aislado por los padres;Isolato dai genitori;;;;;;;;;X
+ACTIONNAME1137A;The child becomes aloof and scared;L'enfant devient distant et pleutre.;Na und?;El niño se vuelve distante y miedoso;Il bambino è diventato chiuso e spaventato;;;;;;;;;X
+EVT_1138_NAME;Self-Assumed Isolation;Amour de la solitude.;Selbstangenommene Isolation;Aislamiento por iniciativa propia;Autoisolamento;;;;;;;;;X
+ACTIONNAME1138A;The child becomes sly and secretive;L'enfant devient rusé et secret.;Das Kind wird verschlagen und geheimnistuerisch;El niño se vuelve astuto y reservado;Il bambino è diventato furtivo e riservato;;;;;;;;;X
+EVT_1139_NAME;Traumatic Experience with Member of the Opposite Sex;Expérience traumatisante avec un membre du sexe opposé.;Traumatische Erfahrungen mit Angehörigen des anderen Geschlechts;Experiencia traumática con un miembro del sexo opuesto;Esperienza traumatica con una persona del sesso opposto;;;;;;;;;X
+ACTIONNAME1139A;The youngster is emotionally scarred for life;L'enfant est traumatisé à vie.;Der Jugendliche scheut Geschlechtsverkehr;El joven queda emocionalmente marcado de por vida;Il giovane ha un'inguaribile ferita emotiva;;;;;;;;;X
+EVT_1140_NAME;Hedge Doctor Medicine Damages Health;Rejet de tout soin médical.;Kurpfuscher verschreibt Behandlung;La medicina de un curandero deteriora la salud;La medicina stregonesca rovina la salute;;;;;;;;;X
+ACTIONNAME1140A;The child will be marked by these treatments;La santé de l'enfant en pâtira pour la vie.;Das Kind wird von dieser Behandlung gezeichnet sein;El niño quedará marcado por este tratamiento;Il bambino porterà le conseguenze di queste cure;;;;;;;;;X
+EVT_1141_NAME;Merchant Princes Established;Création de princes marchands.;Reiche Kaufleute haben sich etabliert;Príncipes mercaderes se instalan;Nominati i principi mercanti;;;;;;;;;X
+ACTIONNAME1141A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1142_NAME;Local Family Dominates Business;Domination du commerce par une famille locale.;Örtliche Familien beherrschen die Geschäftswelt;Familia local domina los negocios;Famiglia locale domina gli affari;;;;;;;;;X
+ACTIONNAME1142A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1143_NAME;Moneylenders Forced to Leave;Expulsions des prêteurs sur gages.;Geldverleiher werden gezwungen zu gehen;Prestamistas obligados a marcharse;Usurai costretti ad andarsene;;;;;;;;;X
+ACTIONNAME1143A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1144_NAME;Merchant Princes Expelled;Expulsions des princes marchands.;Reiche Kaufleute werden ausgewiesen;Príncipes mercaderes expulsados;Espulsi i principi mercanti;;;;;;;;;X
+ACTIONNAME1144A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1145_NAME;Local Merchant Families Expelled;Expulsion des familles de marchands locales.;Örtliche Kaufmannsfamilien werden ausgewiesen;Familias de mercaderes locales expulsadas;Espulse famiglie di mercanti locali;;;;;;;;;X
+ACTIONNAME1145A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1146_NAME;Minor Merchant Families Expelled;Expulsion des familles de marchands mineurs.;Kaufmannsfamilien werden ausgewiesen;Familias de mercaderes menores expulsadas;Espulse famiglie di mercanti minori;;;;;;;;;X
+ACTIONNAME1146A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1147_NAME;Religious Authority Strengthened;Autorité religieuse renforcée;Religiöse Autorität gestärkt;Autoridad religiosa reforzada;Rafforzata autorità religiosa;;;;;;;;;X
+ACTIONNAME1147A;We will support this development!;Nous soutiendrons ce développement !;Unterstützt diese Entwicklung!;¡Apoyaremos este desarrollo!;Appoggeremo questo sviluppo!;;;;;;;;;X
+EVT_1148_NAME;Religious Authority Strengthened;Autorité religieuse renforcée;Religiöse Autorität gestärkt;Autoridad religiosa reforzada;Rafforzata autorità religiosa;;;;;;;;;X
+ACTIONNAME1148A;We will combat this development!;Nous combattrons ce développement !;Bekämpft diese Entwicklung!;¡Combatiremos este desarrollo!;Combatteremo questo sviluppo!;;;;;;;;;X
+EVT_1149_NAME;Religious Authority Strengthened;Autorité religieuse renforcée;Religiöse Autorität gestärkt;Autoridad religiosa reforzada;Rafforzata autorità religiosa;;;;;;;;;X
+ACTIONNAME1149A;We will accept this development!;Nous accepterons ce développement !;Akzeptiert diese Entwicklung!;¡Aceptaremos este curso de los acontecimientos!;Accetteremo questo sviluppo!;;;;;;;;;X
+EVT_1150_NAME;Religious Authority Decline;Déclin de l'autorité religieuse;Religiöse Autorität geschwächt;Autoridad religiosa menguada;Declino dell'autorità religiosa;;;;;;;;;X
+ACTIONNAME1150A;We will combat this development!;Nous combattrons ce développement !;Bekämpft diese Entwicklung!;¡Combatiremos este desarrollo!;Combatteremo questo sviluppo!;;;;;;;;;X
+EVT_1151_NAME;Religious Authority Decline;Déclin de l'autorité religieuse;Religiöse Autorität geschwächt;Autoridad religiosa menguada;Declino dell'autorità religiosa;;;;;;;;;X
+ACTIONNAME1151A;We cherish this development!;Nous chérirons ce développement !;Diese Entwicklung erfreut uns!;¡Apreciamos este desarrollo!;Apprezziamo questo sviluppo!;;;;;;;;;X
+EVT_1152_NAME;Religious Authority Decline;Déclin de l'autorité religieuse;Religiöse Autorität geschwächt;Autoridad religiosa menguada;Declino dell'autorità religiosa;;;;;;;;;X
+ACTIONNAME1152A;We will accept this development!;Nous accepterons ce développement !;Akzeptiert diese Entwicklung!;¡Aceptaremos este curso de los acontecimientos!;Accetteremo questo sviluppo!;;;;;;;;;X
+EVT_1153_NAME;Religious Post-Crises Reform;Réforme religieuses de fin de crise.;Religiöse Reform!;Reforma religiosa post-crisis;Riforma religiosa post-crisi;;;;;;;;;X
+ACTIONNAME1153A;We will make more wide-reaching reforms!;Nous ferons plus de réformes à long-terme !;Noch mehr Reformen durchführen!;¡Llevaremos a cabo más reformas de amplio alcance!;Faremo riforme più ampie!;;;;;;;;;X
+EVT_1154_NAME;Religious Post-Crises Reform;Réforme religieuses de fin de crise.;Religiöse Reform!;Reforma religiosa post-crisis;Riforma religiosa post-crisi;;;;;;;;;X
+ACTIONNAME1154A;We will combat this reform!;Nous combattrons cette réforme !;Wir werden diese Reform bekämpfen!;¡Combatiremos esta reforma!;Combatteremo questa riforma!;;;;;;;;;X
+EVT_1155_NAME;Religious Post-Crises Reform;Réforme religieuses de fin de crise.;Religiöse Reform!;Reforma religiosa post-crisis;Riforma religiosa post-crisi;;;;;;;;;X
+ACTIONNAME1155A;We will accept this reform!;Nous accepterons cette réforme !;Wir werden diese Reform akzeptieren!;¡Aceptaremos esta reforma!;Accetteremo questa riforma!;;;;;;;;;X
+#1156 has changed and is now in the extra_text.csv file;;;;;;;;;;;;;;X
+EVT_1157_NAME;Ancestor Has Been Sanctified;Un ancêtre a été béatifié !;Vorfahre wurde heilig gesprochen;El antepasado ha sido santificado;L'antenato è stato glorificato;;;;;;;;;X
+ACTIONNAME1157A;Praise God!;Dieu soit loué !;Preiset den Herrn!;¡Alabado sea Dios!;Lode a Dio!;;;;;;;;;X
+EVT_1158_NAME;Character Catches Illness;Le personnage tombe malade.;Charakter fängt sich eine Krankheit ein;El personaje contrae una enfermedad;Il personaggio si ammala;;;;;;;;;X
+ACTIONNAME1158A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1159_NAME;Character Shows Stress Symptoms;Le personnage présente des symptômes de stress.;Charakter zeigt Stresssymptome;El personaje muestra síntomas de estrés;Il personaggio mostra sintomi di stress;;;;;;;;;X
+ACTIONNAME1159A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1160_NAME;A Pretty Wench Catches your Eye;Une jolie fille vous a tapé dans l'œil.;Sie haben Ihr Auge auf ein hübsches Mädchen geworfen;Una hermosa moza atrae tu mirada;Una graziosa donzella richiama la tua attenzione;;;;;;;;;X
+ACTIONNAME1160A;Indulge the impulse;Laisser libre cours à la passion.;Geben Sie der Leidenschaft nach;Entregarse a la pasión;Indulgi alla passione;;;;;;;;;X
+ACTIONNAME1160B;Try to resist the impulse;Essayer de résister à la passion.;Versuchen Sie, der Leidenschaft zu widerstehen;Intentar resistirse a la pasión;Tenta di resistere alla passione;;;;;;;;;X
+ACTIONNAME1160C;Try to restrain the impulse;Essayer de limiter la passion.;Versuchen Sie, die Leidenschaft zurückzuhalten;Intentar contener la pasión;Tenta di reprimere la passione;;;;;;;;;X
+ACTIONNAME1160D;Refuse the impulse;Refuser la passion !;Verweigern Sie sich der Leidenschaft ;Rechazar la pasión;Rifiuta la passione;;;;;;;;;X
+EVT_1161_NAME;A Strapping Young Man Catches your Eye;Un jeune gaillard vous a tapé dans l'œil.;Sie haben Ihr Auge auf einen strammen jungen Mann geworfen;Un lozano muchacho atrae tu mirada;Un gagliardo giovane richiama la tua attenzione;;;;;;;;;X
+ACTIONNAME1161A;Indulge the impulse;Laisser libre cours à la passion.;Geben Sie der Leidenschaft nach;Entregarse a la pasión;Indulgi alla passione;;;;;;;;;X
+ACTIONNAME1161B;Try to resist the impulse;Essayer de résister à la passion.;Versuchen Sie, der Leidenschaft zu widerstehen;Intentar resistirse a la pasión;Tenta di resistere alla passione;;;;;;;;;X
+ACTIONNAME1161C;Try to restrain the impulse;Essayer de limiter la passion.;Versuchen Sie, die Leidenschaft zurückzuhalten;Intentar contener la pasión;Tenta di reprimere la passione;;;;;;;;;X
+ACTIONNAME1161D;Refuse the impulse;Refuser la passion !;Verweigern Sie sich der Leidenschaft ;Rechazar la pasión;Rifiuta la passione;;;;;;;;;X
+EVT_1162_NAME;Your Child Rides Horses Hard through the Woods;Votre enfant galope à travers bois !;Ihr Kind reitet Pferde scharf durch den Wald;Tu hijo monta a caballo con ímpetu por los bosques;Tuo figlio cavalca selvaggiamente nei boschi;;;;;;;;;X
+ACTIONNAME1162A;Encourage physical endeavours;Encourager les efforts physiques.;Ermutigen Sie körperliche Anstrengung ;Alentar los esfuerzos físicos;Incoraggia gli sforzi fisici;;;;;;;;;X
+ACTIONNAME1162B;Encourage mental endeavours;Encourager les efforts mentaux.;Ermutigen Sie geistige Anstrengung;Alentar los esfuerzos mentales;Incoraggia gli sforzi mentali;;;;;;;;;X
+ACTIONNAME1162C;Protect child from hazards;Le protéger des dangers.;Beschützen Sie das Kind vor Gefahren;Proteger del peligro;Proteggi dai rischi;;;;;;;;;X
+EVT_1163_NAME;Your Child Rides Horses Hard through the Woods;Votre enfant galope à travers bois !;Ihr Kind reitet Pferde scharf durch den Wald;Tu hijo monta a caballo con ímpetu por los bosques;Tuo figlio cavalca selvaggiamente nei boschi;;;;;;;;;X
+ACTIONNAME1163A;Discourage such behaviour;Décourager ce comportement.;Raten Sie von diesem Verhalten ab;Desalentar conducta;Scoraggia questo comportamento;;;;;;;;;X
+ACTIONNAME1163B;Forbid such behaviour;Interdire ce comportement.;Verbieten Sie dieses Verhalten;Prohibir conducta;Proibisci questo comportamento;;;;;;;;;X
+EVT_1164_NAME;Your Child Rides Horses Hard through the Woods;Votre enfant galope à travers bois !;Ihr Kind reitet Pferde scharf durch den Wald;Tu hijo monta a caballo con ímpetu por los bosques;Tuo figlio cavalca selvaggiamente nei boschi;;;;;;;;;X
+ACTIONNAME1164A;Encourage such behaviour;Encourager ce comportement.;Ermutigen Sie dieses Verhalten;Alentar conducta;Incoraggia questo comportamento;;;;;;;;;X
+ACTIONNAME1164B;Say nothing;Ne rien dire.;Sagen Sie nichts;No decir nada;Non dire nulla;;;;;;;;;X
+EVT_1165_NAME;Your Child Seems to Have Taken an Interest in Religion;Votre enfant semble s'intéresser à la religion.;Ihr Kind scheint Interesse an Religion zu zeigen;Tu hijo parece haberse interesado por la religión;Sembra che in tuo figlio sia nato un interesse per la religione;;;;;;;;;X
+ACTIONNAME1165A;How nice!;Comme c'est bien !;Und?;¡Qué bien!;Che bello!;;;;;;;;;X
+ACTIONNAME1165B;Good God, no!;Bon Dieu, non !;Was?!?;¡No, por Dios!;Buon Dio;;;;;;;;;X
+EVT_1166_NAME;Your Child Seems to Have Taken an Interest in Religion;Votre enfant semble s'intéresser à la religion.;Ihr Kind scheint Interesse an Religion zu zeigen;Tu hijo parece haberse interesado por la religión;Sembra che in tuo figlio sia nato un interesse per la religione;;;;;;;;;X
+ACTIONNAME1166A;You can spend more time with clerics;Tu peux passer plus de temps avec les ecclésiastiques;Es soll mit den Priestern reden;Puedes pasar más tiempo con los clérigos;Puoi passare più tempo con i clerici;;;;;;;;;X
+ACTIONNAME1166B;You can spend more time with the scriptures;Tu peux passer plus de temps à lire les écritures.;Es soll die Bibel lesen;Puedes pasar más tiempo con los textos sagrados;Puoi passare più tempo con le sacre scritture;;;;;;;;;X
+EVT_1167_NAME;Your Child Seems to Have Taken an Interest in Religion;Votre enfant semble s'intéresser à la religion.;Ihr Kind scheint Interesse an Religion zu zeigen;Tu hijo parece haberse interesado por la religión;Sembra che in tuo figlio sia nato un interesse per la religione;;;;;;;;;X
+ACTIONNAME1167A;Look at the materialism of the clergy!;Observe le matérialisme des prêtres !;Zeigen Sie ihm den Materialismus des Klerus;¡Fíjate en el materialismo del clero!;Guarda il materialismo del clero!;;;;;;;;;X
+ACTIONNAME1167B;You should spend more time with courtiers;Tu devrais passer plus de temps avec les courtisans;Lassen Sie es mehr Zeit mit Höflingen verbringen;Deberías pasar más tiempo con cortesanos;Dovresti passare più tempo con i cortigiani;;;;;;;;;X
+ACTIONNAME1167C;You should spend more time with warriors;Tu devrais passer plus de temps avec les militaires;Lassen Sie es mehr Zeit mit Kriegern verbringen;Deberías pasar más tiempo con guerreros;Dovresti passare più tempo con i guerrieri;;;;;;;;;X
+EVT_1168_NAME;This Youth Seems to Have Taken an Interest in Wild Parties;Votre enfant semble s'intéresser aux fêtes;Ihr Kind scheint Interesse an wilden Festen zu zeigen;Tu hijo parece haberse interesado por las fiestas desenfrenadas;Sembra che a tuo figlio interessino le feste sfrenate;;;;;;;;;X
+ACTIONNAME1168A;Ignore the child;Ignorer l'enfant;Ignorieren Sie das Kind;Ignorar al chico;Ignora tuo figlio;;;;;;;;;X
+ACTIONNAME1168B;Moderate the child;Modérer l'enfant;Beschwichtigen Sie das Kind;Moderar al chico;Modera tuo figlio;;;;;;;;;X
+EVT_1169_NAME;This Youth Seems to Have Taken an Interest in Wild Parties;Votre enfant semble s'intéresser aux fêtes;Ihr Kind scheint Interesse an wilden Festen zu zeigen;Tu hijo parece haberse interesado por las fiestas desenfrenadas;Sembra che a tuo figlio interessino le feste sfrenate;;;;;;;;;X
+ACTIONNAME1169A;Have fun dear!;Amuse-toi bien !;Ermutigen Sie es;¡Pásalo bien, encanto!;Divertiti, caro!;;;;;;;;;X
+EVT_1170_NAME;This Youth Seems to Have Taken an Interest in Wild Parties;Votre enfant semble s'intéresser aux fêtes;Ihr Kind scheint Interesse an wilden Festen zu zeigen;Tu hijo parece haberse interesado por las fiestas desenfrenadas;Sembra che a tuo figlio interessino le feste sfrenate;;;;;;;;;X
+ACTIONNAME1170A;Discourage it;Le décourager;Raten Sie ihm ab;Desalentarlo;Scoraggialo;;;;;;;;;X
+EVT_1171_NAME;Your Son Slew a Servant in a Drunken Frenzy;Votre enfant tue un serviteur sous l'emprise de l'alcool ;Ihr Sohn erschlägt in betrunkener Raserei einen Dienstboten ;Tu hijo, enloquecido durante una borrachera, mató a un siervo.;Tuo figlio ha ammazzato un servo mentre era ubriaco;;;;;;;;;X
+ACTIONNAME1171A;Tell your son that the servant deserved it;Dites à votre enfant que le serviteur le méritait;Er hatte es verdient;Decirle a tu hijo que el siervo se lo merecía;Di' a tuo figlio che il servo lo meritava;;;;;;;;;X
+ACTIONNAME1171B;Punish your son for wasting a servant;Punir votre enfant pour avoir gaspillé un serviteur;Was für eine Verschwendung;Castigar a tu hijo por malograr un siervo;Punisci tuo figlio per aver sprecato un servo;;;;;;;;;X
+EVT_1172_NAME;Your Son Slew a Servant in a Drunken Frenzy;Votre enfant tue un serviteur sous l'emprise de l'alcool ;Ihr Sohn erschlägt in betrunkener Raserei einen Dienstboten ;Tu hijo, enloquecido durante una borrachera, mató a un siervo.;Tuo figlio ha ammazzato un servo mentre era ubriaco;;;;;;;;;X
+ACTIONNAME1172A;Explain to him why this was a foul deed;Lui expliquer pourquoi c'est un crime;Erklären Sie ihm, warum das schlecht war ;Explicarle por qué está mal lo que hizo;Spiegagli perché è stata un'azione stupida;;;;;;;;;X
+ACTIONNAME1172B;Punish your son for this foul deed ;Le punir pour cet acte criminel;Bestrafen Sie ihn für die schlechte Tat;Castigar a tu hijo por esta mala acción;Punisci tuo figlio per quest'azione stupida;;;;;;;;;X
+EVT_1173_NAME;Your Daughter Slew a Servant through her False Accusations;Votre fille tue un serviteur par ses accusations mensongères;Ihre Tochter erschlägt einen Dienstboten aufgrund falscher Anschuldigungen;Tu hija mató a un siervo valiéndose de falsas acusaciones;Tua figlia ha usato false accuse per far morire un servo;;;;;;;;;X
+ACTIONNAME1173A;Tell your daughter that the servant deserved it;Dites à votre fille que le serviteur le méritait;Er hatte es verdient;Decirle a tu hija que el siervo se lo merecía;Di' a tua figlia che il servo lo meritava;;;;;;;;;X
+ACTIONNAME1173B;Punish your daughter for wasting a servant;Punissez votre fille pour avoir gaspillé un serviteur;Was für eine Verschwendung;Castigar a tu hija por malograr un siervo;Punisci tua figlia per aver sprecato un servo;;;;;;;;;X
+EVT_1174_NAME;Your Daughter Slew a Servant through her False Accusation;Votre fille tue un serviteur par ses accusations mensongères;Ihre Tochter erschlägt einen Dienstboten aufgrund falscher Anschuldigungen;Tu hija mató a un siervo valiéndose de falsas acusaciones;Tua figlia ha usato false accuse per far morire un servo;;;;;;;;;X
+ACTIONNAME1174A;Explain to her why this was a foul deed;Lui expliquer pourquoi c'est un crime;Erklären Sie ihr, warum das schlecht war ;Explicarle por qué está mal lo que hizo;Spiegale perché è stata un'azione stupida;;;;;;;;;X
+ACTIONNAME1174B;Punish your daughter for this foul deed;La punir pour cet acte criminel;Bestrafen Sie sie für die schlechte Tat;Castigar a tu hija por esta mala acción;Punisci tua figlia per quest'azione stupida;;;;;;;;;X
+EVT_1175_NAME;Teachers Say They Cannot Get your Child to Refrain from Killing Pets;Les professeurs disent qu'ils ne peuvent pas empêcher votre enfant de tuer des animaux domestiques;Die Lehrer sagen, sie können Ihr Kind nicht dazu bringen, das Töten von Haustieren zu unterlassen.;Los profesores dicen que tu hijo mata animales y no logran que se reprima;Gli insegnanti dicono che non riescono a impedire a tuo figlio di uccidere gli animali domestici;;;;;;;;;X
+ACTIONNAME1175A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1176_NAME;Teachers Say your Child Tries to Protect and Help the Poor;Les professeurs disent que votre enfant essaie de protéger et d'aider les pauvres;Die Lehrer sagen, dass Ihr Kind die Armen beschützt und unterstützt.;Los profesores dicen que tu hijo trata de proteger y ayudar a los pobres;Gli insegnanti dicono che tuo figlio cerca di proteggere e aiutare i poveri;;;;;;;;;X
+ACTIONNAME1176A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1177_NAME;Teachers Say your Child Always Tries to Get Back at Others;Les professeurs disent que votre enfant essaie toujours de se venger des autres;Die Lehrer sagen, dass Ihr Kinds sich ständig an anderen rächen will.;Los profesores dicen que tu hijo siempre intenta vengarse de los demás;Gli insegnanti dicono che tuo figlio cerca sempre di vendicarsi degli altri;;;;;;;;;X
+ACTIONNAME1177A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1178_NAME;Teachers Say your Child Seeks Compromise, Not Conflict;Les professeurs disent que votre enfant recherche les compromis et non pas le conflit;Die Lehrer sagen, dass Ihr Kind den Kompromiss sucht, nicht den Konflikt.;Los profesores dicen que tu hijo prefiere el consenso al conflicto;Gli insegnanti dicono che tuo figlio cerca il compromesso, non il conflitto;;;;;;;;;X
+ACTIONNAME1178A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1179_NAME;The Pope Demands the Revoking of Lay Investiture;Le Pape demande la révocation de l'investiture en place;Der Papst verlangt die Aufhebung des Laienpriestertums.;El Papa solicita la revocación de la investidura laica;Il papa chiede la revoca dell'investitura laica;;;;;;;;;X
+ACTIONNAME1179A;Accept;Accepter;Annehmen;Aceptar;Accetta;;;;;;;;;X
+ACTIONNAME1179B;Refuse;Refuser;Verweigern;Rechazar;Rifiuta;;;;;;;;;X
+EVT_1180_NAME;Papal Indulgences Trickle your Way;Les Indulgences Papales s'égrainent sur votre chemin;Päpstliche Zuwendung;Las absoluciones papales te complican las cosas;Le indulgenze papali ti raggiungono;;;;;;;;;X
+ACTIONNAME1180A;This will come handy;Cela sera utile;Das kann man gut gebrauchen.;Esto será útil;Questo farà comodo;;;;;;;;;X
+ACTIONNAME1180B;Give it to the Poor;Donnez-les aux pauvres;Geben Sie es den Armen;Dárselo a los pobres;Dallo ai poveri;;;;;;;;;X
+EVT_1181_NAME;Papal Indulgences Arrive;Les Indulgences Papales arrivent;Zuwendung kommt;Llegan las absoluciones papales;Arrivano le indulgenze papali;;;;;;;;;X
+ACTIONNAME1181A;This will come handy;Cela sera utile;Das kann man gut gebrauchen.;Esto será útil;Questo farà comodo;;;;;;;;;X
+ACTIONNAME1181B;Give it to the Poor;Donnez-les aux pauvres;Geben Sie es den Armen;Dárselo a los pobres;Dallo ai poveri;;;;;;;;;X
+EVT_1182_NAME;Papal Blessing in your Conflict;Bénédiction papale de votre combat !;Der päpstliche Segen in einem Konflikt;Bendición papal en tu conflicto;Il papa benedice il tuo conflitto;;;;;;;;;X
+ACTIONNAME1182A;We have God on our side!;Nous avons Dieu de notre côté !;Wir haben Gott auf unserer Seite!;¡Tenemos a Dios de nuestra parte!;Dio è dalla nostra parte!;;;;;;;;;X
+EVT_1183_NAME;The Pope Urges All Good Christians to Liberate the Holy Lands;Le Pape encourage tous les bons Chrétiens à libérer les Terres Saintes;Der Papst drängt alle guten Christen, das Heilige Land zu befreien.;El Papa insta a todo buen cristiano a liberar Tierra Santa;Il papa chiede a tutti i buoni cristiani di liberare la terra santa;;;;;;;;;X
+ACTIONNAME1183A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1184_NAME;The Crusade Turns into Nothing;La Croisade est un fiasco;Ein Kreuzzug führt zu nichts;La Cruzada se queda en nada;La crociata sfuma nel nulla;;;;;;;;;X
+ACTIONNAME1184A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1185_NAME;God Will Forgive your Sins If You Join the Crusade;Dieu pardonnera vos péchés si vous vous joignez à la Croisade;Gott wird Ihre Sünden vergeben, wenn Sie am Kreuzzug teilnehmen.;Dios perdonará tus pecados si te unes a la Cruzada;Dio perdonerà i tuoi peccati, se partecipi alla crociata;;;;;;;;;X
+ACTIONNAME1185A;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;;;;X
+ACTIONNAME1185B;I was absolved only yesterday!;Je n'ai été absout qu'hier !;Pff!;¡Precisamente me absolvieron ayer!;Ho avuto l'assoluzione proprio ieri!;;;;;;;;;X
+EVT_1186_NAME;God Will Heal your Ailments If You Join the Crusade;Dieu guérira vos maux si vous vous joignez à la Croisade;Gott wird Ihre Gebrechen heilen, wenn Sie am Kreuzzug teilnehmen.;Dios sanará tus dolencias si te unes a la Cruzada;Dio guarirà le tue malattie, se partecipi alla crociata;;;;;;;;;X
+ACTIONNAME1186A;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;;;;X
+ACTIONNAME1186B;I feel just fine thanks!;Je me sens très bien merci !;Mir geht es gut, danke;¡Gracias, estoy bien!;Mi sento benissimo, grazie!;;;;;;;;;X
+EVT_1187_NAME;God Urges You to Take Up the Cross!;Dieu vous encourage à porter la Croix !;Gott drängt Sie, das Kreuz anzunehmen!;¡Dios te insta a sostener la cruz!;Dio ti chiede di sollevare la croce!;;;;;;;;;X
+ACTIONNAME1187A;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;;;;X
+ACTIONNAME1187B;My arms are too tired!;Mes bras sont trop fatigués !;Pff!;¡Tengo los brazos demasiado cansados!;Ho le braccia troppo stanche!;;;;;;;;;X
+EVT_1188_NAME;You've Found a Dragon in its Lair!;Vous avez trouvé un Dragon dans sa tanière !;Sie sind auf einen Drachen in dessen Höhle gestoßen!;¡Has encontrado a un dragón en su guarida!;Hai trovato un drago nella sua tana!;;;;;;;;;X
+ACTIONNAME1188A;Slay it!;Le tuer !;Töten Sie ihn!;¡Mátalo!;Uccidilo!;;;;;;;;;X
+ACTIONNAME1188B;Leave it be!;Le laisser !;Lassen Sie ihn in Ruhe!;¡Déjalo en paz!;Lascialo stare!;;;;;;;;;X
+EVT_1189_NAME;You've Found the Holy Grail in a Secret Cave!;Vous avez trouvé le Saint Graal dans une caverne secrète !;Sie haben den Heiligen Gral in einer geheimen Höhle gefunden! ;¡Has encontrado el Santo Grial en una cueva secreta!;Hai trovato il Santo Graal in una grotta segreta!;;;;;;;;;X
+ACTIONNAME1189A;Let it be a mystery of Christ!;Le laisser être un mystère du Catholicisme !;Lassen Sie es ein Mysterium Christi bleiben!;¡Déjalo, es un misterio de Cristo!;Lascia che sia un mistero di Cristo!;;;;;;;;;X
+ACTIONNAME1189B;Take it for yourself!;Le prendre pour vous !;Nehmen Sie ihn für sich selbst!;¡Quédatelo!;Prenditelo!;;;;;;;;;X
+EVT_1190_NAME;You've Found an Ancient Document Proving a Claim against a Vassal;Vous avez trouvé un ancien document prouvant une revendication sur un vassal;Sie haben ein altes Dokument gefunden, welches beweist, dass Sie einen Anspruch auf den Titel eines Vasallen haben.;Has encontrado un antiguo documento que legitima una reivindicación contra un vasallo;Hai trovato un antico documento che prova una rivendicazione contro un vassallo;;;;;;;;;X
+ACTIONNAME1190A;Press the claim;Appuyer la revendication;Verfolgen Sie den Anspruch;Ejercer la reivindicación;Avanza la rivendicazione;;;;;;;;;X
+ACTIONNAME1190B;Let it fall;La laisser tomber !;Lassen Sie ihn fallen.;Dejar que prescriba;Lasciala cadere;;;;;;;;;X
+EVT_1191_NAME;You've Found an Ancient Document Proving a Claim against a Neighbour;Vous avez trouvé un ancien document prouvant une revendication sur un voisin;Sie haben ein altes Dokument gefunden, welches beweist, dass Sie einen Anspruch auf den Titel eines Nachbarn haben.;Has encontrado un antiguo documento que legitima una reivindicación contra un vecino;Hai trovato un antico documento che prova una rivendicazione contro un vicino;;;;;;;;;X
+ACTIONNAME1191A;Press the claim in public;Appuyer la revendication en public !;Verfolgen Sie den Anspruch;Ejercer la reivindicación en público;Avanza la rivendicazione in pubblico;;;;;;;;;X
+ACTIONNAME1191B;Let it fall;La laisser tomber !;Lassen Sie ihn fallen.;Dejar que prescriba;Lasciala cadere;;;;;;;;;X
+EVT_1192_NAME;An Insult at a Tourney Ends in Harsh Correspondence;Une insulte à un tournoi finit en un rude affrontement ;Eine Beleidigung bei einem Turnier endet in einem rauen Wortwechsel.;Una afrenta durante un torneo provoca una respuesta desagradable;Un insulto a un torneo provoca un'aspra corrispondenza;;;;;;;;;X
+ACTIONNAME1192A;Claim his title;Revendiquer son titre;Beanspruchen Sie seinen Titel;Reivindicar su título;Rivendica il suo titolo;;;;;;;;;X
+ACTIONNAME1192B;Try to reconcile your differences;Essayer de se réconcilier;Versuchen Sie, sich zu versöhnen.;Intentar reconciliar vuestras diferencias;Tenta di ricomporre le vostre divergenze;;;;;;;;;X
+EVT_1193_NAME;Small Fief Inheritance Leads to a Claim;L'héritage d'un petit fief conduit à une revendication;Kleine Lehenserbschaft führt zu einem Anspruch.;La herencia de un pequeño feudo provoca una reivindicación;L'eredità di un piccolo feudo porta a una rivendicazione;;;;;;;;;X
+ACTIONNAME1193A;Claim the title;Revendiquez le titre;Beanspruchen Sie seinen Titel;Reivindicar el título;Rivendica il titolo;;;;;;;;;X
+ACTIONNAME1193B;Try to reconcile;Essayez de vous réconcilier;Versuchen Sie, sich zu versöhnen.;Buscar un acuerdo;Tenta una riconciliazione;;;;;;;;;X
+EVT_1194_NAME;Your Wife Has Committed Adultery with Another Ruler;Votre femme a commis un adultère avec un autre souverain;Ihre Frau hat mit einem anderen Herrscher Ehebruch begangen.;Tu esposa ha cometido adulterio con otro gobernante;Tua moglie ha commesso adulterio con un altro governante;;;;;;;;;X
+ACTIONNAME1194A;Behead her and punish the deceitful man;Décapitez-la et punissez l'homme déloyal;Köpfen Sie sie;Decapitarla y castigar al sinvergüenza;Decapitala e punisci l'uomo disonesto;;;;;;;;;X
+ACTIONNAME1194B;Pretend that nothing has happened;Faites comme si rien ne s'était passé;Es ist nichts passiert;Hacer como si no hubiera pasado nada;Fingi che non sia accaduto nulla;;;;;;;;;X
+EVT_1195_NAME;An Opportunity for Intrigue;Une chance pour une intrigue;Möglichkeit einer Intrige;Una oportunidad de intriga;Una possibilità di intrigo;;;;;;;;;X
+ACTIONNAME1195A;Conspire against your liege;Conspirez contre votre suzerain;Gegen Lehnsherrn intrigieren;Conspirar contra tu señor feudal;Cospira contro il tuo signore;;;;;;;;;X
+ACTIONNAME1195B;I know nothing!;Je ne veux rien savoir !;Tun Sie nichts.;¡Yo no sé nada!;Non so niente!;;;;;;;;;X
+ACTIONNAME1195C;Reveal plotters to your liege;Révéler les complots à votre suzerain;Entlarven Sie die Verschwörer;Delatar a los conspiradores ante tu señor feudal;Denuncia al tuo signore i cospiratori;;;;;;;;;X
+EVT_1196_NAME;Maltreated by Liege at a Public Gathering;Votre suzerain vous maltraite à une réunion publique;Von Ihrem Lehnsherrn in der Öffentlichkeit schlecht behandelt.;Maltratado por tu señor feudal en una reunión pública;Maltrattato dal signore in un incontro pubblico;;;;;;;;;X
+ACTIONNAME1196A;He will pay for that insult!;Il devra payer pour cette insulte !;Er wird dafür bezahlen!;¡Pagará por esta afrenta!;Pagherà per quell'insulto!;;;;;;;;;X
+EVT_1197_NAME;Liege Makes a Faux Pas at a Public Gathering;Votre suzerain fait un faux pas à une réunion publique;Der Lehnsherr verletzt die Etikette in aller Öffentlichkeit.;El señor feudal mete la pata en una reunión pública;Il signore fa un passo falso in un incontro pubblico;;;;;;;;;X
+ACTIONNAME1197A;Nah, he didn't mean that!;Mais non, il ne voulait pas dire ça !;Er hat nicht so gemeint!;¡No, se le ha malinterpretado!;No, non è quello che voleva dire!;;;;;;;;;X
+EVT_1198_NAME;A Claim on a Title Has Been Discovered;Une revendication sur un titre a été découverte;Anspruch auf einen Titel wurde aufgedeckt.;Se ha descubierto una reivindicación sobre un título;È stata scoperta una rivendicazione su un titolo;;;;;;;;;X
+ACTIONNAME1198A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1199_NAME;A Dagger in the Dark!;Un poignard dans le noir !;Ein Dolch im Dunkeln!;¡Una daga en la oscuridad!;Un pugnale nel buio!;;;;;;;;;X
+ACTIONNAME1199A;Eat this!;Prends ça !;Nimm das!;¡Trágate esto!;Prendi questo!;;;;;;;;;X
+EVT_1200_NAME;Our Nobles Would Accept the Naturalisation of the Bastard;Nos nobles accepteraient la naturalisation du bâtard;Unsere Adeligen würden die Neutralisation des Bastards akzeptieren.;Nuestra nobleza está dispuesta a aceptar la naturalización del bastardo;I nostri nobili accetterebbero la naturalizzazione del bastardo;;;;;;;;;X
+ACTIONNAME1200A;Naturalise him!;Naturalisez-le !;Neutralisieren Sie ihn!;¡Naturalízalo!;Naturalizzalo!;;;;;;;;;X
+ACTIONNAME1200B;No, never!;Non, jamais !;Nein, niemals!;¡No, nunca!;No, mai!;;;;;;;;;X
+EVT_1958_NAME;Moneylenders Attracted;Arrivée de prêteurs sur gages !;Geldverleiher werden angezogen;Prestamistas atraídos;Prestadenaro attratti;;;;;;;;;X
+ACTIONNAME1958A;OK;Ok;Okay;Aceptar;Ok;;;;;;;;;X
+EVT_1959_NAME;Calling the Estates General;Appel des Etats Généraux;Rufen Sie die Ständeversammlung ein;Convocar Asamblea Nacional;Convocazione dell'assemblea legislativa;;;;;;;;;X
+ACTIONNAME1959A;Don't call them;Ne pas les appeler;Rufen Sie sie nicht ein;No convocar;Non chiamarli;;;;;;;;;X
+ACTIONNAME1959B;Crave small contribution;Réclamer une petite contribution;Erbitten Sie eine kleine Zuwendung;Pedir pequeña contribución;Implora un piccolo contributo;;;;;;;;;X
+ACTIONNAME1959C;Crave large contribution;Réclamer une grosse contribution;Erbitten Sie eine große Zuwendung;Suplicar gran contribución;Implora un grosso contributo;;;;;;;;;X
+EVT_1201_NAME;A Province Recovers;Une province récupère !;Eine Provinz erholt sich;Una provincia se recupera;Una provincia recupera;;;;;;;;;X
+ACTIONNAME1201A;Excellent!;Excellent !;Ausgezeichnet;¡Excelente!;Eccellente!;;;;;;;;;X
+EVT_900_NAME;The Order of the Temple of Solomon Offers its Service!;L'Ordre du Temple de Salomon offre ses services !;Der Orden des Tempels von Salomon bietet seine Dienste an!;¡La Orden del Templo de Salomón ofrece su servicio!;L'Ordine del Tempio di Salomone offre i suoi servigi!;;;;;;;;;X
+ACTIONNAME900A;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;;;;X
+ACTIONNAME900B;The glory is ours!;Nous nous débrouillerons seuls !;Der Ruhm ist unser!;¡La gloria es nuestra!;La gloria è nostra!;;;;;;;;;X
+EVT_901_NAME;The Order of St John Offers its Service!;L'Ordre de St. Jean offre ses services !;Der Orden des Hl. Johannes bietet seine Dienste an!;¡La Orden de San Juan ofrece su servicio!;L'Ordine di san Giovanni offre i suoi servigi!;;;;;;;;;X
+ACTIONNAME901A;Deus Vult!;Deus Vult !;Deus vult!;¡Deus vult!;Deus vult!;;;;;;;;;X
+ACTIONNAME901B;The glory is ours!;Nous nous débrouillerons seuls !;Der Ruhm ist unser!;¡La gloria es nuestra!;La gloria è nostra!;;;;;;;;;X
+EVT_902_NAME;The Teutonic Order Offers a Regiment of Knights!;L'Ordre Teutonique offre un régiment de Chevaliers !;Der Deutsche Orden bietet ein Regiment Ritter an!;¡La Orden Teutónica ofrece un regimiento de caballeros!;L'Ordine Teutonico offre un reggimento di cavalieri!;;;;;;;;;X
+ACTIONNAME902A;They can serve our needs, as well as God's needs!;Ils peuvent servir notre cause, ainsi que la cause de Dieu !;Deus vult!;¡Serán útiles para nuestras necesidades y las de Dios!;Possono servire noi, oltre a Dio!;;;;;;;;;X
+ACTIONNAME902B;We do not need them!;Nous nous débrouillerons seuls !;Wir brauchen Sie nicht!;¡No los necesitamos!;Non ne abbiamo bisogno!;;;;;;;;;X
+EVT_910_NAME;The Order of the Temple of Solomon Needs Land!;L'Ordre du Temple de Salomon a besoin de terres !;Der Orden des Tempels von Salomon braucht Land!;¡La orden del Templo de Salomón necesita tierras!;L'Ordine del Tempio di Salomone ha bisogno di terra!;;;;;;;;;X
+ACTIONNAME910A;Grant them a fief!;Octroyez-leur un fief !;Lehen gewähren!;¡Hay que concederles un feudo!;Assegna loro un feudo!;;;;;;;;;X
+ACTIONNAME910B;They have no need of castles!;Ils n'ont pas besoin de châteaux !;Sie brauchen keine Burg!;¡No necesitan castillos!;Non hanno bisogno di castelli!;;;;;;;;;X
+EVT_911_NAME;The Order of St John Asks for a Fief;L'Ordre de St Jean demande un fief.;Der Orden des Hl. Johannes bittet um ein Lehen!;La Orden de San Juan pide un feudo;L'Ordine di san Giovanni chiede un feudo;;;;;;;;;X
+ACTIONNAME911A;Give them some castles!;Donnez-leur quelques châteaux !;Einige Burgen geben!;¡Hay que darles algunos castillos!;Dai loro qualche castello!;;;;;;;;;X
+ACTIONNAME911B;Send them to a monastery!;Envoyez-les dans un monastère !;Zu einem Kloster schicken!;¡Que se vayan a un monasterio!;Mandali a un monastero!;;;;;;;;;X
+EVT_912_NAME;The Teutonic Order Seizes our Land!;L'Ordre Teutonique a saisi nos terres !;Der Deutsche Orden reißt unser Land an sich!;¡La Orden Teutónica ha ocupado nuestras tierras!;L'Ordine Teutonico conquista la nostra terra!;;;;;;;;;X
+ACTIONNAME912A;It is God's will!;C'est la volonté de Dieu !;Es ist Gottes Wille!;¡Es la voluntad de Dios!;È la volontà di Dio!;;;;;;;;;X
+ACTIONNAME912B;They have no need of castles!;Ils n'ont pas besoin de châteaux !;Sie brauchen keine Burg!;¡No necesitan castillos!;Non hanno bisogno di castelli!;;;;;;;;;X
+EVT_1202_NAME;The Welsh Bowmen Company;Compagnie d'Archers Galloise;Walisischen Bogenschützen;La Compañía Galesa de Arqueros;La Compagnia degli Arcieri Gallesi;;;;;;;;;X
+ACTIONNAME1202A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1202B;No, we don't need them!;Non nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1203_NAME;The Highland Claymore Company;La Compagnie Highland Claymore ;Die Söldner der Highland Claymores;La Compañía del Doble Filo de las Tierras Altas;La Compagnia degli Spadoni delle Highland;;;;;;;;;X
+ACTIONNAME1203A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1203B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1204_NAME;The Green Harper's Company;La Compagnie Green Harper;Die Söldner der Green Harper's;La Compañía del Arpista Verde;La Compagnia dell'Arpista verde;;;;;;;;;X
+ACTIONNAME1204A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1204B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1205_NAME;The Catalan Company;La Compagnie Catalane;Katalanische Söldner;La Compañía Catalana;La Compagnia Catalana;;;;;;;;;X
+ACTIONNAME1205A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1205B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1206_NAME;The Milanese Company;La Compagnie Milanaise;Mailänder Söldner;La Compañía Milanesa;La Compagnia Milanese;;;;;;;;;X
+ACTIONNAME1206A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1206B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1207_NAME;The Blades of the North Company;La Compagnie des Lames du Nord;Die Schwertkämpfer der Nordkompanie;La Compañía de las Espadas del Norte;La Compagnia delle Lame del nord;;;;;;;;;X
+ACTIONNAME1207A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1207B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1208_NAME;The Ice Fjorder Company;La Compagnie de la Glace des fjords;Die Söldner von den Eisfjorden;La Compañía del Fiordo de Hielo;La Compagnia dei Fiordi di ghiaccio;;;;;;;;;X
+ACTIONNAME1208A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1208B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1209_NAME;The Jutland Raiders Company;La Compagnie des pillards du Jutland;Die Jütlandräuber;La Compañía de Asalto de Jutlandia;La compagnia degli Incursori dello Jutland;;;;;;;;;X
+ACTIONNAME1209A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1209B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1210_NAME;The Neapolitan Brothers Company;La Compagnie des Frères Napolitains;Die Neapolitanische Bruderschaft-Kompanie;La Compañía de Hermanos Napolitanos;La Compagnia dei Fratelli napoletani;;;;;;;;;X
+ACTIONNAME1210A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1210B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1211_NAME;The Basque Knives Company;La Compagnie des Couteaux Basques;Die Baskische Kompanie;La Compañía de los Cuchillos Vascos;La Compagnia dei Coltelli baschi;;;;;;;;;X
+ACTIONNAME1211A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1211B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1212_NAME;The Chevalier Errants of Champagne;Les Chevaliers Errants de Champagne;Die Fahrenden Ritter der Champagne;Los Caballeros Errantes de Champaña;I Cavalieri Erranti dello Champagne;;;;;;;;;X
+ACTIONNAME1212A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1212B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1213_NAME;The Chevalier Errants of Languedoc;Les Chevaliers Errants du Languedoc;Die Fahrenden Ritter von Languedoc;Los Caballeros Errantes de Languedoc;I Cavalieri Erranti della Linguadoca;;;;;;;;;X
+ACTIONNAME1213A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1213B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1214_NAME;The Chevalier Errants of Gascogne;Les Chevaliers Errants de Gascogne;Die Fahrenden Ritter der Gascogne;Los Caballeros Errantes de Gascuña;I Cavalieri Erranti della Guascogna;;;;;;;;;X
+ACTIONNAME1214A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1214B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1215_NAME;The Chevalier Errants of Bayern;Les Chevaliers Errants de Bayern;Die Fahrenden Ritter von Bayern;Los Caballeros Errantes de Bayern;I Cavalieri Erranti della Baviera;;;;;;;;;X
+ACTIONNAME1215A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1215B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1216_NAME;The Chevalier Errants of York;Les Chevaliers Errants de York;Die Fahrenden Ritter von York;Los Caballeros Errantes de York;I Cavalieri Erranti di York;;;;;;;;;X
+ACTIONNAME1216A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1216B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1217_NAME;The Dead Oak Rogue Company;La Compagnie des brigands du Chêne mort;Die 'Dead Oak' Kompanie;La Compañía de Pícaros del Roble Muerto;La Compagnia solitaria della Quercia morta;;;;;;;;;X
+ACTIONNAME1217A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1217B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1218_NAME;The Franconian Brothers Company;La Compagnie des Frères Franconiens;Die Fränkische Bruderschaft;La Compañía de Hermanos de Franconia;La Compagnia dei Fratelli di Franconia;;;;;;;;;X
+ACTIONNAME1218A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1218B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1219_NAME;The Croatian Smasher Company;La Compagnie des Croatian Smasher;Die Kroatischen Schläger;La Compañía Golpeadora Croata;La Compagnia dei Distruttori della Croazia;;;;;;;;;X
+ACTIONNAME1219A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1219B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1220_NAME;The Frieslander Longspear Company;La Compagnie des Frieslander Longspear;Friesische Langspeere;La Compañía Frisia de la Lanza Larga;La Compagnia della Lancia lunga del Friesland;;;;;;;;;X
+ACTIONNAME1220A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1220B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1221_NAME;The Swiss Guard;La Compagnie des Gardes Suisses;Die Schweizer Garde;La Compañía de la Guardia Suiza;La Compagnia delle Guardie svizzere;;;;;;;;;X
+ACTIONNAME1221A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1221B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1222_NAME;The Varangian Guard;La Garde Varangienne;Die Väringa-Garde;La Guardia Varangiana;La Guardia dei Varangi;;;;;;;;;X
+ACTIONNAME1222A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1222B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1223_NAME;The Tartar Free Corps;Les Corps Francs Tartares;Das Tartaren-Freicorps;El Cuerpo de Tártaros Libres;I Liberi Corpi dei Tartari;;;;;;;;;X
+ACTIONNAME1223A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1223B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1224_NAME;The Turkish Steppe Company;La Compagnie de la Steppe Turque;Die Türkischen Steppenreiter;La Compañía de la Estepa Turca;La Compagnia della Steppa turca;;;;;;;;;X
+ACTIONNAME1224A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1224B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1225_NAME;The Bulgarian Eagle Company;La Compagnie des Aigles Bulgares;Die Bulgarischen Adler;La Compañía del Águila Búlgara;La Compagnia dell'Aquila bulgara;;;;;;;;;X
+ACTIONNAME1225A;Let us hire them!;Employons-les !;Heuern wir sie an!;¡Contratémoslos!;Ingaggiamoli!;;;;;;;;;X
+ACTIONNAME1225B;No, we don't need them!;Non, nous n'avons pas besoin d'eux !;Wir brauchen sie nicht!;¡No los necesitamos!;No, non ne abbiamo bisogno!;;;;;;;;;X
+EVT_1226_NAME;The Clergy Demand an End to Commerce in All Church Squares;Le Clergé demande un arrêt du commerce dans tous les lieux d'église;Der Klerus fordert das Ende der Geschäfte in allen Kirchhöfen. ;El clero exige poner fin al comercio en todas las plazas de las iglesias;Il clero esige la fine del commercio in tutte le piazze delle chiese;;;;;;;;;X
+ACTIONNAME1226A;Forbid it!;L'interdire !;Verbieten Sie sie!;¡Prohíbelo!;Proibiscilo!;;;;;;;;;X
+ACTIONNAME1226B;Allow it!;L'autoriser !;Erlauben Sie sie!;¡Permítelo!;Permettilo!;;;;;;;;;X
+EVT_1227_NAME;Burghers Demand that City Laws are Set Higher than Canonical Law;Les Bourgeois demandent que les lois de la ville soient au-dessus de la loi canonique;Die Bürger fordern, dass das Stadtrecht über dem Kirchenrecht stehen soll.;La burguesía exige que las leyes civiles estén por encima de las leyes canónicas;I cittadini chiedono che le leggi municipali abbiano priorità sulla legge canonica;;;;;;;;;X
+ACTIONNAME1227A;Accept!;Accepter !;Akzeptieren Sie!;¡Acepta!;Accetta!;;;;;;;;;X
+ACTIONNAME1227B;Refuse!;Refuser !;Verweigern Sie!;¡Recházalo!;Rifiuta!;;;;;;;;;X
+EVT_1228_NAME;The Nobility Demand Prima Noctae Rights;La Noblesse demande les droits de Prima Noctae ;Der Adel fordert das Recht der Prima Noctae;La nobleza exige el derecho de pernada;La nobiltà esige lo jus primae noctis;;;;;;;;;X
+ACTIONNAME1228A;Grant the rights!;Accorder ce droit !;Gewähren Sie das Recht!;¡Concede el derecho!;Accorda il diritto!;;;;;;;;;X
+ACTIONNAME1228B;Deny the rights!;Refuser ce droit !;Verneinen Sie das Recht!;¡Deniega el derecho!;Nega il diritto!;;;;;;;;;X
+EVT_1229_NAME;The Peasants Demand that No One be Born into Serfdom;Les paysans demandent que personne ne naisse en servage;Die Bauern fordern, dass niemand mehr als Leibeigener geboren wird.;Los campesinos exigen que nadie nazca para servir;I contadini chiedono che nessuno nasca in stato di servitù;;;;;;;;;X
+ACTIONNAME1229A;Grant the right!;Accorder ce droit !;Gewähren Sie das Recht!;¡Concede el derecho!;Accorda il diritto!;;;;;;;;;X
+ACTIONNAME1229B;Deny the right!;Refuser ce droit !;Verweigern Sie das Recht!;¡Deniega el derecho!;Nega il diritto!;;;;;;;;;X
+EVT_1230_NAME;The Burgers Demand that Peasants be Forbidden to Sell Goods within the City Walls;Les Bourgeois demandent que les paysans n'aient pas le droit de vendre de nourriture dans les murs de la ville;Die Bürger fordern, dass es den Bauern nicht gestattet sein soll, Waren innerhalb der Stadtmauern zu verkaufen.;La burguesía exige que los campesinos tengan prohibida la venta de bienes dentro de la ciudad;I cittadini chiedono che ai contadini sia proibita la vendita di merci all'interno delle mura della città;;;;;;;;;X
+ACTIONNAME1230A;Accept demands;Acceptez les demandes;Akzeptieren Sie;Aceptar exigencias;Accetta le richieste;;;;;;;;;X
+ACTIONNAME1230B;Don't accept demands;N'acceptez pas les demandes;Lehnen Sie ab;No aceptar exigencias;Non accettare le richieste;;;;;;;;;X
+EVT_1231_NAME;The Burgers Demand the Right to be Appointed to your Council;Les Bourgeois demandent le droit de pouvoir être nommés à votre conseil;Die Bürger fordern, dass sie in Ihren Rat gewählt werden dürfen.;Los burgueses exigen el derecho a poder ser nombrados miembros de tu consejo;I cittadini chiedono il diritto di essere chiamati a far parte del tuo consiglio;;;;;;;;;X
+ACTIONNAME1231A;Accept demands;Acceptez les demandes;Akzeptieren Sie die Forderung;Aceptar exigencias;Accetta le richieste;;;;;;;;;X
+ACTIONNAME1231B;Don't accept demands;N'acceptez pas les demandes;Lehnen Sie ab;No aceptar exigencias;Non accettare le richieste;;;;;;;;;X
+EVT_1232_NAME;The Nobles Demand Hunting Rights on Church Lands;Les Nobles demandent les droits de chasse sur les terres de l'église;Der Adel fordern Jagdrechte auf Kirchengrund;La nobleza exige derechos de caza en las tierras de la Iglesia;I nobili chiedono il diritto di caccia nei terreni della chiesa;;;;;;;;;X
+ACTIONNAME1232A;Accept demands;Acceptez les demandes;Akzeptieren Sie;Aceptar exigencias;Accetta le richieste;;;;;;;;;X
+ACTIONNAME1232B;Don't accept demands;N'acceptez pas les demandes;Lehnen Sie ab;No aceptar exigencias;Non accettare le richieste;;;;;;;;;X
+EVT_1233_NAME;The Clergy Demand the Right to Collect Extra Tithes on Free Peasants;Le Clergé demande les droits de collecter une dîme supplémentaire aux paysans;Der Klerus fordert das Recht, von freien Bauern einen extra Zehnt eintreiben zu dürfen.;El clero exige el derecho a recaudar diezmos adicionales de los campesinos libres;Il clero chiede il diritto di raccogliere decime addizionali dai contadini liberi;;;;;;;;;X
+ACTIONNAME1233A;Accept demands;Acceptez les demandes;Akzeptieren Sie;Aceptar exigencias;Accetta le richieste;;;;;;;;;X
+ACTIONNAME1233B;Don't accept demands;N'acceptez pas les demandes;Lehnen Sie ab;No aceptar exigencias;Non accettare le richieste;;;;;;;;;X
+EVT_1234_NAME;Starvation;Manque de nourriture;Hungersnot;Inanición;Inedia;;;;;;;;;X
+ACTIONNAME1234A;Show compassion towards the suffering;Montrez de la compassion envers ceux qui souffrent;Zeigen Sie Mitleid mit den Leidenden.;Mostrar compasión por los que sufren;Mostra compassione per i sofferenti;;;;;;;;;X
+ACTIONNAME1234B;I have nothing to spare;Je n'ai que le strict nécessaire;Ich habe nichts übrig;No me sobra nada;Non ho niente da dare;;;;;;;;;X
+EVT_1235_NAME;Confiscation of Noble Fiefs;Confiscation des Fiefs des Nobles;Konfiszierung von Adelsehen;Confiscación de feudos nobles;Confisca dei feudi dei nobili;;;;;;;;;X
+ACTIONNAME1235A;Confiscate them!;Confisquez-les !;Konfiszieren Sie!;¡Que sean confiscados!;Confiscali!;;;;;;;;;X
+ACTIONNAME1235B;Let them keep it!;Laissez les leurs !;Lassen Sie es ihnen!;¡Que se los queden!;Lascia che li tengano!;;;;;;;;;X
+EVT_1236_NAME;Sell Titles to Rich Merchants;Vendez des titres à de riches marchands;Verkaufen Sie Titel an reiche Kaufleute;Vender títulos a los comerciantes ricos;Vendi titoli ai ricchi mercanti;;;;;;;;;X
+ACTIONNAME1236A;Sell!;Vendez !;Verkaufen Sie!;¡Vende!;Vendi!;;;;;;;;;X
+ACTIONNAME1236B;Don't sell!;Ne vendez pas !;Verkaufen Sie nicht!;¡No vendas!;Non vendere!;;;;;;;;;X
+EVT_1237_NAME;An Evil Omen Has Been Seen in the Sky;Un mauvais présage a été vu dans le ciel;Böse Vorzeichen sind am Himmel gesichtet worden;Se ha visto en el cielo una señal de mal agüero ;Nel cielo è stato visto un cattivo auspicio;;;;;;;;;X
+ACTIONNAME1237A;This is really a good sign!;C'est vraiment un bon signe !;Dieses Zeichen hat eine positive Bedeutung für uns;¡En realidad es una buena señal!;Questo è davvero un buon segno!;;;;;;;;;X
+ACTIONNAME1237B;Promise to help if a catastrophe should happen;Promesse d'aider les gens si une catastrophe arrivait;Versprechen Sie den Leuten Hilfe, falls eine Katastrophe eintreten sollte.;Ayudar a la gente si sucediera alguna catástrofe;Prometti di aiutare il popolo in caso di disgrazia;;;;;;;;;X
+ACTIONNAME1237C;Turn to the clergy for an explanation;Tournez-vous vers le Clergé pour avoir une explication;Wenden Sie sich für eine Erklärung an den Klerus.;Recurrir al clero para que dé una explicación;Rivolgiti al clero per una spiegazione;;;;;;;;;X
+EVT_1238_NAME;Rights to Spoils from Shipwrecks;Droits de prise de butin provenant des naufrages;Die Rechte an Schiffswracks;Derecho de botín de los naufragios;Diritti sui resti dei naufragi;;;;;;;;;X
+ACTIONNAME1238A;Let the spoils go to the one that finds them;Laissez le butin aller à celui qui le trouve;Überlassen Sie die Beute dem Finder;Que los restos sean de quien los encuentre;Lascia che i resti vadano a chi li trova;;;;;;;;;X
+ACTIONNAME1238B;Let the Church get the spoils;Laissez l'Eglise prendre les butins;Überlassen Sie die Beute der Kirche;Que los restos sean de la Iglesia;Lascia che la chiesa si impossessi dei resti;;;;;;;;;X
+ACTIONNAME1238C;The spoils belong to the Crown;Les butins appartiennent à la Couronne;Die Beute gehört der Krone;Los restos pertenecen a la corona;I resti appartengono alla Corona;;;;;;;;;X
+EVT_1239_NAME;Great Royal Feast;Grande fête royale;Großes königliches Fest;Gran festín real;Grande festa reale;;;;;;;;;X
+ACTIONNAME1239A;I will finance it myself for the glory;Je vais la financer moi-même pour la gloire;Ich werde es zu meinem eigenen Ruhm selbst finanzieren;Lo financiaré por mi gloria;La finanzierò io, per la gloria;;;;;;;;;X
+ACTIONNAME1239B;Let the Peasantry pay at least half;Laissez les paysans en payer au moins la moitié;Lassen Sie die Bauern zumindest die Hälfte zahlen;Que el campesinado pague por lo menos la mitad;Lascia che i contadini ne paghino almeno metà;;;;;;;;;X
+ACTIONNAME1239C;Slap them around a bit with a large trout instead!;Battez-les un peu avec une grosse truite à la place !;Nein, das können wir uns nicht leisten;¡Mejor será darles un truchazo en la cara!;Invece schiaffeggiali un po' con una grossa trota!;;;;;;;;;X
+#;;;;;;;;;;;;;;X
+#;;;;;;;;;;;;;;X
+#EOF;;;;;;;;;;;;;;X
+#EOF;;;;;;;;;;;;;;X
