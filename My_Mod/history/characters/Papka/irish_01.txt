@@ -1,0 +1,63 @@
+7255 = {
+	name = "Niall"
+	dynasty = 9217
+	martial = 11
+	diplomacy = 12
+	intrigue = 9
+	stewardship = 12
+	add_trait = proud
+	add_trait = tough_soldier
+	religion = pagan
+	culture = irish
+	father = 83432
+	400.1.1 = {
+		birth = yes
+		give_nickname = nick_of_the_nine_hostages
+	}
+	418.1.1 = {
+		dynasty = 199
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+
+900 = {
+	name = "Brian"
+	dynasty = 100009
+	martial = 9
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 7
+	religion = catholic
+	culture = irish
+	add_trait = wroth
+	add_trait = brave
+	add_trait = dutiful_cleric
+	father = 83330
+	mother = 166063
+	941.1.1 = {
+		birth = yes
+	}
+	962.1.1 = {
+		add_spouse = 166116
+	}
+	978.1.1 = {
+		dynasty = 695
+	}
+	983.1.1 = {
+		add_spouse = 166123
+	}
+	999.1.1 = {
+		add_spouse = 166102
+	}
+	1002.1.1 = {
+		remove_spouse = 166102
+	}
+	1002.2.1 = {
+		add_spouse = 166124
+	}
+	1014.4.23 = {
+		death = yes
+	}
+}

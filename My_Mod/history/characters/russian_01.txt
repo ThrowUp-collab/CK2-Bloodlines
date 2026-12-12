@@ -1,0 +1,120 @@
+905891 = {
+	name = "Alexandr_91"
+	dynasty = 905800
+	religion = orthodox
+	culture = russian
+	father = 905801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911091
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911091 = {
+	name = "Inquisitor_91"
+	female = yes
+	dynasty = 911000
+	religion = slavic_pagan
+	culture = severian
+	mother = 911000
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911092 = {
+	name = "Inquisitor_92"
+	dynasty = 911000
+	religion = orthodox
+	culture = russian
+	father = 905891
+	mother = 911091
+	1218.1.1 = {
+		birth = yes
+		add_spouse = 125149
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905892 = {
+	name = "Alexandr_92"
+	female = yes
+	dynasty = 705
+	religion = orthodox
+	culture = russian
+	father = 911092
+	mother = 125149
+	1219.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911093 = {
+	name = "Inquisitor_93"
+	female = yes
+	dynasty = 911000
+	religion = orthodox
+	culture = russian
+	father = 911092
+	mother = 125149
+	1219.1.1 = {
+		birth = yes
+		add_spouse = 472885
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911094 = {
+	name = "Inquisitor_94"
+	dynasty = 911000
+	religion = orthodox
+	culture = russian
+	father = 472885
+	mother = 911093
+	1220.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+472844 = {
+	name = "Alexandr"
+	dynasty = 705
+	martial = 9
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 7
+	religion = orthodox
+	culture = russian
+	father = 472885
+	mother = 911093
+	add_trait = brave
+	add_trait = proud
+	add_trait = cynical
+	add_trait = diligent
+	add_trait = brilliant_strategist
+	1220.5.30 = {
+		birth = yes
+	}
+	1239.1.2 = {
+		add_spouse = 472845
+	}
+	1263.11.14 = {
+		death = yes
+	}
+}

@@ -1,0 +1,83 @@
+905791 = {
+	name = "Jaume_91"
+	dynasty = 100204
+	religion = catholic
+	culture = catalan
+	father = 905701
+	2.1.1 = {
+		birth = yes
+	}
+	1206.1.1 = {
+		add_spouse = 205582
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905792 = {
+	name = "Jaume_92"
+	female = yes
+	dynasty = 100220
+	religion = catholic
+	culture = occitan
+	father = 905791
+	mother = 205582
+	1207.1.1 = {
+		birth = yes
+		add_spouse = 210501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905703 = {
+	name = "Jaume_93"
+	dynasty = 100220
+	religion = catholic
+	culture = catalan
+	father = 210501
+	mother = 905792
+	1208.2.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+460600 = {
+	name = "Jaume"
+	dynasty = 100204
+	martial = 6
+	diplomacy = 8
+	intrigue = 8
+	stewardship = 5
+	religion = catholic
+	culture = catalan
+	add_trait = brilliant_strategist
+	father = 210501
+	mother = 905792
+	1208.2.1 = {
+		birth = yes
+	}
+	1224.1.1 = {
+		add_spouse = 460614
+	}
+	1229.4.1 = {
+		remove_spouse = 460614
+	}
+	1235.9.8 = {
+		add_spouse = 98030
+	}
+	1243.1.1 = {
+		give_nickname = nick_the_conqueror
+	}
+	1276.7.27 = {
+		add_spouse = 71697
+	}
+	1276.7.27 = {
+		death = yes
+	}
+}

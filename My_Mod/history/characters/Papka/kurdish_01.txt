@@ -1,0 +1,12 @@
+159551 = {
+	name = "Erdewan"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	70.11.1 = {
+		birth = yes
+	}
+	140.8.29 = {
+		death = yes
+	}
+}

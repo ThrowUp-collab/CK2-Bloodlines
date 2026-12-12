@@ -1,0 +1,355 @@
+903502 = {
+	name = "William_0"
+	female = yes
+	dynasty = 752
+	religion = catholic
+	culture = norman
+	father = 903500
+	859.1.1 = {
+		birth = yes
+		add_spouse = 186004
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903503 = {
+	name = "William_3"
+	female = yes
+	dynasty = 101755
+	religion = catholic
+	culture = norman
+	father = 903501
+	mother = 41001
+	1025.1.1 = {
+		birth = yes
+		add_spouse = 252
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903504 = {
+	name = "William_4"
+	dynasty = 101755
+	religion = catholic
+	culture = norman
+	father = 252
+	mother = 903503
+	1026.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+140 = {
+	name = "William"
+	dynasty = 752
+	dna = cagfktibaal
+	properties = fj0dcd000000
+	martial = 7
+	diplomacy = 7
+	intrigue = 10
+	stewardship = 6
+	religion = catholic
+	culture = norman
+	add_trait = ambitious
+	add_trait = diligent
+	add_trait = proud
+	add_trait = cynical
+	add_trait = brave
+	add_trait = temperate
+	add_trait = patient
+	add_trait = legit_bastard
+	add_trait = brilliant_strategist
+	father = 252
+	mother = 903503
+	1027.1.15 = {
+		birth = yes
+	}
+	1035.7.3 = {
+		give_nickname = nick_the_bastard
+	}
+	1053.1.1 = {
+		add_spouse = 367
+	}
+	1066.1.5 = {
+		add_claim = k_england
+	}
+	1066.9.14 = {
+		wealth = 1000
+		raise_levies = {
+			location = 298
+			force_mult = 1.0
+		}
+		effect = {
+			spawn_unit = {
+				province = c_rouen
+				owner = ROOT
+				troops = {
+					light_infantry = { 767 767 }
+					heavy_infantry = { 766 766 }
+					pikemen = { 152 152 }
+					light_cavalry = { 285 285 }
+					knights = { 114 114 }
+					archers = { 439 439 }
+				}
+				attrition = 1.0
+			}
+			spawn_unit = {
+				province = c_rouen
+				owner = ROOT
+				troops = {
+					light_infantry = { 767 767 }
+					heavy_infantry = { 766 766 }
+					pikemen = { 152 152 }
+					light_cavalry = { 285 285 }
+					knights = { 114 114 }
+					archers = { 439 439 }
+				}
+				attrition = 1.0
+			}
+			spawn_unit = {
+				province = c_rouen
+				owner = ROOT
+				troops = {
+					light_infantry = { 767 767 }
+					heavy_infantry = { 766 766 }
+					pikemen = { 152 152 }
+					light_cavalry = { 285 285 }
+					knights = { 114 114 }
+					archers = { 439 439 }
+				}
+				attrition = 1.0
+			}
+			spawn_unit = {
+				province = c_rouen
+				owner = ROOT
+				troops = {
+					light_infantry = { 767 767 }
+					heavy_infantry = { 766 766 }
+					pikemen = { 152 152 }
+					light_cavalry = { 285 285 }
+					knights = { 114 114 }
+					archers = { 439 439 }
+				}
+				attrition = 1.0
+				merge = yes
+			}
+			spawn_fleet = {
+				province = closest_to_capital
+				owner = ROOT
+				earmark = williams_invasion_fleet
+				disband_on_peace = yes
+				troops = {
+					galleys = { 180 180 }
+				}
+			}
+		}
+	}
+	1066.10.14 = {
+		raise_levies = {
+			dismiss = yes
+			location = 298
+			force_mult = 1.0
+		}
+		effect = {
+			disband_event_forces = yes
+		}
+	}
+	1066.12.25 = {
+		remove_claim = k_england
+		give_nickname = nick_the_conqueror
+	}
+	1087.9.9 = {
+		death = yes
+	}
+}
+
+904291 = {
+	name = "Bohemond_91"
+	dynasty = 678
+	religion = catholic
+	culture = norman
+	father = 904201
+	1056.1.1 = {
+		birth = yes
+		add_spouse = 10003
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904292 = {
+	name = "Bohemond_92"
+	female = yes
+	dynasty = 102000
+	religion = catholic
+	culture = norman
+	father = 904291
+	mother = 10003
+	1057.1.1 = {
+		birth = yes
+		add_spouse = 1128
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904293 = {
+	name = "Bohemond_93"
+	dynasty = 102000
+	religion = catholic
+	culture = norman
+	father = 1128
+	mother = 904292
+	1058.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904391 = {
+	name = "Roger_91"
+	dynasty = 904300
+	religion = catholic
+	culture = norman
+	father = 904301
+	1093.1.1 = {
+		birth = yes
+		add_spouse = 70979
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904392 = {
+	name = "Roger_92"
+	female = yes
+	dynasty = 206
+	religion = catholic
+	culture = norman
+	father = 904391
+	mother = 70979
+	1094.1.1 = {
+		birth = yes
+		add_spouse = 1132
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904393 = {
+	name = "Roger_93"
+	dynasty = 206
+	religion = catholic
+	culture = norman
+	father = 1132
+	mother = 904392
+	1095.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+1120 = {
+	name = "Tancred"
+	dynasty = 678
+	religion = catholic
+	culture = norman
+	father = 904200
+	martial = 6
+	diplomacy = 4
+	intrigue = 4
+	stewardship = 4
+	add_trait = brave
+	add_trait = thrifty_clerk
+	980.1.1 = {
+		birth = yes
+	}
+	1003.1.1 = {
+		add_spouse = 10000
+	}
+	1014.1.1 = {
+		add_spouse = 10008
+	}
+	1041.1.1 = {
+		death = yes
+	}
+}
+
+1140 = {
+	name = "Bohemond"
+	dynasty = 678
+	martial = 8
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 6
+	religion = catholic
+	culture = norman
+	add_trait = brave
+	add_trait = cynical
+	add_trait = wroth
+	add_trait = brilliant_strategist
+	add_trait = sturdy
+	disallow_random_traits = yes
+	father = 1128
+	mother = 904292
+	1058.1.1 = {
+		birth = yes
+	}
+	1098.6.3 = {
+		add_trait = crusader
+	}
+	1105.1.1 = {
+		add_spouse = 205511
+	}
+	1111.3.3 = {
+		death = yes
+	}
+}
+
+211502 = {
+	name = "Roger"
+	dynasty = 678
+	martial = 4
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 5
+	religion = catholic
+	culture = norman
+	add_trait = wroth
+	add_trait = tough_soldier
+	father = 1132
+	mother = 904392
+	1095.12.22 = {
+		birth = yes
+	}
+	1117.1.1 = {
+		add_spouse = 207662
+	}
+	1130.12.25 = {
+		capital = c_palermo
+	}
+	1149.1.1 = {
+		add_spouse = 91087
+	}
+	1151.1.1 = {
+		add_spouse = 211503
+	}
+	1154.2.26 = {
+		death = yes
+	}
+}

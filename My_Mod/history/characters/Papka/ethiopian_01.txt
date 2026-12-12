@@ -1,0 +1,12 @@
+145983 = {
+	name = "Degna Mikael"
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	620.1.1 = {
+		birth = yes
+	}
+	677.1.1 = {
+		death = yes
+	}
+}

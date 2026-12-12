@@ -1,0 +1,30 @@
+756 = {
+	name = "Boleslaw"
+	dynasty = 699
+	martial = 8
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 7
+	religion = catholic
+	culture = polish
+	add_trait = brave
+	add_trait = skilled_tactician
+	give_nickname = nick_the_brave
+	father = 754
+	mother = 509
+	967.1.2 = {
+		birth = yes
+	}
+	985.1.2 = {
+		add_spouse = 463
+	}
+	987.1.2 = {
+		remove_spouse = 463
+	}
+	987.1.2 = {
+		add_spouse = 757
+	}
+	1025.6.17 = {
+		death = yes
+	}
+}

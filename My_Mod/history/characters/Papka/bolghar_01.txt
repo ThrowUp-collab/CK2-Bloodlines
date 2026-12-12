@@ -1,0 +1,12 @@
+159117 = {
+	name = "Kubrat"
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	600.1.2 = {
+		birth = yes
+	}
+	665.1.2 = {
+		death = yes
+	}
+}

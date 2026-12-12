@@ -1,0 +1,104 @@
+903691 = {
+	name = "Dmitar-Zvonimir_91"
+	dynasty = 512
+	religion = catholic
+	culture = croatian
+	father = 903601
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911291
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911291 = {
+	name = "Theologic_91"
+	female = yes
+	dynasty = 911200
+	religion = slavic_pagan
+	culture = severian
+	mother = 911200
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911292 = {
+	name = "Theologic_91"
+	female = yes
+	dynasty = 911200
+	religion = catholic
+	culture = croatian
+	father = 903691
+	mother = 911291
+	1029.1.1 = {
+		birth = yes
+		add_spouse = 8608
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911293 = {
+	name = "Theologic_93"
+	dynasty = 911200
+	religion = catholic
+	culture = croatian
+	father = 8608
+	mother = 911292
+	1030.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+146005 = {
+	name = "Budimir"
+	dynasty = 512
+	religion = slavic_pagan
+	culture = croatian
+	father = 903600
+	718.1.1 = {
+		birth = yes
+	}
+	780.1.1 = {
+		death = yes
+	}
+}
+
+8628 = {
+	name = "Zvonimir"
+	dynasty = 512
+	martial = 4
+	diplomacy = 8
+	intrigue = 5
+	stewardship = 8
+	religion = catholic
+	culture = croatian
+	add_trait = diligent
+	add_trait = zealous
+	add_trait = charitable
+	add_trait = fortune_builder
+	father = 8608
+	mother = 911292
+	1030.1.1 = {
+		birth = yes
+	}
+	1064.1.1 = {
+		add_spouse = 475
+	}
+	1075.1.1 = {
+		name = "Dmitar-Zvonimir"
+	}
+	1089.4.20 = {
+		death = yes
+	}
+}

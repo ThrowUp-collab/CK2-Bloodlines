@@ -1,0 +1,155 @@
+904791 = {
+	name = "Afonso_91"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	father = 904701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917391
+	}
+	1032.1.1 = {
+		death = yes
+	}
+}
+
+917391 = {
+	name = "FDuelist_91"
+	female = yes
+	dynasty = 917300
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 917300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917392 = {
+	name = "FDuelist_92"
+	female = yes
+	dynasty = 917300
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 904791
+	mother = 917391
+	1107.1.1 = {
+		birth = yes
+		add_spouse = 6531
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904792 = {
+	name = "Afonso_92"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	father = 6531
+	mother = 917392
+	1108.1.1 = {
+		birth = yes
+		add_spouse = 207661
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917393 = {
+	name = "FDuelist_93"
+	dynasty = 917300
+	religion = catholic
+	culture = portuguese
+	father = 6531
+	mother = 917392
+	1108.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904793 = {
+	name = "Afonso_93"
+	dynasty = 442
+	religion = catholic
+	culture = portuguese
+	father = 904792
+	mother = 207661
+	1109.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+904794 = {
+	name = "Afonso_94"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	father = 904700
+	1009.1.1 = {
+		birth = yes
+		add_spouse = 333
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904795 = {
+	name = "Afonso_95"
+	female = yes
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	father = 904794
+	mother = 333
+	1010.1.1 = {
+		birth = yes
+		add_spouse = 206
+	}
+	1032.1.1 = {
+		death = yes
+	}
+}
+
+209503 = {
+	name = "Afonso"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	add_trait = ambitious
+	father = 904792
+	mother = 207661
+	1109.7.25 = {
+		birth = yes
+	}
+	1112.5.22 = {
+		add_claim = d_portucale
+		add_claim = c_porto
+		add_claim = c_coimbra
+	}
+	1128.6.24 = {
+		remove_claim = d_portucale
+		remove_claim = c_porto
+		remove_claim = c_coimbra
+	}
+	1139.7.27 = {
+		give_nickname = nick_the_conqueror
+	}
+	1146.6.1 = {
+		add_spouse = 212672
+	}
+	1185.12.6 = {
+		death = yes
+	}
+}

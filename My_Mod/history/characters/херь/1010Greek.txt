@@ -1,0 +1,111 @@
+908002 = {
+	name = "Defender_2"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	father = 901801
+	mother = 908001
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908003 = {
+	name = "Defender_3"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	father = 908102
+	mother = 908002
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908004 = {
+	name = "Defender_4"
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	father = 908403
+	mother = 908003
+	4.1.1 = {
+		birth = yes
+		add_spouse = 916304
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908102 = {
+	name = "Monastic_2"
+	dynasty = 908100
+	religion = orthodox
+	culture = greek
+	father = 904101
+	mother = 908101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 908002
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908202 = {
+	name = "Culture_2"
+	dynasty = 908200
+	religion = orthodox
+	culture = greek
+	father = 908301
+	mother = 908201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 908402
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908402 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 908400
+	religion = orthodox
+	culture = greek
+	father = 908501
+	mother = 908401
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908403 = {
+	name = "Jewish_3"
+	dynasty = 908400
+	religion = orthodox
+	culture = greek
+	father = 908202
+	mother = 908402
+	3.1.1 = {
+		birth = yes
+		add_spouse = 908003
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

@@ -1,0 +1,119 @@
+905091 = {
+	name = "Saladin_91"
+	dynasty = 24000
+	religion = sunni
+	culture = levantine
+	father = 905001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 906691
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906691 = {
+	name = "Cat_91"
+	female = yes
+	dynasty = 906600
+	religion = catholic
+	culture = cat
+	mother = 906600
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906692 = {
+	name = "Cat_92"
+	female = yes
+	dynasty = 906600
+	religion = sunni
+	culture = levantine
+	father = 905091
+	mother = 906691
+	1137.1.1 = {
+		birth = yes
+		add_spouse = 226053
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906693 = {
+	name = "Cat_93"
+	dynasty = 906600
+	religion = sunni
+	culture = levantine
+	father = 226053
+	mother = 906692
+	1138.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905092 = {
+	name = "Saladin_92"
+	dynasty = 24000
+	religion = sunni
+	culture = levantine
+	father = 905000
+	1078.1.1 = {
+		birth = yes
+		add_spouse = 159157
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905093 = {
+	name = "Saladin_93"
+	female = yes
+	dynasty = 24000
+	religion = sunni
+	culture = levantine
+	father = 905092
+	mother = 159157
+	1079.1.1 = {
+		birth = yes
+		add_spouse = 159156
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+226000 = {
+	name = "Saladin"
+	dna = fcvmfemunim
+	properties = am0bib000000000000
+	dynasty = 24000
+	martial = 7
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 10
+	religion = sunni
+	culture = levantine
+	add_trait = diligent
+	add_trait = patient
+	add_trait = charitable
+	add_trait = just
+	add_trait = grey_eminence
+	father = 226053
+	mother = 906692
+	1138.1.1 = {
+		birth = yes
+	}
+	1193.3.4 = {
+		death = yes
+	}
+}

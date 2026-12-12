@@ -1,0 +1,79 @@
+905991 = {
+	name = "Baibars_91"
+	dynasty = 7267
+	religion = sunni
+	culture = egyptian
+	father = 905901
+	2.1.1 = {
+		birth = yes
+		add_spouse = 920391
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920391 = {
+	name = "Builder_91"
+	female = yes
+	dynasty = 920300
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920392 = {
+	name = "Builder_92"
+	dynasty = 920300
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 905991
+	mother = 920391
+	3.1.1 = {
+		birth = yes
+		add_spouse = 905992
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905992 = {
+	name = "Baibars_92"
+	female = yes
+	dynasty = 7267
+	religion = sunni
+	culture = egyptian
+	father = 905900
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+32933 = {
+	name = "Baibars"
+	dynasty = 7267
+	religion = sunni
+	culture = egyptian
+	father = 920392
+	mother = 905992
+	add_trait = brilliant_strategist
+	add_trait = strong
+	add_trait = ambitious
+	add_trait = deceitful
+	1223.7.19 = {
+		birth = yes
+	}
+	1277.7.1 = {
+		death = yes
+	}
+}

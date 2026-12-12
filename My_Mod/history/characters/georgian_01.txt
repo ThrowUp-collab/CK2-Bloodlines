@@ -1,0 +1,93 @@
+900491 = {
+	name = "Mirian_91"
+	dynasty = 100680
+	religion = zoroastrian
+	culture = georgian
+	father = 900401
+	2.1.1 = {
+		birth = yes
+		add_spouse = 924591
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924591 = {
+	name = "FCommander_91"
+	female = yes
+	dynasty = 924500
+	religion = catholic
+	culture = french
+	mother = 924500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900492 = {
+	name = "Mirian_2"
+	female = yes
+	dynasty = 924500
+	religion = zoroastrian
+	culture = georgian
+	father = 900491
+	mother = 924591
+	264.1.1 = {
+		birth = yes
+		add_spouse = 159603
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900493 = {
+	name = "Mirian_93"
+	dynasty = 924500
+	religion = zoroastrian
+	culture = georgian
+	father = 159603
+	mother = 900492
+	265.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+159603 = {
+	name = "Khosro"
+	dynasty = 100680
+	religion = zoroastrian
+	culture = georgian
+	father = 900400
+	235.11.1 = {
+		birth = yes
+	}
+	301.1.1 = {
+		death = yes
+	}
+}
+
+159604 = {
+	name = "Mirian"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	father = 159603
+	mother = 900492
+	265.11.1 = {
+		birth = yes
+	}
+	285.11.1 = {
+		add_spouse = 159598
+	}
+	361.1.1 = {
+		death = yes
+	}
+}

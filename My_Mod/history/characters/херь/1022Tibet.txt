@@ -1,0 +1,127 @@
+907202 = {
+	name = "Red Panda_2"
+	dynasty = 907200
+	religion = catholic
+	culture = red_panda
+	father = 901201
+	mother = 907201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922602
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914502 = {
+	name = "Culture_2"
+	dynasty = 914500
+	religion = bon
+	culture = zhangzhung
+	father = 914601
+	mother = 914501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 914702
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914702 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 914700
+	religion = nestorian
+	culture = zhangzhung
+	father = 914801
+	mother = 914701
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914703 = {
+	name = "Jewish_3"
+	dynasty = 914700
+	religion = nestorian
+	culture = zhangzhung
+	father = 914502
+	mother = 914702
+	3.1.1 = {
+		birth = yes
+		add_spouse = 922603
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922602 = {
+	name = "Immortal_2"
+	female = yes
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	father = 914401
+	mother = 922601
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922603 = {
+	name = "Immortal_3"
+	female = yes
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	father = 907202
+	mother = 922602
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922604 = {
+	name = "Immortal_4"
+	female = yes
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	father = 914703
+	mother = 922603
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922605 = {
+	name = "Immortal_5"
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	father = 923304
+	mother = 922604
+	5.1.1 = {
+		birth = yes
+		add_spouse = 922705
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

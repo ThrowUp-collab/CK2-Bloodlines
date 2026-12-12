@@ -1,0 +1,76 @@
+903302 = {
+	name = "Boleslaw_2"
+	female = yes
+	dynasty = 506
+	religion = catholic
+	culture = polish
+	father = 903301
+	mother = 509
+	966.1.1 = {
+		birth = yes
+		add_spouse = 754
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903303 = {
+	name = "Boleslaw_3"
+	dynasty = 506
+	religion = catholic
+	culture = polish
+	father = 754
+	mother = 903302
+	967.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+171010 = {
+	name = "Choscisko"
+	dynasty = 699
+	religion = slavic_pagan
+	culture = polish
+	father = 903300
+	795.1.2 = {
+		birth = yes
+	}
+	860.1.2 = {
+		death = yes
+	}
+}
+
+756 = {
+	name = "Boleslaw"
+	dynasty = 699
+	martial = 8
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 7
+	religion = catholic
+	culture = polish
+	add_trait = brave
+	add_trait = skilled_tactician
+	give_nickname = nick_the_brave
+	father = 754
+	mother = 903302
+	967.1.2 = {
+		birth = yes
+	}
+	985.1.2 = {
+		add_spouse = 463
+	}
+	987.1.2 = {
+		remove_spouse = 463
+	}
+	987.1.2 = {
+		add_spouse = 757
+	}
+	1025.6.17 = {
+		death = yes
+	}
+}

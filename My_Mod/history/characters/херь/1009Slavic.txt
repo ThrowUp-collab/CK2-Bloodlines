@@ -1,0 +1,239 @@
+910802 = {
+	name = "Defender_2"
+	dynasty = 910800
+	religion = slavic_pagan
+	culture = severian
+	father = 901701
+	mother = 910801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917502
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910902 = {
+	name = "Culture_2"
+	female = yes
+	dynasty = 910900
+	religion = slavic_pagan
+	culture = severian
+	father = 903301
+	mother = 910901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910903 = {
+	name = "Culture_3"
+	dynasty = 910900
+	religion = slavic_pagan
+	culture = severian
+	father = 911002
+	mother = 910902
+	3.1.1 = {
+		birth = yes
+		add_spouse = 911103
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911002 = {
+	name = "Inquisitor_2"
+	dynasty = 911000
+	religion = slavic_pagan
+	culture = severian
+	father = 905801
+	mother = 911001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 910902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911102 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 911100
+	religion = orthodox
+	culture = severian
+	father = 902901
+	mother = 911101
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911103 = {
+	name = "Jewish_3"
+	female = yes
+	dynasty = 911100
+	religion = orthodox
+	culture = severian
+	father = 911202
+	mother = 911102
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911104 = {
+	name = "Jewish_4"
+	dynasty = 911100
+	religion = orthodox
+	culture = severian
+	father = 910903
+	mother = 911103
+	4.1.1 = {
+		birth = yes
+		add_spouse = 917504
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911202 = {
+	name = "Theologic_2"
+	dynasty = 911200
+	religion = slavic_pagan
+	culture = severian
+	father = 903601
+	mother = 911201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911102
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916502 = {
+	name = "Teuta_2"
+	dynasty = 916500
+	religion = slavic_pagan
+	culture = croatian
+	father = 902001
+	mother = 916501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 923502
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917502 = {
+	name = "FLCR_2"
+	female = yes
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	father = 917401
+	mother = 917501
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917503 = {
+	name = "FLCR_3"
+	female = yes
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	father = 910802
+	mother = 917502
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917504 = {
+	name = "FLCR_4"
+	female = yes
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	father = 923503
+	mother = 917503
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917505 = {
+	name = "FLCR_5"
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	father = 911104
+	mother = 917504
+	5.1.1 = {
+		birth = yes
+		add_spouse = 916305
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923502 = {
+	name = "FSurvivor_2"
+	female = yes
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	father = 901901
+	mother = 923501
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923503 = {
+	name = "FSurvivor_3"
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	father = 916502
+	mother = 923502
+	3.1.1 = {
+		birth = yes
+		add_spouse = 917503
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

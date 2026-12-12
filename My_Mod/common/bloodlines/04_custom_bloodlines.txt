@@ -1,0 +1,48 @@
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}
+
+placeholder = {
+	inheritance = patrilineal
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_lion
+	flags = { created_bloodline }
+}

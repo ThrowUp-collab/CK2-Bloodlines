@@ -1,0 +1,97 @@
+125501 = {
+	name = "Temüjin"
+	dynasty = 11100
+	dna = bfimkolbecc
+	properties = ge0af0000000
+	martial = 10
+	diplomacy = 8
+	intrigue = 8
+	stewardship = 9
+	religion = tengri_pagan
+	culture = mongol
+	add_trait = brave
+	add_trait = ambitious
+	add_trait = diligent
+	add_trait = cruel
+	add_trait = hunter
+	add_trait = cavalry_leader
+	add_trait = brilliant_strategist
+	add_trait = sympathy_christendom
+	add_trait = sympathy_islam
+	add_trait = sympathy_zoroastrianism
+	add_trait = sympathy_judaism
+	add_trait = sympathy_indian
+	father = 93055
+	mother = 172003
+	1162.1.1 = {
+		birth = yes
+		effect = {
+			set_character_flag = is_temujin
+		}
+	}
+	1172.1.1 = {
+		effect = {
+			add_friend = c_166796
+			add_friend = c_166890
+			add_friend = c_166894
+		}
+	}
+	1178.1.1 = {
+		add_spouse = 172004
+	}
+	1180.1.1 = {
+		effect = { add_rival = c_166906 }
+		remove_spouse = 172004
+	}
+	1181.1.1 = {
+		add_spouse = 172004
+		effect = {
+			add_consort = c_166864
+			add_lover = c_166864
+		}
+	}
+	1201.1.1 = {
+		effect = {
+			remove_friend = c_166796
+			add_rival = c_166796
+			add_rival = c_166890
+		}
+	}
+	1202.1.1 = {
+		effect = {
+			add_consort = c_166869
+			add_consort = c_166870
+		}
+	}
+	1206.1.1 = {
+		effect_even_if_dead = {
+			set_special_character_title = GENGHIS_KHAN
+			add_character_modifier = {
+				name = greatest_of_khans
+				duration = -1
+			}
+		}
+	}
+	1220.2.1 = {
+		effect = {
+			wealth = 200
+			while = {
+				count = 12
+				spawn_unit = {
+					province = c_balkh
+					owner = ROOT
+					troops = {
+						horse_archers = { 2200 2300 }
+						light_cavalry = { 1366 1366 }
+						light_infantry = { 455 455 }
+						heavy_infantry = { 177 177 }
+						knights = { 40 40 }
+					}
+				}
+			}
+		}
+	}
+	1227.12.2 = {
+		death = yes
+	}
+}

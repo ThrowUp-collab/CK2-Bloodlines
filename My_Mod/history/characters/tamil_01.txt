@@ -1,0 +1,98 @@
+903491 = {
+	name = "Iracentira_91"
+	dynasty = 1043008
+	religion = hindu
+	culture = tamil
+	father = 903401
+	mother = 900034
+	2.1.1 = {
+		birth = yes
+		add_spouse = 922591
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922591 = {
+	name = "Ashoka_91"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	mother = 922500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922592 = {
+	name = "Ashoka_92"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 903491
+	mother = 922591
+	979.1.1 = {
+		birth = yes
+		add_spouse = 189038
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922593 = {
+	name = "Ashoka_93"
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	father = 189038
+	mother = 922592
+	980.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+189400 = {
+	name = "Iracacekara"
+	dynasty = 1043008
+	religion = hindu
+	culture = tamil
+	father = 903400
+	add_trait = kshatriya
+	add_trait = shaivist_hindu
+	740.1.1 = {
+		birth = yes
+	}
+	801.1.1 = {
+		death = yes
+	}
+}
+
+189039 = {
+	name = "Iracentira"
+	dynasty = 1043008
+	religion = hindu
+	culture = tamil
+	add_trait = kshatriya
+	add_trait = shaivist_hindu
+	father = 189038
+	mother = 922592
+	980.1.1 = {
+		birth = yes
+	}
+	1040.1.1 = {
+		give_nickname = nick_the_great
+	}
+	1044.1.1 = {
+		death = yes
+	}
+}

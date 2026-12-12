@@ -1,0 +1,86 @@
+107590 = {
+	name = "Rodrigo"
+	dynasty = 407
+	religion = catholic
+	culture = castilian
+	martial = 15
+	diplomacy = 6
+	intrigue = 3
+	stewardship = 7
+	add_trait = diligent
+	add_trait = patient
+	add_trait = charitable
+	add_trait = brave
+	add_trait = brilliant_strategist
+	father = 107600
+	mother = 107601
+	1043.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		employer = 107500
+	}
+	1072.10.7 = {
+		employer = 108500
+	}
+	1074.1.1 = {
+		add_spouse = 108519
+	}
+	1082.1.1 = {
+		employer = 3935
+	}
+	1086.1.1 = {
+		employer = 108500
+	}
+	1088.1.1 = {
+		employer = 45005
+	}
+	1094.1.1 = {
+		employer = 0
+	}
+	1099.7.10 = {
+		death = yes
+	}
+}
+
+207500 = {
+	name = "Alfonso"
+	dynasty = 681
+	martial = 4
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 5
+	religion = catholic
+	culture = castilian
+	add_trait = greedy
+	add_trait = tough_soldier
+	father = 298
+	mother = 207660
+	1105.3.1 = {
+		birth = yes
+	}
+	1126.3.8 = {
+		capital = c_toledo
+	}
+	1133.1.1 = {
+		add_spouse = 210511
+	}
+	1134.9.7 = {
+		add_claim = k_aragon
+		add_claim = d_aragon
+		add_claim = k_navarra
+		add_claim = d_navarra
+	}
+	1135.1.1 = {
+		remove_claim = k_aragon
+		remove_claim = d_aragon
+		remove_claim = k_navarra
+		remove_claim = d_navarra
+	}
+	1152.10.1 = {
+		add_spouse = 221529
+	}
+	1157.8.21 = {
+		death = yes
+	}
+}

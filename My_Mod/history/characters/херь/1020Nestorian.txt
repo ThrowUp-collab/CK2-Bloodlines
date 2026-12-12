@@ -1,0 +1,111 @@
+909202 = {
+	name = "Defender_2"
+	female = yes
+	dynasty = 909200
+	religion = nestorian
+	culture = berber
+	father = 924401
+	mother = 909201
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909203 = {
+	name = "Defender_3"
+	female = yes
+	dynasty = 909200
+	religion = nestorian
+	culture = berber
+	father = 909302
+	mother = 909202
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909204 = {
+	name = "Defender_4"
+	dynasty = 909200
+	religion = nestorian
+	culture = berber
+	father = 909603
+	mother = 909203
+	4.1.1 = {
+		birth = yes
+		add_spouse = 922504
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909302 = {
+	name = "Monastic_2"
+	dynasty = 909300
+	religion = nestorian
+	culture = berber
+	father = 924001
+	mother = 909301
+	2.1.1 = {
+		birth = yes
+		add_spouse = 909202
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909402 = {
+	name = "Culture_2"
+	dynasty = 909400
+	religion = nestorian
+	culture = berber
+	father = 909501
+	mother = 909401
+	2.1.1 = {
+		birth = yes
+		add_spouse = 909602
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909602 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 909600
+	religion = nestorian
+	culture = berber
+	father = 909701
+	mother = 909601
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909603 = {
+	name = "Jewish_3"
+	dynasty = 909600
+	religion = nestorian
+	culture = berber
+	father = 909402
+	mother = 909602
+	3.1.1 = {
+		birth = yes
+		add_spouse = 909203
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

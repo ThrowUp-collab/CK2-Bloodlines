@@ -1,0 +1,190 @@
+900191 = {
+	name = "Caradog_91"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	father = 900101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 918591
+	}
+	50.1.1 = {
+		death = yes
+	}
+}
+
+918591 = {
+	name = "Boudica_91"
+	female = yes
+	dynasty = 918500
+	religion = pagan
+	culture = welsh
+	mother = 918500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918592 = {
+	name = "Boudica_92"
+	female = yes
+	dynasty = 918500
+	religion = pagan
+	culture = welsh
+	father = 900191
+	mother = 918591
+	20.1.1 = {
+		birth = yes
+		add_spouse = 252137
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918593 = {
+	name = "Boudica_93"
+	dynasty = 918500
+	religion = pagan
+	culture = welsh
+	father = 252137
+	mother = 918592
+	21.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+252137 = {
+	name = "Cynfelyn"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	father = 900100
+	3.1.1 = {
+		birth = yes
+	}
+	41.1.1 = {
+		death = yes
+	}
+}
+
+252141 = {
+	name = "Caradog"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	father = 252137
+	mother = 918592
+	add_trait = brave
+	add_trait = strong
+	add_trait = inspiring_leader
+	add_trait = aggressive_leader
+	21.1.1 = {
+		birth = yes
+	}
+	50.1.1 = {
+		death = yes
+	}
+}
+
+900691 = {
+	name = "Gwrtheyrn_91"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 900601
+	2.1.1 = {
+		birth = yes
+		add_spouse = 919691
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919691 = {
+	name = "Protector_91"
+	female = yes
+	dynasty = 919600
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919600
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919692 = {
+	name = "Protector_92"
+	dynasty = 919600
+	religion = pagan
+	culture = welsh
+	father = 900691
+	mother = 919691
+	3.1.1 = {
+		birth = yes
+		add_spouse = 900692
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900692 = {
+	name = "Gwrtheyrn_92"
+	female = yes
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 900600
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900693 = {
+	name = "Gwrtheyrn_93"
+	female = yes
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 919692
+	mother = 900692
+	305.1.1 = {
+		birth = yes
+		add_spouse = 159945
+	}
+	351.1.1 = {
+		death = yes
+	}
+}
+
+159056 = {
+	name = "Gwrtheyrn"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 159945
+	mother = 900693
+	350.1.1 = {
+		birth = yes
+	}
+	375.1.1 = {
+		add_spouse = 159810
+	}
+	441.1.1 = {
+		death = yes
+	}
+}

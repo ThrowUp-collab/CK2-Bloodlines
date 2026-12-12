@@ -1,0 +1,75 @@
+901091 = {
+	name = "Muhan_91"
+	dynasty = 12269
+	religion = tengri_pagan
+	culture = khazar
+	father = 901001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 911391
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911391 = {
+	name = "Defender_91"
+	female = yes
+	dynasty = 911300
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911300
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911392 = {
+	name = "Defender_92"
+	dynasty = 911300
+	religion = tengri_pagan
+	culture = khazar
+	father = 901091
+	mother = 911391
+	3.1.1 = {
+		birth = yes
+		add_spouse = 901092
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901092 = {
+	name = "Muhan_92"
+	female = yes
+	dynasty = 12269
+	religion = tengri_pagan
+	culture = khazar
+	father = 901000
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+74000 = {
+	name = "Muhan"
+	dynasty = 12269
+	culture = khazar
+	religion = tengri_pagan
+	father = 911392
+	mother = 901092
+	560.1.1 = {
+		birth = yes
+	}
+	611.1.1 = {
+		death = yes
+	}
+}

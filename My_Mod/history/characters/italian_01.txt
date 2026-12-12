@@ -1,0 +1,212 @@
+903902 = {
+	name = "Matilda_2"
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	mother = 903901
+	1044.1.1 = {
+		birth = yes
+		add_spouse = 7755
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903903 = {
+	name = "Matilda_3"
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	father = 903902
+	mother = 7755
+	1045.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903904 = {
+	name = "Matilda_4"
+	female = yes
+	dynasty = 22007
+	religion = catholic
+	culture = italian
+	father = 903902
+	mother = 7755
+	1045.1.1 = {
+		birth = yes
+		add_spouse = 7756
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903905 = {
+	name = "Matilda_4"
+	female = yes
+	dynasty = 22007
+	religion = catholic
+	culture = italian
+	father = 7756
+	mother = 903904
+	1046.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+260622 = {
+	name = "Sigifred"
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	mother = 903900
+	889.1.1 = {
+		birth = yes
+	}
+	943.1.1 = {
+		death = yes
+	}
+}
+
+7757 = {
+	name = "Matilda"
+	dna = fabmmzztpmr
+	properties = cl0cjd0000000000000000000000000
+	female = yes
+	dynasty = 101556
+	martial = 6
+	diplomacy = 7
+	intrigue = 8
+	stewardship = 8
+	religion = catholic
+	culture = italian
+	add_trait = diligent
+	add_trait = patient
+	add_trait = zealous
+	add_trait = stubborn
+	add_trait = charismatic_negotiator
+	father = 7756
+	mother = 903904
+	1046.1.1 = {
+		birth = yes
+	}
+	1115.7.24 = {
+		death = yes
+	}
+}
+
+904691 = {
+	name = "Enrico_91"
+	dynasty = 13027
+	religion = catholic
+	culture = italian
+	father = 904601
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917891
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917891 = {
+	name = "CrusLord_91"
+	female = yes
+	dynasty = 917800
+	religion = catholic
+	culture = french
+	mother = 917800
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917892 = {
+	name = "CrusLord_92"
+	female = yes
+	dynasty = 917800
+	religion = catholic
+	culture = italian
+	father = 904691
+	mother = 917891
+	1106.1.1 = {
+		birth = yes
+		add_spouse = 170044
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917893 = {
+	name = "CrusLord_93"
+	dynasty = 917800
+	religion = catholic
+	culture = italian
+	father = 170044
+	mother = 917892
+	1107.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+170040 = {
+	name = "Domenico"
+	dynasty = 13027
+	religion = catholic
+	culture = italian
+	father = 904600
+	1023.1.2 = {
+		birth = yes
+	}
+	1060.1.2 = {
+		death = yes
+	}
+}
+
+213601 = {
+	name = "Enrico"
+	dna = fhxirzswvcj
+	properties = le0e0k0000a0000000
+	dynasty = 13027
+	martial = 6
+	diplomacy = 6
+	intrigue = 8
+	stewardship = 7
+	religion = catholic
+	culture = italian
+	add_trait = cynical
+	add_trait = wroth
+	add_trait = grey_eminence
+	father = 170044
+	mother = 917892
+	1107.1.2 = {
+		birth = yes
+	}
+	1150.1.2 = {
+		add_spouse = 170047
+	}
+	1176.10.1 = {
+		add_trait = blinded
+	}
+	1202.10.1 = {
+		add_trait = crusader
+	}
+	1205.6.21 = {
+		death = yes
+	}
+}

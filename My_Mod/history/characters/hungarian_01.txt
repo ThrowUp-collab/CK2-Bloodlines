@@ -1,0 +1,202 @@
+901995 = {
+	name = "Arpad_95"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 901901
+	2.1.1 = {
+		birth = yes
+		add_spouse = 159139
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923595 = {
+	name = "FSurvivor_95"
+	female = yes
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	mother = 923500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923596 = {
+	name = "FSurvivor_96"
+	female = yes
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	father = 901995
+	mother = 923595
+	844.1.1 = {
+		birth = yes
+		add_spouse = 159137
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923597 = {
+	name = "FSurvivor_97"
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	father = 159137
+	mother = 923596
+	845.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901999 = {
+	name = "Arpad_99"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 901900
+	807.1.1 = {
+		birth = yes
+		add_spouse = 159139
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901998 = {
+	name = "Arpad_98"
+	dynasty = 1029005
+	religion = tengri_pagan
+	culture = cuman
+	father = 901999
+	mother = 159139
+	808.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901991 = {
+	name = "Arpad_91"
+	female = yes
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 901999
+	808.1.1 = {
+		birth = yes
+		add_spouse = 901998
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901992 = {
+	name = "Arpad_92"
+	female = yes
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 901998
+	mother = 901991
+	809.1.1 = {
+		birth = yes
+		add_spouse = 159138
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+159137 = {
+	name = "Álmos"
+	dna = eegxbhtirbv
+	properties = fc00id000000000000
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 159138
+	mother = 901992
+	martial = 8
+	diplomacy = 7
+	add_trait = ambitious
+	add_trait = gregarious
+	add_trait = just
+	add_trait = patient
+	add_trait = brilliant_strategist
+	add_trait = inspiring_leader
+	810.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		effect = {
+			spawn_unit = {
+				province = c_korsun
+				owner = ROOT
+				troops = {
+					light_cavalry = { 2250 2250 }
+					horse_archers = { 750 750 }
+				}
+				attrition = 0.5
+			}
+			spawn_unit = {
+				province = c_korsun
+				owner = ROOT
+				troops = {
+					light_cavalry = { 2250 2250 }
+					horse_archers = { 750 750 }
+				}
+				attrition = 0.5
+			}
+			spawn_unit = {
+				province = c_korsun
+				owner = ROOT
+				troops = {
+					light_cavalry = { 2250 2250 }
+					horse_archers = { 750 750 }
+				}
+				attrition = 0.5
+			}
+		}
+	}
+	895.1.1 = {
+		death = yes
+	}
+}
+
+159136 = {
+	name = "Arpad"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 159137
+	mother = 923596
+	martial = 8
+	add_trait = ambitious
+	add_trait = strong
+	add_trait = just
+	add_trait = diligent
+	add_trait = brilliant_strategist
+	add_trait = flanker
+	845.1.1 = {
+		birth = yes
+	}
+	907.1.1 = {
+		death = yes
+	}
+}

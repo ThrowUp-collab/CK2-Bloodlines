@@ -1,0 +1,58 @@
+904803 = {
+	name = "Alienor_3"
+	dynasty = 413
+	religion = catholic
+	culture = occitan
+	mother = 904801
+	1120.1.1 = {
+		birth = yes
+		add_spouse = 205732
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904804 = {
+	name = "Alienor_4"
+	female = yes
+	dynasty = 318
+	religion = catholic
+	culture = occitan
+	father = 904803
+	mother = 205732
+	1121.1.1 = {
+		birth = yes
+		add_spouse = 205731
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+205730 = {
+	name = "Alienor"
+	female = yes
+	dynasty = 413
+	martial = 5
+	diplomacy = 8
+	intrigue = 7
+	stewardship = 7
+	religion = catholic
+	culture = occitan
+	add_trait = attractive
+	add_trait = diligent
+	add_trait = just
+	add_trait = proud
+	add_trait = patient
+	add_trait = brave
+	add_trait = charismatic_negotiator
+	father = 205731
+	mother = 904804
+	1122.1.1 = {
+		birth = yes
+	}
+	1204.4.1 = {
+		death = yes
+	}
+}

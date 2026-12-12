@@ -1,0 +1,239 @@
+904802 = {
+	name = "Alienor_2"
+	dynasty = 413
+	religion = catholic
+	culture = occitan
+	father = 905401
+	mother = 904801
+	2.1.1 = {
+		birth = yes
+		add_spouse = 917902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907302 = {
+	name = "Defender_2"
+	female = yes
+	dynasty = 907300
+	religion = catholic
+	culture = french
+	father = 907401
+	mother = 907301
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907303 = {
+	name = "Defender_3"
+	female = yes
+	dynasty = 907300
+	religion = catholic
+	culture = french
+	father = 921202
+	mother = 907302
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907304 = {
+	name = "Defender_4"
+	dynasty = 907300
+	religion = catholic
+	culture = french
+	father = 907703
+	mother = 907303
+	4.1.1 = {
+		birth = yes
+		add_spouse = 907904
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907502 = {
+	name = "Culture_2"
+	dynasty = 907500
+	religion = catholic
+	culture = french
+	father = 907601
+	mother = 907501
+	2.1.1 = {
+		birth = yes
+		add_spouse = 907702
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907702 = {
+	name = "Jewish_2"
+	female = yes
+	dynasty = 907700
+	religion = catholic
+	culture = french
+	father = 907801
+	mother = 907701
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907703 = {
+	name = "Jewish_3"
+	dynasty = 907700
+	religion = catholic
+	culture = french
+	father = 907502
+	mother = 907702
+	3.1.1 = {
+		birth = yes
+		add_spouse = 907303
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907902 = {
+	name = "Wicked Saint_2"
+	female = yes
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	father = 924201
+	mother = 907901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907903 = {
+	name = "Wicked Saint_3"
+	female = yes
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	father = 924702
+	mother = 907902
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907904 = {
+	name = "Wicked Saint_4"
+	female = yes
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	father = 917903
+	mother = 907903
+	4.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907905 = {
+	name = "Wicked Saint_5"
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	father = 907304
+	mother = 907904
+	5.1.1 = {
+		birth = yes
+		add_spouse = 920805
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917902 = {
+	name = "Outremer_2"
+	female = yes
+	dynasty = 917900
+	religion = catholic
+	culture = outremer
+	father = 901401
+	mother = 917901
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917903 = {
+	name = "Outremer_3"
+	dynasty = 917900
+	religion = catholic
+	culture = outremer
+	father = 904802
+	mother = 917902
+	3.1.1 = {
+		birth = yes
+		add_spouse = 907903
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921202 = {
+	name = "PisChrist_2"
+	dynasty = 921200
+	religion = catholic
+	culture = frisian
+	father = 921301
+	mother = 921201
+	2.1.1 = {
+		birth = yes
+		add_spouse = 907302
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924702 = {
+	name = "FCaptor_2"
+	dynasty = 924700
+	religion = catholic
+	culture = french
+	father = 900801
+	mother = 924701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 907902
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

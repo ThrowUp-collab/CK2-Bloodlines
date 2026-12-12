@@ -1,0 +1,3455 @@
+900100 = {
+	name = "Caradog_0"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900200 = {
+	name = "Erdewan_0"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900300 = {
+	name = "Sasan_0"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900400 = {
+	name = "Mirian_0"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900500 = {
+	name = "Bagrat_0"
+	dynasty = 507
+	religion = zoroastrian
+	culture = armenian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900600 = {
+	name = "Gwrtheyrn_0"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900700 = {
+	name = "Niall_0"
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900800 = {
+	name = "Merovech_0"
+	dynasty = 542
+	religion = norse_pagan
+	culture = frankish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900900 = {
+	name = "Bahram_0"
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901000 = {
+	name = "Muhan_0"
+	dynasty = 12269
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901100 = {
+	name = "Kubrat_0"
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901200 = {
+	name = "Songtsen Gampo_0"
+	dynasty = 105800
+	religion = buddhist
+	culture = bodpa
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901300 = {
+	name = "Degna Mikael_0"
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901400 = {
+	name = "Karl_0"
+	dynasty = 25061
+	religion = catholic
+	culture = frankish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901500 = {
+	name = "Gopala_0"
+	dynasty = 1043000
+	religion = buddhist
+	culture = bengali
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901600 = {
+	name = "Ragnarr_0"
+	dynasty = 502
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901700 = {
+	name = "Rurik_0"
+	dynasty = 705
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901800 = {
+	name = "Basileios_0"
+	dynasty = 644
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901900 = {
+	name = "Arpad_0"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902000 = {
+	name = "Dyre_0"
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902100 = {
+	name = "Magajiva_0"
+	female = yes
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902200 = {
+	name = "Haraldr_0"
+	dynasty = 499
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902300 = {
+	name = "Sa'id_0"
+	dynasty = 12279
+	religion = qarmatian
+	culture = bedouin
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902400 = {
+	name = "Abdullah_0"
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902500 = {
+	name = "Rudolf_0"
+	dynasty = 650
+	religion = catholic
+	culture = german
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902600 = {
+	name = "Mardavij_0"
+	dynasty = 101689
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902700 = {
+	name = "Athelstan_0"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902800 = {
+	name = "Otto_0"
+	dynasty = 669
+	religion = catholic
+	culture = german
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902900 = {
+	name = "Boleslav_0"
+	dynasty = 506
+	religion = catholic
+	culture = bohemian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903000 = {
+	name = "Brian_0"
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903100 = {
+	name = "Sabuktigin_0"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903200 = {
+	name = "Seljuk_0"
+	dynasty = 613
+	religion = sunni
+	culture = turkish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903300 = {
+	name = "Boleslaw_0"
+	dynasty = 699
+	religion = catholic
+	culture = polish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903400 = {
+	name = "Iracentira_0"
+	dynasty = 1043008
+	religion = hindu
+	culture = tamil
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903500 = {
+	name = "William_0"
+	dynasty = 752
+	religion = catholic
+	culture = norman
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903600 = {
+	name = "Dmitar-Zvonimir_0"
+	dynasty = 512
+	religion = catholic
+	culture = croatian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903700 = {
+	name = "Yusuf_0"
+	dynasty = 7274
+	religion = sunni
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903800 = {
+	name = "Rodrigo_0"
+	dynasty = 407
+	religion = catholic
+	culture = castilian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903900 = {
+	name = "Matilda_0"
+	female = yes
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904000 = {
+	name = "Arwa_0"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904100 = {
+	name = "Alexios_0"
+	dynasty = 634
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904200 = {
+	name = "Bohemond_0"
+	dynasty = 678
+	religion = catholic
+	culture = norman
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904300 = {
+	name = "Roger_0"
+	dynasty = 904300
+	religion = catholic
+	culture = norman
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904400 = {
+	name = "Gartzia_0"
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904500 = {
+	name = "Alfonso_0"
+	dynasty = 681
+	religion = catholic
+	culture = castilian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904600 = {
+	name = "Enrico_0"
+	dynasty = 13027
+	religion = catholic
+	culture = italian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904700 = {
+	name = "Afonso_0"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904800 = {
+	name = "Alienor_0"
+	female = yes
+	dynasty = 413
+	religion = catholic
+	culture = occitan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904900 = {
+	name = "Friedrich_0"
+	dynasty = 529
+	religion = catholic
+	culture = german
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905000 = {
+	name = "Saladin_0"
+	dynasty = 24000
+	religion = sunni
+	culture = levantine
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905100 = {
+	name = "Abu Ya'qub_0"
+	dynasty = 101875
+	religion = sunni
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905200 = {
+	name = "Richard_0"
+	dynasty = 106
+	religion = catholic
+	culture = english
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905300 = {
+	name = "Temujin_0"
+	dynasty = 11100
+	religion = tengri_pagan
+	culture = mongol
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905400 = {
+	name = "Philippe_0"
+	dynasty = 743
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905500 = {
+	name = "Baudouin_0"
+	dynasty = 724
+	religion = catholic
+	culture = dutch
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905600 = {
+	name = "Muhammad_0"
+	dynasty = 101904
+	religion = sunni
+	culture = andalusian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905700 = {
+	name = "Jaume_0"
+	dynasty = 100204
+	religion = catholic
+	culture = catalan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905800 = {
+	name = "Alexandr_0"
+	dynasty = 905800
+	religion = orthodox
+	culture = russian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905900 = {
+	name = "Baibars_0"
+	dynasty = 7267
+	religion = sunni
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906000 = {
+	name = "Osman_0"
+	dynasty = 7
+	religion = sunni
+	culture = turkish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906100 = {
+	name = "Tughluq_0"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906200 = {
+	name = "William_0"
+	dynasty = 3133
+	religion = catholic
+	culture = scottish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906300 = {
+	name = "Musa_0"
+	dynasty = 1030002
+	religion = sunni
+	culture = mande
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906400 = {
+	name = "Timur_0"
+	dynasty = 800
+	religion = sunni
+	culture = mongol
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906500 = {
+	name = "Bear_0"
+	dynasty = 906500
+	religion = norse
+	culture = bear
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906600 = {
+	name = "Cat_0"
+	female = yes
+	dynasty = 906600
+	religion = catholic
+	culture = cat
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906700 = {
+	name = "Horse_0"
+	dynasty = 906700
+	religion = finnish_pagan
+	culture = horse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906800 = {
+	name = "Duck_0"
+	female = yes
+	dynasty = 906800
+	religion = catholic
+	culture = duck_culture
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906900 = {
+	name = "Dog_0"
+	dynasty = 906900
+	religion = zun_pagan
+	culture = dog_culture
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907000 = {
+	name = "Hedgehog_0"
+	female = yes
+	dynasty = 907000
+	religion = zoroastrian
+	culture = hedgehog_culture
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907100 = {
+	name = "Elephant_0"
+	dynasty = 907100
+	religion = west_african_pagan
+	culture = elephant_culture
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907200 = {
+	name = "Red Panda_0"
+	female = yes
+	dynasty = 907200
+	religion = taoist
+	culture = red_panda
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907300 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 907300
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907400 = {
+	name = "Monastic_0"
+	dynasty = 907400
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907500 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 907500
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907600 = {
+	name = "Inquisitor_0"
+	dynasty = 907600
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907700 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 907700
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907800 = {
+	name = "Theologic_0"
+	dynasty = 907800
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907900 = {
+	name = "Wicked Saint_0"
+	female = yes
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908000 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908100 = {
+	name = "Monastic_0"
+	female = yes
+	dynasty = 908100
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908200 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 908200
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908300 = {
+	name = "Inquisitor_0"
+	dynasty = 908300
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908400 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 908400
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908500 = {
+	name = "Theologic_0"
+	dynasty = 908500
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908600 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 908600
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908700 = {
+	name = "Monastic_0"
+	female = yes
+	dynasty = 908700
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908800 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 908800
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908900 = {
+	name = "Inquisitor_0"
+	dynasty = 908900
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909000 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 909000
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909100 = {
+	name = "Theologic_0"
+	dynasty = 909100
+	religion = miaphysite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909200 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 909200
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909300 = {
+	name = "Monastic_0"
+	female = yes
+	dynasty = 909300
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909400 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 909400
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909500 = {
+	name = "Inquisitor_0"
+	dynasty = 909500
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909600 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 909600
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909700 = {
+	name = "Theologic_0"
+	dynasty = 909700
+	religion = nestorian
+	culture = berber
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909800 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 909800
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909900 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 909900
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910000 = {
+	name = "Inquisitor_0"
+	dynasty = 910000
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910100 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 910100
+	religion = catholic
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910200 = {
+	name = "Theologic_0"
+	dynasty = 910200
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910300 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 910300
+	religion = baltic_pagan
+	culture = prussian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910400 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 910400
+	religion = baltic_pagan
+	culture = prussian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910500 = {
+	name = "Inquisitor_0"
+	dynasty = 910500
+	religion = baltic_pagan
+	culture = prussian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910600 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 910600
+	religion = catholic
+	culture = prussian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910700 = {
+	name = "Theologic_0"
+	dynasty = 910700
+	religion = baltic_pagan
+	culture = prussian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910800 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 910800
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910900 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 910900
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911000 = {
+	name = "Inquisitor_0"
+	female = yes
+	dynasty = 911000
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911100 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 911100
+	religion = orthodox
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911200 = {
+	name = "Theologic_0"
+	female = yes
+	dynasty = 911200
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911300 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 911300
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911400 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 911400
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911500 = {
+	name = "Inquisitor_0"
+	female = yes
+	dynasty = 911500
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911600 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 911600
+	religion = nestorian
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911700 = {
+	name = "Theologic_0"
+	female = yes
+	dynasty = 911700
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911800 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 911800
+	religion = finnish_pagan
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911900 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 911900
+	religion = finnish_pagan
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912000 = {
+	name = "Inquisitor_0"
+	dynasty = 912000
+	religion = finnish_pagan
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912100 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 912100
+	religion = nestorian
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912200 = {
+	name = "Theologic_0"
+	dynasty = 912200
+	religion = finnish_pagan
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912300 = {
+	name = "Defender_0"
+	dynasty = 912300
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912400 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 912400
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912500 = {
+	name = "Inquisitor_0"
+	dynasty = 912500
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912600 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 912600
+	religion = catholic
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912700 = {
+	name = "Theologic_0"
+	dynasty = 912700
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912800 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 912800
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912900 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 912900
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913000 = {
+	name = "Inquisitor_0"
+	dynasty = 913000
+	religion = west_african_pagan
+	culture = kanuri
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913100 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 913100
+	religion = miaphysite
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913200 = {
+	name = "Theologic_0"
+	dynasty = 913200
+	religion = west_african_pagan
+	culture = kanuri
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913300 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 913300
+	religion = zun_pagan
+	culture = afghan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913400 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 913400
+	religion = zun_pagan
+	culture = afghan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913500 = {
+	name = "Inquisitor_0"
+	dynasty = 913500
+	religion = zun_pagan
+	culture = afghan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913600 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 913600
+	religion = nestorian
+	culture = afghan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913700 = {
+	name = "Theologic_0"
+	dynasty = 913700
+	religion = zun_pagan
+	culture = afghan
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913800 = {
+	name = "Defender_0"
+	female = yes
+	dynasty = 913800
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913900 = {
+	name = "Monastic_0"
+	dynasty = 913900
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914000 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 914000
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914100 = {
+	name = "Inquisitor_0"
+	dynasty = 914100
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914200 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 914200
+	religion = orthodox
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914300 = {
+	name = "Theologic_0"
+	dynasty = 914300
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914400 = {
+	name = "Defender_0"
+	dynasty = 914400
+	religion = bon
+	culture = zhangzhung
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914500 = {
+	name = "Culture_0"
+	female = yes
+	dynasty = 914500
+	religion = bon
+	culture = zhangzhung
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914600 = {
+	name = "Inquisitor_0"
+	dynasty = 914600
+	religion = bon
+	culture = zhangzhung
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914700 = {
+	name = "Jewish_0"
+	female = yes
+	dynasty = 914700
+	religion = nestorian
+	culture = zhangzhung
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914800 = {
+	name = "Theologic_0"
+	dynasty = 914800
+	religion = bon
+	culture = zhangzhung
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914900 = {
+	name = "Ancestor_0"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915000 = {
+	name = "Bastard_0"
+	female = yes
+	dynasty = 915000
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915100 = {
+	name = "SkyBurial_0"
+	female = yes
+	dynasty = 915100
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915200 = {
+	name = "Mercenary_0"
+	female = yes
+	dynasty = 915200
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915300 = {
+	name = "Tanistry_0"
+	female = yes
+	dynasty = 915300
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915400 = {
+	name = "Raider_0"
+	female = yes
+	dynasty = 915400
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915500 = {
+	name = "Dueling_0"
+	female = yes
+	dynasty = 915500
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915600 = {
+	name = "MChakravartin_0"
+	dynasty = 915600
+	religion = buddhist
+	culture = rajput
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915700 = {
+	name = "FChakravartin_0"
+	female = yes
+	dynasty = 915700
+	religion = buddhist
+	culture = kannada
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915800 = {
+	name = "MSaoshyant_0"
+	dynasty = 915800
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915900 = {
+	name = "FSaoshyant_0"
+	female = yes
+	dynasty = 915900
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916000 = {
+	name = "MIsrael_0"
+	dynasty = 916000
+	religion = jewish
+	culture = sephardi
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916100 = {
+	name = "FIsrael_0"
+	female = yes
+	dynasty = 916100
+	religion = jewish
+	culture = ashkenazi
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916200 = {
+	name = "MRoman_0"
+	dynasty = 916200
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916300 = {
+	name = "FRoman_0"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916400 = {
+	name = "Phalaris_0"
+	female = yes
+	dynasty = 916400
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916500 = {
+	name = "Teuta_0"
+	female = yes
+	dynasty = 916500
+	religion = slavic_pagan
+	culture = croatian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916600 = {
+	name = "MDestiny_0"
+	dynasty = 916600
+	religion = tengri_pagan
+	culture = hungarian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916700 = {
+	name = "FDestiny_0"
+	female = yes
+	dynasty = 916700
+	religion = slavic_pagan
+	culture = croatian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916800 = {
+	name = "SeaKing_0"
+	dynasty = 916800
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916900 = {
+	name = "SeaQueen_0"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917000 = {
+	name = "MBlood_0"
+	dynasty = 917000
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917100 = {
+	name = "FBlood_0"
+	female = yes
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917200 = {
+	name = "MDuelist_0"
+	dynasty = 917200
+	religion = finnish_pagan
+	culture = finnish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917300 = {
+	name = "FDuelist_0"
+	female = yes
+	dynasty = 917300
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917400 = {
+	name = "MLCR_0"
+	dynasty = 917400
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917500 = {
+	name = "FLCR_0"
+	female = yes
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917600 = {
+	name = "CrusGran_0"
+	female = yes
+	dynasty = 917600
+	religion = catholic
+	culture = english
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917700 = {
+	name = "CrusCom_0"
+	female = yes
+	dynasty = 917700
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917800 = {
+	name = "CrusLord_0"
+	female = yes
+	dynasty = 917800
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917900 = {
+	name = "Outremer_0"
+	female = yes
+	dynasty = 917900
+	religion = catholic
+	culture = outremer
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918000 = {
+	name = "CrusKid_0"
+	female = yes
+	dynasty = 918000
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918100 = {
+	name = "Byzantium_0"
+	female = yes
+	dynasty = 918100
+	religion = catholic
+	culture = german
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918200 = {
+	name = "Northern_0"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918300 = {
+	name = "MReconquista_0"
+	female = yes
+	dynasty = 918300
+	religion = catholic
+	culture = castilian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918400 = {
+	name = "FReconquista_0"
+	female = yes
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918500 = {
+	name = "Boudica_0"
+	female = yes
+	dynasty = 918500
+	religion = pagan
+	culture = welsh
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918600 = {
+	name = "Murder Child_0"
+	female = yes
+	dynasty = 918600
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918700 = {
+	name = "Macabre_0"
+	dynasty = 918700
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918800 = {
+	name = "Silent Killer_0"
+	female = yes
+	dynasty = 918800
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918900 = {
+	name = "Butcher_0"
+	dynasty = 918900
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919000 = {
+	name = "Dragon_0"
+	dynasty = 919000
+	religion = norse_pagan
+	culture = dragon_culture
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919100 = {
+	name = "War Child_0"
+	female = yes
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919200 = {
+	name = "War Philosopher_0"
+	female = yes
+	dynasty = 919200
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919300 = {
+	name = "Conqueror_0"
+	female = yes
+	dynasty = 919300
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919400 = {
+	name = "Perfect Knight_0"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919500 = {
+	name = "Peace Child_0"
+	female = yes
+	dynasty = 919500
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919600 = {
+	name = "Protector_0"
+	female = yes
+	dynasty = 919600
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919700 = {
+	name = "Benefactor_0"
+	female = yes
+	dynasty = 919700
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919800 = {
+	name = "Architect_0"
+	dynasty = 919800
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919900 = {
+	name = "Castellan_0"
+	dynasty = 919900
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920000 = {
+	name = "Monument_0"
+	dynasty = 920000
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920100 = {
+	name = "MurderWar_0"
+	dynasty = 920100
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920200 = {
+	name = "MurderPeace_0"
+	female = yes
+	dynasty = 920200
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920300 = {
+	name = "Builder_0"
+	female = yes
+	dynasty = 920300
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920400 = {
+	name = "MurderBuilder_0"
+	female = yes
+	dynasty = 920400
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920500 = {
+	name = "PArchitect_0"
+	female = yes
+	dynasty = 920500
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920600 = {
+	name = "PCastellan_0"
+	female = yes
+	dynasty = 920600
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920700 = {
+	name = "PMonument_0"
+	female = yes
+	dynasty = 920700
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920800 = {
+	name = "Family_0"
+	female = yes
+	dynasty = 920800
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920900 = {
+	name = "Technology_0"
+	female = yes
+	dynasty = 920900
+	religion = west_african_pagan
+	culture = ethiopian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921000 = {
+	name = "Benevolent_0"
+	female = yes
+	dynasty = 921000
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921100 = {
+	name = "Ruthless_0"
+	female = yes
+	dynasty = 921100
+	religion = norse_pagan
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921200 = {
+	name = "PisChrist_0"
+	female = yes
+	dynasty = 921200
+	religion = catholic
+	culture = frisian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921300 = {
+	name = "AgroChrist_0"
+	dynasty = 921300
+	religion = catholic
+	culture = frisian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921400 = {
+	name = "PisMuslim_0"
+	female = yes
+	dynasty = 921400
+	religion = sunni
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921500 = {
+	name = "AgroMuslim_0"
+	dynasty = 921500
+	religion = shiite
+	culture = egyptian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921600 = {
+	name = "PisJewish_0"
+	female = yes
+	dynasty = 921600
+	religion = jewish
+	culture = sephardi
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921700 = {
+	name = "AgroJewish_0"
+	dynasty = 921700
+	religion = jewish
+	culture = sephardi
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921800 = {
+	name = "PisPagan_0"
+	female = yes
+	dynasty = 921800
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921900 = {
+	name = "AgroPagan_0"
+	dynasty = 921900
+	religion = norse_pagan
+	culture = norse
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922000 = {
+	name = "PisZoro_0"
+	female = yes
+	dynasty = 922000
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922100 = {
+	name = "AgroZoro_0"
+	dynasty = 922100
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922200 = {
+	name = "PisInd_0"
+	female = yes
+	dynasty = 922200
+	religion = hindu
+	culture = nepali
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922300 = {
+	name = "AgroInd_0"
+	female = yes
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922400 = {
+	name = "Alexander_0"
+	female = yes
+	dynasty = 922400
+	religion = hellenic_pagan
+	culture = greek
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922500 = {
+	name = "Ashoka_0"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922600 = {
+	name = "Immortal_0"
+	female = yes
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922700 = {
+	name = "Han_0"
+	female = yes
+	dynasty = 922700
+	religion = buddhist
+	culture = han
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922800 = {
+	name = "FVatican_0"
+	female = yes
+	dynasty = 922800
+	religion = catholic
+	culture = italian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922900 = {
+	name = "MVatican_0"
+	dynasty = 922900
+	religion = catholic
+	culture = italian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923000 = {
+	name = "MEagle_0"
+	dynasty = 923000
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923100 = {
+	name = "FEagle_0"
+	female = yes
+	dynasty = 923100
+	religion = tengri_pagan
+	culture = khazar
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923200 = {
+	name = "MDog_0"
+	dynasty = 923200
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923300 = {
+	name = "FDog_0"
+	female = yes
+	dynasty = 923300
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923400 = {
+	name = "MSurvivor_0"
+	dynasty = 923400
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923500 = {
+	name = "FSurvivor_0"
+	female = yes
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923600 = {
+	name = "MLeader_0"
+	dynasty = 923600
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923700 = {
+	name = "FLeader_0"
+	female = yes
+	dynasty = 923700
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923800 = {
+	name = "MWarrior_0"
+	dynasty = 923800
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923900 = {
+	name = "FWarrior_0"
+	female = yes
+	dynasty = 923900
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924000 = {
+	name = "MSoldier_0"
+	dynasty = 924000
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924100 = {
+	name = "FSoldier_0"
+	female = yes
+	dynasty = 924100
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924200 = {
+	name = "MBard_0"
+	dynasty = 924200
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924300 = {
+	name = "FBard_0"
+	female = yes
+	dynasty = 924300
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924400 = {
+	name = "MCommander_0"
+	dynasty = 924400
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924500 = {
+	name = "FCommander_0"
+	female = yes
+	dynasty = 924500
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924600 = {
+	name = "MCaptor_0"
+	dynasty = 924600
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924700 = {
+	name = "FCaptor_0"
+	female = yes
+	dynasty = 924700
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924800 = {
+	name = "MRaider_0"
+	dynasty = 924800
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924900 = {
+	name = "FRaider_0"
+	female = yes
+	dynasty = 924900
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925000 = {
+	name = "Placeholder_0"
+	dynasty = 925000
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925100 = {
+	name = "Placeholder_0"
+	female = yes
+	dynasty = 925100
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925200 = {
+	name = "Placeholder_0"
+	dynasty = 925200
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925300 = {
+	name = "Placeholder_0"
+	female = yes
+	dynasty = 925300
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925400 = {
+	name = "Placeholder_0"
+	dynasty = 925400
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925500 = {
+	name = "Placeholder_0"
+	female = yes
+	dynasty = 925500
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925600 = {
+	name = "Placeholder_0"
+	dynasty = 925600
+	religion = catholic
+	culture = french
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}

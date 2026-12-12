@@ -1,0 +1,75 @@
+901191 = {
+	name = "Kubrat_91"
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	father = 901101
+	2.1.1 = {
+		birth = yes
+		add_spouse = 915291
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915291 = {
+	name = "Mercenary_91"
+	female = yes
+	dynasty = 915200
+	religion = catholic
+	culture = french
+	mother = 915200
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915292 = {
+	name = "Mercenary_92"
+	dynasty = 915200
+	religion = catholic
+	culture = french
+	father = 901191
+	mother = 915291
+	3.1.1 = {
+		birth = yes
+		add_spouse = 901192
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901192 = {
+	name = "Kubrat_2"
+	female = yes
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	father = 901100
+	3.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+159117 = {
+	name = "Kubrat"
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	father = 915292
+	mother = 901192
+	600.1.2 = {
+		birth = yes
+	}
+	665.1.2 = {
+		death = yes
+	}
+}

@@ -1,0 +1,24 @@
+226000 = {
+	name = "Saladin"
+	dna = fcvmfemunim
+	properties = am0bib000000000000
+	dynasty = 24000
+	martial = 7
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 10
+	religion = sunni
+	culture = levantine
+	add_trait = diligent
+	add_trait = patient
+	add_trait = charitable
+	add_trait = just
+	add_trait = grey_eminence
+	father = 226053
+	1138.1.1 = {
+		birth = yes
+	}
+	1193.3.4 = {
+		death = yes
+	}
+}

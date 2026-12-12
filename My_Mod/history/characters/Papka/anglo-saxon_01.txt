@@ -1,0 +1,33 @@
+33350 = {
+	name = "Athelstan"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	dna = dwuqrcylhrw
+	properties = amq00b00000000000000000000000000000000
+	diplomacy = 9
+	martial = 8
+	intrigue = 5
+	stewardship = 6
+	learning = 5
+	add_trait = scholarly_theologian
+	add_trait = erudite
+	add_trait = ambitious
+	add_trait = chaste
+	add_trait = diligent
+	add_trait = proud
+	disallow_random_traits = yes
+	father = 100
+	893.1.1 = {
+		birth = yes
+	}
+	936.1.1 = {
+		capital = c_winchester
+	}
+	937.1.1 = {
+		capital = c_winchester
+	}
+	939.10.27 = {
+		death = yes
+	}
+}

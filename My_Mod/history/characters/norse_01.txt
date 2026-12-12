@@ -1,0 +1,513 @@
+242 = {
+	name = "Hrolfr"
+	dynasty = 1043303
+	martial = 7
+	diplomacy = 6
+	intrigue = 8
+	stewardship = 7
+	learning = 5
+	religion = norse_pagan
+	culture = norse
+	add_trait = lustful
+	add_trait = proud
+	add_trait = strong
+	add_trait = brave
+	add_trait = brilliant_strategist
+	father = 186004
+	mother = 903502
+	860.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		employer = 186004
+	}
+	880.1.1 = {
+		add_trait = viking
+	}
+	886.1.1 = {
+		add_spouse = 241
+	}
+	911.1.1 = {
+		religion = catholic
+		dynasty = 752
+	}
+	927.1.1 = {
+		add_trait = lunatic
+		religion = norse_pagan
+		culture = norman
+	}
+	930.1.1 = {
+		death = yes
+	}
+}
+
+901602 = {
+	name = "Ragnarr_2"
+	dynasty = 1045022
+	religion = norse_pagan
+	culture = norse
+	father = 901601
+	mother = 194056
+	765.1.1 = {
+		birth = yes
+		add_spouse = 194004
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901603 = {
+	name = "Ragnarr_3"
+	dynasty = 1045022
+	religion = norse_pagan
+	culture = norse
+	father = 194004
+	mother = 901602
+	766.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+194032 = {
+	name = "Anundr"
+	dynasty = 502
+	religion = norse_pagan
+	culture = norse
+	father = 901600
+	570.1.1 = {
+		birth = yes
+	}
+	650.1.1 = {
+		death = yes
+	}
+}
+
+163109 = {
+	name = "Ragnarr"
+	dynasty = 502
+	father = 194004
+	mother = 901602
+	religion = norse_pagan
+	culture = norse
+	martial = 9
+	stewardship = 7
+	diplomacy = 5
+	intrigue = 5
+	learning = 3
+	766.6.6 = {
+		birth = yes
+		effect = { set_character_flag = is_ragnar_lodbrok }
+	}
+	800.1.1 = {
+		add_trait = wroth
+		add_trait = hunter
+		add_trait = strong
+		add_trait = brave
+		add_trait = viking
+		add_trait = skilled_tactician
+	}
+	818.1.1 = {
+		add_spouse = 6836
+		give_nickname = nick_lodbrok
+	}
+	860.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = 163103
+		}
+	}
+}
+
+901791 = {
+	name = "Rurik_91"
+	dynasty = 705
+	religion = norse_pagan
+	culture = norse
+	father = 901701
+	2.1.1 = {
+		birth = yes
+		add_spouse = 910891
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910891 = {
+	name = "Defender_91"
+	female = yes
+	dynasty = 910800
+	religion = slavic_pagan
+	culture = severian
+	mother = 910800
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910892 = {
+	name = "Defender_92"
+	dynasty = 910800
+	religion = norse_pagan
+	culture = norse
+	father = 901791
+	mother = 910891
+	829.1.1 = {
+		birth = yes
+		add_spouse = 901792
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901792 = {
+	name = "Rurik_92"
+	female = yes
+	dynasty = 705
+	religion = norse_pagan
+	culture = norse
+	father = 901700
+	1.5.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+40605 = {
+	name = "Rurik"
+	dynasty = 705
+	religion = norse_pagan
+	culture = norse
+	father = 910892
+	mother = 901792
+	dna = tczeyfghtom
+	properties = th0ebd000000
+	diplomacy = 12
+	martial = 8
+	stewardship = 8
+	intrigue = 6
+	learning = 3
+	add_trait = gregarious
+	add_trait = ambitious
+	add_trait = just
+	add_trait = quick
+	add_trait = brilliant_strategist
+	add_trait = brave
+	830.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		add_spouse = 6863
+		wealth = 1000
+		effect = {
+			spawn_unit = {
+				province = c_novgorod
+				owner = ROOT
+				troops = {
+					light_infantry = { 507 507 }
+					heavy_infantry = { 50 50 }
+					archers = { 119 119 }
+				}
+				attrition = 1.0
+			}
+			spawn_fleet = {
+				province = closest
+				owner = ROOT
+				cannot_inherit = yes
+				troops = {
+					galleys = { 40 40 }
+				}
+			}
+		}
+	}
+	879.1.2 = {
+		death = yes
+	}
+}
+
+902091 = {
+	name = "Dyre_91"
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	father = 902001
+	2.1.1 = {
+		birth = yes
+		add_spouse = 916591
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916591 = {
+	name = "Teuta_91"
+	female = yes
+	dynasty = 916500
+	religion = slavic_pagan
+	culture = croatian
+	mother = 916500
+	2.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916592 = {
+	name = "Teuta_92"
+	dynasty = 916500
+	religion = norse_pagan
+	culture = norse
+	father = 902091
+	mother = 916591
+	844.1.1 = {
+		birth = yes
+		add_spouse = 902092
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902092 = {
+	name = "Dyre_92"
+	female = yes
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	father = 902000
+	843.1.1 = {
+		birth = yes
+		add_spouse = 163112
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902093 = {
+	name = "Dyre_93"
+	female = yes
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	father = 163112
+	mother = 902092
+	add_trait = bastard
+	844.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+6811 = {
+	name = "Dyre"
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	father = 916592
+	mother = 902093
+	martial = 9
+	diplomacy = 9
+	stewardship = 6
+	add_trait = ambitious
+	add_trait = cynical
+	add_trait = greedy
+	add_trait = gregarious
+	add_trait = grey_eminence
+	add_trait = brave
+	add_trait = heavy_infantry_leader
+	add_trait = genius
+	add_trait = bastard
+	give_nickname = nick_the_stranger
+	845.1.1 = {
+		birth = yes
+	}
+	863.1.1 = {
+		add_spouse = 6872
+	}
+	867.1.1 = {
+		wealth = 500
+		effect = {
+			spawn_unit = {
+				province = c_kiev
+				owner = ROOT
+				troops = {
+					light_infantry = { 722 722 }
+					heavy_infantry = { 156 156 }
+					archers = { 200 200 }
+				}
+				attrition = 1.0
+			}
+			spawn_fleet = {
+				province = closest
+				owner = ROOT
+				cannot_inherit = yes
+				troops = {
+					galleys = { 30 30 }
+				}
+			}
+		}
+	}
+	882.1.1 = {
+		death = yes
+	}
+}
+
+902202 = {
+	name = "Haraldr_2"
+	female = yes
+	dynasty = 9613
+	religion = pagan
+	culture = welsh
+	father = 902201
+	mother = 168649
+	849.1.1 = {
+		birth = yes
+		add_spouse = 168323
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902203 = {
+	name = "Haraldr_3"
+	dynasty = 9613
+	religion = pagan
+	culture = welsh
+	father = 168323
+	mother = 902202
+	850.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+168316 = {
+	name = "Halfdan"
+	dynasty = 499
+	religion = norse_pagan
+	culture = norse
+	father = 902200
+	705.1.1 = {
+		birth = yes
+	}
+	755.1.1 = {
+		death = yes
+	}
+}
+
+144000 = {
+	name = "Haraldr"
+	dynasty = 499
+	dna = bhjaavafacj
+	properties = 0b00d0
+	religion = norse_pagan
+	culture = norse
+	give_nickname = nick_fairhair
+	martial = 7
+	stewardship = 6
+	diplomacy = 7
+	intrigue = 5
+	learning = 5
+	add_trait = quick
+	add_trait = patient
+	add_trait = brave
+	add_trait = ambitious
+	add_trait = hunter
+	add_trait = skilled_tactician
+	father = 168323
+	mother = 902202
+	850.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		add_spouse = 6862
+		prestige = 400
+		effect = {
+			spawn_unit = {
+				province = c_akershus
+				owner = ROOT
+				troops = {
+					light_infantry = { 115 115 }
+					heavy_infantry = { 6 6 }
+					archers = { 34 34 }
+				}
+				attrition = 1.0
+			}
+			create_character = {
+				random_traits = yes
+				dynasty = random
+				religion = ROOT
+				culture = ROOT
+				female = no
+				age = 29
+				attributes = {
+					martial = 5
+				}
+				add_trait = tough_soldier
+			}
+			new_character = {
+				spawn_unit = {
+					province = c_akershus
+					owner = PREV
+					troops = {
+						light_infantry = { 115 115 }
+						heavy_infantry = { 6 6 }
+						archers = { 34 34 }
+					}
+					attrition = 1.0
+				}
+			}
+			create_character = {
+				random_traits = yes
+				religion = ROOT
+				culture = ROOT
+				female = no
+				age = 25
+				attributes = {
+					martial = 5
+				}
+				add_trait = tough_soldier
+			}
+			new_character = {
+				spawn_unit = {
+					province = c_akershus
+					owner = PREV
+					troops = {
+						light_infantry = { 115 115 }
+						heavy_infantry = { 6 6 }
+						archers = { 34 34 }
+					}
+					attrition = 1.0
+				}
+			}
+		}
+	}
+	872.1.1 = {
+		add_spouse = 166044
+	}
+	893.1.1 = {
+		add_spouse = 161305
+	}
+	933.1.1 = {
+		death = yes
+	}
+}

@@ -1,0 +1,5039 @@
+900101 = {
+	name = "Caradog_1"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	father = 900100
+	trait = brave
+	trait = strong
+	trait = inspiring_leader
+	trait = aggressive_leader
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = caratacus
+		}
+		add_spouse = 918501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900201 = {
+	name = "Erdewan_1"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	father = 900200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = parthian
+		}
+		add_spouse = 924101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900301 = {
+	name = "Sasan_1"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	father = 900300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = sassanid
+		}
+		add_spouse = 922401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900401 = {
+	name = "Mirian_1"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	father = 900400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = parthian
+		}
+		add_spouse = 924501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900501 = {
+	name = "Bagrat_1"
+	dynasty = 507
+	religion = zoroastrian
+	culture = armenian
+	father = 900500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bagratid
+		}
+		add_spouse = 921001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900601 = {
+	name = "Gwrtheyrn_1"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 900600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = vortigern
+		}
+		add_spouse = 919601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900701 = {
+	name = "Niall_1"
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	father = 900700
+	diplomacy = 12
+	martial = 11
+	stewardship = 12
+	intrigue = 9
+	trait = proud
+	trait = tough_soldier
+	give_nickname = nick_of_the_nine_hostages
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = niall
+		}
+		add_spouse = 919501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900801 = {
+	name = "Merovech_1"
+	dynasty = 542
+	religion = norse_pagan
+	culture = frankish
+	father = 900800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = merovingian
+		}
+		add_spouse = 924701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900901 = {
+	name = "Bahram_1"
+	dynasty = 1042070
+	religion = zoroastrian
+	culture = persian
+	father = 900900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = parthian
+		}
+		add_spouse = 907001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901001 = {
+	name = "Muhan_1"
+	dynasty = 12269
+	religion = tengri_pagan
+	culture = khazar
+	father = 901000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ashina
+		}
+		add_spouse = 911301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901101 = {
+	name = "Kubrat_1"
+	dynasty = 591
+	religion = tengri_pagan
+	culture = bolghar
+	father = 901100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = attila
+		}
+		add_spouse = 915201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901201 = {
+	name = "Songtsen Gampo_1"
+	dynasty = 105800
+	religion = buddhist
+	culture = bodpa
+	father = 901200
+	trait = vajrayana_buddhist
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = songtsen_gampo
+		}
+		add_spouse = 907201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901301 = {
+	name = "Degna Mikael_1"
+	dynasty = 7246
+	religion = miaphysite
+	culture = ethiopian
+	father = 901300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = solomon
+		}
+		add_spouse = 920401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901401 = {
+	name = "Karl_1"
+	dynasty = 25061
+	religion = catholic
+	culture = frankish
+	father = 901400
+	diplomacy = 10
+	martial = 10
+	stewardship = 10
+	intrigue = 9
+	learning = 8
+	trait = brilliant_strategist
+	trait = quick
+	trait = brave
+	trait = strong
+	trait = ambitious
+	give_nickname = nick_the_hammer
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = carolingian
+		}
+		add_spouse = 917901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901501 = {
+	name = "Gopala_1"
+	dynasty = 1043000
+	religion = buddhist
+	culture = bengali
+	father = 901500
+	trait = kshatriya
+	trait = mahayana_buddhist
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pala
+		}
+		add_spouse = 922201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901601 = {
+	name = "Ragnarr_1"
+	dynasty = 502
+	religion = norse_pagan
+	culture = norse
+	father = 901600
+	diplomacy = 5
+	martial = 9
+	stewardship = 7
+	intrigue = 5
+	learning = 3
+	trait = wroth
+	trait = hunter
+	trait = strong
+	trait = brave
+	trait = viking
+	trait = skilled_tactician
+	give_nickname = nick_lodbrok
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ragnarr_lodbrok
+		}
+		add_spouse = 915401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901701 = {
+	name = "Rurik_1"
+	dynasty = 705
+	religion = norse_pagan
+	culture = norse
+	father = 901700
+	dna = tczeyfghtom
+	properties = th0ebd000000
+	diplomacy = 12
+	martial = 8
+	stewardship = 8
+	intrigue = 6
+	learning = 3
+	trait = gregarious
+	trait = ambitious
+	trait = just
+	trait = quick
+	trait = brilliant_strategist
+	trait = brave
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = rurik
+		}
+		add_spouse = 910801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901801 = {
+	name = "Basileios_1"
+	dynasty = 644
+	religion = orthodox
+	culture = greek
+	father = 901800
+	dna = dageigbabbe
+	properties = am0aj0000000
+	diplomacy = 8
+	martial = 6
+	stewardship = 6
+	intrigue = 8
+	trait = tough_soldier
+	trait = strong
+	trait = brave
+	trait = deceitful
+	trait = ambitious
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = basil
+		}
+		add_spouse = 908001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+901901 = {
+	name = "Arpad_1"
+	dynasty = 708
+	religion = tengri_pagan
+	culture = hungarian
+	father = 901900
+	martial = 8
+	trait = ambitious
+	trait = strong
+	trait = just
+	trait = diligent
+	trait = brilliant_strategist
+	trait = flanker
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = arpad
+		}
+		add_spouse = 923501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902001 = {
+	name = "Dyre_1"
+	dynasty = 7516
+	religion = norse_pagan
+	culture = norse
+	father = 902000
+	diplomacy = 9
+	martial = 9
+	stewardship = 6
+	trait = ambitious
+	trait = cynical
+	trait = greedy
+	trait = gregarious
+	trait = grey_eminence
+	trait = brave
+	trait = heavy_infantry_leader
+	trait = genius
+	give_nickname = nick_the_stranger
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = dyre
+		}
+		add_spouse = 916501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902101 = {
+	name = "Magajiva_1"
+	female = yes
+	dynasty = 1060028
+	religion = west_african_pagan
+	culture = hausa
+	mother = 902100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bayajidda_and_magajiva
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902201 = {
+	name = "Haraldr_1"
+	dynasty = 499
+	religion = norse_pagan
+	culture = norse
+	father = 902200
+	dna = bhjaavafacj
+	properties = 0b00d0
+	diplomacy = 7
+	martial = 7
+	stewardship = 6
+	intrigue = 5
+	learning = 5
+	trait = quick
+	trait = patient
+	trait = brave
+	trait = ambitious
+	trait = hunter
+	trait = skilled_tactician
+	give_nickname = nick_fairhair
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = harald_fairhair
+		}
+		add_spouse = 915001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902301 = {
+	name = "Sa'id_1"
+	dynasty = 12279
+	religion = qarmatian
+	culture = bedouin
+	father = 902300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = jannabid
+		}
+		add_spouse = 904001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902401 = {
+	name = "Abdullah_1"
+	dynasty = 589
+	religion = shiite
+	culture = bedouin
+	father = 902400
+	trait = sayyid
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = fatimid
+		}
+		add_spouse = 920901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902501 = {
+	name = "Rudolf_1"
+	dynasty = 650
+	religion = catholic
+	culture = german
+	father = 902500
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 8
+	trait = slothful
+	trait = honest
+	trait = patient
+	trait = flamboyant_schemer
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = rudolph
+		}
+		add_spouse = 906801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902601 = {
+	name = "Mardavij_1"
+	dynasty = 101689
+	religion = zoroastrian
+	culture = persian
+	father = 902600
+	dna = bcedirmbfcy
+	properties = be00ca00000
+	trait = brilliant_strategist
+	trait = ambitious
+	trait = zealous
+	trait = wroth
+	trait = deceitful
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = mardavij
+		}
+		add_spouse = 916401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902701 = {
+	name = "Athelstan_1"
+	dynasty = 100072
+	religion = catholic
+	culture = anglo_saxon
+	father = 902700
+	dna = dwuqrcylhrw
+	properties = amq00b00000000000000000000000000000000
+	diplomacy = 9
+	martial = 8
+	stewardship = 6
+	intrigue = 5
+	learning = 5
+	trait = scholarly_theologian
+	trait = erudite
+	trait = ambitious
+	trait = chaste
+	trait = diligent
+	trait = proud
+	disallow_random_traits = yes
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = athelstan
+		}
+		add_spouse = 923701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902801 = {
+	name = "Otto_1"
+	dynasty = 669
+	religion = catholic
+	culture = german
+	father = 902800
+	dna = rcrfdblvsvv
+	properties = aj000a00000000000000000000000000000000
+	diplomacy = 7
+	martial = 8
+	stewardship = 6
+	intrigue = 8
+	trait = greedy
+	trait = ambitious
+	trait = diligent
+	trait = envious
+	trait = skilled_tactician
+	trait = inspiring_leader
+	disallow_random_traits = yes
+	give_nickname = nick_the_great
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = otto
+		}
+		add_spouse = 918201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+902901 = {
+	name = "Boleslav_1"
+	dynasty = 506
+	religion = catholic
+	culture = bohemian
+	father = 902900
+	diplomacy = 7
+	martial = 6
+	stewardship = 4
+	intrigue = 6
+	trait = lisp
+	trait = kinslayer
+	trait = envious
+	trait = flamboyant_schemer
+	give_nickname = nick_the_cruel
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = premyslid
+		}
+		add_spouse = 911101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903001 = {
+	name = "Brian_1"
+	dynasty = 695
+	religion = catholic
+	culture = irish
+	father = 903000
+	diplomacy = 5
+	martial = 9
+	stewardship = 7
+	intrigue = 7
+	trait = wroth
+	trait = brave
+	trait = dutiful_cleric
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = brian_boru
+		}
+		add_spouse = 915301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903101 = {
+	name = "Sabuktigin_1"
+	dynasty = 790
+	religion = sunni
+	culture = turkish
+	father = 903100
+	diplomacy = 8
+	martial = 12
+	stewardship = 9
+	intrigue = 9
+	learning = 6
+	health = 6
+	fertility = 0.8
+	trait = brilliant_strategist
+	trait = diligent
+	trait = ambitious
+	trait = proud
+	trait = quick
+	trait = adventurer
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ghaznavid
+		}
+		add_spouse = 911701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903201 = {
+	name = "Seljuk_1"
+	dynasty = 613
+	religion = sunni
+	culture = turkish
+	father = 903200
+	diplomacy = 4
+	martial = 8
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	health = 7
+	fertility = 0.8
+	trait = brilliant_strategist
+	trait = wroth
+	trait = cruel
+	trait = proud
+	trait = zealous
+	trait = ambitious
+	trait = adventurer
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = seljuk
+		}
+		add_spouse = 911601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903301 = {
+	name = "Boleslaw_1"
+	dynasty = 699
+	religion = catholic
+	culture = polish
+	father = 903300
+	diplomacy = 7
+	martial = 8
+	stewardship = 7
+	intrigue = 8
+	trait = brave
+	trait = skilled_tactician
+	give_nickname = nick_the_brave
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = boleslaw_the_brave
+		}
+		add_spouse = 910901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903401 = {
+	name = "Iracentira_1"
+	dynasty = 1043008
+	religion = hindu
+	culture = tamil
+	father = 903400
+	trait = kshatriya
+	trait = shaivist_hindu
+	give_nickname = nick_the_great
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = chola
+		}
+		add_spouse = 922501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903501 = {
+	name = "William_1"
+	dynasty = 752
+	religion = catholic
+	culture = norman
+	father = 903500
+	dna = cagfktibaal
+	properties = fj0dcd000000
+	diplomacy = 7
+	martial = 7
+	stewardship = 6
+	intrigue = 10
+	trait = ambitious
+	trait = diligent
+	trait = proud
+	trait = cynical
+	trait = brave
+	trait = temperate
+	trait = patient
+	trait = legit_bastard
+	trait = brilliant_strategist
+	give_nickname = nick_the_conqueror
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = william_the_conqueror
+		}
+		add_spouse = 920801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903601 = {
+	name = "Dmitar-Zvonimir_1"
+	dynasty = 512
+	religion = catholic
+	culture = croatian
+	father = 903600
+	diplomacy = 8
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	trait = diligent
+	trait = zealous
+	trait = charitable
+	trait = fortune_builder
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = zvonimir
+		}
+		add_spouse = 911201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903701 = {
+	name = "Yusuf_1"
+	dynasty = 7274
+	religion = sunni
+	culture = berber
+	father = 903700
+	diplomacy = 8
+	martial = 9
+	stewardship = 7
+	intrigue = 5
+	trait = zealous
+	trait = diligent
+	trait = brave
+	trait = deceitful
+	trait = proud
+	trait = skilled_tactician
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = almoravid
+		}
+		add_spouse = 919301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903801 = {
+	name = "Rodrigo_1"
+	dynasty = 407
+	religion = catholic
+	culture = castilian
+	father = 903800
+	diplomacy = 6
+	martial = 15
+	stewardship = 7
+	intrigue = 3
+	trait = diligent
+	trait = patient
+	trait = charitable
+	trait = brave
+	trait = brilliant_strategist
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = el_cid
+		}
+		add_spouse = 918401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+903901 = {
+	name = "Matilda_1"
+	female = yes
+	dynasty = 101556
+	religion = catholic
+	culture = italian
+	mother = 903900
+	dna = fabmmzztpmr
+	properties = cl0cjd0000000000000000000000000
+	diplomacy = 7
+	martial = 6
+	stewardship = 8
+	intrigue = 8
+	trait = diligent
+	trait = patient
+	trait = zealous
+	trait = stubborn
+	trait = charismatic_negotiator
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = true_matilde_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904001 = {
+	name = "Arwa_1"
+	female = yes
+	dynasty = 590
+	religion = shiite
+	culture = bedouin
+	mother = 904000
+	trait = genius
+	trait = poet
+	trait = hafiz
+	trait = mastermind_theologian
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = arwa
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904101 = {
+	name = "Alexios_1"
+	dynasty = 634
+	religion = orthodox
+	culture = greek
+	father = 904100
+	dna = rpxfoxiongk
+	properties = ai0a00000000000000
+	diplomacy = 9
+	martial = 9
+	stewardship = 9
+	intrigue = 8
+	trait = brave
+	trait = diligent
+	trait = proud
+	trait = patient
+	trait = greedy
+	trait = zealous
+	trait = kind
+	trait = midas_touched
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alexios_komnenos
+		}
+		add_spouse = 908101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904201 = {
+	name = "Bohemond_1"
+	dynasty = 678
+	religion = catholic
+	culture = norman
+	father = 904200
+	diplomacy = 7
+	martial = 8
+	stewardship = 6
+	intrigue = 8
+	trait = brave
+	trait = cynical
+	trait = wroth
+	trait = brilliant_strategist
+	trait = sturdy
+	trait = crusader
+	disallow_random_traits = yes
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bohemond
+		}
+		add_spouse = 918001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904301 = {
+	name = "Roger_1"
+	dynasty = 904300
+	religion = catholic
+	culture = norman
+	father = 904300
+	diplomacy = 7
+	martial = 4
+	stewardship = 5
+	intrigue = 8
+	trait = wroth
+	trait = tough_soldier
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = roger
+		}
+		add_spouse = 903901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904401 = {
+	name = "Gartzia_1"
+	dynasty = 277
+	religion = catholic
+	culture = basque
+	father = 904400
+	diplomacy = 6
+	martial = 6
+	stewardship = 8
+	intrigue = 7
+	trait = craven
+	trait = skilled_tactician
+	give_nickname = nick_the_restorer
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = garcia
+		}
+		add_spouse = 918301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904501 = {
+	name = "Alfonso_1"
+	dynasty = 681
+	religion = catholic
+	culture = castilian
+	father = 904500
+	diplomacy = 7
+	martial = 4
+	stewardship = 5
+	intrigue = 8
+	trait = greedy
+	trait = tough_soldier
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alfonso_spain
+		}
+		add_spouse = 919401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904601 = {
+	name = "Enrico_1"
+	dynasty = 13027
+	religion = catholic
+	culture = italian
+	father = 904600
+	dna = fhxirzswvcj
+	properties = le0e0k0000a0000000
+	diplomacy = 6
+	martial = 6
+	stewardship = 7
+	intrigue = 8
+	trait = cynical
+	trait = wroth
+	trait = grey_eminence
+	trait = crusader
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = dandolo
+		}
+		add_spouse = 917801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904701 = {
+	name = "Afonso_1"
+	dynasty = 741
+	religion = catholic
+	culture = portuguese
+	father = 904700
+	trait = ambitious
+	give_nickname = nick_the_conqueror
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alfonso_portugal
+		}
+		add_spouse = 917301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904801 = {
+	name = "Alienor_1"
+	female = yes
+	dynasty = 413
+	religion = catholic
+	culture = occitan
+	mother = 904800
+	diplomacy = 8
+	martial = 5
+	stewardship = 7
+	intrigue = 7
+	trait = attractive
+	trait = diligent
+	trait = just
+	trait = proud
+	trait = patient
+	trait = brave
+	trait = charismatic_negotiator
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alienor_of_aquitaine
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+904901 = {
+	name = "Friedrich_1"
+	dynasty = 529
+	religion = catholic
+	culture = german
+	father = 904900
+	dna = ikigifjeicn
+	properties = 0b00b00000
+	diplomacy = 7
+	martial = 7
+	stewardship = 4
+	intrigue = 7
+	trait = wroth
+	trait = proud
+	trait = diligent
+	trait = cynical
+	trait = grey_eminence
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = barbarossa
+		}
+		add_spouse = 923901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905001 = {
+	name = "Saladin_1"
+	dynasty = 24000
+	religion = sunni
+	culture = levantine
+	father = 905000
+	dna = fcvmfemunim
+	properties = am0bib000000000000
+	diplomacy = 5
+	martial = 7
+	stewardship = 10
+	intrigue = 7
+	trait = diligent
+	trait = patient
+	trait = charitable
+	trait = just
+	trait = grey_eminence
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saladin
+		}
+		add_spouse = 906601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905101 = {
+	name = "Abu Ya'qub_1"
+	dynasty = 101875
+	religion = sunni
+	culture = berber
+	father = 905100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = almohad
+		}
+		add_spouse = 919201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905201 = {
+	name = "Richard_1"
+	dynasty = 106
+	religion = catholic
+	culture = english
+	father = 905200
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 6
+	trait = chaste
+	trait = brave
+	trait = attractive
+	trait = proud
+	trait = brilliant_strategist
+	trait = crusader
+	give_nickname = nick_the_lionheart
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = richard_lionheart
+		}
+		add_spouse = 917601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905301 = {
+	name = "Temujin_1"
+	dynasty = 11100
+	religion = tengri_pagan
+	culture = mongol
+	father = 905300
+	dna = bfimkolbecc
+	properties = ge0af0000000
+	diplomacy = 8
+	martial = 10
+	stewardship = 9
+	intrigue = 8
+	health = 6
+	fertility = 0.7
+	trait = brave
+	trait = ambitious
+	trait = diligent
+	trait = cruel
+	trait = hunter
+	trait = cavalry_leader
+	trait = brilliant_strategist
+	trait = sympathy_christendom
+	trait = sympathy_islam
+	trait = sympathy_zoroastrianism
+	trait = sympathy_judaism
+	trait = sympathy_indian
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = genghis_khan
+		}
+		add_spouse = 922701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905401 = {
+	name = "Philippe_1"
+	dynasty = 743
+	religion = catholic
+	culture = french
+	father = 905400
+	diplomacy = 7
+	martial = 8
+	stewardship = 9
+	intrigue = 7
+	trait = ambitious
+	trait = quick
+	trait = brave
+	trait = honest
+	trait = just
+	trait = cynical
+	give_nickname = nick_the_great
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = philippe_capet
+		}
+		add_spouse = 904801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905501 = {
+	name = "Baudouin_1"
+	dynasty = 724
+	religion = catholic
+	culture = dutch
+	father = 905500
+	dna = izdlkpmiyat
+	properties = ej0000000000000000
+	diplomacy = 4
+	martial = 5
+	stewardship = 6
+	intrigue = 7
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = baldouin
+		}
+		add_spouse = 918101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905601 = {
+	name = "Muhammad_1"
+	dynasty = 101904
+	religion = sunni
+	culture = andalusian
+	father = 905600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = muhammad_the_victorious
+		}
+		add_spouse = 919101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905701 = {
+	name = "Jaume_1"
+	dynasty = 100204
+	religion = catholic
+	culture = catalan
+	father = 905700
+	diplomacy = 8
+	martial = 6
+	stewardship = 5
+	intrigue = 8
+	trait = brilliant_strategist
+	give_nickname = nick_the_conqueror
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = james
+		}
+		add_spouse = 917701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905801 = {
+	name = "Alexandr_1"
+	dynasty = 905800
+	religion = orthodox
+	culture = russian
+	father = 905800
+	diplomacy = 6
+	martial = 9
+	stewardship = 7
+	intrigue = 7
+	trait = brave
+	trait = proud
+	trait = cynical
+	trait = diligent
+	trait = brilliant_strategist
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alexander_nevsky
+		}
+		add_spouse = 911001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+905901 = {
+	name = "Baibars_1"
+	dynasty = 7267
+	religion = sunni
+	culture = egyptian
+	father = 905900
+	trait = brilliant_strategist
+	trait = strong
+	trait = ambitious
+	trait = deceitful
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = baibars
+		}
+		add_spouse = 920301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906001 = {
+	name = "Osman_1"
+	dynasty = 7
+	religion = sunni
+	culture = turkish
+	father = 906000
+	diplomacy = 6
+	martial = 8
+	stewardship = 6
+	intrigue = 5
+	trait = gluttonous
+	trait = skilled_tactician
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ottoman
+		}
+		add_spouse = 911401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906101 = {
+	name = "Tughluq_1"
+	dynasty = 1040208
+	religion = sunni
+	culture = turkish
+	father = 906100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = tughluq
+		}
+		add_spouse = 922301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906201 = {
+	name = "William_1"
+	dynasty = 3133
+	religion = catholic
+	culture = scottish
+	father = 906200
+	trait = brilliant_strategist
+	trait = quick
+	trait = ambitious
+	trait = gregarious
+	trait = diligent
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = william_wallace
+		}
+		add_spouse = 919701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906301 = {
+	name = "Musa_1"
+	dynasty = 1030002
+	religion = sunni
+	culture = mande
+	father = 906300
+	give_nickname = nick_the_lion
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = mansa_musa
+		}
+		add_spouse = 902101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906401 = {
+	name = "Timur_1"
+	dynasty = 800
+	religion = sunni
+	culture = mongol
+	father = 906400
+	diplomacy = 8
+	martial = 12
+	stewardship = 9
+	intrigue = 9
+	learning = 6
+	health = 6
+	fertility = 0.8
+	trait = brilliant_strategist
+	trait = diligent
+	trait = ambitious
+	trait = proud
+	trait = quick
+	trait = clubfooted
+	trait = adventurer
+	disallow_random_traits = yes
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = timur
+		}
+		add_spouse = 911501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906501 = {
+	name = "Bear_1"
+	dynasty = 906500
+	religion = norse
+	culture = bear
+	father = 906500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = great_conqueror_bloodline
+		}
+		add_spouse = 909801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906601 = {
+	name = "Cat_1"
+	female = yes
+	dynasty = 906600
+	religion = catholic
+	culture = cat
+	mother = 906600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = great_conqueror_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906701 = {
+	name = "Horse_1"
+	dynasty = 906700
+	religion = finnish_pagan
+	culture = horse
+	father = 906700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_01
+		}
+		add_spouse = 911801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906801 = {
+	name = "Duck_1"
+	female = yes
+	dynasty = 906800
+	religion = catholic
+	culture = duck_culture
+	mother = 906800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+906901 = {
+	name = "Dog_1"
+	dynasty = 906900
+	religion = zun_pagan
+	culture = dog_culture
+	father = 906900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_02
+		}
+		add_spouse = 923301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907001 = {
+	name = "Hedgehog_1"
+	female = yes
+	dynasty = 907000
+	religion = zoroastrian
+	culture = hedgehog_culture
+	mother = 907000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907101 = {
+	name = "Elephant_1"
+	dynasty = 907100
+	religion = west_african_pagan
+	culture = elephant_culture
+	father = 907100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_03
+		}
+		add_spouse = 912801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907201 = {
+	name = "Red Panda_1"
+	female = yes
+	dynasty = 907200
+	religion = taoist
+	culture = red_panda
+	mother = 907200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = random_world_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907301 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 907300
+	religion = catholic
+	culture = french
+	mother = 907300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907401 = {
+	name = "Monastic_1"
+	dynasty = 907400
+	religion = catholic
+	culture = french
+	father = 907400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_02
+		}
+		add_spouse = 907301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907501 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 907500
+	religion = catholic
+	culture = french
+	mother = 907500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907601 = {
+	name = "Inquisitor_1"
+	dynasty = 907600
+	religion = catholic
+	culture = french
+	father = 907600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_04
+		}
+		add_spouse = 907501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907701 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 907700
+	religion = catholic
+	culture = french
+	mother = 907700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907801 = {
+	name = "Theologic_1"
+	dynasty = 907800
+	religion = catholic
+	culture = french
+	father = 907800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_catholic_06
+		}
+		add_spouse = 907701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+907901 = {
+	name = "Wicked Saint_1"
+	female = yes
+	dynasty = 907900
+	religion = catholic
+	culture = french
+	mother = 907900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_07
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908001 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 908000
+	religion = orthodox
+	culture = greek
+	mother = 908000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908101 = {
+	name = "Monastic_1"
+	female = yes
+	dynasty = 908100
+	religion = orthodox
+	culture = greek
+	mother = 908100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908201 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 908200
+	religion = orthodox
+	culture = greek
+	mother = 908200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908301 = {
+	name = "Inquisitor_1"
+	dynasty = 908300
+	religion = orthodox
+	culture = greek
+	father = 908300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_04
+		}
+		add_spouse = 908201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908401 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 908400
+	religion = orthodox
+	culture = greek
+	mother = 908400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908501 = {
+	name = "Theologic_1"
+	dynasty = 908500
+	religion = orthodox
+	culture = greek
+	father = 908500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_orthodox_06
+		}
+		add_spouse = 908401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908601 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 908600
+	religion = miaphysite
+	culture = egyptian
+	mother = 908600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908701 = {
+	name = "Monastic_1"
+	female = yes
+	dynasty = 908700
+	religion = miaphysite
+	culture = egyptian
+	mother = 908700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908801 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 908800
+	religion = miaphysite
+	culture = egyptian
+	mother = 908800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+908901 = {
+	name = "Inquisitor_1"
+	dynasty = 908900
+	religion = miaphysite
+	culture = egyptian
+	father = 908900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_04
+		}
+		add_spouse = 908801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909001 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 909000
+	religion = miaphysite
+	culture = egyptian
+	mother = 909000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909101 = {
+	name = "Theologic_1"
+	dynasty = 909100
+	religion = miaphysite
+	culture = egyptian
+	father = 909100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_coptic_06
+		}
+		add_spouse = 909001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909201 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 909200
+	religion = nestorian
+	culture = berber
+	mother = 909200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909301 = {
+	name = "Monastic_1"
+	female = yes
+	dynasty = 909300
+	religion = nestorian
+	culture = berber
+	mother = 909300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909401 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 909400
+	religion = nestorian
+	culture = berber
+	mother = 909400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909501 = {
+	name = "Inquisitor_1"
+	dynasty = 909500
+	religion = nestorian
+	culture = berber
+	father = 909500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_04
+		}
+		add_spouse = 909401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909601 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 909600
+	religion = nestorian
+	culture = berber
+	mother = 909600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909701 = {
+	name = "Theologic_1"
+	dynasty = 909700
+	religion = nestorian
+	culture = berber
+	father = 909700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_nestorian_06
+		}
+		add_spouse = 909601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909801 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 909800
+	religion = norse_pagan
+	culture = norse
+	mother = 909800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_germanic_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+909901 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 909900
+	religion = norse_pagan
+	culture = norse
+	mother = 909900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_germanic_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910001 = {
+	name = "Inquisitor_1"
+	dynasty = 910000
+	religion = norse_pagan
+	culture = norse
+	father = 910000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_germanic_04
+		}
+		add_spouse = 909901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910101 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 910100
+	religion = catholic
+	culture = norse
+	mother = 910100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_germanic_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910201 = {
+	name = "Theologic_1"
+	dynasty = 910200
+	religion = norse_pagan
+	culture = norse
+	father = 910200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_germanic_06
+		}
+		add_spouse = 910101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910301 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 910300
+	religion = baltic_pagan
+	culture = prussian
+	mother = 910300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_romuva_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910401 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 910400
+	religion = baltic_pagan
+	culture = prussian
+	mother = 910400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_romuva_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910501 = {
+	name = "Inquisitor_1"
+	dynasty = 910500
+	religion = baltic_pagan
+	culture = prussian
+	father = 910500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_romuva_04
+		}
+		add_spouse = 910401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910601 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 910600
+	religion = catholic
+	culture = prussian
+	mother = 910600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_romuva_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910701 = {
+	name = "Theologic_1"
+	dynasty = 910700
+	religion = baltic_pagan
+	culture = prussian
+	father = 910700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_romuva_06
+		}
+		add_spouse = 910601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910801 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 910800
+	religion = slavic_pagan
+	culture = severian
+	mother = 910800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_slavic_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+910901 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 910900
+	religion = slavic_pagan
+	culture = severian
+	mother = 910900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_slavic_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911001 = {
+	name = "Inquisitor_1"
+	female = yes
+	dynasty = 911000
+	religion = slavic_pagan
+	culture = severian
+	mother = 911000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_slavic_04
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911101 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 911100
+	religion = orthodox
+	culture = severian
+	mother = 911100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_slavic_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911201 = {
+	name = "Theologic_1"
+	female = yes
+	dynasty = 911200
+	religion = slavic_pagan
+	culture = severian
+	mother = 911200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_slavic_06
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911301 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 911300
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_tengri_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911401 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 911400
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_tengri_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911501 = {
+	name = "Inquisitor_1"
+	female = yes
+	dynasty = 911500
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_tengri_04
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911601 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 911600
+	religion = nestorian
+	culture = khazar
+	mother = 911600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_tengri_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911701 = {
+	name = "Theologic_1"
+	female = yes
+	dynasty = 911700
+	religion = tengri_pagan
+	culture = khazar
+	mother = 911700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_tengri_06
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911801 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 911800
+	religion = finnish_pagan
+	culture = finnish
+	mother = 911800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_suomenusko_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+911901 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 911900
+	religion = finnish_pagan
+	culture = finnish
+	mother = 911900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_suomenusko_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912001 = {
+	name = "Inquisitor_1"
+	dynasty = 912000
+	religion = finnish_pagan
+	culture = finnish
+	father = 912000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_suomenusko_04
+		}
+		add_spouse = 911901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912101 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 912100
+	religion = nestorian
+	culture = finnish
+	mother = 912100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_suomenusko_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912201 = {
+	name = "Theologic_1"
+	dynasty = 912200
+	religion = finnish_pagan
+	culture = finnish
+	father = 912200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_suomenusko_06
+		}
+		add_spouse = 912101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912301 = {
+	name = "Defender_1"
+	dynasty = 912300
+	religion = aztec
+	culture = nahua
+	father = 912300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_aztec_01
+		}
+		add_spouse = 923101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912401 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 912400
+	religion = aztec
+	culture = nahua
+	mother = 912400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_aztec_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912501 = {
+	name = "Inquisitor_1"
+	dynasty = 912500
+	religion = aztec
+	culture = nahua
+	father = 912500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_aztec_04
+		}
+		add_spouse = 912401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912601 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 912600
+	religion = catholic
+	culture = nahua
+	mother = 912600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_aztec_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912701 = {
+	name = "Theologic_1"
+	dynasty = 912700
+	religion = aztec
+	culture = nahua
+	father = 912700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_aztec_06
+		}
+		add_spouse = 912601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912801 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 912800
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 912800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_african_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+912901 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 912900
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 912900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_african_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913001 = {
+	name = "Inquisitor_1"
+	dynasty = 913000
+	religion = west_african_pagan
+	culture = kanuri
+	father = 913000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_african_04
+		}
+		add_spouse = 912901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913101 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 913100
+	religion = miaphysite
+	culture = ethiopian
+	mother = 913100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_african_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913201 = {
+	name = "Theologic_1"
+	dynasty = 913200
+	religion = west_african_pagan
+	culture = kanuri
+	father = 913200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_african_06
+		}
+		add_spouse = 913101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913301 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 913300
+	religion = zun_pagan
+	culture = afghan
+	mother = 913300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_zun_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913401 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 913400
+	religion = zun_pagan
+	culture = afghan
+	mother = 913400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_zun_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913501 = {
+	name = "Inquisitor_1"
+	dynasty = 913500
+	religion = zun_pagan
+	culture = afghan
+	father = 913500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_zun_04
+		}
+		add_spouse = 913401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913601 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 913600
+	religion = nestorian
+	culture = afghan
+	mother = 913600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_zun_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913701 = {
+	name = "Theologic_1"
+	dynasty = 913700
+	religion = zun_pagan
+	culture = afghan
+	father = 913700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_zun_06
+		}
+		add_spouse = 913601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913801 = {
+	name = "Defender_1"
+	female = yes
+	dynasty = 913800
+	religion = hellenic_pagan
+	culture = greek
+	mother = 913800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+913901 = {
+	name = "Monastic_1"
+	dynasty = 913900
+	religion = hellenic_pagan
+	culture = greek
+	mother = 913900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_02
+		}
+		add_spouse = 913801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914001 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 914000
+	religion = hellenic_pagan
+	culture = greek
+	mother = 914000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914101 = {
+	name = "Inquisitor_1"
+	dynasty = 914100
+	religion = hellenic_pagan
+	culture = greek
+	father = 914100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_04
+		}
+		add_spouse = 914001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914201 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 914200
+	religion = orthodox
+	culture = greek
+	mother = 914200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914301 = {
+	name = "Theologic_1"
+	dynasty = 914300
+	religion = hellenic_pagan
+	culture = greek
+	father = 914300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_hellenic_06
+		}
+		add_spouse = 914201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914401 = {
+	name = "Defender_1"
+	dynasty = 914400
+	religion = bon
+	culture = zhangzhung
+	father = 914400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_bon_01
+		}
+		add_spouse = 922601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914501 = {
+	name = "Culture_1"
+	female = yes
+	dynasty = 914500
+	religion = bon
+	culture = zhangzhung
+	mother = 914500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_bon_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914601 = {
+	name = "Inquisitor_1"
+	dynasty = 914600
+	religion = bon
+	culture = zhangzhung
+	father = 914600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_bon_04
+		}
+		add_spouse = 914501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914701 = {
+	name = "Jewish_1"
+	female = yes
+	dynasty = 914700
+	religion = nestorian
+	culture = zhangzhung
+	mother = 914700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_bon_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914801 = {
+	name = "Theologic_1"
+	dynasty = 914800
+	religion = bon
+	culture = zhangzhung
+	father = 914800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saintly_bloodline_bon_06
+		}
+		add_spouse = 914701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+914901 = {
+	name = "Ancestor_1"
+	female = yes
+	dynasty = 914900
+	religion = catholic
+	culture = french
+	mother = 914900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915001 = {
+	name = "Bastard_1"
+	female = yes
+	dynasty = 915000
+	religion = catholic
+	culture = french
+	mother = 915000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915101 = {
+	name = "SkyBurial_1"
+	female = yes
+	dynasty = 915100
+	religion = catholic
+	culture = french
+	mother = 915100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915201 = {
+	name = "Mercenary_1"
+	female = yes
+	dynasty = 915200
+	religion = catholic
+	culture = french
+	mother = 915200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_04
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915301 = {
+	name = "Tanistry_1"
+	female = yes
+	dynasty = 915300
+	religion = catholic
+	culture = french
+	mother = 915300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915401 = {
+	name = "Raider_1"
+	female = yes
+	dynasty = 915400
+	religion = catholic
+	culture = french
+	mother = 915400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_06
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915501 = {
+	name = "Dueling_1"
+	female = yes
+	dynasty = 915500
+	religion = catholic
+	culture = french
+	mother = 915500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ancestor_worship_bloodline_07
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915601 = {
+	name = "MChakravartin_1"
+	dynasty = 915600
+	religion = buddhist
+	culture = rajput
+	father = 915600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = samrat_chakravartin_bloodline
+		}
+		add_spouse = 915701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915701 = {
+	name = "FChakravartin_1"
+	female = yes
+	dynasty = 915700
+	religion = buddhist
+	culture = kannada
+	mother = 915700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = samrat_chakravartin_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915801 = {
+	name = "MSaoshyant_1"
+	dynasty = 915800
+	religion = zoroastrian
+	culture = persian
+	father = 915800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saoshyant_bloodline
+		}
+		add_spouse = 915901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+915901 = {
+	name = "FSaoshyant_1"
+	female = yes
+	dynasty = 915900
+	religion = zoroastrian
+	culture = persian
+	mother = 915900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = saoshyant_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916001 = {
+	name = "MIsrael_1"
+	dynasty = 916000
+	religion = jewish
+	culture = sephardi
+	father = 916000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = israel_bloodline
+		}
+		add_spouse = 916101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916101 = {
+	name = "FIsrael_1"
+	female = yes
+	dynasty = 916100
+	religion = jewish
+	culture = ashkenazi
+	mother = 916100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = israel_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916201 = {
+	name = "MRoman_1"
+	dynasty = 916200
+	religion = hellenic_pagan
+	culture = greek
+	father = 916200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = roman_emperor_bloodline
+		}
+		add_spouse = 916301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916301 = {
+	name = "FRoman_1"
+	female = yes
+	dynasty = 916300
+	religion = hellenic_pagan
+	culture = greek
+	mother = 916300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = roman_emperor_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916401 = {
+	name = "Phalaris_1"
+	female = yes
+	dynasty = 916400
+	religion = hellenic_pagan
+	culture = greek
+	mother = 916400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = phalaris_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916501 = {
+	name = "Teuta_1"
+	female = yes
+	dynasty = 916500
+	religion = slavic_pagan
+	culture = croatian
+	mother = 916500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = teuta_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916601 = {
+	name = "MDestiny_1"
+	dynasty = 916600
+	religion = tengri_pagan
+	culture = hungarian
+	father = 916600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = child_of_destiny_bloodline
+		}
+		add_spouse = 924901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916701 = {
+	name = "FDestiny_1"
+	female = yes
+	dynasty = 916700
+	religion = slavic_pagan
+	culture = croatian
+	mother = 916700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = child_of_destiny_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916801 = {
+	name = "SeaKing_1"
+	dynasty = 916800
+	religion = norse_pagan
+	culture = norse
+	father = 916800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = sea_king_bloodline
+		}
+		add_spouse = 916901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+916901 = {
+	name = "SeaQueen_1"
+	female = yes
+	dynasty = 916900
+	religion = norse_pagan
+	culture = norse
+	mother = 916900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = seaqueen_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917001 = {
+	name = "MBlood_1"
+	dynasty = 917000
+	religion = aztec
+	culture = nahua
+	father = 917000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bloodthirsty_bloodline
+		}
+		add_spouse = 917101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917101 = {
+	name = "FBlood_1"
+	female = yes
+	dynasty = 917100
+	religion = aztec
+	culture = nahua
+	mother = 917100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bloodthirsty_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917201 = {
+	name = "MDuelist_1"
+	dynasty = 917200
+	religion = finnish_pagan
+	culture = finnish
+	father = 917200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = duelist_bloodline
+		}
+		add_spouse = 913301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917301 = {
+	name = "FDuelist_1"
+	female = yes
+	dynasty = 917300
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 917300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = duelist_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917401 = {
+	name = "MLCR_1"
+	dynasty = 917400
+	religion = slavic_pagan
+	culture = severian
+	father = 917400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = lcr_bloodline
+		}
+		add_spouse = 917501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917501 = {
+	name = "FLCR_1"
+	female = yes
+	dynasty = 917500
+	religion = slavic_pagan
+	culture = severian
+	mother = 917500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = lcr_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917601 = {
+	name = "CrusGran_1"
+	female = yes
+	dynasty = 917600
+	religion = catholic
+	culture = english
+	mother = 917600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = grand_crusader_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917701 = {
+	name = "CrusCom_1"
+	female = yes
+	dynasty = 917700
+	religion = catholic
+	culture = french
+	mother = 917700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = crusader_commander_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917801 = {
+	name = "CrusLord_1"
+	female = yes
+	dynasty = 917800
+	religion = catholic
+	culture = french
+	mother = 917800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = crusade_lord_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+917901 = {
+	name = "Outremer_1"
+	female = yes
+	dynasty = 917900
+	religion = catholic
+	culture = outremer
+	mother = 917900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = lord_of_outremer_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918001 = {
+	name = "CrusKid_1"
+	female = yes
+	dynasty = 918000
+	religion = catholic
+	culture = french
+	mother = 918000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = crusader_kid_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918101 = {
+	name = "Byzantium_1"
+	female = yes
+	dynasty = 918100
+	religion = catholic
+	culture = german
+	mother = 918100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = destroyer_of_byzantium_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918201 = {
+	name = "Northern_1"
+	female = yes
+	dynasty = 918200
+	religion = catholic
+	culture = german
+	mother = 918200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = northern_crusade_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918301 = {
+	name = "MReconquista_1"
+	female = yes
+	dynasty = 918300
+	religion = catholic
+	culture = castilian
+	mother = 918300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = reconquista_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918401 = {
+	name = "FReconquista_1"
+	female = yes
+	dynasty = 918400
+	religion = catholic
+	culture = castilian
+	mother = 918400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = reconquista_cid_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918501 = {
+	name = "Boudica_1"
+	female = yes
+	dynasty = 918500
+	religion = pagan
+	culture = welsh
+	mother = 918500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = boudica_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918601 = {
+	name = "Murder Child_1"
+	female = yes
+	dynasty = 918600
+	religion = norse_pagan
+	culture = egyptian
+	mother = 918600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_murder_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918701 = {
+	name = "Macabre_1"
+	dynasty = 918700
+	religion = norse_pagan
+	culture = egyptian
+	father = 918700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_murder_bloodline_02
+		}
+		add_spouse = 918601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918801 = {
+	name = "Silent Killer_1"
+	female = yes
+	dynasty = 918800
+	religion = norse_pagan
+	culture = egyptian
+	mother = 918800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_murder_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+918901 = {
+	name = "Butcher_1"
+	dynasty = 918900
+	religion = norse_pagan
+	culture = egyptian
+	father = 918900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_murder_bloodline_04
+		}
+		add_spouse = 918801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919001 = {
+	name = "Dragon_1"
+	dynasty = 919000
+	religion = norse_pagan
+	culture = dragon_culture
+	father = 919000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_murder_bloodline_05
+		}
+		add_spouse = 916701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919101 = {
+	name = "War Child_1"
+	female = yes
+	dynasty = 919100
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_war_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919201 = {
+	name = "War Philosopher_1"
+	female = yes
+	dynasty = 919200
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_war_bloodline_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919301 = {
+	name = "Conqueror_1"
+	female = yes
+	dynasty = 919300
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_war_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919401 = {
+	name = "Perfect Knight_1"
+	female = yes
+	dynasty = 919400
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_war_bloodline_04
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919501 = {
+	name = "Peace Child_1"
+	female = yes
+	dynasty = 919500
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_peace_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919601 = {
+	name = "Protector_1"
+	female = yes
+	dynasty = 919600
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_peace_bloodline_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919701 = {
+	name = "Benefactor_1"
+	female = yes
+	dynasty = 919700
+	religion = norse_pagan
+	culture = egyptian
+	mother = 919700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_peace_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919801 = {
+	name = "Architect_1"
+	dynasty = 919800
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 919800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_architect_bloodline
+		}
+		add_spouse = 920501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+919901 = {
+	name = "Castellan_1"
+	dynasty = 919900
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 919900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_castellan_bloodline
+		}
+		add_spouse = 920601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920001 = {
+	name = "Monument_1"
+	dynasty = 920000
+	religion = west_african_pagan
+	culture = ethiopian
+	father = 920000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = pure_monumental_bloodline
+		}
+		add_spouse = 920701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920101 = {
+	name = "MurderWar_1"
+	dynasty = 920100
+	religion = norse_pagan
+	culture = egyptian
+	father = 920100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_murder_war_bloodline
+		}
+		add_spouse = 920201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920201 = {
+	name = "MurderPeace_1"
+	female = yes
+	dynasty = 920200
+	religion = norse_pagan
+	culture = egyptian
+	mother = 920200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_murder_peace_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920301 = {
+	name = "Builder_1"
+	female = yes
+	dynasty = 920300
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_builder_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920401 = {
+	name = "MurderBuilder_1"
+	female = yes
+	dynasty = 920400
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_murder_builder_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920501 = {
+	name = "PArchitect_1"
+	female = yes
+	dynasty = 920500
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_peace_architect_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920601 = {
+	name = "PCastellan_1"
+	female = yes
+	dynasty = 920600
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_peace_castellan_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920701 = {
+	name = "PMonument_1"
+	female = yes
+	dynasty = 920700
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = hybrid_peace_monumental_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920801 = {
+	name = "Family_1"
+	female = yes
+	dynasty = 920800
+	religion = norse_pagan
+	culture = egyptian
+	mother = 920800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_family_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+920901 = {
+	name = "Technology_1"
+	female = yes
+	dynasty = 920900
+	religion = west_african_pagan
+	culture = ethiopian
+	mother = 920900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_technology_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921001 = {
+	name = "Benevolent_1"
+	female = yes
+	dynasty = 921000
+	religion = norse_pagan
+	culture = egyptian
+	mother = 921000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_benevolent_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921101 = {
+	name = "Ruthless_1"
+	female = yes
+	dynasty = 921100
+	religion = norse_pagan
+	culture = egyptian
+	mother = 921100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_ruthless_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921201 = {
+	name = "PisChrist_1"
+	female = yes
+	dynasty = 921200
+	religion = catholic
+	culture = frisian
+	mother = 921200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_01
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921301 = {
+	name = "AgroChrist_1"
+	dynasty = 921300
+	religion = catholic
+	culture = frisian
+	father = 921300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_01
+		}
+		add_spouse = 921201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921401 = {
+	name = "PisMuslim_1"
+	female = yes
+	dynasty = 921400
+	religion = sunni
+	culture = egyptian
+	mother = 921400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_02
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921501 = {
+	name = "AgroMuslim_1"
+	dynasty = 921500
+	religion = shiite
+	culture = egyptian
+	father = 921500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_02
+		}
+		add_spouse = 921401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921601 = {
+	name = "PisJewish_1"
+	female = yes
+	dynasty = 921600
+	religion = jewish
+	culture = sephardi
+	mother = 921600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_03
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921701 = {
+	name = "AgroJewish_1"
+	dynasty = 921700
+	religion = jewish
+	culture = sephardi
+	father = 921700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_03
+		}
+		add_spouse = 921601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921801 = {
+	name = "PisPagan_1"
+	female = yes
+	dynasty = 921800
+	religion = norse_pagan
+	culture = norse
+	mother = 921800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_04
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+921901 = {
+	name = "AgroPagan_1"
+	dynasty = 921900
+	religion = norse_pagan
+	culture = norse
+	father = 921900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_04
+		}
+		add_spouse = 921801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922001 = {
+	name = "PisZoro_1"
+	female = yes
+	dynasty = 922000
+	religion = zoroastrian
+	culture = persian
+	mother = 922000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_05
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922101 = {
+	name = "AgroZoro_1"
+	dynasty = 922100
+	religion = zoroastrian
+	culture = persian
+	father = 922100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_05
+		}
+		add_spouse = 922001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922201 = {
+	name = "PisInd_1"
+	female = yes
+	dynasty = 922200
+	religion = hindu
+	culture = nepali
+	mother = 922200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_peaceful_bloodline_06
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922301 = {
+	name = "AgroInd_1"
+	female = yes
+	dynasty = 922300
+	religion = hindu
+	culture = bengali
+	mother = 922300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = event_religion_aggressive_bloodline_06
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922401 = {
+	name = "Alexander_1"
+	female = yes
+	dynasty = 922400
+	religion = hellenic_pagan
+	culture = greek
+	mother = 922400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = alexander_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922501 = {
+	name = "Ashoka_1"
+	female = yes
+	dynasty = 922500
+	religion = buddhist
+	culture = kannada
+	mother = 922500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = ashoka_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922601 = {
+	name = "Immortal_1"
+	female = yes
+	dynasty = 922600
+	religion = taoist
+	culture = han
+	mother = 922600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = immortal_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922701 = {
+	name = "Han_1"
+	female = yes
+	dynasty = 922700
+	religion = buddhist
+	culture = han
+	mother = 922700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = chinese_imperial_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922801 = {
+	name = "FVatican_1"
+	female = yes
+	dynasty = 922800
+	religion = catholic
+	culture = italian
+	mother = 922800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = matilde_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+922901 = {
+	name = "MVatican_1"
+	dynasty = 922900
+	religion = catholic
+	culture = italian
+	father = 922900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = matilde_male_bloodline
+		}
+		add_spouse = 922801
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923001 = {
+	name = "MEagle_1"
+	dynasty = 923000
+	religion = tengri_pagan
+	culture = khazar
+	father = 923000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_eagle_hunter_bloodline
+		}
+		add_spouse = 915101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923101 = {
+	name = "FEagle_1"
+	female = yes
+	dynasty = 923100
+	religion = tengri_pagan
+	culture = khazar
+	mother = 923100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_eagle_hunter_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923201 = {
+	name = "MDog_1"
+	dynasty = 923200
+	religion = catholic
+	culture = french
+	father = 923200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_dog_hunter_bloodline
+		}
+		add_spouse = 924301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923301 = {
+	name = "FDog_1"
+	female = yes
+	dynasty = 923300
+	religion = catholic
+	culture = french
+	mother = 923300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_dog_hunter_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923401 = {
+	name = "MSurvivor_1"
+	dynasty = 923400
+	religion = catholic
+	culture = french
+	father = 923400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_battle_survivor_bloodline
+		}
+		add_spouse = 908701
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923501 = {
+	name = "FSurvivor_1"
+	female = yes
+	dynasty = 923500
+	religion = catholic
+	culture = french
+	mother = 923500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_battle_survivor_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923601 = {
+	name = "MLeader_1"
+	dynasty = 923600
+	religion = catholic
+	culture = french
+	father = 923600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_leader_bloodline
+		}
+		add_spouse = 921101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923701 = {
+	name = "FLeader_1"
+	female = yes
+	dynasty = 923700
+	religion = catholic
+	culture = french
+	mother = 923700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_leader_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923801 = {
+	name = "MWarrior_1"
+	dynasty = 923800
+	religion = catholic
+	culture = french
+	father = 923800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_warrior_bloodline
+		}
+		add_spouse = 908601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+923901 = {
+	name = "FWarrior_1"
+	female = yes
+	dynasty = 923900
+	religion = catholic
+	culture = french
+	mother = 923900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_warrior_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924001 = {
+	name = "MSoldier_1"
+	dynasty = 924000
+	religion = catholic
+	culture = french
+	father = 924000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_soldier_bloodline
+		}
+		add_spouse = 909301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924101 = {
+	name = "FSoldier_1"
+	female = yes
+	dynasty = 924100
+	religion = catholic
+	culture = french
+	mother = 924100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_soldier_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924201 = {
+	name = "MBard_1"
+	dynasty = 924200
+	religion = catholic
+	culture = french
+	father = 924200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_battle_bard_bloodline
+		}
+		add_spouse = 907901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924301 = {
+	name = "FBard_1"
+	female = yes
+	dynasty = 924300
+	religion = catholic
+	culture = french
+	mother = 924300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_battle_bard_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924401 = {
+	name = "MCommander_1"
+	dynasty = 924400
+	religion = catholic
+	culture = french
+	father = 924400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_commander_bloodline
+		}
+		add_spouse = 909201
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924501 = {
+	name = "FCommander_1"
+	female = yes
+	dynasty = 924500
+	religion = catholic
+	culture = french
+	mother = 924500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_commander_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924601 = {
+	name = "MCaptor_1"
+	dynasty = 924600
+	religion = catholic
+	culture = french
+	father = 924600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_captor_bloodline
+		}
+		add_spouse = 910301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924701 = {
+	name = "FCaptor_1"
+	female = yes
+	dynasty = 924700
+	religion = catholic
+	culture = french
+	mother = 924700
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_captor_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924801 = {
+	name = "MRaider_1"
+	dynasty = 924800
+	religion = catholic
+	culture = french
+	father = 924800
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_raider_bloodline
+		}
+		add_spouse = 915501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+924901 = {
+	name = "FRaider_1"
+	female = yes
+	dynasty = 924900
+	religion = catholic
+	culture = french
+	mother = 924900
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = legendary_raider_bloodline
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925001 = {
+	name = "Placeholder_1"
+	dynasty = 925000
+	religion = catholic
+	culture = french
+	father = 925000
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+		add_spouse = 914901
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925101 = {
+	name = "Placeholder_1"
+	female = yes
+	dynasty = 925100
+	religion = catholic
+	culture = french
+	mother = 925100
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925201 = {
+	name = "Placeholder_1"
+	dynasty = 925200
+	religion = catholic
+	culture = french
+	father = 925200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+		add_spouse = 925101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925301 = {
+	name = "Placeholder_1"
+	female = yes
+	dynasty = 925300
+	religion = catholic
+	culture = french
+	mother = 925300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925401 = {
+	name = "Placeholder_1"
+	dynasty = 925400
+	religion = catholic
+	culture = french
+	father = 925400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+		add_spouse = 925301
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925501 = {
+	name = "Placeholder_1"
+	female = yes
+	dynasty = 925500
+	religion = catholic
+	culture = french
+	mother = 925500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+925601 = {
+	name = "Placeholder_1"
+	dynasty = 925600
+	religion = catholic
+	culture = french
+	father = 925600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = placeholder
+		}
+		add_spouse = 925501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
