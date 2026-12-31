@@ -1,0 +1,88 @@
+bitmapfonts = {
+	bitmapfont = {
+		name = "newsfeed_title"
+		fontname = "newsfeed_title"
+		color = 0xffffffff
+
+		colorcodes = {
+			W = { 255 255 255 }
+			B = { 0 0 255 }
+			G = { 0 159 3 }
+			R = { 255 50 50 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 255 189 0 }
+		}
+		
+		color_override = {
+			G = { 44 171 50 }
+			R = { 181 61 61 }
+			Y = { 219 203 71 }
+		}		
+	}
+	bitmapfont = {
+		name = "newsfeed_timestamp"
+		fontname = "newsfeed_body"
+		color = 0xAAAAAAAA
+
+		colorcodes = {
+			W = { 255 255 255 }
+			B = { 0 0 255 }
+			G = { 0 159 3 }
+			R = { 255 50 50 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 255 189 0 }
+		}
+		
+		color_override = {
+			G = { 44 171 50 }
+			R = { 181 61 61 }
+			Y = { 219 203 71 }
+		}		
+	}
+	bitmapfont = {
+		name = "newsfeed_body"
+		fontname = "newsfeed_body"
+		color = 0xffffffff
+
+		colorcodes = {
+			W = { 255 255 255 }
+			B = { 0 0 255 }
+			G = { 0 159 3 }
+			R = { 255 50 50 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 255 189 0 }
+		}
+		
+		color_override = {
+			G = { 44 171 50 }
+			R = { 181 61 61 }
+			Y = { 219 203 71 }
+		}		
+	}
+	bitmapfont = {
+		name = "newsfeed_body_no_special"
+		fontname = "newsfeed_body"
+		color = 0xffffffff
+		effect = no		# No special chars
+
+		colorcodes = {
+			W = { 255 255 255 }
+			B = { 0 0 255 }
+			G = { 0 159 3 }
+			R = { 255 50 50 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 255 189 0 }
+		}
+		
+		color_override = {
+			G = { 44 171 50 }
+			R = { 181 61 61 }
+			Y = { 219 203 71 }
+		}		
+	}	
+}
+

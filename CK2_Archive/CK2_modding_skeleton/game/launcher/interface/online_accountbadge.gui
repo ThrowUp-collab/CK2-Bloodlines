@@ -1,0 +1,72 @@
+guiTypes = {
+
+	########################
+	# Account Badge: Shows current login and a button to bring up the full interface
+	########################
+
+	windowType = {
+		name = "pdx_account_badge"
+	 	backGround = "background"
+		position = { x=18 y=446 }
+		size = { x=420 y=55 }
+		animation_type = "decelerated"
+		animation_time = 300				
+		moveable = 0
+		Orientation = "UPPER_LEFT"
+		
+		guiButtonType =	{
+			name = "background"
+			spriteType = "GFX_account_badge_bg"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}
+
+		iconType =	{
+			name = "status"
+			spriteType = "GFX_pdx_logo"
+			position = { x= 22 y = 22 }
+			Orientation = "UPPER_LEFT"
+			frame = 1
+		}
+				
+		#instantTextBoxType={
+		#	name = "badge_title"
+		#	position = { x= 20 y = 20 }
+		#	text = "PARADOX_ACCOUNT"
+		#	font = "newsfeed_title"
+		#	maxWidth = 160
+		#	maxHeight = 24
+		#	format = center
+		#	fixedsize = no
+		#}	
+
+		instantTextBoxType={
+			name = "account_name"
+			position = { x= 69 y = 32 }
+			text = ""
+			font = "newsfeed_body_no_special"
+			maxWidth = 300
+			maxHeight = 24
+			format = left
+			fixedsize = no
+			# ignore_special_chars = yes
+		}	
+
+		guiButtonType =	{
+			name = "create_account_button"
+			quadTextureSprite = "GFX_common_button"
+			position = { x= 210 y = 17 }
+			buttonText = "CREATE_ACCOUNT"
+			buttonFont = "newsfeed_body"		
+		}		
+
+		guiButtonType =	{
+			name = "sign_in_button"
+			quadTextureSprite = "GFX_common_button"
+			position = { x= 385 y = 17 }
+			buttonText = "LOG_IN"
+			buttonFont = "newsfeed_body"			
+		}		
+
+	}
+}

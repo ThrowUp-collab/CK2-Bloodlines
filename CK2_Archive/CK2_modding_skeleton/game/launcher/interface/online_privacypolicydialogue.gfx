@@ -1,0 +1,6 @@
+spriteTypes = {
+		spriteType = {
+		name = "GFX_launcher_privacy_bg"
+		texturefile = "launcher\\gfx\\interface\\privacy_bg.dds"
+	}
+}

@@ -1,0 +1,8 @@
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "online_accountbadge_background"
+		size= {x=132 y=132 }
+		texturefile = "launcher/common/gfx/interface/online_feed_background.dds"
+		borderSize = { x=44 y=44 }
+	}		
+}

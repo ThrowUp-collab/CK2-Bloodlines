@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "online_accountlogin_background"
+		texturefile = "launcher/gfx/interface/login_bg.dds"
+		allwaystransparent = yes
+	}
+}

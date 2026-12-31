@@ -1,0 +1,18 @@
+latin = {
+	italian = {
+		primary = ITA
+		dynasty_names = $italian$
+	}
+	roman = {
+		primary = ITA
+		dynasty_names = $roman$
+	}
+	dalmatian = {
+		primary = ITA
+		dynasty_names = $dalmatian$
+	}
+	outremer = {
+		primary = KOJ
+		dynasty_names = $outremer$
+	}
+}

@@ -1,0 +1,302 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_dummy_browser"
+		texturefile = "gfx/interface/transp_white.dds"
+	}
+	spriteType = {
+		name = "GFX_browser_bg"
+		texturefile = "launcher/gfx/interface/privacy_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_browser_back"
+		texturefile = "gfx/interface/browser_back.dds"
+	}
+	spriteType = {
+		name = "GFX_browser_forward"
+		texturefile = "gfx/interface/browser_forward.dds"
+	}
+	spriteType = {
+		name = "GFX_browser_refresh"
+		texturefile = "gfx/interface/browser_refresh.dds"
+	}
+	spriteType = {
+		name = "GFX_browser_home"
+		texturefile = "gfx/interface/browser_home.dds"
+	}
+	spriteType = {
+		name = "GFX_launcher_bg"
+		texturefile = "launcher\\gfx\\interface\\background.dds"
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_mod_list_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_mod_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_bg.dds"
+		#effectFile = "gfx/FX/buttonstate_linear.lua"
+		#clicksound = bookmark_click
+		#noOfFrames = 4
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_category_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_category_bg.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_owning_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_owning_bg.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_sub_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_sub_bg.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_sub_unowned_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_sub_unowned_bg.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_major_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_major_bg.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_launcher_dlc_entry_major_unowned_bg"
+		texturefile = "launcher\\gfx\\interface\\launcher_dlc_entry_major_unowned_bg.dds"
+		transparencecheck = yes
+	}
+
+	textSpriteType = {
+		name = "GFX_store_button"
+		texturefile = "launcher\\gfx\\interface\\store_button.dds"
+	}
+
+	spriteType = {
+		name = "GFX_dlc_category_button"
+		texturefile = "launcher\\gfx\\interface\\dlc_category_button.dds"
+		noOfFrames = 2
+	}
+
+	### DLC ICONS
+	spriteType = {
+		name = "GFX_dlc_icon_sword_of_islam"
+		texturefile = "gfx\\interface\\dlc_icon_sword_of_islam.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_legacy_of_rome"
+		texturefile = "gfx\\interface\\dlc_icon_legacy_of_rome.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_sunset_invasion"
+		texturefile = "gfx\\interface\\dlc_icon_sunset_invasion.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_the_republic"
+		texturefile = "gfx\\interface\\dlc_icon_the_republic.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_the_old_gods"
+		texturefile = "gfx\\interface\\dlc_icon_the_old_gods.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_sons_of_abraham"
+		texturefile = "gfx\\interface\\dlc_icon_sons_of_abraham.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_rajas_of_india"
+		texturefile = "gfx\\interface\\dlc_icon_rajas_of_india.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_charlemagne"
+		texturefile = "gfx\\interface\\dlc_icon_charlemagne.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_way_of_life"
+		texturefile = "gfx\\interface\\dlc_icon_way_of_life.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_horse_lords"
+		texturefile = "gfx\\interface\\dlc_icon_horse_lords.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_zeus"
+		texturefile = "gfx\\interface\\dlc_icon_zeus.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_reapers_due"
+		texturefile = "gfx\\interface\\dlc_icon_reapers_due.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_monks_and_mystics"
+		texturefile = "gfx\\interface\\dlc_icon_monks_and_mystics.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_jade_dragon"
+		texturefile = "gfx\\interface\\dlc_icon_jade_dragon.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_dlc_icon_holy_fury"
+		texturefile = "gfx\\interface\\dlc_icon_holy_fury.dds"
+		noOfFrames = 3
+	}
+	###
+
+	spriteType = {
+		name = "GFX_dlc_entry_enabled_bg"
+		texturefile = "gfx\\interface\\checkbox_default.tga"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_dlc_entry_disabled_bg"
+		texturefile = "gfx\\interface\\checkbox_default.tga"
+		noOfFrames = 2
+	}
+	
+	textSpriteType = {
+		name = "GFX_button_small"
+		texturefile = "gfx\\interface\\big_button_176.dds"
+	}
+
+	textSpriteType = {
+		name = "GFX_button_bg"
+		texturefile = "gfx\\interface\\big_button_300.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_scroll"
+		texturefile = "gfx\\interface\\scroll.tga"
+		noRefCount = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_scroll_bg"
+		size= {x =24 y = 24 }
+		texturefile = "gfx\\interface\\scroll_bg.tga"
+		borderSize = { x=8 y=8 }
+		noRefCount = yes
+	}
+	spriteType = {
+		name = "GFX_scroll_up"
+		texturefile = "gfx\\interface\\scroll_up.tga"
+		noRefCount = yes
+	}
+	spriteType = {
+		name = "GFX_scroll_down"
+		texturefile = "gfx\\interface\\scroll_down.tga"
+		noRefCount = yes
+	}
+	
+	corneredTileSpriteType = {
+		name = "GFX_scrollbar_track"
+		size = {x =320 y = 16 }
+		texturefile = "gfx\\interface\\scrollbar_track.tga"
+		borderSize = { x=4 y=4 }
+	}
+	spriteType = {
+		name = "GFX_tab_button"
+		texturefile = "launcher\\gfx\\interface\\tab_button.tga"
+		noOfFrames = 2
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_launcher_transp_black"
+		texturefile = "launcher\\gfx\\interface\\transp_black.tga"
+		noOfFrames = 1
+		norefcount = yes
+		borderSize = { x=4 y=4 }		
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_launcher_transp"
+		texturefile = "launcher\\gfx\\interface\\transp.tga"
+		noOfFrames = 1
+		norefcount = yes
+		borderSize = { x=4 y=4 }		
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_launcher_transp_white"
+		texturefile = "launcher\\gfx\\interface\\transp_white.tga"
+		noOfFrames = 1
+		norefcount = yes
+		borderSize = { x=4 y=4 }		
+	}		
+	
+	progressbartype = {
+		name = "GFX_workshop_progress"
+		
+		color = { 0.0 0.5 0.0 }
+		colortwo = { 1.0 0.0 0.0 }
+		textureFile1 = "launcher\\gfx\\interface\\progress.dds"
+		textureFile2 = "launcher\\gfx\\interface\\progress_bg.dds"
+		size = { x = 300 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+		
+		maxValue = 300
+	}
+	
+	progressbartype = {
+		name = "GFX_workshop_progress_major"
+		
+		color = { 0.0 0.5 0.0 }
+		colortwo = { 1.0 0.0 0.0 }
+		textureFile1 = "launcher\\gfx\\interface\\progress.dds"
+		textureFile2 = "launcher\\gfx\\interface\\progress_bg.dds"
+		size = { x = 270 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+		
+		maxValue = 300
+	}
+}
+
+bitmapfonts = {
+	bitmapfont = {
+		name = "Arial12_no_special"
+		fontname = "Arial12"
+		color = 0xffffffff
+		effect = no
+		colorcodes = {
+			W = { 255 255 255 }
+			B = { 0 0 255 }
+			G = { 0 159 3 }
+			R = { 255 50 50 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 255 189 0 }
+			L = { 195 176 145 }
+		}
+
+		color_override = {
+			G = { 44 171 50 }
+			R = { 181 61 61 }
+			Y = { 219 203 71 }
+		}
+	}
+}

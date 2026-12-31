@@ -1,0 +1,142 @@
+guiTypes = 
+{	
+	windowType = {
+		name = "online_accountlogin_window"
+		backGround = "background"
+		position = { x=0 y=0 }
+		size = { x=200 y=200 }
+		fullscreen=yes
+		moveable = 0
+
+		guiButtonType =	{
+			name = "background"
+			quadTextureSprite = "GFX_launcher_transp_black"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}		
+
+		windowType = {
+			name = "content_window"
+			backGround = "background"
+			position = { x=-250 y=-130 }
+			size = { x=500 y=260 }
+			moveable = 0
+			orientation="CENTER"
+
+			guiButtonType =	{
+				name = "background"
+				quadTextureSprite = "online_accountlogin_background"
+				position = { x= 0 y = 0 }
+				Orientation = "UPPER_LEFT"
+			}		
+		
+			# Title
+			instantTextBoxType={
+				name = "online_accountlogin_title"
+				position = { x= 41 y = 50 }
+				text = "LOG_IN"
+				font = "newsfeed_title"
+				maxWidth = 500
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+			
+			# Email
+			instantTextBoxType={
+				name = "online_accountlogin_email"
+				position = { x= -414 y = 97 }
+				text = "EMAIL"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+			
+			editBoxType={
+				name = "online_accountlogin_editemail"
+				position = { x= 105 y = 90 }
+				text = ""
+				font = "newsfeed_body_no_special"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountlogin_line.dds"
+				cursor = { x=0 y=-2 }
+			}
+			
+			# Password
+			instantTextBoxType={
+				name = "online_accountlogin_password"
+				position = { x= -414 y = 130 }
+				text = "PASSWORD"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+
+			editBoxType={
+				name = "online_accountlogin_editpassword"
+				position = { x= 105 y = 120 }
+				text = ""
+				font = "newsfeed_body"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountlogin_line.dds"
+				cursor = { x=0 y=-2 }
+			}
+			
+			guiButtonType = {
+				name = "online_form_submitbutton"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= -225 y = -96 }
+				Orientation = "LOWER_RIGHT"	
+				buttonText = "LOG_IN"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			
+			guiButtonType = {
+				name = "online_form_cancelbutton"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= 50 y = -96 }
+				Orientation = "LOWER_LEFT"			
+				buttonText = "CANCEL"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+
+			# Success
+			instantTextBoxType={
+				name = "online_accountlogin_success"
+				position = { x= 209 y = 63 }
+				text = ""
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32
+				format = left
+				fixedsize = no
+			}
+			
+			# Errors
+			instantTextBoxType={
+				name = "online_accountlogin_error"
+				position = { x= 209 y = 63 }
+				text = ""
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32
+				format = left
+				fixedsize = no
+			}
+		}
+	}
+}
