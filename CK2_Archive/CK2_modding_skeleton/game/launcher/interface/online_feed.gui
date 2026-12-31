@@ -1,0 +1,86 @@
+guiTypes = 
+{	
+	windowType = {
+		name = "online_feed_window"
+		backGround = "background"
+		position = { x=60 y=200 }
+		size = { x=400 y=212 }
+		moveable = 0
+		orientation="UPPER_LEFT"
+		
+		guiButtonType =	{
+			name = "background"
+			quadTextureSprite = "GFX_launcher_transp"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}
+		
+		# Image should go on the right hand side, as we dynamically resize the text box if an image doesn't exist
+		
+		instantTextBoxType={
+			name = "online_feed_title"
+			position = { x= 24 y = 20 }
+			text = ""
+			font = "newsfeed_title"
+			maxWidth = 380
+			maxHeight = 32	
+			format = left
+			fixedsize = no
+		}
+
+		instantTextBoxType={
+			name = "online_feed_timestamp"
+			position = { x= 24 y = 46 }
+			text = ""
+			font = "newsfeed_timestamp"
+			maxWidth = 380
+			maxHeight = 32	
+			format = left
+			fixedsize = no
+		}		
+
+		instantTextBoxType={
+			name = "online_feed_body"
+			position = { x= 24 y = 86 }
+			text = ""
+			font = "newsfeed_body"
+			maxWidth = 380
+			maxHeight = 32	
+			format = left
+			fixedsize = no
+		}
+
+		guiButtonType = {
+			name = "previous_page_button"
+			position = { x=24 y=212 }
+			quadTextureSprite = "GFX_online_feed_page_arrow"
+		}
+
+		OverlappingElementsBoxType = {
+			name = "online_feed_page_dots"
+			position = { x=48 y=216}
+			size = { x=336 y=24 }
+			format = center
+		}
+
+		guiButtonType = {
+			name = "next_page_button"
+			position = { x=384 y=212 }
+			quadTextureSprite = "GFX_online_feed_page_arrow"
+		}
+	}
+
+	windowType = {
+		name = "online_feed_page_dot"
+		position = { x=0 y=0 }
+		size = { x=24 y=24 }
+		moveable = 0
+		orientation="UPPER_LEFT"
+
+		guiButtonType = {
+			name = "button"
+			position = { x= 0 y = 0 }
+			quadTextureSprite = "GFX_online_feed_page_dot"
+		}
+	}
+}

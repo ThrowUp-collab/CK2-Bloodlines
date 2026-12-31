@@ -1,0 +1,6 @@
+name = "Full Plate Metal Music Pack"
+archive = "dlc/dlc068.zip"
+steam_id = "472070"
+gamersgate_id = "1"
+checksum = "c2195fc9332ee6af8d4f3b0e248c9f1d"
+affects_checksum = no

@@ -1,0 +1,6 @@
+name = "Jade Dragon"
+archive = "dlc/dlc073.zip"
+steam_id = "640140"
+gamersgate_id = "640140"
+checksum = "2bd4aa3a64bee251363ceb46b26d1a3f"
+affects_checksum = no

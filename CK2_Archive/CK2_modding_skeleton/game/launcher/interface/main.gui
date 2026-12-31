@@ -1,0 +1,738 @@
+guiTypes = {
+
+	windowType = {
+		name = "stopClickThrough"
+		backGround = "background"
+		position = { x=0 y=0 }
+		size = { x=635 y=520 }
+		fullscreen=yes
+		moveable = 0
+
+		guiButtonType =	{
+			name = "background"
+			quadTextureSprite = "GFX_launcher_transp_black"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}
+	}
+
+	windowType = {
+		name = "browser_window"
+		position = { x=-318 y=-272 }
+		size = { x=635 y=545 }
+		orientation="CENTER"
+
+		browserType = {
+			name = "browser"
+			spriteType = "GFX_dummy_browser"
+			position = { x = 18 y = 45 }
+			size = { x = 600 y = 432 }
+		}
+		
+		iconType = {
+			name = "background"
+			spriteType = "GFX_browser_bg"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}	
+
+		guiButtonType =
+		{
+			name = "back"
+			quadTextureSprite = "GFX_browser_back"
+			position = { x = 17 y = 12 }
+			tooltipText = "BROWSER_BACK"
+			size = { x = 26 y = 26 }
+		}
+		
+		guiButtonType =
+		{
+			name = "forward"
+			quadTextureSprite = "GFX_browser_forward"
+			position = { x = 45 y = 12 }
+			size = { x = 26 y = 26 }
+			tooltipText = "BROWSER_FORWARD"
+		}
+		
+		guiButtonType =
+		{
+			name = "reload"
+			quadTextureSprite = "GFX_browser_refresh"
+			position = { x = 73 y = 12 }
+			size = { x = 26 y = 26 }
+			tooltipText = "BROWSER_RELOAD"
+		}
+		
+		guiButtonType = 
+		{
+			name = "home"
+			quadTextureSprite = "GFX_browser_home"
+			position = { x = 101 y = 12 }
+			size = { x = 26 y = 26 }
+			tooltipText = "BROWSER_HOME"
+		}
+		
+		guiButtonType =
+		{
+			name = "close"
+			position = { x = 230 y = 484 }
+			quadTextureSprite = "GFX_common_button"
+			buttonText = "OK"
+			buttonFont = "vic_18"
+		}
+		
+		guiButtonType =
+		{
+			name = "next"
+			position = { x = 230 y = 484 }
+			quadTextureSprite = "GFX_common_button"
+			buttonText = "Next"
+			buttonFont = "vic_18"
+		}
+		
+		instantTextBoxType =
+		{
+			name = "legal_notices"
+			position = { x = 60 y = 80 }
+			textureFile = ""
+			font = "vic_18"
+			maxWidth = 500
+			maxHeight = 500
+			format = centre
+			fixedsize = yes
+		}
+	}
+
+
+	textBoxType={
+		name = "ToolTip_Launcher"
+		textureFile = "gfx\\interface\\tooltip_bg.tga"
+		font = "vic_18"
+		borderSize = { x=16 y=16 }
+		position = { x= 560 y=10 }
+		maxWidth = 640 #320
+		maxHeight = 256
+	}
+
+	windowType = {
+		name = "launcher"
+		backGround =""
+		position = { x = 0 y = 0 }
+		size = { x = 1000 y = 600 }
+		moveable = 0
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = yes
+		Orientation = "UPPER_LEFT"
+		
+		iconType = {
+			name ="background"
+			spriteType = "GFX_launcher_bg"
+			position = { x= 0 y = 0 }
+        	}
+
+        instantTextBoxType = {
+			name = "checksum"
+			position = { x = 850 y = 10 }
+			textureFile = ""
+			font = "vic_18"
+			maxWidth = 150
+			maxHeight = 50
+			format = left
+			fixedsize = yes
+		}
+		
+		guiButtonType =	{
+			name = "cancel_button"
+			position = { x=49 y=531 }
+			quadTextureSprite ="GFX_button_bg"	
+			buttonText = "LAUNCHER_QUIT"
+			buttonFont = "vic_22"
+			shortcut = "ESCAPE"
+		}
+		
+		guiButtonType =	{
+			name = "continue_button"
+			position = { x=350 y=531 }
+			quadTextureSprite ="GFX_button_bg"
+			buttonFont = "vic_18"
+		}
+		
+        guiButtonType =	{
+			name = "play_button"
+			position = { x=651 y=531 }
+			quadTextureSprite ="GFX_button_bg"	
+			buttonText = "LAUNCHER_PLAY"
+			buttonFont = "vic_22"
+		}
+		
+		windowType = {
+			name = "mod_dlc_list"
+			backGround =""
+			position = { x = 600 y = 70 }
+			size = { x = 388 y = 460 }
+			moveable = 0
+			horizontalBorder = "0"
+			verticalBorder = ""
+			fullScreen = no
+			Orientation = "UPPER_LEFT"
+			
+			iconType = {
+				name = "background"
+				spriteType = "GFX_launcher_dlc_mod_list_bg"
+				position = { x = 0 y = 0 }
+			}
+			
+			iconType = {
+				name ="select_deselect_all_dlc"
+				spriteType = "GFX_dlc_entry_disabled_bg"
+				position = { x= 345 y = 23 }
+				frame = 1
+			}
+			
+			iconType = {
+				name ="select_deselect_all_mods"
+				spriteType = "GFX_dlc_entry_disabled_bg"
+				position = { x= 345 y = 23 }
+				frame = 1
+			}
+			
+			guiButtonType =	{
+				name = "dlc_tab"
+				position = { x=20 y=17 }
+				quadTextureSprite ="GFX_tab_button"
+			}
+		
+			instantTextBoxType = {
+				name = "dlc_label"
+				position = { x=20 y=30 }
+				maxWidth = 160
+				maxHeight = 36
+				text = "LAUNCHER_DLC"
+				font = "vic_18"
+				format = center
+			}
+		
+			guiButtonType =	{
+				name = "mod_tab"
+				position = { x=184 y=17 }
+				quadTextureSprite ="GFX_tab_button"	
+				buttonText = "LAUNCHER_MODS"
+				buttonFont = "vic_18"
+			}
+		
+			instantTextBoxType = {
+				name = "mod_label"
+				position = { x=184 y=30 }
+				maxWidth = 160
+				maxHeight = 36
+				text = "LAUNCHER_MODS"
+				font = "vic_18"
+				format = center
+			}
+		
+			### DLC WINDOW
+			windowType = {
+				name = "dlc_window"
+				backGround =""
+				position = { x = 15 y = 65 }
+				size = { x = 300 y = 300 }
+				moveable = 0
+				horizontalBorder = "0"
+				verticalBorder = ""
+				Orientation = "UPPER_LEFT"
+				
+			    listboxType = {
+					name = "list"
+					position = { x = 0 y = 0 }
+					backGround=""
+					size = { x=337 y = 363}
+					spacing = 0
+					scrollbartype = "standardlistbox_slider"
+					borderSize = {x = 0 y = 0}
+					Orientation = "UPPER_LEFT"
+				}
+			}
+		
+			### DLC WINDOW CATEGORIZED
+			windowType = {
+				name = "dlc_window_categorized"
+				backGround =""
+				position = { x = 27 y = 64 }
+				size = { x = 300 y = 300 }
+				moveable = 0
+				horizontalBorder = "0"
+				verticalBorder = ""
+				Orientation = "UPPER_LEFT"
+				
+			    listboxType = {
+					name = "list"
+					position = { x = 0 y = 0 }
+					backGround=""
+					size = { x=318 y = 369}
+					spacing = 0
+					scrollbartype = "standardlistbox_slider"
+					borderSize = {x = 0 y = 0}
+					Orientation = "UPPER_LEFT"
+				}
+			}
+		
+			### MOD WINDOW
+			windowType = {
+				name = "mod_window"
+				backGround =""
+				position = { x = 15 y = 65 }
+				size = { x = 300 y = 300 }
+				moveable = 0
+				horizontalBorder = "0"
+				verticalBorder = ""
+				Orientation = "UPPER_LEFT"
+				
+			    listboxType = {
+					name = "list"
+					position = { x = 0 y = 0 }
+					backGround=""
+					size = { x=337 y = 363}
+					spacing = 0
+					scrollbartype = "standardlistbox_slider"
+					borderSize = {x = 0 y = 0}
+					Orientation = "UPPER_LEFT"
+				}
+			}
+		
+			### MOD WINDOW CATEGORIZED
+			windowType = {
+				name = "mod_window_categorized"
+				backGround =""
+				position = { x = 27 y = 64 }
+				size = { x = 300 y = 300 }
+				moveable = 0
+				horizontalBorder = "0"
+				verticalBorder = ""
+				Orientation = "UPPER_LEFT"
+				
+			    listboxType = {
+					name = "list"
+					position = { x = 0 y = 0 }
+					backGround=""
+					size = { x=318 y = 369}
+					spacing = 0
+					scrollbartype = "standardlistbox_slider"
+					borderSize = {x = 0 y = 0}
+					Orientation = "UPPER_LEFT"
+				}
+			}
+		}
+	}
+	
+### DLC ENTRY OWNING
+	windowType = {
+		name = "dlc_entry_owning"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_owning_bg"
+			spriteType = "GFX_launcher_dlc_entry_owning_bg"
+			position = { x= 0 y = 0 }
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 0 y = 8 }
+			textureFile = ""
+			font = "vic_22"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 310
+			maxHeight = 25
+			fixedsize = yes
+			format = center
+		}
+	}
+
+### DLC ENTRY
+	windowType = {
+		name = "dlc_entry"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+
+		iconType = {
+			name ="entry_bg"
+			spriteType = "GFX_launcher_dlc_entry_bg"
+			position = { x= 0 y = 0 }
+		}
+		
+		iconType = {
+			name ="disabled_background"
+			spriteType = "GFX_dlc_entry_disabled_bg"
+			position = { x= 300 y = 8 }
+			frame = 1
+		}
+		
+		iconType = {
+			name ="enabled_background"
+			spriteType = "GFX_dlc_entry_enabled_bg"
+			position = { x= 300 y = 8 }
+			frame = 2
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 33 y = 10 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 265
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+	}
+
+### CONTENT ITEM CATEGORY
+	windowType = {
+		name = "content_item_category"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_category_bg"
+			spriteType = "GFX_launcher_dlc_entry_category_bg"
+			position = { x= 0 y = 0 }
+		}
+
+		guiButtonType = {
+			name ="collapse_button"
+			quadTextureSprite = "GFX_dlc_category_button"
+			position = { x= 20 y = 5 }
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 51 y = 8 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = "WIKIPEDIA_LINK"
+			maxWidth = 215
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+	}
+
+### CONTENT ITEM SUB
+	windowType = {
+		name = "content_item_sub"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_bg"
+			spriteType = "GFX_launcher_dlc_entry_sub_bg"
+			position = { x= 0 y = 0 }
+		}
+
+		iconType = {
+			name ="entry_unowned_bg"
+			spriteType = "GFX_launcher_dlc_entry_sub_unowned_bg"
+			position = { x= 0 y = 0 }
+		}
+		
+		iconType = {
+			name ="disabled_background"
+			spriteType = "GFX_dlc_entry_disabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 1
+		}
+		
+		iconType = {
+			name ="enabled_background"
+			spriteType = "GFX_dlc_entry_enabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 2
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 51 y = 8 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 215
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+			alwaystransparent = yes
+		}
+
+		guiButtonType = {
+			name = "view_in_store"
+			quadTextureSprite = "GFX_store_button"
+			position = { x= 182 y = 5 }
+			Orientation = "UPPER_LEFT"
+			buttonText = "dlc_launcher_view_in_store"
+			buttonFont = "newsfeed_body"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+	}
+
+### CONTENT ITEM MAJOR
+	windowType = {
+		name = "content_item_major"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_bg"
+			spriteType = "GFX_launcher_dlc_entry_major_bg"
+			position = { x= 0 y = 0 }
+		}
+
+		iconType = {
+			name ="entry_unowned_bg"
+			spriteType = "GFX_launcher_dlc_entry_major_unowned_bg"
+			position = { x= 0 y = 0 }
+		}
+
+		iconType = {
+			name ="content_dlc_icon"
+			spriteType = "GFX_dlc_icon_sword_of_islam"
+			position = { x= 17 y = 3 }
+		}
+		
+		iconType = {
+			name ="disabled_background"
+			spriteType = "GFX_dlc_entry_disabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 1
+		}
+		
+		iconType = {
+			name ="enabled_background"
+			spriteType = "GFX_dlc_entry_enabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 2
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 51 y = 8 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 215
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+			alwaystransparent = yes
+		}
+
+		guiButtonType = {
+			name = "view_in_store"
+			quadTextureSprite = "GFX_store_button"
+			position = { x= 182 y = 5 }
+			Orientation = "UPPER_LEFT"
+			buttonText = "dlc_launcher_view_in_store"
+			buttonFont = "newsfeed_body"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+	}
+	
+	### MOD ENTRY
+	windowType = {
+		name = "mod_entry"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_bg"
+			spriteType = "GFX_launcher_dlc_entry_bg"
+			position = { x= 0 y = 0 }
+		}
+		
+		iconType = {
+			name = "progress"
+			spriteType = "GFX_workshop_progress"
+			position = { X = 23 y = 10 }
+			dontRender = ""
+		}
+		
+		iconType = {
+			name ="disabled_background"
+			spriteType = "GFX_dlc_entry_disabled_bg"
+			position = { x= 300 y = 8 }
+			frame = 1
+		}
+		
+		iconType = {
+			name ="enabled_background"
+			spriteType = "GFX_dlc_entry_enabled_bg"
+			position = { x= 300 y = 8 }
+			frame = 2
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 33 y = 10 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 265
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+		}
+	}
+	
+	### MOD ENTRY MAJOR
+	windowType = {
+		name = "mod_entry_major"
+		backGround =""
+		position = { x=0 y=0 }	
+		size = { x=300 y=33 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		
+		iconType = {
+			name ="entry_bg"
+			spriteType = "GFX_launcher_dlc_entry_major_bg"
+			position = { x= 0 y = 0 }
+		}
+		
+		iconType = {
+			name = "progress"
+			spriteType = "GFX_workshop_progress_major"
+			position = { X = 23 y = 10 }
+			dontRender = ""
+		}
+		
+		iconType = {
+			name ="disabled_background"
+			spriteType = "GFX_dlc_entry_disabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 1
+		}
+		
+		iconType = {
+			name ="enabled_background"
+			spriteType = "GFX_dlc_entry_enabled_bg"
+			position = { x= 269 y = 6 }
+			frame = 2
+		}
+		
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 24 y = 8 }
+			textureFile = ""
+			font = "vic_22_black"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 240
+			maxHeight = 25
+			fixedsize = yes
+			format = left
+			alwaystransparent = yes
+		}
+	}
+	
+	### SCROLLBAR
+	scrollbarType = {
+		name = "standardlistbox_slider"	
+		slider = "listboxSliderButton"
+		track= "listboxTrackButton"
+		leftbutton = "upButton"
+		rightbutton = "downButton"
+		size = {x =16 y =16 }
+		position = {x= 0 y =0}
+		priority = 100			
+		borderSize = {x = 24 y = 24}	
+		maxValue =1
+		minValue =0
+		stepSize =0.01
+		startValue = 0
+		horizontal = 0
+
+
+		guiButtonType = {
+			name = "listboxSliderButton"	
+			quadTextureSprite = "GFX_scroll"
+			tooltip = ""
+			tooltipText =""	
+			delayedTooltipText = ""
+			position = { x=0 y =0}
+		}
+
+		guiButtonType = {
+			name = "listboxTrackButton"
+			quadTextureSprite = "GFX_scroll_bg"
+			position = { x=24 y =24}	
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""	
+
+		}	
+
+		guiButtonType = {
+			parent = "listboxSliderButton"
+			name = "upButton"
+			quadTextureSprite = "GFX_scroll_down"
+			position = { x=0 y =0}	
+		}
+	
+		guiButtonType = {
+			parent = "listboxSliderButton"
+			name = "downButton"
+			quadTextureSprite = "GFX_scroll_up"
+			position = { x=0 y =120}	
+		}
+	}
+}

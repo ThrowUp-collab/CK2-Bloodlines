@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+			name = "GFX_rtt_splash_bg"
+			texturefile = "launcher\\gfx\\interface\\splash_background.dds"
+		}
+}

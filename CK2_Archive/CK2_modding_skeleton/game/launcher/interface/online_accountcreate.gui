@@ -1,0 +1,441 @@
+guiTypes = 
+{	
+	windowType = {
+		name = "online_accountcreate_window"
+		backGround = "background"
+		position = { x=0 y=0 }
+		size = { x=200 y=200 }
+		fullscreen=yes
+		moveable = 0
+
+		guiButtonType =	{
+			name = "background"
+			quadTextureSprite = "GFX_launcher_transp_black"
+			position = { x= 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+		}		
+
+		windowType = {
+			name = "content_window"
+			backGround = "background"
+			position = { x=-270 y=-300 }
+			size = { x=540 y=600 }
+			moveable = 0
+			orientation="CENTER"
+
+			guiButtonType =	{
+				name = "background"
+				quadTextureSprite = "online_accountcreate_background"
+				position = { x= 0 y = 0 }
+				Orientation = "UPPER_LEFT"
+			}		
+			
+			# Title
+			instantTextBoxType={
+				name = "online_accountcreate_title"
+				position = { x= 40 y = 50 }
+				text = "CREATE_ACCOUNT"
+				font = "newsfeed_title"
+				maxWidth = 500
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+
+			###########
+			# Fields
+			###########
+			
+			# Email
+			instantTextBoxType={
+				name = "online_accountcreate_email"
+				position = { x= -364 y = 101 }
+				text = "EMAIL_REQUIRED"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+			
+			instantTextBoxType={
+				name = "online_accountcreate_suggestemail"
+				position = { x= 160 y = 101 }
+				text = "EMAIL_HINT"
+				font = "newsfeed_body"
+				format = left
+				fixedsize = no
+			}
+
+			
+			guiButtonType =	{
+				name = "online_accountcreate_validemail"
+				quadTextureSprite = "online_accountcreate_valid"
+				position = { x=469 y = 101 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_invalidemail"
+				quadTextureSprite = "online_accountcreate_invalid"
+				position = { x=469 y = 101 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			# Password
+			instantTextBoxType={
+				name = "online_accountcreate_password"
+				position = { x= -364 y = 133 }
+				text = "PASSWORD_REQUIRED"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+			
+			instantTextBoxType={
+				name = "online_accountcreate_suggestpassword"
+				position = { x= 160 y = 133 }
+				text = "PASSWORD_HINT"
+				font = "newsfeed_body"
+				format = left
+				fixedsize = no
+			}
+
+			
+			guiButtonType =	{
+				name = "online_accountcreate_validpassword"
+				quadTextureSprite = "online_accountcreate_valid"
+				position = { x=469 y = 133 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_invalidpassword"
+				quadTextureSprite = "online_accountcreate_invalid"
+				position = { x=469 y = 133 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			# Password repeat
+			instantTextBoxType={
+				name = "online_accountcreate_passwordrepeat"
+				position = { x= -364 y = 165 }
+				text = "REPEAT_PASSWORD_REQUIRED"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+
+			instantTextBoxType={
+				name = "online_accountcreate_suggestpasswordrepeat"
+				position = { x= 160 y = 165 }
+				text = "REPEAT_PASSWORD_HINT"
+				font = "newsfeed_body"
+				format = left
+				fixedsize = no
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_validpasswordrepeat"
+				quadTextureSprite = "online_accountcreate_valid"
+				position = { x=469 y = 165 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_invalidpasswordrepeat"
+				quadTextureSprite = "online_accountcreate_invalid"
+				position = { x=469 y = 165 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			# Country
+			instantTextBoxType={
+				name = "online_accountcreate_country"
+				position = { x= -364 y = 197 }
+				text = "COUNTRY_REQUIRED"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+
+			instantTextBoxType={
+				name = "online_accountcreate_suggestcountry"
+				position = { x= 160 y = 197 }
+				text = "COUNTRY_HINT"
+				font = "newsfeed_body"
+				format = left
+				fixedsize = no
+			}
+			
+			# Birthday
+			instantTextBoxType={
+				name = "online_accountcreate_birthday"
+				position = { x= -364 y = 229 }
+				text = "DATE_OF_BIRTH_REQUIRED"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = right
+				fixedsize = no
+			}
+			
+			instantTextBoxType={
+				name = "online_accountcreate_suggestbirthday"
+				position = { x= 160 y = 229 }
+				text = "DATE_OF_BIRTH_HINT"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_validbirthday"
+				quadTextureSprite = "online_accountcreate_valid"
+				position = { x=469 y = 229 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			guiButtonType =	{
+				name = "online_accountcreate_invalidbirthday"
+				quadTextureSprite = "online_accountcreate_invalid"
+				position = { x=469 y = 229 }
+				size = { x=99 y=99 }
+				Orientation = "UPPER_LEFT"
+			}
+			
+			editBoxType={
+				name = "online_accountcreate_editbirthday"
+				position = { x= 160 y = 222 }
+				text = ""
+				font = "newsfeed_body"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountcreate_line.dds"
+				cursor = { x=-1 y=-2 }
+			}
+			
+			editBoxType={
+				name = "online_accountcreate_editcountry"
+				position = { x= 160 y = 190 }
+				text = ""
+				font = "newsfeed_body"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountcreate_line.dds"
+				cursor = { x=-1 y=-2 }
+			}
+						
+			editBoxType={
+				name = "online_accountcreate_editpasswordrepeat"
+				position = { x= 160 y = 158 }
+				text = ""
+				font = "newsfeed_body"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountcreate_line.dds"
+				cursor = { x=-1 y=-2 } 
+			}
+			
+			editBoxType={
+				name = "online_accountcreate_editpassword"
+				position = { x= 160 y = 126 }
+				text = ""
+				font = "newsfeed_body"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountcreate_line.dds"
+				cursor = { x=-1 y=-2 }
+			}
+						
+			editBoxType={
+				name = "online_accountcreate_editemail"
+				position = { x= 160 y = 94 }
+				text = ""
+				font = "newsfeed_body_no_special"
+				size = { x=256 y=28 }
+				# instantTextBoxType = no
+				# use_special_chars = no
+				textureFile = "launcher/common/gfx/interface/online_accountcreate_line.dds"
+				cursor = { x=-1 y=-2 }
+			}
+			
+			###########
+			# End of Fields
+			###########		
+
+			guiButtonType = {
+				name = "online_form_submitbutton"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= 70 y = -155 }
+				Orientation = "LOWER_LEFT"			
+				buttonText = "ACCEPT_AND_SUBMIT"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			
+			guiButtonType = {
+				name = "online_form_cancelbutton"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= 70 y = -105 }
+				Orientation = "LOWER_LEFT"		
+				buttonText = "CANCEL"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			
+			# Terms of use and privacy policy
+			instantTextBoxType={
+				name = "online_accountcreate_openbrowser"
+				position = { x= 90 y = -322 }
+				Orientation = "LOWER_LEFT"				
+				text = "CLICK_TO_OPEN_IN_BROWSER"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = leftv
+				fixedsize = no
+			}
+
+			instantTextBoxType={
+				name = "online_accountcreate_read_tos_label"
+				position = { x= 292 y = -287 }
+				Orientation = "LOWER_LEFT"	
+				text = "HAVE_READ_TOS"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+
+			checkboxType = {
+				name = "online_accountcreate_read_tos_check"
+				Orientation = "LOWER_LEFT"	
+				quadTextureSprite = "GFX_checkbox"
+				position = { x= 260 y = -293 }			
+			}
+
+			instantTextBoxType={
+				name = "online_accountcreate_read_pp_label"
+				position = { x= 292 y = -237 }
+				Orientation = "LOWER_LEFT"	
+				text = "HAVE_READ_PP"
+				font = "newsfeed_body"
+				maxWidth = 500
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+
+			checkboxType = {
+				name = "online_accountcreate_read_pp_check"
+				Orientation = "LOWER_LEFT"	
+				quadTextureSprite = "GFX_checkbox"
+				position = { x= 260 y = -243 }			
+			}
+			
+			guiButtonType = {
+				name = "online_accountcreate_tos"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= 70 y = -302 }
+				Orientation = "LOWER_LEFT"				
+				buttonText = "TERMS_OF_USE"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			
+			guiButtonType = {
+				name = "online_accountcreate_privacy"
+				quadTextureSprite = "GFX_common_button"
+				position = { x= 70 y = -252 }
+				Orientation = "LOWER_LEFT"				
+				buttonText = "PRIVACY_POLICY"
+				buttonFont = "newsfeed_body"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+
+			# Success
+			instantTextBoxType={
+				name = "online_accountcreate_success"
+				position = { x= 215 y = 52 }
+				text = ""
+				font = "newsfeed_body"
+				maxWidth = 325
+				maxHeight = 32
+				format = left
+				fixedsize = no
+			}
+			
+			# Errors
+			instantTextBoxType={
+				name = "online_accountcreate_error"
+				position = { x= 252 y = -147 }
+				Orientation = "LOWER_LEFT"	
+				text = ""
+				font = "newsfeed_body"
+				maxWidth = 250
+				maxHeight = 32
+				format = left
+				fixedsize = no
+			}
+			
+			instantTextBoxType={
+				name = "online_accountcreate_required"
+				position = { x= 67 y = 75 }
+				text = "REQUIRED_FIELD_DESCRIPTION"
+				font = "newsfeed_body"
+				maxWidth = 420
+				maxHeight = 32
+				format = right
+				fixedsize = no
+			}
+			
+			checkboxType = {
+				name = "online_form_accountcreate_newsletter"
+				Orientation = "LOWER_LEFT"	
+				quadTextureSprite = "GFX_checkbox"
+				position = { x= 260 y = -193 }			
+			}
+			
+			instantTextBoxType={
+				name = "online_accountcreate_newsletter_label"
+				position = { x= 292 y = -193 }
+				Orientation = "LOWER_LEFT"	
+				text = "NEWSLETTER_SIGNUP"
+				font = "newsfeed_body"
+				maxWidth = 220
+				maxHeight = 32	
+				format = left
+				fixedsize = no
+			}
+		}
+	}
+}

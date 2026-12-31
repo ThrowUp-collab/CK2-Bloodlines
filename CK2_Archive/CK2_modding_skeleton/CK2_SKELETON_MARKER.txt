@@ -1,0 +1,3 @@
+﻿CK2 modding skeleton created by make_skeleton.ps1
+Source: C:\Games\Crusader Kings II
+Created: 2026-12-30T18:07:23

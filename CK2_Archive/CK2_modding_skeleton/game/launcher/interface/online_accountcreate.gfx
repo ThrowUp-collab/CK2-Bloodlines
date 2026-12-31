@@ -1,0 +1,20 @@
+spriteTypes = {
+
+	corneredTileSpriteType = {
+		name = "online_accountcreate_background"
+		size= {x=800 y=600 }
+		texturefile = "launcher/gfx/interface/create_bg.dds"
+		borderSize = { x=44 y=44 }
+		allwaystransparent = yes
+	}	
+	
+	spriteType = {
+		name = "online_accountcreate_valid"
+		texturefile = "launcher/common/gfx/interface/online_accountcreate_valid.dds"
+	}
+	
+	spriteType = {
+		name = "online_accountcreate_invalid"
+		texturefile = "launcher/common/gfx/interface/online_accountcreate_invalid.dds"
+	}
+}

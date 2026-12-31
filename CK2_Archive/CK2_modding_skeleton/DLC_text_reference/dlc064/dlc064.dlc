@@ -1,0 +1,6 @@
+name = "Viking Metal"
+archive = "dlc/dlc064.zip"
+steam_id = "401660"
+gamersgate_id = "1"
+checksum = "2ad8cee0f1c68426370a30fa6b450550"
+affects_checksum = no

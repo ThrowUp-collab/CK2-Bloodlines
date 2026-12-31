@@ -1,0 +1,6 @@
+name = "Hymns of Revelation"
+archive = "dlc/dlc071.zip"
+steam_id = "601270"
+gamersgate_id = "1"
+checksum = "144957303d2008b0f74d95e1bc35ccae"
+affects_checksum = no
